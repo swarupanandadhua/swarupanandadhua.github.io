@@ -1,0 +1,140 @@
+:root {
+    --site-header-height: 48px;
+}
+
+.site-header {
+    box-sizing: border-box;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    min-height: 48px;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 6px clamp(12px, 3vw, 24px);
+    margin: 0;
+    border: 0;
+    background: var(--site-navy);
+    color: #fff;
+    font-family: Arial, sans-serif;
+    line-height: 1.2;
+    text-align: left;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 12%);
+}
+
+.site-header .site-brand {
+    flex: 0 0 auto;
+    color: #fff;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+.site-header .site-nav {
+    margin-left: auto;
+}
+
+.site-header .site-nav > ul {
+    display: flex;
+    align-items: center;
+    gap: clamp(10px, 2vw, 22px);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-header .site-nav li {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-header .site-nav a,
+.site-header .site-nav summary {
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-header .site-nav summary {
+    cursor: pointer;
+    list-style: none;
+}
+
+.site-header .site-nav summary::-webkit-details-marker {
+    display: none;
+}
+
+.site-header .site-dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 21;
+    display: none;
+    min-width: 190px;
+    margin: 0;
+    padding: 6px 0;
+    border-radius: 4px;
+    background: var(--site-navy);
+    box-shadow: 0 4px 10px rgb(0 0 0 / 18%);
+    text-align: left;
+}
+
+.site-header .site-dropdown[open] > .site-dropdown-menu {
+    display: block;
+}
+
+.site-header .site-dropdown-menu a {
+    display: block;
+    padding: 10px 14px;
+    white-space: nowrap;
+}
+
+.site-header .site-nav a:hover,
+.site-header .site-nav a:focus-visible,
+.site-header .site-nav summary:hover,
+.site-header .site-nav summary:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.site-header .site-dropdown-menu a:hover,
+.site-header .site-dropdown-menu a:focus-visible {
+    background: var(--site-blue);
+}
+
+@media (max-width: 560px) {
+    :root {
+        --site-header-height: 61px;
+    }
+
+    .site-header {
+        min-height: var(--site-header-height);
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .site-header .site-nav {
+        width: 100%;
+        margin-left: 0;
+        max-width: 100%;
+        overflow: visible;
+    }
+
+    .site-header .site-nav > ul {
+        width: 100%;
+        gap: 6px;
+    }
+
+    .site-header .site-nav a,
+    .site-header .site-nav summary {
+        font-size: 0.82rem;
+        white-space: nowrap;
+    }
+}

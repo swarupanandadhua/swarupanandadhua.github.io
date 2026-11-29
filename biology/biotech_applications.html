@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biotechnology and Its Applications — High-Yield Annotated Notes</title>
+    <style>
+        :root {
+            --primary: var(--site-navy);
+            --secondary: var(--site-blue);
+            --accent-bg: var(--site-blue-soft);
+            --term: var(--site-blue);
+            --stat: #b71c1c;
+            --sci: #4a148c;
+            --org: var(--site-navy);
+            --bg: var(--site-bg);
+            --card: var(--site-surface);
+            --border: var(--site-border);
+            --text: var(--site-text);
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.55;
+            color: var(--text);
+            background: var(--bg);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            background: var(--card);
+            padding: 35px 45px;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+        header {
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        h1 {
+            margin: 0;
+            color: var(--primary);
+            font-size: 1.9rem;
+        }
+        .subtitle {
+            color: var(--site-muted);
+            font-size: 0.9rem;
+            margin: 4px 0 0 0;
+        }
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            background: var(--site-blue-soft);
+            border: 1px solid var(--border);
+            padding: 8px 14px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            margin-bottom: 22px;
+        }
+        .term {
+            color: var(--term);
+            font-weight: 700;
+            border-bottom: 1.5px dotted var(--term);
+        }
+        .stat {
+            color: var(--stat);
+            font-weight: 700;
+            background: #ffebee;
+            padding: 1px 5px;
+            border-radius: 3px;
+        }
+        .sci {
+            font-style: italic;
+            color: var(--sci);
+            font-weight: 600;
+        }
+        .org {
+            color: var(--org);
+            font-weight: 700;
+            background: var(--site-blue-soft);
+            padding: 1px 5px;
+            border-radius: 3px;
+        }
+        h2 {
+            color: var(--primary);
+            font-size: 1.35rem;
+            border-left: 5px solid var(--primary);
+            background: var(--accent-bg);
+            padding: 6px 12px;
+            margin: 28px 0 14px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        h3 {
+            color: var(--secondary);
+            font-size: 1.1rem;
+            margin: 18px 0 8px 0;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 3px;
+        }
+        ul, ol {
+            margin: 6px 0 14px 0;
+            padding-left: 22px;
+        }
+        li { margin-bottom: 6px; }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 16px;
+            margin: 14px 0;
+        }
+        .box {
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            padding: 14px 18px;
+            background: var(--site-surface);
+        }
+        .box-title {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 1.02rem;
+            margin-bottom: 8px;
+            display: block;
+            border-bottom: 1px dashed var(--border);
+            padding-bottom: 4px;
+        }
+        .callout {
+            background: #fffde7;
+            border-left: 4px solid #fbc02d;
+            padding: 10px 16px;
+            margin: 12px 0;
+            border-radius: 0 6px 6px 0;
+            font-size: 0.94rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 14px 0;
+            font-size: 0.92rem;
+        }
+        th, td {
+            border: 1px solid #cfd8dc;
+            padding: 9px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: var(--primary);
+            color: #fff;
+        }
+        tr:nth-child(even) { background: var(--site-bg); }
+        @media print {
+            body { background: #fff; padding: 0; }
+            .container { box-shadow: none; padding: 15px; }
+        }
+    </style>
+    <link rel="stylesheet" href="../site-theme.css">
+    <link rel="stylesheet" href="../site-header.css">
+    <script src="../site-header.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-brand" href="../index.html">Sanskriti</a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul>
+                <li><details class="site-dropdown"><summary>Sanskrit</summary><ul class="site-dropdown-menu"><li><a href="../sanskrit/shiva_samhita.html">Shiva Samhita</a></li><li><a href="../sanskrit/bhagvad_gita.html">Bhagavad Gita</a></li></ul></details></li>
+                <li><details class="site-dropdown"><summary>Biology</summary><ul class="site-dropdown-menu">
+                    <li><a href="../biology/biotech_applications.html">Biotech Applications</a></li>
+                    <li><a href="../biology/animal_kingdom.html">Animal Kingdom</a></li>
+                    <li><a href="../biology/excretion.html">Excretion</a></li>
+                    <li><a href="../biology/biodiversity_conservation.html">Biodiversity and Conservation</a></li>
+                </ul></details></li>
+                <li><a href="../books.html">Books</a></li>
+                <li><a href="../index.html#videos">Videos</a></li>
+                <li><a href="../index.html#music">Music</a></li>
+                <li><a href="../index.html#blog">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<div class="container">
+    <header>
+        <div>
+            <h1>Biotechnology &amp; Its Applications</h1>
+            <p class="subtitle">Condensed, High-Yield Study Sheet &bull; Every Fact, Term &amp; Statistic Preserved</p>
+        </div>
+    </header>
+
+    <div class="legend">
+        <strong>Annotation Key:</strong>
+        <span><span class="term">Key Term / Concept</span></span>
+        <span><span class="stat">Number / Date / Stat</span></span>
+        <span><span class="sci">Scientific Name / Gene</span></span>
+        <span><span class="org">Organisation / Entity</span></span>
+    </div>
+
+    <!-- 1. CORE OVERVIEW -->
+    <h2>1. Core Overview &amp; Research Pillars</h2>
+    <ul>
+        <li><strong>Definition:</strong> Industrial-scale production of <span class="term">biopharmaceuticals</span> and <span class="term">biologicals</span> using genetically modified microbes, fungi, plants, and animals.</li>
+        <li><strong>Major Application Areas:</strong> Therapeutics, diagnostics, genetically modified (GM) crops for agriculture, processed food, <span class="term">bioremediation</span>, waste treatment, and energy production.</li>
+        <li><strong>Three Critical Research Areas:</strong>
+            <ol>
+                <li>Providing the best <span class="term">catalyst</span> (improved organism, usually a microbe, or pure enzyme).</li>
+                <li>Creating <span class="term">optimal conditions</span> through engineering for the catalyst to act.</li>
+                <li><span class="term">Downstream processing technologies</span> to purify the protein or organic compound.</li>
+            </ol>
+        </li>
+    </ul>
+
+    <!-- 2. AGRICULTURE -->
+    <h2>2. Applications in Agriculture</h2>
+    <p style="margin: 6px 0;"><strong>Three Options to Increase Food Production:</strong> (i) Agro-chemical based agriculture, (ii) Organic agriculture, and (iii) Genetically engineered crop-based agriculture. <em>(Note: The <span class="term">Green Revolution</span> <span class="stat">tripled</span> the food supply via improved crop varieties, better management, and agrochemicals—fertilisers &amp; pesticides—but agrochemicals are costly for developing-world farmers and conventional breeding reached its yield limit.)</em></p>
+
+    <h3>A. Plant Tissue Culture Techniques (Developed in <span class="stat">1950s</span>)</h3>
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 24%;">Technique / Term</th>
+                <th>Mechanism, Requirements &amp; Examples</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><span class="term">Totipotency</span> &amp; <span class="term">Explants</span></td>
+                <td>Capacity to generate a whole plant from any cell or <span class="term">explant</span> (any plant part taken out and grown in a test tube under sterile conditions).<br>
+                <strong>Nutrient Medium Requires:</strong> Carbon source (<span class="term">sucrose</span>), inorganic salts, vitamins, amino acids, and growth regulators (<span class="term">auxins</span>, <span class="term">cytokinins</span>, etc.).</td>
+            </tr>
+            <tr>
+                <td><span class="term">Micro-propagation</span> &amp; <span class="term">Somaclones</span></td>
+                <td>Producing thousands of plants in very short durations via tissue culture. All offspring are genetically identical to the original plant (<span class="term">somaclones</span>).<br>
+                <strong>Commercial Examples:</strong> Tomato, banana, apple, etc.</td>
+            </tr>
+            <tr>
+                <td><span class="term">Meristem Culture</span> (Virus-Free Plants)</td>
+                <td>Even in virus-infected plants, the <span class="term">meristem (apical and axillary)</span> remains free of virus. Removing and growing meristems <em>in vitro</em> recovers healthy plants.<br>
+                <strong>Examples:</strong> Banana, sugarcane, potato.</td>
+            </tr>
+            <tr>
+                <td><span class="term">Somatic Hybridisation</span></td>
+                <td>Single plant cells have their cell walls digested to isolate naked <span class="term">protoplasts</span> (surrounded only by plasma membranes). Fusing protoplasts from two different varieties with desirable traits yields <span class="term">hybrid protoplasts</span> &rarr; grown into <span class="term">somatic hybrids</span>.<br>
+                <strong>Example:</strong> Tomato + Potato = <span class="term">Pomato</span> (lacked all desired trait combinations for commercial use).</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>B. Genetically Modified Organisms (GMOs) &amp; Pest-Resistant Plants</h3>
+    <ul>
+        <li><strong>Definition:</strong> Plants, bacteria, fungi, and animals whose genes are altered by manipulation (<span class="term">GMOs</span>), often via <span class="term">recombinant DNA technology</span>.</li>
+        <li><strong>Five Key Benefits of GM Plants:</strong>
+            <ol>
+                <li>Increased tolerance to <span class="term">abiotic stresses</span> (cold, drought, salt, heat).</li>
+                <li>Reduced reliance on chemical pesticides (<span class="term">pest-resistant crops</span>).</li>
+                <li>Reduced <span class="term">post-harvest losses</span>.</li>
+                <li>Increased efficiency of <span class="term">mineral usage</span> by plants (prevents early exhaustion of soil fertility).</li>
+                <li>Enhanced nutritional value &mdash; e.g., <span class="term">Golden Rice</span> (<span class="stat">Vitamin ‘A’</span> enriched rice).</li>
+            </ol>
+            <em>Additional industrial use:</em> Tailor-made plants supplying starches, fuels, and pharmaceuticals.
+        </li>
+    </ul>
+
+    <div class="grid-2">
+        <div class="box">
+            <span class="box-title">1. Bt Crops &amp; Bt Toxin (<span class="sci">Bacillus thuringiensis</span>)</span>
+            <ul>
+                <li><strong>Target Insects:</strong> <span class="term">Lepidopterans</span> (tobacco budworm, armyworm), <span class="term">coleopterans</span> (beetles), and <span class="term">dipterans</span> (flies, mosquitoes).</li>
+                <li><strong>Examples:</strong> Bt cotton, Bt corn, rice, tomato, potato, soyabean.</li>
+                <li><strong>Mechanism of Action:</strong>
+                    <ul>
+                        <li>Bacterium forms toxic insecticidal protein crystals as <span class="term">inactive protoxins</span> (so it does not kill the <em>Bacillus</em>).</li>
+                        <li>When ingested by an insect, the <span class="term">alkaline pH of the gut</span> solubilises the crystals and converts protoxin into <span class="term">active toxin</span>.</li>
+                        <li>Activated toxin binds to <span class="term">midgut epithelial cells</span> &rarr; creates <span class="term">pores</span> &rarr; causes cell swelling and <span class="term">lysis</span> &rarr; insect death.</li>
+                    </ul>
+                </li>
+                <li><strong>Specific <span class="sci">cry</span> Genes:</strong>
+                    <ul>
+                        <li><span class="sci">cryIAc</span> and <span class="sci">cryIIAb</span> &rarr; control <span class="term">cotton bollworms</span>.</li>
+                        <li><span class="sci">cryIAb</span> &rarr; controls <span class="term">corn borer</span>.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="box">
+            <span class="box-title">2. Nematode Resistance via <span class="term">RNA Interference (RNAi)</span></span>
+            <ul>
+                <li><strong>Parasite &amp; Host:</strong> Nematode <span class="sci">Meloidegyne incognitia</span> infects roots of <span class="term">tobacco plants</span>, drastically reducing yield.</li>
+                <li><strong>Natural Cellular Defense:</strong> <span class="term">RNAi</span> occurs in all eukaryotic organisms; involves silencing a specific <span class="term">mRNA</span> via a complementary <span class="term">dsRNA</span> molecule that binds to it and prevents translation.</li>
+                <li><strong>Natural Sources of Complementary RNA:</strong> Infection by viruses with RNA genomes or mobile genetic elements (<span class="term">transposons</span>) replicating via an RNA intermediate.</li>
+                <li><strong>Transgenic Engineering:</strong>
+                    <ul>
+                        <li>Nematode-specific genes introduced into host plant using <span class="sci">Agrobacterium</span> vectors.</li>
+                        <li>Engineered DNA produces both <span class="term">sense</span> and <span class="term">anti-sense RNA</span> in host cells.</li>
+                        <li>These form complementary <span class="term">dsRNA</span> &rarr; initiates RNAi &rarr; silences specific nematode mRNA &rarr; parasite cannot survive in transgenic host.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 3. MEDICINE -->
+    <h2>3. Applications in Medicine</h2>
+    <p style="margin: 6px 0;"><strong>Advantage of Recombinant Therapeutics:</strong> Identical to human proteins; do not induce unwanted immunological responses or carry infection risks unlike products isolated from non-human sources. Globally, <span class="stat">~30</span> recombinant therapeutics are approved for human use; <span class="stat">12</span> are marketed in India.</p>
+
+    <div class="grid-2">
+        <div class="box">
+            <span class="box-title">A. Genetically Engineered Insulin</span>
+            <ul>
+                <li><strong>Earlier Source &amp; Flaw:</strong> Extracted from pancreas of slaughtered cattle and pigs &rarr; caused allergies/immune reactions to foreign protein. <em>(Cannot be administered orally because digestive enzymes degrade protein hormones.)</em></li>
+                <li><strong>Structure:</strong> Two short polypeptide chains (<span class="term">Chain A</span> and <span class="term">Chain B</span>) linked by <span class="term">disulphide bridges</span>.</li>
+                <li><strong>Maturation Challenge:</strong> In mammals, insulin is synthesised as a <span class="term">pro-hormone</span> containing an extra stretch called <span class="term">C peptide</span>, which is removed during maturation.</li>
+                <li><strong>Breakthrough (<span class="stat">1983</span>):</strong> American company <span class="org">Eli Lilly</span> prepared two DNA sequences for human A and B chains, inserted them into <span class="sci">E. coli</span> plasmids, produced chains A and B separately, extracted them, and combined them via <span class="term">disulfide bonds</span>.</li>
+            </ul>
+        </div>
+
+        <div class="box">
+            <span class="box-title">B. Gene Therapy (First Clinical Case: <span class="stat">1990</span>)</span>
+            <ul>
+                <li><strong>Concept:</strong> Collection of methods allowing correction of a diagnosed gene defect in a child/embryo by delivering a normal gene to compensate for a non-functional mutant allele (using viral vectors).</li>
+                <li><strong>First Patient:</strong> <span class="stat">4-year-old girl</span> (<span class="stat">1990</span>) with <span class="term">Adenosine Deaminase (ADA) deficiency</span> (caused by deletion of the ADA gene; ADA is crucial for immune system function).</li>
+                <li><strong>Conventional Treatments (Not Completely Curative):</strong> Bone marrow transplantation; Enzyme replacement therapy (functional ADA given by injection).</li>
+                <li><strong>Gene Therapy Protocol:</strong> Patient's blood <span class="term">lymphocytes</span> grown in culture outside body &rarr; functional <span class="term">ADA cDNA</span> introduced using a <span class="term">retroviral vector</span> &rarr; cells returned to patient.</li>
+                <li><strong>Limitation &amp; Permanent Cure:</strong> Engineered lymphocytes are not immortal, requiring <span class="term">periodic infusions</span>. Introducing the marrow-isolated ADA gene into cells at <span class="term">early embryonic stages</span> offers a <span class="term">permanent cure</span>.</li>
+            </ul>
+        </div>
+    </div>
+
+    <h3>C. Molecular Diagnosis (Early Detection Before Symptoms Appear)</h3>
+    <p style="margin: 6px 0;"><em>Conventional serum/urine analysis detects pathogens only after symptoms appear (when pathogen concentration is already high). Modern techniques enable early detection:</em></p>
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 26%;">Technique</th>
+                <th>Principle &amp; Diagnostic Applications</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><span class="term">PCR</span> (Polymerase Chain Reaction)</td>
+                <td>Amplifies nucleic acids to detect very low concentrations of bacteria/viruses before symptoms appear.<br>
+                <strong>Uses:</strong> Routinely detects <span class="term">HIV</span> in suspected AIDS patients, gene mutations in suspected <span class="term">cancer</span> patients, and other genetic disorders.</td>
+            </tr>
+            <tr>
+                <td><span class="term">Radioactive Probe &amp; Autoradiography</span></td>
+                <td>A single-stranded DNA or RNA tagged with a radioactive molecule (<span class="term">probe</span>) hybridises to complementary DNA in a cell clone, detected via <span class="term">autoradiography</span>. A clone with a <span class="term">mutated gene</span> will <strong>not</strong> appear on photographic film because the probe lacks complementarity with the mutated gene.</td>
+            </tr>
+            <tr>
+                <td><span class="term">ELISA</span> (Enzyme Linked Immuno-sorbent Assay)</td>
+                <td>Based on the principle of <span class="term">antigen-antibody interaction</span>. Detects pathogen infection via presence of pathogen <span class="term">antigens</span> (proteins, glycoproteins) or <span class="term">antibodies</span> synthesised against the pathogen.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- 4. TRANSGENIC ANIMALS -->
+    <h2>4. Transgenic Animals</h2>
+    <p style="margin: 6px 0;">Animals with manipulated DNA possessing and expressing an extra (foreign) gene. Examples include rats, rabbits, pigs, sheep, cows, and fish, though <span class="stat">&gt; 95%</span> of all existing transgenic animals are <span class="term">mice</span>.</p>
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 28%;">Purpose</th>
+                <th>Mechanism &amp; Specific Examples</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>1. Normal Physiology &amp; Development</strong></td>
+                <td>Study gene regulation and effects on normal body functions/development (e.g., studying <span class="term">insulin-like growth factor</span> by introducing foreign genes that alter its formation).</td>
+            </tr>
+            <tr>
+                <td><strong>2. Study of Disease</strong></td>
+                <td>Serve as models for human diseases to investigate new treatments.<br>
+                <strong>Models exist for:</strong> Cancer, cystic fibrosis, rheumatoid arthritis, and Alzheimer’s.</td>
+            </tr>
+            <tr>
+                <td><strong>3. Biological Products</strong></td>
+                <td>Produce expensive human medicinal proteins.<br>
+                &bull; Human protein <span class="term">&alpha;-1-antitrypsin</span> used to treat <span class="term">emphysema</span> (similar attempts for <span class="term">phenylketonuria [PKU]</span> and <span class="term">cystic fibrosis</span>).<br>
+                &bull; <span class="stat">1997</span>: First transgenic cow, <span class="term">Rosie</span>, produced human protein-enriched milk (<span class="stat">2.4 g/L</span>) containing <span class="term">human alpha-lactalbumin</span> (nutritionally more balanced for human babies than natural cow milk).</td>
+            </tr>
+            <tr>
+                <td><strong>4. Vaccine Safety</strong></td>
+                <td>Transgenic mice are used to test safety of vaccines before human use (e.g., <span class="term">polio vaccine</span>, potentially replacing monkeys for batch testing).</td>
+            </tr>
+            <tr>
+                <td><strong>5. Chemical Safety Testing</strong></td>
+                <td>Also called <span class="term">toxicity/safety testing</span>. Transgenic animals carry genes making them <span class="term">more sensitive</span> to toxic substances than non-transgenic animals, allowing faster results upon exposure.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- 5. ETHICAL ISSUES & BIOPIRACY -->
+    <h2>5. Ethical Issues, Patents &amp; Biopiracy</h2>
+    <ul>
+        <li><strong>Regulatory Oversight in India:</strong> Genetic modification can have unpredictable ecological consequences. The Indian Government established <span class="org">GEAC (Genetic Engineering Approval Committee)</span> to decide the validity of GM research and safety of introducing GM organisms for public services.</li>
+        <li><strong><span class="term">Biopiracy</span>:</strong> Use of bio-resources by multinational companies and other organisations without proper authorisation from the countries and people concerned and without compensatory payment.
+            <ul>
+                <li><em>Global Divide:</em> Industrialised nations are financially rich but poor in biodiversity and traditional knowledge; developing/underdeveloped nations are rich in biodiversity and traditional knowledge (which saves time, effort, and cost during commercialisation).</li>
+            </ul>
+        </li>
+        <li><strong>Notable Patent Controversies:</strong>
+            <ul>
+                <li><strong>Basmati Rice (<span class="stat">1997</span>):</strong> India has an estimated <span class="stat">200,000</span> varieties of rice, including <span class="stat">27</span> documented varieties of <span class="term">Basmati</span> (renowned for unique aroma/flavour in ancient texts/folklore). In <span class="stat">1997</span>, an American company obtained patent rights on Basmati rice via the <span class="org">US Patent and Trademark Office</span> by crossing Indian Basmati with semi-dwarf varieties and claiming it as a novelty—extending to functional equivalents that could restrict other Basmati sellers.</li>
+                <li><strong>Herbal Medicines:</strong> Similar patent attempts were made on traditional Indian resources like <span class="term">turmeric</span> and <span class="term">neem</span>.</li>
+            </ul>
+        </li>
+        <li><strong>Legislative Response:</strong> The Indian Parliament cleared the <span class="term">Second Amendment of the Indian Patents Bill</span>, addressing unauthorized exploitation, patent terms of emergency provisions, and R&amp;D initiatives.</li>
+    </ul>
+</div>
+
+</body>
+</html>

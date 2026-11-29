@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 13: Biodiversity and Conservation - Annotated Study Notes</title>
+    <style>
+        :root {
+            --primary-color: var(--site-navy);
+            --secondary-color: var(--site-blue);
+            --accent-color: var(--site-blue-soft);
+            --highlight-bg: #fff9c4;
+            --highlight-border: #fbc02d;
+            --term-color: #0d47a1;
+            --stat-color: #b71c1c;
+            --text-color: #212121;
+            --muted-text: #555555;
+            --border-color: var(--site-border);
+            --card-bg: var(--site-surface);
+            --body-bg: var(--site-bg);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--body-bg);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 30px auto;
+            background: var(--card-bg);
+            padding: 40px 50px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        header {
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .chapter-tag {
+            display: inline-block;
+            background: var(--primary-color);
+            color: #fff;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            padding: 4px 12px;
+            border-radius: 4px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 2.3rem;
+            margin: 5px 0 10px 0;
+            line-height: 1.2;
+        }
+
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            background: var(--site-blue-soft);
+            border: 1px solid var(--border-color);
+            padding: 12px 18px;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            margin-bottom: 25px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .badge-term {
+            color: var(--term-color);
+            font-weight: 700;
+            border-bottom: 1.5px dashed var(--term-color);
+        }
+
+        .badge-stat {
+            color: var(--stat-color);
+            font-weight: 700;
+            background: #ffebee;
+            padding: 1px 5px;
+            border-radius: 3px;
+        }
+
+        .badge-sci {
+            font-style: italic;
+            color: #4a148c;
+            font-weight: 600;
+        }
+
+        nav.toc {
+            background: var(--accent-color);
+            border-left: 5px solid var(--primary-color);
+            padding: 18px 25px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 35px;
+        }
+
+        nav.toc h2 {
+            margin-top: 0;
+            font-size: 1.15rem;
+            color: var(--primary-color);
+            border: none;
+            padding: 0;
+        }
+
+        nav.toc ul {
+            margin: 8px 0 0 0;
+            padding-left: 20px;
+        }
+
+        nav.toc li {
+            margin-bottom: 5px;
+        }
+
+        nav.toc a {
+            text-decoration: none;
+            color: var(--secondary-color);
+            font-weight: 600;
+        }
+
+        nav.toc a:hover {
+            text-decoration: underline;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.65rem;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 6px;
+            margin-top: 40px;
+        }
+
+        h3 {
+            color: var(--secondary-color);
+            font-size: 1.3rem;
+            margin-top: 28px;
+        }
+
+        p {
+            margin-bottom: 16px;
+            text-align: justify;
+        }
+
+        /* Semantic Inline Annotations */
+        .term {
+            color: var(--term-color);
+            font-weight: 700;
+            border-bottom: 1.5px dotted var(--term-color);
+        }
+
+        .stat {
+            color: var(--stat-color);
+            font-weight: 700;
+            background-color: #fff5f5;
+            padding: 1px 4px;
+            border-radius: 3px;
+        }
+
+        .scientist {
+            font-weight: 700;
+            color: var(--site-navy);
+            background-color: var(--site-blue-soft);
+            padding: 1px 5px;
+            border-radius: 3px;
+        }
+
+        .sci-name {
+            font-style: italic;
+            color: #4a148c;
+            font-weight: 600;
+        }
+
+        /* Callout & Annotation Boxes */
+        .callout {
+            background-color: var(--site-blue-soft);
+            border-left: 4px solid var(--secondary-color);
+            padding: 16px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .callout-title {
+            font-weight: 700;
+            color: var(--primary-color);
+            display: block;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+        }
+
+        .key-questions {
+            background-color: #e3f2fd;
+            border-left: 4px solid #1565c0;
+            padding: 16px 22px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .key-questions ul {
+            margin: 8px 0 0 0;
+        }
+
+        .formula-box {
+            background: #fafafa;
+            border: 1px solid #dcdcdc;
+            border-left: 5px solid #ff6f00;
+            padding: 16px 22px;
+            margin: 20px 0;
+            border-radius: 6px;
+        }
+
+        .formula {
+            font-family: 'Cambria Math', 'Times New Roman', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #bf360c;
+            display: block;
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        .analogy-box {
+            background-color: var(--highlight-bg);
+            border-left: 4px solid var(--highlight-border);
+            padding: 16px 22px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin: 20px 0;
+        }
+
+        .card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 18px;
+            background: var(--site-surface);
+        }
+
+        .card h4 {
+            margin-top: 0;
+            color: var(--primary-color);
+            font-size: 1.1rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 6px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 22px 0;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            border: 1px solid #cfd8dc;
+            padding: 12px 14px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background-color: var(--site-blue-soft);
+        }
+
+        .summary-section {
+            background-color: #eceff1;
+            border: 2px solid #90a4ae;
+            border-radius: 10px;
+            padding: 25px 30px;
+            margin-top: 45px;
+        }
+
+        .summary-section h2 {
+            margin-top: 0;
+            color: #263238;
+            border-bottom-color: #b0bec5;
+        }
+
+        @media print {
+            body { background: #fff; }
+            .container { box-shadow: none; margin: 0; padding: 20px; }
+        }
+    </style>
+    <link rel="stylesheet" href="../site-theme.css">
+    <link rel="stylesheet" href="../site-header.css">
+    <script src="../site-header.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-brand" href="../index.html">Sanskriti</a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul>
+                <li><details class="site-dropdown"><summary>Sanskrit</summary><ul class="site-dropdown-menu"><li><a href="../sanskrit/shiva_samhita.html">Shiva Samhita</a></li><li><a href="../sanskrit/bhagvad_gita.html">Bhagavad Gita</a></li></ul></details></li>
+                <li><details class="site-dropdown"><summary>Biology</summary><ul class="site-dropdown-menu">
+                    <li><a href="../biology/biotech_applications.html">Biotech Applications</a></li>
+                    <li><a href="../biology/animal_kingdom.html">Animal Kingdom</a></li>
+                    <li><a href="../biology/excretion.html">Excretion</a></li>
+                    <li><a href="../biology/biodiversity_conservation.html">Biodiversity and Conservation</a></li>
+                </ul></details></li>
+                <li><a href="../books.html">Books</a></li>
+                <li><a href="../index.html#videos">Videos</a></li>
+                <li><a href="../index.html#music">Music</a></li>
+                <li><a href="../index.html#blog">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+<div class="container">
+    <header>
+        <span class="chapter-tag">Chapter 13</span>
+        <h1>Biodiversity and Conservation</h1>
+        <p style="color: var(--muted-text); margin: 0;">Annotated Study Reference &bull; Complete Text with Semantic Highlighting</p>
+    </header>
+
+    <div class="legend">
+        <strong>Annotation Guide:</strong>
+        <span class="legend-item"><span class="badge-term">Key Term / Concept</span></span>
+        <span class="legend-item"><span class="badge-stat">Data / Statistic</span></span>
+        <span class="legend-item"><span class="scientist">Scientist / Authority</span></span>
+        <span class="legend-item"><span class="badge-sci">Scientific Name</span></span>
+    </div>
+
+    <nav class="toc">
+        <h2>Chapter Outline</h2>
+        <ul>
+            <li><a href="#intro">Introduction: The Astonishing Diversity of Life</a></li>
+            <li><a href="#sec-13-1">13.1 Biodiversity</a>
+                <ul>
+                    <li><a href="#sec-13-1-1">13.1.1 How Many Species are there on Earth and How Many in India?</a></li>
+                    <li><a href="#sec-13-1-2">13.1.2 Patterns of Biodiversity (Latitudinal Gradients &amp; Species-Area Relationships)</a></li>
+                    <li><a href="#sec-13-1-3">13.1.3 The Importance of Species Diversity to the Ecosystem</a></li>
+                    <li><a href="#sec-13-1-4">13.1.4 Loss of Biodiversity &amp; The Evil Quartet</a></li>
+                </ul>
+            </li>
+            <li><a href="#sec-13-2">13.2 Biodiversity Conservation</a>
+                <ul>
+                    <li><a href="#sec-13-2-1">13.2.1 Why Should We Conserve Biodiversity?</a></li>
+                    <li><a href="#sec-13-2-2">13.2.2 How do we Conserve Biodiversity? (In situ &amp; Ex situ)</a></li>
+                </ul>
+            </li>
+            <li><a href="#summary">Chapter Summary</a></li>
+        </ul>
+    </nav>
+
+    <!-- INTRODUCTION -->
+    <section id="intro">
+        <p>If an alien from a distant galaxy were to visit our planet Earth, the first thing that would amaze and baffle him would most probably be the enormous diversity of life that he would encounter. Even for humans, the rich variety of living organisms with which they share this planet never ceases to astonish and fascinate us. The common man would find it hard to believe that there are more than <span class="stat">20,000 species of ants</span>, <span class="stat">3,00,000 species of beetles</span>, <span class="stat">28,000 species of fishes</span> and nearly <span class="stat">20,000 species of orchids</span>.</p>
+
+        <div class="key-questions">
+            <span class="callout-title">Core Questions Asked by Ecologists &amp; Evolutionary Biologists</span>
+            <ul>
+                <li>Why are there so many species?</li>
+                <li>Did such great diversity exist throughout earth’s history?</li>
+                <li>How did this diversification come about?</li>
+                <li>How and why is this diversity important to the biosphere?</li>
+                <li>Would it function any differently if the diversity was much less?</li>
+                <li>How do humans benefit from the diversity of life?</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SECTION 13.1 -->
+    <section id="sec-13-1">
+        <h2>13.1 Biodiversity</h2>
+        <p>In our biosphere immense diversity (or <span class="term">heterogeneity</span>) exists not only at the species level but at all levels of biological organisation ranging from macromolecules within cells to biomes. <span class="term">Biodiversity</span> is the term popularised by the sociobiologist <span class="scientist">Edward Wilson</span> to describe the combined diversity at all the levels of biological organisation. The most important of them are:</p>
+
+        <div class="card-grid">
+            <div class="card">
+                <h4>(i) Genetic Diversity</h4>
+                <p>A single species might show high diversity at the genetic level over its distributional range. The genetic variation shown by the medicinal plant <span class="sci-name">Rauwolfia vomitoria</span> growing in different Himalayan ranges might be in terms of the potency and concentration of the active chemical (<span class="term">reserpine</span>) that the plant produces. India has more than <span class="stat">50,000 genetically different strains of rice</span>, and <span class="stat">1,000 varieties of mango</span>.</p>
+            </div>
+            <div class="card">
+                <h4>(ii) Species Diversity</h4>
+                <p>The diversity at the species level. For example, the <span class="term">Western Ghats</span> have a greater amphibian species diversity than the <span class="term">Eastern Ghats</span>.</p>
+            </div>
+            <div class="card">
+                <h4>(iii) Ecological Diversity</h4>
+                <p>At the ecosystem level, India, for instance, with its deserts, rain forests, mangroves, coral reefs, wetlands, estuaries, and alpine meadows has a greater ecosystem diversity than a Scandinavian country like <span class="term">Norway</span>.</p>
+            </div>
+        </div>
+
+        <p>It has taken millions of years of evolution to accumulate this rich diversity in nature, but we could lose all that wealth in less than <span class="stat">two centuries</span> if the present rates of species losses continue. Biodiversity and its conservation are now vital environmental issues of international concern as more and more people around the world begin to realise the critical importance of biodiversity for our survival and well-being on this planet.</p>
+
+        <!-- SUBSECTION 13.1.1 -->
+        <h3 id="sec-13-1-1">13.1.1 How Many Species are there on Earth and How Many in India?</h3>
+        <p>Since there are published records of all the species discovered and named, we know how many species in all have been recorded so far, but it is not easy to answer the question of how many species there are on earth. According to the <span class="scientist">International Union for Conservation of Nature and Natural Resources (IUCN) (2004)</span>, the total number of plant and animal species described so far is slightly more than <span class="stat">1.5 million</span>, but we have no clear idea of how many species are yet to be discovered and described.</p>
+
+        <p>Estimates vary widely and many of them are only educated guesses. For many taxonomic groups, species inventories are more complete in temperate than in tropical countries. Considering that an overwhelmingly large proportion of the species waiting to be discovered are in the tropics, biologists make a statistical comparison of the temperate-tropical species richness of an exhaustively studied group of insects and extrapolate this ratio to other groups of animals and plants to come up with a gross estimate of the total number of species on earth. Some extreme estimates range from <span class="stat">20 to 50 million</span>, but a more conservative and scientifically sound estimate made by <span class="scientist">Robert May</span> places the global species diversity at about <span class="stat">7 million</span>.</p>
+
+        <div class="callout">
+            <span class="callout-title">Key Taxonomic Proportions (Based on Current Inventories)</span>
+            <ul>
+                <li><strong>Animals vs. Plants:</strong> More than <span class="stat">70%</span> of all recorded species are animals, while plants (including algae, fungi, bryophytes, gymnosperms and angiosperms) comprise no more than <span class="stat">22%</span> of the total.</li>
+                <li><strong>Dominance of Insects:</strong> Among animals, <span class="term">insects</span> are the most species-rich taxonomic group, making up more than <span class="stat">70%</span> of the total (out of every 10 animals on this planet, 7 are insects).</li>
+                <li><strong>Fungi vs. Vertebrates:</strong> The number of <span class="term">fungi species</span> in the world is more than the combined total of the species of fishes, amphibians, reptiles and mammals.</li>
+                <li><strong>Note on Prokaryotes:</strong> These estimates do not give any figures for <span class="term">prokaryotes</span>. Conventional taxonomic methods are not suitable for identifying microbial species and many species are simply not culturable under laboratory conditions. If biochemical or molecular criteria are accepted for delineating species for this group, their diversity alone might run into <span class="stat">millions</span>.</li>
+            </ul>
+        </div>
+
+        <p><strong>Biodiversity in India:</strong> Although India has only <span class="stat">2.4%</span> of the world’s land area, its share of the global species diversity is an impressive <span class="stat">8.1%</span>. That is what makes our country one of the <span class="stat">12 mega diversity countries</span> of the world. Nearly <span class="stat">45,000 species of plants</span> and twice as many of animals (<span class="stat">~90,000</span>) have been recorded from India.</p>
+
+        <p>How many living species are actually there waiting to be discovered and named? If we accept May’s global estimates, only <span class="stat">22%</span> of the total species have been recorded so far. Applying this proportion to India’s diversity figures, we estimate that there are probably more than <span class="stat">1,00,000 plant species</span> and more than <span class="stat">3,00,000 animal species</span> yet to be discovered and described. Would we ever be able to complete the inventory of the biological wealth of our country? Consider the immense trained manpower (<span class="term">taxonomists</span>) and the time required to complete the job. The situation appears more hopeless when we realise that a large fraction of these species faces the threat of becoming extinct even before we discover them. <em>Nature’s biological library is burning even before we catalogued the titles of all the books stocked there.</em></p>
+
+        <!-- SUBSECTION 13.1.2 -->
+        <h3 id="sec-13-1-2">13.1.2 Patterns of Biodiversity</h3>
+
+        <h4>(i) Latitudinal Gradients</h4>
+        <p>The diversity of plants and animals is not uniform throughout the world but shows a rather uneven distribution. For many groups of animals or plants, the most well-known pattern is the <span class="term">latitudinal gradient in diversity</span>. In general, species diversity decreases as we move away from the equator towards the poles. With very few exceptions, <span class="term">tropics</span> (latitudinal range of <span class="stat">23.5° N to 23.5° S</span>) harbour more species than temperate or polar areas.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Region / Location</th>
+                    <th>Latitude / Zone</th>
+                    <th>Recorded Biodiversity Highlights</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Colombia</strong></td>
+                    <td>Near Equator (Tropical)</td>
+                    <td>Nearly <span class="stat">1,400 species</span> of birds</td>
+                </tr>
+                <tr>
+                    <td><strong>India</strong></td>
+                    <td>Mostly Tropical Latitudes</td>
+                    <td>More than <span class="stat">1,200 species</span> of birds</td>
+                </tr>
+                <tr>
+                    <td><strong>New York</strong></td>
+                    <td><span class="stat">41° N</span> (Temperate)</td>
+                    <td><span class="stat">105 species</span> of birds</td>
+                </tr>
+                <tr>
+                    <td><strong>Greenland</strong></td>
+                    <td><span class="stat">71° N</span> (Polar)</td>
+                    <td>Only <span class="stat">56 species</span> of birds</td>
+                </tr>
+                <tr>
+                    <td><strong>Ecuador Forest vs. Midwest USA</strong></td>
+                    <td>Tropical vs. Temperate</td>
+                    <td>Ecuador has up to <span class="stat">10 times</span> as many species of vascular plants as a forest of equal area in the Midwest USA</td>
+                </tr>
+                <tr>
+                    <td><strong>Amazonian Rain Forest</strong> (South America)</td>
+                    <td>Tropical (Greatest biodiversity on Earth)</td>
+                    <td>&gt; <span class="stat">40,000</span> plants; <span class="stat">3,000</span> fishes; <span class="stat">1,300</span> birds; <span class="stat">427</span> mammals; <span class="stat">427</span> amphibians; <span class="stat">378</span> reptiles; &gt; <span class="stat">1,25,000</span> invertebrates; at least <span class="stat">2 million</span> insect species awaiting discovery</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="callout">
+            <span class="callout-title">Three Hypotheses Explaining Greater Tropical Biodiversity</span>
+            <ol>
+                <li><strong>Evolutionary Time:</strong> Speciation is generally a function of time; unlike temperate regions subjected to frequent glaciations in the past, tropical latitudes have remained relatively undisturbed for millions of years and thus had a long evolutionary time for species diversification.</li>
+                <li><strong>Constant Environment:</strong> Tropical environments, unlike temperate ones, are less seasonal, relatively more constant and predictable. Such constant environments promote <span class="term">niche specialisation</span> and lead to a greater species diversity.</li>
+                <li><strong>Solar Energy &amp; Productivity:</strong> There is more solar energy available in the tropics, which contributes to higher productivity; this in turn might contribute indirectly to greater diversity.</li>
+            </ol>
+        </div>
+
+        <h4>(ii) Species-Area Relationships</h4>
+        <p>During his pioneering and extensive explorations in the wilderness of South American jungles, the great German naturalist and geographer <span class="scientist">Alexander von Humboldt</span> observed that within a region <span class="term">species richness</span> increased with increasing explored area, but only up to a limit. In fact, the relation between species richness and area for a wide variety of taxa (angiosperm plants, birds, bats, freshwater fishes) turns out to be a <span class="term">rectangular hyperbola</span> (Figure 13.2).</p>
+
+        <div class="formula-box">
+            <span class="callout-title">Logarithmic Species-Area Equation</span>
+            <span class="formula">log S = log C + Z log A</span>
+            <ul>
+                <li><strong>S</strong> = Species richness</li>
+                <li><strong>A</strong> = Area</li>
+                <li><strong>Z</strong> = Slope of the line (<span class="term">regression coefficient</span>)</li>
+                <li><strong>C</strong> = Y-intercept</li>
+            </ul>
+            <p style="margin-bottom: 0;"><strong>Regression Slope (Z) Values:</strong> Ecologists discovered that <span class="stat">Z lies in the range of 0.1 to 0.2</span>, regardless of taxonomic group or region (plants in Britain, birds in California, or molluscs in New York state). However, for very large areas like entire continents, the slope is much steeper (<span class="stat">Z values in the range of 0.6 to 1.2</span>). For example, for frugivorous (fruit-eating) birds and mammals in the tropical forests of different continents, the slope is <span class="stat">1.15</span>.</p>
+        </div>
+
+        <!-- SUBSECTION 13.1.3 -->
+        <h3 id="sec-13-1-3">13.1.3 The Importance of Species Diversity to the Ecosystem</h3>
+        <p>Does the number of species in a community really matter to the functioning of the ecosystem? For many decades, ecologists believed that communities with more species generally tend to be more stable than those with fewer species. A <span class="term">stable biological community</span> should:</p>
+        <ul>
+            <li>Not show too much variation in productivity from year to year;</li>
+            <li>Be either resistant or resilient to occasional disturbances (natural or man-made); and</li>
+            <li>Be resistant to invasions by alien species.</li>
+        </ul>
+
+        <p><span class="scientist">David Tilman’s</span> long-term ecosystem experiments using outdoor plots provide tentative answers: Tilman found that plots with more species showed <span class="term">less year-to-year variation in total biomass</span> and that <span class="term">increased diversity contributed to higher productivity</span>.</p>
+
+        <div class="analogy-box">
+            <span class="callout-title">The ‘Rivet Popper Hypothesis’ &mdash; Paul Ehrlich (Stanford Ecologist)</span>
+            <p style="margin-bottom: 0;">In an <span class="term">airplane (ecosystem)</span> all parts are joined together using thousands of <span class="term">rivets (species)</span>. If every passenger travelling in it starts popping a rivet to take home (causing a species to become extinct), it may not affect flight safety (proper functioning of the ecosystem) initially, but as more and more rivets are removed, the plane becomes dangerously weak over a period of time. Furthermore, which rivet is removed is critical: loss of <span class="term">rivets on the wings (key species that drive major ecosystem functions)</span> is obviously a more serious threat to flight safety than loss of a few rivets on the seats or windows inside the plane.</p>
+        </div>
+
+        <!-- SUBSECTION 13.1.4 -->
+        <h3 id="sec-13-1-4">13.1.4 Loss of Biodiversity</h3>
+        <p>The biological wealth of our planet has been declining rapidly and the accusing finger is clearly pointing to human activities. The colonisation of tropical Pacific Islands by humans is said to have led to the extinction of more than <span class="stat">2,000 species of native birds</span>. The <span class="scientist">IUCN Red List (2004)</span> documents the extinction of <span class="stat">784 species</span> (including <span class="stat">338 vertebrates</span>, <span class="stat">359 invertebrates</span> and <span class="stat">87 plants</span>) in the last <span class="stat">500 years</span>.</p>
+
+        <div class="callout">
+            <span class="callout-title">Notable Recent Extinctions &amp; Current Threat Statistics</span>
+            <ul>
+                <li><strong>Recent Extinctions:</strong> <span class="term">Dodo</span> (Mauritius), <span class="term">Quagga</span> (Africa), <span class="term">Thylacine</span> (Australia), <span class="term">Steller’s Sea Cow</span> (Russia), and three subspecies of tiger (<span class="term">Bali, Javan, Caspian</span>). The last 20 years alone witnessed the disappearance of <span class="stat">27 species</span>.</li>
+                <li><strong>Vulnerability:</strong> Extinctions across taxa are not random; groups like <span class="term">amphibians</span> appear more vulnerable to extinction.</li>
+                <li><strong>Species Facing Extinction Threat (&gt; <span class="stat">15,500 species</span> worldwide):</strong> <span class="stat">12%</span> of all bird species, <span class="stat">23%</span> of all mammal species, <span class="stat">32%</span> of all amphibian species, and <span class="stat">31%</span> of all gymnosperm species.</li>
+                <li><strong>The Sixth Extinction:</strong> During the &gt; <span class="stat">3 billion years</span> since the origin of life, there were <span class="stat">five episodes of mass extinction</span>. The current <span class="term">‘Sixth Extinction’</span> has species extinction rates estimated to be <span class="stat">100 to 1,000 times faster</span> than pre-human times. Nearly <span class="stat">half of all species</span> on earth might be wiped out within the next <span class="stat">100 years</span>.</li>
+            </ul>
+        </div>
+
+        <p><strong>Consequences of Biodiversity Loss in a Region:</strong> (a) decline in plant production, (b) lowered resistance to environmental perturbations such as drought, and (c) increased variability in certain ecosystem processes such as plant productivity, water use, and pest and disease cycles.</p>
+
+        <h4>Causes of Biodiversity Losses: ‘The Evil Quartet’</h4>
+        <div class="card-grid">
+            <div class="card">
+                <h4>(i) Habitat Loss and Fragmentation</h4>
+                <p>The most important cause driving animals and plants to extinction. Tropical rain forests once covered &gt; <span class="stat">14%</span> of earth’s land surface, now cover no more than <span class="stat">6%</span> (<span class="stat">1,000 hectares</span> lost in the time it takes to read this chapter). The <span class="term">Amazon rain forest</span> (‘lungs of the planet’) is being cleared for cultivating <span class="term">soya beans</span> or conversion to grasslands for raising <span class="term">beef cattle</span>. Pollution degrades habitats, and breaking large habitats into small fragments badly affects mammals/birds requiring large territories and migratory animals.</p>
+            </div>
+            <div class="card">
+                <h4>(ii) Over-exploitation</h4>
+                <p>When ‘need’ turns to ‘greed’, it leads to over-exploitation of natural resources. Many species extinctions in the last 500 years (<span class="term">Steller’s sea cow</span>, <span class="term">passenger pigeon</span>) were due to over-exploitation by humans. Presently, many marine fish populations around the world are over-harvested.</p>
+            </div>
+            <div class="card">
+                <h4>(iii) Alien Species Invasions</h4>
+                <p>Unintentionally or deliberately introduced alien species can turn invasive and cause decline or extinction of indigenous species:</p>
+                <ul>
+                    <li><span class="term">Nile perch</span> introduced into Lake Victoria (East Africa) caused the extinction of &gt; <span class="stat">200 species of cichlid fish</span>.</li>
+                    <li>Invasive weeds in India: carrot grass (<span class="sci-name">Parthenium</span>), <span class="sci-name">Lantana</span>, and water hyacinth (<span class="sci-name">Eichhornia</span>).</li>
+                    <li>Illegal introduction of African catfish (<span class="sci-name">Clarias gariepinus</span>) for aquaculture threatens indigenous river catfishes.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h4>(iv) Co-extinctions</h4>
+                <p>When a species becomes extinct, the plant and animal species associated with it in an <span class="term">obligatory way</span> also become extinct. Examples: when a host fish species becomes extinct, its unique assemblage of parasites meets the same fate; coevolved <span class="term">plant-pollinator mutualism</span> where extinction of one leads to extinction of the other.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 13.2 -->
+    <section id="sec-13-2">
+        <h2>13.2 Biodiversity Conservation</h2>
+
+        <!-- SUBSECTION 13.2.1 -->
+        <h3 id="sec-13-2-1">13.2.1 Why Should We Conserve Biodiversity?</h3>
+        <p>Reasons for conserving biodiversity are grouped into three categories:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Core Rationale &amp; Key Examples</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>1. Narrowly Utilitarian</strong></td>
+                    <td>Direct economic benefits derived by humans from nature: food (cereals, pulses, fruits), firewood, fibre, construction material, industrial products (tannins, lubricants, dyes, resins, perfumes), and medicinal products. More than <span class="stat">25% of drugs</span> currently sold worldwide are derived from plants, and <span class="stat">25,000 plant species</span> contribute to traditional medicines. <span class="term">Bioprospecting</span> (exploring molecular, genetic, and species-level diversity for products of economic importance) offers huge economic gains.</td>
+                </tr>
+                <tr>
+                    <td><strong>2. Broadly Utilitarian</strong></td>
+                    <td>Major role in ecosystem services provided by nature:
+                        <ul>
+                            <li><strong>Oxygen Production:</strong> Amazon forest produces <span class="stat">20%</span> of total oxygen in earth’s atmosphere via photosynthesis.</li>
+                            <li><strong>Pollination:</strong> Accomplished by pollinators layer (bees, bumblebees, birds, bats).</li>
+                            <li><strong>Aesthetic Pleasures:</strong> Intangible benefits like walking through thick woods, watching spring flowers bloom, or waking up to a bulbul’s song.</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>3. Ethical</strong></td>
+                    <td>What we owe to millions of plant, animal, and microbe species with whom we share this planet. Every species has an <span class="term">intrinsic value</span>, even without current economic value to us. We have a moral duty to care for their well-being and pass on our biological legacy in good order to future generations.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- SUBSECTION 13.2.2 -->
+        <h3 id="sec-13-2-2">13.2.2 How do we Conserve Biodiversity?</h3>
+
+        <div class="card-grid">
+            <div class="card">
+                <h4>In situ Conservation (On-Site)</h4>
+                <p>Conserving and protecting the whole ecosystem so its biodiversity at all levels is protected (e.g., saving the entire forest to save the tiger).</p>
+                <ul>
+                    <li><strong>Biodiversity Hotspots:</strong> Regions with very high levels of species richness and high degree of <span class="term">endemism</span> (species confined to that region and not found anywhere else), also experiencing accelerated habitat loss. Initially <span class="stat">25</span> hotspots were identified; <span class="stat">9 more</span> were added, bringing the global total to <span class="stat">34 hotspots</span>.</li>
+                    <li><strong>Three Hotspots Covering India:</strong> <span class="term">Western Ghats and Sri Lanka</span>, <span class="term">Indo-Burma</span>, and <span class="term">Himalaya</span>.</li>
+                    <li><strong>Impact:</strong> All hotspots cover &lt; <span class="stat">2%</span> of earth’s land area, yet strict protection could reduce ongoing mass extinctions by almost <span class="stat">30%</span>.</li>
+                    <li><strong>Protected Areas in India:</strong> <span class="stat">14 biosphere reserves</span>, <span class="stat">90 national parks</span>, and <span class="stat">448 wildlife sanctuaries</span>.</li>
+                    <li><strong>Sacred Groves:</strong> Forest tracts set aside and venerated culturally/religiously in <span class="term">Khasi and Jaintia Hills</span> (Meghalaya &mdash; last refuges for many rare/threatened plants), <span class="term">Aravalli Hills</span> (Rajasthan), <span class="term">Western Ghat regions</span> (Karnataka &amp; Maharashtra), and <span class="term">Sarguja, Chanda, and Bastar areas</span> (Madhya Pradesh).</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h4>Ex situ Conservation (Off-Site)</h4>
+                <p>Threatened animals and plants are taken out from their natural habitat and placed in a special setting where they can be protected and given special care.</p>
+                <ul>
+                    <li><strong>Traditional Facilities:</strong> <span class="term">Zoological parks</span>, <span class="term">botanical gardens</span>, and <span class="term">wildlife safari parks</span> (maintaining many animals extinct in the wild).</li>
+                    <li><strong>Advanced Techniques:</strong>
+                        <ul>
+                            <li><span class="term">Cryopreservation:</span> Preserving gametes of threatened species in viable and fertile condition for long periods.</li>
+                            <li><span class="term">In vitro fertilisation:</span> Fertilising eggs outside the body.</li>
+                            <li><span class="term">Tissue culture:</span> Propagating plants rapidly.</li>
+                            <li><span class="term">Seed banks:</span> Keeping seeds of different genetic strains of commercially important plants for long periods.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="callout">
+            <span class="callout-title">Global Conservation Conventions</span>
+            <ul>
+                <li><strong>The Earth Summit (1992):</strong> Historic <span class="term">Convention on Biological Diversity</span> held in <span class="term">Rio de Janeiro</span>; called upon all nations to take appropriate measures for conservation of biodiversity and sustainable utilisation of its benefits.</li>
+                <li><strong>World Summit on Sustainable Development (2002):</strong> Held in <span class="term">Johannesburg, South Africa</span>; <span class="stat">190 countries</span> pledged their commitment to achieve by <span class="stat">2010</span> a significant reduction in the current rate of biodiversity loss at global, regional, and local levels.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SUMMARY SECTION -->
+    <section id="summary" class="summary-section">
+        <h2>Summary</h2>
+        <p>Since life originated on earth nearly <span class="stat">3.8 billion years ago</span>, there had been enormous diversification of life forms on earth. Biodiversity refers to the sum total of diversity that exists at all levels of biological organisation. Of particular importance is the diversity at <span class="term">genetic</span>, <span class="term">species</span> and <span class="term">ecosystem</span> levels and conservation efforts are aimed at protecting diversity at all these levels.</p>
+
+        <p>More than <span class="stat">1.5 million species</span> have been recorded in the world, but there might still be nearly <span class="stat">6 million species</span> on earth waiting to be discovered and named. Of the named species, &gt; <span class="stat">70%</span> are animals, of which <span class="stat">70%</span> are insects. The group <span class="term">Fungi</span> has more species than all the vertebrate species combined. India, with about <span class="stat">45,000 species of plants</span> and twice as many species of animals, is one of the <span class="stat">12 mega diversity countries</span> of the world.</p>
+
+        <p>Species diversity on earth is not uniformly distributed but shows interesting patterns. It is generally highest in the <span class="term">tropics</span> and decreases towards the poles. Important explanations for the species richness of the tropics are: Tropics had more evolutionary time; they provide a relatively constant environment; and they receive more solar energy which contributes to greater productivity. Species richness is also a function of the area of a region; the <span class="term">species-area relationship</span> is generally a rectangular hyperbolic function.</p>
+
+        <p>It is believed that communities with high diversity tend to be less variable, more productive and more resistant to biological invasions. Earth’s fossil history reveals incidence of mass extinctions in the past, but the present rates of extinction, largely attributed to human activities, are <span class="stat">100 to 1,000 times higher</span>. Nearly <span class="stat">700 species</span> have become extinct in recent times and more than <span class="stat">15,500 species</span> (of which &gt; <span class="stat">650</span> are from India) currently face the threat of extinction. The causes of high extinction rates at present include <span class="term">habitat (particularly forests) loss and fragmentation</span>, <span class="term">over-exploitation</span>, <span class="term">biological invasions</span> and <span class="term">co-extinctions</span>.</p>
+
+        <p>Earth’s rich biodiversity is vital for the very survival of mankind. The reasons for conserving biodiversity are <span class="term">narrowly utilitarian</span>, <span class="term">broadly utilitarian</span> and <span class="term">ethical</span>. Besides the direct benefits (food, fibre, firewood, pharmaceuticals, etc.), there are many indirect benefits we receive through ecosystem services such as pollination, pest control, climate moderation and flood control. We also have a moral responsibility to take good care of earth’s biodiversity and pass it on in good order to our next generation.</p>
+
+        <p style="margin-bottom: 0;">Biodiversity conservation may be <span class="term">in situ</span> as well as <span class="term">ex situ</span>. In <em>in situ</em> conservation, the endangered species are protected in their natural habitat so that the entire ecosystem is protected. Recently, <span class="stat">34 ‘biodiversity hotspots’</span> in the world have been proposed for intensive conservation efforts. Of these, three (<span class="term">Western Ghats-Sri Lanka</span>, <span class="term">Himalaya</span> and <span class="term">Indo-Burma</span>) cover India’s rich biodiversity regions. Our country’s <em>in situ</em> conservation efforts are reflected in its <span class="stat">14 biosphere reserves</span>, <span class="stat">90 national parks</span>, &gt; <span class="stat">450 wildlife sanctuaries</span> and many <span class="term">sacred groves</span>. <em>Ex situ</em> conservation methods include protective maintenance of threatened species in zoological parks and botanical gardens, <em>in vitro</em> fertilisation, tissue culture propagation and cryopreservation of gametes.</p>
+    </section>
+</div>
+
+</body>
+</html>

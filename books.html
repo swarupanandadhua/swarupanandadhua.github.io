@@ -4,22 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sanskriti - Book Viewer</title>
-    <link rel="stylesheet" href="styles.css">
     <style>
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
-            color: #333;
+            background-color: var(--site-bg);
+            color: var(--site-text);
+        }
+        .book-layout {
             display: flex;
+            min-height: calc(100vh - var(--site-header-height, 48px));
         }
         .sidebar {
             width: 25%;
-            background: #4CAF50;
+            background: var(--site-navy);
             padding: 20px;
             color: white;
-            height: 100vh;
+            height: calc(100vh - var(--site-header-height, 48px));
             overflow-y: auto;
             position: relative;
             transition: transform 0.3s ease-in-out;
@@ -32,7 +34,7 @@
             position: absolute;
             top: 10px;
             right: -30px;
-            background: #4CAF50;
+            background: var(--site-navy);
             border: none;
             color: white;
             cursor: pointer;
@@ -43,8 +45,8 @@
         .toggle-btn.show {
             position: fixed;
             left: 10px;
-            top: 10px;
-            background: #4CAF50;
+            top: calc(var(--site-header-height, 48px) + 10px);
+            background: var(--site-navy);
         }
         .content {
             flex-grow: 1;
@@ -69,12 +71,34 @@
                 position: fixed;
                 left: 10px;
                 top: 10px;
-                background: #4CAF50;
+                background: var(--site-navy);
             }
         }
     </style>
+    <link rel="stylesheet" href="site-theme.css">
+    <link rel="stylesheet" href="site-header.css">
+    <script src="site-header.js" defer></script>
 </head>
 <body>
+    <header class="site-header">
+        <a class="site-brand" href="index.html">Sanskriti</a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul>
+                <li><details class="site-dropdown"><summary>Sanskrit</summary><ul class="site-dropdown-menu"><li><a href="sanskrit/shiva_samhita.html">Shiva Samhita</a></li><li><a href="sanskrit/bhagvad_gita.html">Bhagavad Gita</a></li></ul></details></li>
+                <li><details class="site-dropdown"><summary>Biology</summary><ul class="site-dropdown-menu">
+                    <li><a href="biology/biotech_applications.html">Biotech Applications</a></li>
+                    <li><a href="biology/animal_kingdom.html">Animal Kingdom</a></li>
+                    <li><a href="biology/excretion.html">Excretion</a></li>
+                    <li><a href="biology/biodiversity_conservation.html">Biodiversity and Conservation</a></li>
+                </ul></details></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="index.html#videos">Videos</a></li>
+                <li><a href="index.html#music">Music</a></li>
+                <li><a href="index.html#blog">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="book-layout">
     <button class="toggle-btn show" id="toggleBtn">❯</button>
     <div class="sidebar hidden" id="sidebar">
         <button class="toggle-btn" id="closeBtn">❮</button>
@@ -88,6 +112,7 @@
     <div class="content" id="book-content">
         <h2>Welcome to the Book</h2>
         <p>Select a chapter from the left panel to start reading.</p>
+    </div>
     </div>
 
     <script>
