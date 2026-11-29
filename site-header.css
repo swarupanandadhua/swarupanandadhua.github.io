@@ -76,9 +76,13 @@
     left: 0;
     z-index: 21;
     display: none;
-    min-width: 190px;
+    width: min(360px, calc(100vw - 24px));
+    min-width: min(190px, calc(100vw - 24px));
+    max-height: min(80vh, 640px);
     margin: 0;
     padding: 6px 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
     border-radius: 4px;
     background: var(--site-navy);
     box-shadow: 0 4px 10px rgb(0 0 0 / 18%);
@@ -92,7 +96,8 @@
 .site-header .site-dropdown-menu a {
     display: block;
     padding: 10px 14px;
-    white-space: nowrap;
+    line-height: 1.35;
+    white-space: normal;
 }
 
 .site-header .site-nav a:hover,

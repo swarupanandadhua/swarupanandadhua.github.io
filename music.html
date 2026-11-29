@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Watch devotional music and mantras from YouTube on Sanskriti.">
+    <title>Devotional Music | Sanskriti</title>
+    <link rel="stylesheet" href="site-theme.css">
+    <link rel="stylesheet" href="site-header.css">
+    <script src="site-header.js" defer></script>
+    <style>
+        body {
+            margin: 0;
+        }
+
+        main {
+            width: min(1120px, calc(100% - 40px));
+            margin: 0 auto;
+            padding: clamp(32px, 6vw, 72px) 0 80px;
+        }
+
+        .page-heading {
+            margin-bottom: 32px;
+            text-align: center;
+        }
+
+        .page-heading h1 {
+            margin: 0 0 10px;
+            font-size: clamp(2rem, 5vw, 3rem);
+        }
+
+        .page-heading p {
+            max-width: 650px;
+            margin: 0 auto;
+            color: var(--site-muted);
+            line-height: 1.7;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+            gap: 22px;
+        }
+
+        .video-card {
+            overflow: hidden;
+            border: 1px solid var(--site-border);
+            border-radius: var(--site-radius);
+            background: var(--site-surface);
+            box-shadow: var(--site-shadow);
+        }
+
+        .video-stage {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            background: var(--site-navy-deep);
+        }
+
+        .video-stage iframe,
+        .video-play {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .video-play {
+            position: relative;
+            padding: 0;
+            overflow: hidden;
+            background: var(--site-navy-deep);
+            color: #fff;
+            cursor: pointer;
+        }
+
+        .video-play img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.82;
+            transition: opacity 160ms ease, transform 160ms ease;
+        }
+
+        .video-play:hover img,
+        .video-play:focus-visible img {
+            opacity: 1;
+            transform: scale(1.03);
+        }
+
+        .play-icon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            display: grid;
+            width: 60px;
+            height: 44px;
+            place-items: center;
+            border-radius: 12px;
+            background: #e62117;
+            color: #fff;
+            font-size: 1.4rem;
+            transform: translate(-50%, -50%);
+        }
+
+        .video-info {
+            padding: 16px 18px 18px;
+        }
+
+        .video-info h2 {
+            margin: 0 0 7px;
+            font-size: 1.05rem;
+            line-height: 1.45;
+        }
+
+        .video-info p {
+            margin: 0;
+            color: var(--site-muted);
+            font-size: 0.9rem;
+        }
+
+        .page-note {
+            margin: 28px 0 0;
+            color: var(--site-muted);
+            font-size: 0.85rem;
+            line-height: 1.6;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div data-site-header></div>
+
+    <main id="music">
+        <header class="page-heading">
+            <h1>Devotional Music</h1>
+            <p>Listen to devotional chants and songs. Select a video to play it here without leaving Sanskriti.</p>
+        </header>
+
+        <section class="video-grid" aria-label="Devotional music videos">
+            <article class="video-card">
+                <div class="video-stage">
+                    <button class="video-play" type="button" aria-label="Play Shiva Mantras by Adi Shankaracharya" data-video-id="9rT1y8KwejI" data-video-title="Shiva Mantras by Adi Shankaracharya | Powerful Mantra of Lord Shiva">
+                        <img src="https://i.ytimg.com/vi/9rT1y8KwejI/hqdefault.jpg" alt="" loading="lazy">
+                        <span class="play-icon" aria-hidden="true">▶</span>
+                    </button>
+                </div>
+                <div class="video-info">
+                    <h2>Shiva Mantras by Adi Shankaracharya</h2>
+                    <p>Nothing but Shiva</p>
+                </div>
+            </article>
+
+            <article class="video-card">
+                <div class="video-stage">
+                    <button class="video-play" type="button" aria-label="Play Maha Mrityunjaya Mantra" data-video-id="OV9LXGOXjgs" data-video-title="Maha Mrityunjaya Mantra [108 times] | Sounds of Isha">
+                        <img src="https://i.ytimg.com/vi/OV9LXGOXjgs/hqdefault.jpg" alt="" loading="lazy">
+                        <span class="play-icon" aria-hidden="true">▶</span>
+                    </button>
+                </div>
+                <div class="video-info">
+                    <h2>Maha Mrityunjaya Mantra (108 times)</h2>
+                    <p>Sounds of Isha</p>
+                </div>
+            </article>
+
+            <article class="video-card">
+                <div class="video-stage">
+                    <button class="video-play" type="button" aria-label="Play Karpur Gauram" data-video-id="AzXS-cY_pe4" data-video-title="Karpur Gauram | Devo Ke Dev Mahadev | Meditation song | Shiv Shankar">
+                        <img src="https://i.ytimg.com/vi/AzXS-cY_pe4/hqdefault.jpg" alt="" loading="lazy">
+                        <span class="play-icon" aria-hidden="true">▶</span>
+                    </button>
+                </div>
+                <div class="video-info">
+                    <h2>Karpur Gauram</h2>
+                    <p>Traveling with sahil prajapati</p>
+                </div>
+            </article>
+        </section>
+
+        <p class="page-note">Videos are hosted by YouTube and may be subject to its availability and regional restrictions.</p>
+    </main>
+
+    <script>
+        for (const button of document.querySelectorAll(".video-play")) {
+            button.addEventListener("click", () => {
+                const player = document.createElement("iframe");
+                player.src = `https://www.youtube-nocookie.com/embed/${button.dataset.videoId}?autoplay=1&rel=0`;
+                player.title = button.dataset.videoTitle;
+                player.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+                player.allowFullscreen = true;
+                player.loading = "lazy";
+                player.referrerPolicy = "strict-origin-when-cross-origin";
+                button.closest(".video-stage").replaceChildren(player);
+            });
+        }
+    </script>
+</body>
+</html>
