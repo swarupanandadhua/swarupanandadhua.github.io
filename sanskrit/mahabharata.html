@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read the Sanskrit verses of the Mahabharata, organized by Parva and Adhyaya.">
+    <title>Mahabharata | Sanskriti</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --ink: var(--site-text);
+            --muted: var(--site-muted);
+            --paper: var(--site-bg);
+            --card: var(--site-surface);
+            --line: var(--site-border);
+            --sidebar: var(--site-navy);
+            --sidebar-muted: var(--site-blue-soft);
+            --serif: "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: var(--serif);
+        }
+
+        .sidebar {
+            position: fixed;
+            inset: var(--site-header-height) auto 0 0;
+            z-index: 3;
+            display: flex;
+            width: 300px;
+            flex-direction: column;
+            padding: 30px 18px 24px;
+            overflow-y: auto;
+            background: var(--sidebar);
+            color: #f8fafc;
+        }
+
+        .brand {
+            margin: 0 0 30px 5px;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        .sidebar h2 {
+            margin: 0 0 7px 5px;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .sidebar-intro {
+            margin: 0 5px 20px;
+            color: var(--sidebar-muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+            line-height: 1.5;
+        }
+
+        .parva-list {
+            display: grid;
+            align-content: start;
+            gap: 7px;
+        }
+
+        .parva-group {
+            overflow: hidden;
+            border: 1px solid rgb(255 255 255 / 12%);
+            border-radius: 8px;
+        }
+
+        .parva-button {
+            display: flex;
+            width: 100%;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 11px 12px;
+            border: 0;
+            background: transparent;
+            color: #f8fafc;
+            cursor: pointer;
+            font: inherit;
+            text-align: left;
+        }
+
+        .parva-button:hover,
+        .parva-button[aria-expanded="true"] {
+            background: var(--site-navy-deep);
+        }
+
+        .parva-button .chevron {
+            flex: 0 0 auto;
+            font-family: Arial, sans-serif;
+            font-size: 0.85rem;
+            transition: transform 160ms ease;
+        }
+
+        .parva-button[aria-expanded="true"] .chevron {
+            transform: rotate(90deg);
+        }
+
+        .adhyaya-list {
+            display: none;
+            padding: 3px 7px 8px 13px;
+            background: rgb(0 0 0 / 12%);
+        }
+
+        .parva-group.is-expanded .adhyaya-list {
+            display: grid;
+            gap: 3px;
+        }
+
+        .adhyaya-button {
+            width: 100%;
+            padding: 8px 9px;
+            border: 1px solid transparent;
+            border-radius: 6px;
+            background: transparent;
+            color: var(--sidebar-muted);
+            cursor: pointer;
+            font: inherit;
+            font-size: 0.91rem;
+            text-align: left;
+        }
+
+        .adhyaya-button:hover,
+        .adhyaya-button[aria-current="page"] {
+            border-color: #8da9c9;
+            background: var(--site-navy-deep);
+            color: #fff;
+        }
+
+        main {
+            width: min(100% - 300px, 1100px);
+            margin-left: 300px;
+            padding: 48px clamp(24px, 6vw, 76px) 80px;
+        }
+
+        .topline {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 32px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+        }
+
+        .topline a {
+            color: var(--site-navy);
+            text-decoration: none;
+        }
+
+        .topline a:hover { text-decoration: underline; }
+
+        .eyebrow {
+            margin: 0 0 10px;
+            color: var(--site-navy);
+            font-family: Arial, sans-serif;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 600;
+            line-height: 1.35;
+        }
+
+        .ornament {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 24px 0 28px;
+            color: var(--site-blue);
+        }
+
+        .ornament::before,
+        .ornament::after {
+            width: 44px;
+            height: 1px;
+            background: var(--line);
+            content: "";
+        }
+
+        .chapter-heading {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .chapter-heading h2 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .verse-count {
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            white-space: nowrap;
+        }
+
+        .verses {
+            display: grid;
+            gap: 14px;
+        }
+
+        .verse-card {
+            padding: 19px 24px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: var(--card);
+            box-shadow: var(--site-shadow);
+        }
+
+        .verse-text {
+            margin: 0;
+            overflow-wrap: anywhere;
+            font-size: 1.12rem;
+            line-height: 2;
+            white-space: pre-wrap;
+        }
+
+        .sandhi-vichched {
+            margin-top: 14px;
+            padding-top: 12px;
+            border-top: 1px solid var(--line);
+        }
+
+        .sandhi-title {
+            margin: 0 0 8px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .sandhi-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 14px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .sandhi-item {
+            font-size: 0.96rem;
+            line-height: 1.5;
+        }
+
+        .sandhi-word {
+            font-weight: 600;
+            color: var(--site-navy);
+        }
+
+        .sandhi-meaning {
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.86rem;
+        }
+
+        .status {
+            margin: 0;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .status.error { color: #8d3028; }
+
+        .menu-button {
+            display: none;
+            padding: 8px 11px;
+            border: 1px solid var(--line);
+            border-radius: 7px;
+            background: var(--card);
+            color: var(--ink);
+            cursor: pointer;
+            font: inherit;
+        }
+
+        @media (max-width: 760px) {
+            .sidebar {
+                width: min(320px, 88vw);
+                transform: translateX(-100%);
+                transition: transform 180ms ease;
+            }
+
+            body.menu-open .sidebar {
+                transform: translateX(0);
+                box-shadow: 12px 0 30px rgb(0 0 0 / 18%);
+            }
+
+            main {
+                width: 100%;
+                margin-left: 0;
+                padding: 20px 18px 56px;
+            }
+
+            .menu-button { display: inline-block; }
+            .topline { margin-bottom: 28px; }
+            .verse-card { padding: 17px 16px; }
+        }
+    </style>
+    <link rel="stylesheet" href="../site-theme.css">
+    <link rel="stylesheet" href="../site-header.css">
+    <script src="../site-header.js" defer></script>
+</head>
+<body>
+    <div data-site-header></div>
+
+    <aside class="sidebar" id="chapter-sidebar" aria-label="Mahabharata navigation">
+        <a class="brand" href="../index.html">Sanskriti</a>
+        <h2>महाभारतम्</h2>
+        <p class="sidebar-intro">पर्वम् चयनं कृत्वा अध्यायं पठतु</p>
+        <nav class="parva-list" id="parva-list" aria-label="Parvas and Adhyayas"></nav>
+    </aside>
+
+    <main>
+        <div class="topline">
+            <button class="menu-button" id="menu-button" type="button"
+                    aria-controls="chapter-sidebar" aria-expanded="false">Chapters</button>
+            <a href="../index.html">Sanskriti</a>
+            <span aria-hidden="true">/</span>
+            <span>Mahabharata</span>
+        </div>
+
+        <header>
+            <p class="eyebrow">महाभारतम्</p>
+            <h1>महाभारतम्</h1>
+            <div class="ornament" aria-hidden="true">✦</div>
+        </header>
+
+        <section aria-labelledby="chapter-title">
+            <div class="chapter-heading">
+                <h2 id="chapter-title">Loading verses…</h2>
+                <span class="verse-count" id="verse-count"></span>
+            </div>
+            <div class="verses" id="verses" aria-live="polite">
+                <p class="status">Loading the Mahabharata…</p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const parvas = [
+            { file: "01", title: "आदिपर्वम्" },
+            { file: "02", title: "सभापर्वम्" },
+            { file: "03", title: "आरण्यकपर्वम्" },
+            { file: "04", title: "विराटपर्वम्" },
+            { file: "05", title: "उद्योगपर्वम्" },
+            { file: "06", title: "भीष्मपर्वम्" },
+            { file: "07", title: "द्रोणपर्वम्" },
+            { file: "08", title: "कर्णपर्वम्" },
+            { file: "09", title: "शल्यपर्वम्" },
+            { file: "10", title: "सौप्तिकपर्वम्" },
+            { file: "11", title: "स्त्रीपर्वम्" },
+            { file: "12", title: "शान्तिपर्वम्" },
+            { file: "13", title: "अनुशासनपर्वम्" },
+            { file: "14", title: "अश्वमेधिकपर्वम्" },
+            { file: "15", title: "आश्रमवासिकपर्वम्" },
+            { file: "16", title: "मौसलपर्वम्" },
+            { file: "17", title: "महाप्रस्थानिकपर्वम्" },
+            { file: "18", title: "स्वर्गारोहणपर्वम्" }
+        ];
+
+        const parvaList = document.getElementById("parva-list");
+        const chapterTitle = document.getElementById("chapter-title");
+        const versesContainer = document.getElementById("verses");
+        const verseCount = document.getElementById("verse-count");
+        const menuButton = document.getElementById("menu-button");
+
+        const parvaDataCache = new Map();
+        let activeParvaFile = null;
+        let activeAdhyayaKey = null;
+        let currentRequest = null;
+
+        function showStatus(message, isError = false) {
+            const status = document.createElement("p");
+            status.className = isError ? "status error" : "status";
+            status.textContent = message;
+            versesContainer.replaceChildren(status);
+            verseCount.textContent = "";
+        }
+
+        function getAdhyayaLabel(adhyaya) {
+            if (adhyaya.title && adhyaya.title !== String(adhyaya.adhyaya)) {
+                return adhyaya.title;
+            }
+            return `अध्यायः ${adhyaya.adhyaya}`;
+        }
+
+        function makeSandhiVichchedSection(sandhiVichched) {
+            const section = document.createElement("div");
+            section.className = "sandhi-vichched";
+
+            const heading = document.createElement("p");
+            heading.className = "sandhi-title";
+            heading.textContent = "Sandhi Vichched";
+            section.append(heading);
+
+            const list = document.createElement("ul");
+            list.className = "sandhi-list";
+
+            sandhiVichched.forEach((entry) => {
+                if (!entry || typeof entry !== "object") return;
+
+                const item = document.createElement("li");
+                item.className = "sandhi-item";
+
+                const wordSpan = document.createElement("span");
+                wordSpan.className = "sandhi-word";
+                wordSpan.textContent = String(entry.word ?? "");
+                item.append(wordSpan);
+
+                if (entry.meaning) {
+                    const meaningSpan = document.createElement("span");
+                    meaningSpan.className = "sandhi-meaning";
+                    meaningSpan.textContent = ` — ${String(entry.meaning)}`;
+                    item.append(meaningSpan);
+                }
+
+                list.append(item);
+            });
+
+            section.append(list);
+            return section;
+        }
+
+        function makeVerseCard(verseObject) {
+            const card = document.createElement("article");
+            card.className = "verse-card";
+
+            const paragraph = document.createElement("p");
+            paragraph.className = "verse-text";
+
+            const lines = Array.isArray(verseObject.verse)
+                ? verseObject.verse
+                : [String(verseObject.verse ?? "")];
+
+            paragraph.textContent = lines.join("\n");
+            card.append(paragraph);
+
+            if (Array.isArray(verseObject.sandhi_vichched) && verseObject.sandhi_vichched.length > 0) {
+                card.append(makeSandhiVichchedSection(verseObject.sandhi_vichched));
+            }
+
+            return card;
+        }
+
+        function setActiveAdhyayaButton(parvaFile, adhyayaIndex) {
+            document.querySelectorAll(".adhyaya-button").forEach((button) => {
+                const isActive = button.dataset.parvaFile === parvaFile
+                    && Number(button.dataset.adhyayaIndex) === adhyayaIndex;
+                if (isActive) button.setAttribute("aria-current", "page");
+                else button.removeAttribute("aria-current");
+            });
+        }
+
+        async function loadParva(parva) {
+            if (parvaDataCache.has(parva.file)) {
+                return parvaDataCache.get(parva.file);
+            }
+
+            const globalData = window.MAHABHARATA_DATA?.[parva.file];
+            if (globalData && Array.isArray(globalData.adhyayas)) {
+                parvaDataCache.set(parva.file, globalData);
+                return globalData;
+            }
+
+            const response = await fetch(`mahabharata/${parva.file}.json`);
+            if (!response.ok) {
+                throw new Error(`Could not load ${parva.file}.json (${response.status}).`);
+            }
+
+            const data = await response.json();
+            if (!Array.isArray(data.adhyayas)) {
+                throw new Error(`${parva.file}.json does not contain an adhyayas array.`);
+            }
+
+            parvaDataCache.set(parva.file, data);
+            return data;
+        }
+
+        async function showAdhyaya(parva, adhyayaIndex) {
+            currentRequest?.abort();
+            currentRequest = new AbortController();
+            const requestSignal = currentRequest.signal;
+
+            activeParvaFile = parva.file;
+            activeAdhyayaKey = `${parva.file}:${adhyayaIndex}`;
+            setActiveAdhyayaButton(parva.file, adhyayaIndex);
+
+            const group = parvaList.querySelector(`.parva-group[data-file="${parva.file}"]`);
+            if (group) {
+                parvaList.querySelectorAll(".parva-group").forEach((item) => {
+                    const expanded = item === group;
+                    item.classList.toggle("is-expanded", expanded);
+                    item.querySelector(".parva-button")
+                        .setAttribute("aria-expanded", String(expanded));
+                });
+            }
+
+            chapterTitle.textContent = `${parva.title} — अध्यायः`;
+            showStatus("Loading adhyaya…");
+
+            try {
+                const data = await loadParva(parva);
+                if (requestSignal.aborted) return;
+
+                const adhyaya = data.adhyayas[adhyayaIndex];
+                if (!adhyaya) throw new Error("Adhyaya not found in the JSON file.");
+
+                chapterTitle.textContent = getAdhyayaLabel(adhyaya);
+                const fragment = document.createDocumentFragment();
+                const verses = Array.isArray(adhyaya.verses) ? adhyaya.verses : [];
+
+                if (verses.length === 0) {
+                    const empty = document.createElement("p");
+                    empty.className = "status";
+                    empty.textContent = "No verses found in this adhyaya.";
+                    fragment.append(empty);
+                } else {
+                    verses.forEach((verse) => fragment.append(makeVerseCard(verse)));
+                }
+
+                versesContainer.replaceChildren(fragment);
+                verseCount.textContent = `${verses.length} verses`;
+            } catch (error) {
+                if (requestSignal.aborted) return;
+                console.error(error);
+                const hint = window.location.protocol === "file:"
+                    ? " (Opening via file:// blocks automatic fetch() of mahabharata/01.json in most browsers—serve over http://localhost to fetch JSON automatically.)"
+                    : "";
+                showStatus(`Unable to load ${getAdhyayaLabel({ adhyaya: adhyayaIndex + 1 })}.${hint}`, true);
+            }
+        }
+
+        function buildSidebar() {
+            for (const parva of parvas) {
+                const group = document.createElement("section");
+                group.className = "parva-group";
+                group.dataset.file = parva.file;
+
+                const toggle = document.createElement("button");
+                toggle.className = "parva-button";
+                toggle.type = "button";
+                toggle.setAttribute("aria-expanded", "false");
+
+                const title = document.createElement("span");
+                title.textContent = parva.title;
+
+                const chevron = document.createElement("span");
+                chevron.className = "chevron";
+                chevron.setAttribute("aria-hidden", "true");
+                chevron.textContent = "›";
+
+                toggle.append(title, chevron);
+
+                const adhyayaList = document.createElement("div");
+                adhyayaList.className = "adhyaya-list";
+                adhyayaList.setAttribute("aria-label", `${parva.title} adhyayas`);
+
+                toggle.addEventListener("click", async () => {
+                    const shouldExpand = !group.classList.contains("is-expanded");
+
+                    // A single accordion: opening one Parva closes every other Parva.
+                    parvaList.querySelectorAll(".parva-group").forEach((item) => {
+                        const expanded = item === group && shouldExpand;
+                        item.classList.toggle("is-expanded", expanded);
+                        item.querySelector(".parva-button")
+                            .setAttribute("aria-expanded", String(expanded));
+                    });
+
+                    if (!shouldExpand) return;
+
+                    if (parvaDataCache.has(parva.file)) {
+                        populateAdhyayas(parva, parvaDataCache.get(parva.file), adhyayaList);
+                        return;
+                    }
+
+                    adhyayaList.replaceChildren();
+                    const loading = document.createElement("p");
+                    loading.className = "status";
+                    loading.textContent = "Loading adhyayas…";
+                    adhyayaList.append(loading);
+
+                    try {
+                        const data = await loadParva(parva);
+                        if (!group.classList.contains("is-expanded")) return;
+                        populateAdhyayas(parva, data, adhyayaList);
+
+                        // Open the first Adhyaya automatically when a Parva is expanded.
+                        if (data.adhyayas.length > 0 && activeParvaFile !== parva.file) {
+                            showAdhyaya(parva, 0);
+                        }
+                    } catch (error) {
+                        console.error(error);
+                        const message = document.createElement("p");
+                        message.className = "status error";
+                        message.textContent = `Unable to load ${parva.title}.`;
+                        adhyayaList.replaceChildren(message);
+                    }
+                });
+
+                group.append(toggle, adhyayaList);
+                parvaList.append(group);
+            }
+        }
+
+        function populateAdhyayas(parva, data, container) {
+            if (container.dataset.populated === "true") return;
+
+            const fragment = document.createDocumentFragment();
+            data.adhyayas.forEach((adhyaya, index) => {
+                const button = document.createElement("button");
+                button.className = "adhyaya-button";
+                button.type = "button";
+                button.dataset.parvaFile = parva.file;
+                button.dataset.adhyayaIndex = String(index);
+                button.textContent = getAdhyayaLabel(adhyaya);
+                button.addEventListener("click", () => {
+                    showAdhyaya(parva, index);
+                    document.body.classList.remove("menu-open");
+                    menuButton.setAttribute("aria-expanded", "false");
+                });
+                fragment.append(button);
+            });
+
+            container.replaceChildren(fragment);
+            container.dataset.populated = "true";
+        }
+
+        menuButton.addEventListener("click", () => {
+            const isOpen = document.body.classList.toggle("menu-open");
+            menuButton.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        buildSidebar();
+
+        // Open the first Parva and display its first Adhyaya on initial page load.
+        const firstParvaGroup = parvaList.querySelector(".parva-group");
+        firstParvaGroup.querySelector(".parva-button").click();
+    </script>
+</body>
+</html>

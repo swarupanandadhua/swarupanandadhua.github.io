@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>d- and f-Block Elements — Unified NEET Revision Notes</title>
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-light: #eff6ff;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --warn-bg: #fffbeb;
+      --warn-border: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #1d4ed8);
+      color: #fff;
+      padding: 28px 32px;
+      border-radius: 12px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.15);
+    }
+    header h1 {
+      margin: 0 0 6px 0;
+      font-size: 1.85rem;
+    }
+    header p {
+      margin: 0;
+      opacity: 0.9;
+      font-size: 0.98rem;
+    }
+    nav {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 20px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      position: sticky;
+      top: 10px;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    nav a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    nav a:hover { text-decoration: underline; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+    }
+    h2 {
+      color: var(--primary);
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 8px;
+      margin-top: 0;
+      font-size: 1.4rem;
+    }
+    h3 {
+      color: var(--accent);
+      margin-top: 22px;
+      margin-bottom: 10px;
+      font-size: 1.12rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 20px 0;
+      font-size: 0.93rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--primary-light);
+      color: #1e3a8a;
+      font-weight: 700;
+    }
+    tr:nth-child(even) td { background: #f8fafc; }
+    ul { margin: 8px 0 14px 20px; padding: 0; }
+    li { margin-bottom: 6px; }
+    .callout {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      padding: 12px 16px;
+      border-radius: 6px;
+      margin: 14px 0;
+      font-size: 0.94rem;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .card-sub {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+    @media print {
+      nav { position: static; }
+      body { background: #fff; padding: 0; }
+      section { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>d- and f-Block Elements — Unified NEET Revision Notes</h1>
+    <p>NCERT-Aligned • Consolidated Cross-Block Trends • Zero Duplication</p>
+  </header>
+
+  <nav>
+    <a href="#overview">1. Overview &amp; Classification</a>
+    <a href="#configurations">2. Electronic Configurations</a>
+    <a href="#trends">3. Unified Periodic Trends</a>
+    <a href="#oxidation">4. Oxidation States</a>
+    <a href="#properties">5. Colour, Magnetism &amp; Bulk Properties</a>
+    <a href="#compounds">6. K₂Cr₂O₇ &amp; KMnO₄</a>
+    <a href="#comparisons">7. Master Comparisons &amp; Exceptions</a>
+  </nav>
+
+  <!-- SECTION 1 -->
+  <section id="overview">
+    <h2>1. Position, Classification &amp; General Characteristics</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>d-Block (Transition Elements)</th>
+          <th>f-Block (Inner Transition Elements)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Periodic Table Location</strong></td>
+          <td>Groups 3–12 (Middle of periodic table; 4 series: 3d, 4d, 5d, 6d)</td>
+          <td>Bottom of periodic table (2 series: 4f Lanthanoids, 5f Actinoids)</td>
+        </tr>
+        <tr>
+          <td><strong>Differentiating Electron</strong></td>
+          <td>Enters penultimate \((n-1)d\) orbital</td>
+          <td>Enters antepenultimate \((n-2)f\) orbital</td>
+        </tr>
+        <tr>
+          <td><strong>General Configuration</strong></td>
+          <td>\((n-1)d^{1-10}ns^{0-2}\)</td>
+          <td>\((n-2)f^{0-14}(n-1)d^{0-1}ns^2\)</td>
+        </tr>
+        <tr>
+          <td><strong>Core Definition &amp; Scope</strong></td>
+          <td>Must have an incompletely filled \(d\)-orbital in ground state or any common oxidation state. <strong>Zn, Cd, Hg</strong> (\(d^{10}\)) are d-block metals but <em>not</em> transition elements.</td>
+          <td><strong>Lanthanoids:</strong> Ce (58) to Lu (71), usually studied with La (57).<br><strong>Actinoids:</strong> Th (90) to Lr (103), usually studied with Ac (89).</td>
+        </tr>
+        <tr>
+          <td><strong>Radioactivity</strong></td>
+          <td>Mostly non-radioactive (except Tc and 6d elements)</td>
+          <td><strong>Lanthanoids:</strong> Non-radioactive except Promethium (Pm).<br><strong>Actinoids:</strong> All are radioactive; many are synthetic (Th and U occur naturally).</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 2 -->
+  <section id="configurations">
+    <h2>2. Electronic Configurations &amp; Ion Formation</h2>
+    <div class="grid-2">
+      <div class="card-sub">
+        <h3>3d Series Ground State Configurations</h3>
+        <table>
+          <thead>
+            <tr><th>Element (Z)</th><th>Configuration</th><th>Element (Z)</th><th>Configuration</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Sc (21)</strong></td><td>\([Ar]\,3d^1 4s^2\)</td><td><strong>Fe (26)</strong></td><td>\([Ar]\,3d^6 4s^2\)</td></tr>
+            <tr><td><strong>Ti (22)</strong></td><td>\([Ar]\,3d^2 4s^2\)</td><td><strong>Co (27)</strong></td><td>\([Ar]\,3d^7 4s^2\)</td></tr>
+            <tr><td><strong>V (23)</strong></td><td>\([Ar]\,3d^3 4s^2\)</td><td><strong>Ni (28)</strong></td><td>\([Ar]\,3d^8 4s^2\)</td></tr>
+            <tr><td><strong>Cr (24)</strong></td><td>\([Ar]\,3d^5 4s^1\) <span class="badge">Exception</span></td><td><strong>Cu (29)</strong></td><td>\([Ar]\,3d^{10} 4s^1\) <span class="badge">Exception</span></td></tr>
+            <tr><td><strong>Mn (25)</strong></td><td>\([Ar]\,3d^5 4s^2\)</td><td><strong>Zn (30)</strong></td><td>\([Ar]\,3d^{10} 4s^2\)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card-sub">
+        <h3>Key Rules &amp; f-Block Configurations</h3>
+        <ul>
+          <li><strong>3d Exceptions (Cr &amp; Cu):</strong> Favoured due to extra exchange energy and symmetry stability of half-filled (\(3d^5\)) and completely filled (\(3d^{10}\)) subshells.</li>
+          <li><strong>Cation Formation Rule:</strong> Electrons are removed first from the outer \(ns\) orbital before \((n-1)d\).<br>
+          <em>Example:</em> \(\text{Fe } (3d^6 4s^2) \rightarrow \text{Fe}^{2+} (3d^6) \rightarrow \text{Fe}^{3+} (3d^5)\).</li>
+          <li><strong>Lanthanoids (4f):</strong> \([Xe]\,4f^{1-14}5d^{0-1}6s^2\)</li>
+          <li><strong>Actinoids (5f):</strong> \([Rn]\,5f^{1-14}6d^{0-1}7s^2\)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section id="trends">
+    <h2>3. Unified Periodic Trends Across d- and f-Blocks</h2>
+    <p>All major periodic trends consolidated across 3d, 4d, 5d, 4f, and 5f series for direct comparison:</p>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 18%;">Property / Trend</th>
+          <th style="width: 30%;">d-Block (3d, 4d, 5d Series)</th>
+          <th style="width: 26%;">4f Series (Lanthanoids)</th>
+          <th style="width: 26%;">5f Series (Actinoids)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Atomic &amp; Ionic Radii</strong></td>
+          <td>
+            • Decreases gradually across a series (small decrease due to poor shielding by inner \(d\)-electrons).<br>
+            • Nearly constant near the end of the series.<br>
+            • <strong>4d &amp; 5d radii are nearly identical</strong> (e.g., Zr ≈ Hf, Nb ≈ Ta, Mo ≈ W) due to lanthanoid contraction.
+          </td>
+          <td>
+            • Steady decrease from La to Lu (<strong>Lanthanoid Contraction</strong>).<br>
+            • Caused by increasing nuclear charge outweighed by very poor shielding of \(4f\) electrons.
+          </td>
+          <td>
+            • Steady decrease from Th to Lr (<strong>Actinoid Contraction</strong>).<br>
+            • <strong>Greater than lanthanoid contraction</strong> because \(5f\) electrons shield even more poorly than \(4f\) electrons.
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Ionisation Enthalpy (IE)</strong></td>
+          <td>
+            • Generally increases across a series, though irregularly due to configuration stability.<br>
+            • Lower than non-transition (p-block) elements.<br>
+            • Successive IEs increase normally.
+          </td>
+          <td>
+            • First and second IEs are comparable to alkaline earth metals (Ca).<br>
+            • Third IE is relatively low when forming stable \(4f^0\) (La), \(4f^7\) (Gd), or \(4f^{14}\) (Lu) ions.
+          </td>
+          <td>
+            • Lower than corresponding lanthanoids because \(5f\) electrons are farther from the nucleus and more effectively shielded by inner shells.
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Melting &amp; Boiling Points / Atomisation Enthalpy</strong></td>
+          <td>
+            • Very high MP, BP, and \(\Delta H_{\text{atomisation}}\) due to strong metallic bonding involving both \(ns\) and unpaired \((n-1)d\) electrons.<br>
+            • Peaks near the middle of each series (maximum unpaired \(d\)-electrons).<br>
+            • <strong>Exceptions:</strong> Zn, Cd, Hg have low MP/BP (Hg is liquid); Mn and Tc have unusually low MP due to stable half-filled \(d^5\) structure weakening metallic bonds.
+          </td>
+          <td>
+            • Silvery-white, fairly soft metals; tarnish rapidly in air.<br>
+            • Moderate melting points (lower than transition metals; Sm is notably harder/higher melting).
+          </td>
+          <td>
+            • Silvery metals with structural irregularities.<br>
+            • Generally lower melting points than transition metals; complex crystal structures.
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Chemical Reactivity &amp; Basicity</strong></td>
+          <td>
+            • Less electropositive than s-block metals; reactivity decreases across the series.<br>
+            • Cu does not liberate \(\text{H}_2\) from dilute acids (positive \(E^\circ\)).
+          </td>
+          <td>
+            • Quite reactive; react with water to release \(\text{H}_2\) and with dilute acids.<br>
+            • Form \(\text{Ln}_2\text{O}_3\) and \(\text{Ln(OH)}_3\).<br>
+            • <strong>Basicity Trend:</strong> Decreases from \(\text{La(OH)}_3\) to \(\text{Lu(OH)}_3\) (smaller cation \(\rightarrow\) higher polarising power \(\rightarrow\) more covalent).
+          </td>
+          <td>
+            • <strong>More reactive</strong> than lanthanoids, especially when finely divided.<br>
+            • React readily with boiling water and acids; covalent character of compounds is higher than in lanthanoids.
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Complex Formation Tendency</strong></td>
+          <td>
+            • <strong>Strong tendency</strong> due to small ionic size, high nuclear charge, and vacant \((n-1)d\) orbitals to accept ligand lone pairs.
+          </td>
+          <td>
+            • <strong>Low tendency</strong> compared to d-block (large ionic size and deeply buried \(4f\) orbitals).
+          </td>
+          <td>
+            • <strong>Greater tendency than lanthanoids</strong> due to higher charge and better spatial availability of \(5f, 6d, 7s\) orbitals.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      <strong>Consequences of Lanthanoid &amp; Actinoid Contraction:</strong>
+      (1) Nearly identical radii of 4d and 5d pairs (Zr/Hf, Nb/Ta, Mo/W).
+      (2) Very similar chemical properties among lanthanoids/actinoids, making their separation difficult.
+      (3) Decrease in basic strength of hydroxides across the series (\(\text{La(OH)}_3 > \text{Lu(OH)}_3\)).
+    </div>
+  </section>
+
+  <!-- SECTION 4 -->
+  <section id="oxidation">
+    <h2>4. Unified Oxidation States Across d- and f-Blocks</h2>
+    <p>Variable oxidation states arise from comparable orbital energies: \(ns \approx (n-1)d\) in d-block, and \(5f \approx 6d \approx 7s\) in actinoids.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Series</th>
+          <th>Common &amp; Maximum Oxidation States</th>
+          <th>Element-Specific Key States</th>
+          <th>Stability Rules &amp; Examples</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>3d Series (d-Block)</strong></td>
+          <td>
+            • Increases from +3 (Sc) up to <strong>+7 (Mn)</strong>, then decreases.<br>
+            • <strong>+2</strong> is most common (loss of two \(4s\) electrons).<br>
+            • <strong>+3</strong> is key for early elements.<br>
+            • Lower states become more stable toward the right.
+          </td>
+          <td>
+            • <strong>Sc:</strong> +3 only<br>
+            • <strong>Ti:</strong> +2, +3, <u>+4</u><br>
+            • <strong>V:</strong> +2, +3, +4, <u>+5</u><br>
+            • <strong>Cr:</strong> +2, <u>+3</u>, +4, +5, <u>+6</u><br>
+            • <strong>Mn:</strong> <u>+2</u>, +3, +4, +5, +6, <u>+7</u><br>
+            • <strong>Fe:</strong> <u>+2, +3</u> | <strong>Co:</strong> <u>+2, +3</u><br>
+            • <strong>Ni:</strong> <u>+2</u> | <strong>Cu:</strong> +1, <u>+2</u> | <strong>Zn:</strong> +2 only
+          </td>
+          <td>
+            • Highest oxidation states are stabilised in <strong>oxides and fluorides</strong> (e.g., \(\text{KMnO}_4\) [+7], \(\text{K}_2\text{Cr}_2\text{O}_7\) [+6]).<br>
+            • \(\text{FeCl}_2\) (+2), \(\text{FeCl}_3\) (+3).
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Lanthanoids (4f)</strong></td>
+          <td>
+            • <strong>+3</strong> is the predominant and most stable oxidation state.<br>
+            • Limited +2 and +4 states occur.
+          </td>
+          <td>
+            • <strong>Ce:</strong> +3, +4<br>
+            • <strong>Tb:</strong> +3, +4<br>
+            • <strong>Eu, Yb, Sm:</strong> +2, +3
+          </td>
+          <td>
+            • Anomalous +2/+4 states are stabilised by empty (\(4f^0\)), half-filled (\(4f^7\)), or full (\(4f^{14}\)) subshells:<br>
+            \(\text{Ce}^{4+} (4f^0)\), \(\text{Eu}^{2+} (4f^7)\), \(\text{Yb}^{2+} (4f^{14})\).
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Actinoids (5f)</strong></td>
+          <td>
+            • Wider range than lanthanoids (<strong>+3 to +7</strong>).<br>
+            • Higher states common in early actinoids; <strong>+3</strong> dominates in later actinoids.
+          </td>
+          <td>
+            • <strong>Th:</strong> +4 | <strong>Pa:</strong> +4, +5<br>
+            • <strong>U:</strong> +3, +4, +5, +6<br>
+            • <strong>Np, Pu:</strong> +3 to +7<br>
+            • <strong>Am:</strong> +3 to +6 | <strong>Cm:</strong> +3, +4
+          </td>
+          <td>
+            • Comparable energies of \(5f\), \(6d\), and \(7s\) orbitals allow all valence electrons to participate in bonding.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 5 -->
+  <section id="properties">
+    <h2>5. Colour, Magnetic Moment &amp; Bulk Properties</h2>
+
+    <div class="grid-2">
+      <div class="card-sub">
+        <h3>5.1 Colour of Transition Metal Ions</h3>
+        <p><strong>Cause:</strong> \(d\text{-}d\) electronic transitions between split \(d\)-orbitals upon absorbing visible light.</p>
+        <ul>
+          <li><strong>Colourless Ions (\(d^0\) or \(d^{10}\)):</strong> \(\text{Sc}^{3+}\) (\(3d^0\)), \(\text{Ti}^{4+}\) (\(3d^0\)), \(\text{Cu}^+\) (\(3d^{10}\)), \(\text{Zn}^{2+}\) (\(3d^{10}\)).</li>
+        </ul>
+        <table>
+          <thead>
+            <tr><th>Ion</th><th>Colour</th><th>Ion</th><th>Colour</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>\(\text{Ti}^{3+}\)</td><td>Purple</td><td>\(\text{Fe}^{2+}\)</td><td>Light green</td></tr>
+            <tr><td>\(\text{V}^{2+}\)</td><td>Violet</td><td>\(\text{Fe}^{3+}\)</td><td>Yellow / brown</td></tr>
+            <tr><td>\(\text{V}^{3+}\)</td><td>Green</td><td>\(\text{Co}^{2+}\)</td><td>Pink</td></tr>
+            <tr><td>\(\text{V}^{4+}\)</td><td>Blue</td><td>\(\text{Ni}^{2+}\)</td><td>Green</td></tr>
+            <tr><td>\(\text{Cr}^{2+}\)</td><td>Blue</td><td>\(\text{Cu}^{2+}\)</td><td>Blue</td></tr>
+            <tr><td>\(\text{Cr}^{3+}\)</td><td>Green</td><td>\(\text{Mn}^{2+}\)</td><td>Pale pink</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card-sub">
+        <h3>5.2 Magnetic Properties</h3>
+        <p><strong>Paramagnetic:</strong> Unpaired electrons present.<br>
+        <strong>Diamagnetic:</strong> All electrons paired.</p>
+        <p><strong>Spin-Only Formula:</strong> \(\mu = \sqrt{n(n+2)}\text{ BM}\) (\(n\) = unpaired electrons)</p>
+        <table>
+          <thead>
+            <tr><th>Unpaired \(e^-\) (\(n\))</th><th>Magnetic Moment (\(\mu\))</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>1.73 BM</td></tr>
+            <tr><td>2</td><td>2.83 BM</td></tr>
+            <tr><td>3</td><td>3.87 BM</td></tr>
+            <tr><td>4</td><td>4.90 BM</td></tr>
+            <tr><td>5</td><td>5.92 BM</td></tr>
+          </tbody>
+        </table>
+        <p><em>Note:</em> In f-block, paramagnetism arises from unpaired \(f\)-electrons.</p>
+      </div>
+    </div>
+
+    <h3>5.3 Catalysis, Interstitial Compounds &amp; Alloys</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Property</th>
+          <th>Reason</th>
+          <th>Key Characteristics &amp; Examples</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Catalytic Activity</strong></td>
+          <td>Variable oxidation states, ability to form intermediate complexes, and large surface area for adsorption.</td>
+          <td>
+            • \(\text{Fe}\): Haber process (\(\text{NH}_3\))<br>
+            • \(\text{V}_2\text{O}_5\): Contact process (\(\text{H}_2\text{SO}_4\))<br>
+            • \(\text{Ni}\): Hydrogenation of oils<br>
+            • \(\text{MnO}_2\): Decomposition of \(\text{KClO}_3\)<br>
+            • \(\text{TiCl}_4 + \text{Al(CH}_3)_3\): Ziegler–Natta catalyst
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Interstitial Compounds</strong></td>
+          <td>Small atoms (H, C, N) trapped inside crystal lattice voids of transition metals.</td>
+          <td>
+            • Non-stoichiometric, very hard, high melting points, retain metallic conductivity.<br>
+            • <em>Examples:</em> \(\text{TiC}, \text{Fe}_3\text{H}, \text{Mn}_4\text{N}, \text{VH}_{0.56}\)
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Alloy Formation</strong></td>
+          <td>Similar atomic radii allow mutual substitution in the crystal lattice.</td>
+          <td>
+            • Harder and often higher melting than constituent metals.<br>
+            • <em>Examples:</em> Brass (\(\text{Cu + Zn}\)), Bronze (\(\text{Cu + Sn}\)), Stainless steel (\(\text{Fe + Cr + Ni}\))
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 6 -->
+  <section id="compounds">
+    <h2>6. Important Compounds: \(\text{K}_2\text{Cr}_2\text{O}_7\) &amp; \(\text{KMnO}_4\)</h2>
+
+    <div class="grid-2">
+      <div class="card-sub">
+        <h3>6.1 Potassium Dichromate (\(\text{K}_2\text{Cr}_2\text{O}_7\))</h3>
+        <p><strong>Ore:</strong> Chromite ore (\(\text{FeCr}_2\text{O}_4\)) | <strong>Cr State:</strong> +6 | <strong>Colour:</strong> Orange</p>
+        <p><strong>Preparation Steps:</strong></p>
+        <ol>
+          <li>\(4\text{FeCr}_2\text{O}_4 + 8\text{Na}_2\text{CO}_3 + 7\text{O}_2 \rightarrow 8\text{Na}_2\text{CrO}_4 + 2\text{Fe}_2\text{O}_3 + 8\text{CO}_2\)</li>
+          <li>\(2\text{Na}_2\text{CrO}_4 + \text{H}_2\text{SO}_4 \rightarrow \text{Na}_2\text{Cr}_2\text{O}_7 + \text{Na}_2\text{SO}_4 + \text{H}_2\text{O}\)</li>
+          <li>\(\text{Na}_2\text{Cr}_2\text{O}_7 + 2\text{KCl} \rightarrow \text{K}_2\text{Cr}_2\text{O}_7 \downarrow + 2\text{NaCl}\) <em>(less soluble, crystallises out)</em></li>
+        </ol>
+        <p><strong>pH-Dependent Equilibrium:</strong><br>
+        \(2\text{CrO}_4^{2-} \text{ (Yellow)} + 2\text{H}^+ \rightleftharpoons \text{Cr}_2\text{O}_7^{2-} \text{ (Orange)} + \text{H}_2\text{O}\)<br>
+        <em>Acid shifts right (orange); Alkali shifts left (yellow).</em></p>
+        <p><strong>Acidic Medium Oxidising Reactions (\(\text{Cr}_2\text{O}_7^{2-} \rightarrow 2\text{Cr}^{3+}\)):</strong></p>
+        <ul>
+          <li>\(\text{Cr}_2\text{O}_7^{2-} + 14\text{H}^+ + 6\text{Fe}^{2+} \rightarrow 2\text{Cr}^{3+} + 7\text{H}_2\text{O} + 6\text{Fe}^{3+}\)</li>
+          <li>\(\text{Cr}_2\text{O}_7^{2-} + 14\text{H}^+ + 6\text{I}^- \rightarrow 2\text{Cr}^{3+} + 7\text{H}_2\text{O} + 3\text{I}_2\)</li>
+          <li>\(\text{Cr}_2\text{O}_7^{2-} + 8\text{H}^+ + 3\text{H}_2\text{S} \rightarrow 2\text{Cr}^{3+} + 7\text{H}_2\text{O} + 3\text{S}\)</li>
+          <li>\(\text{Cr}_2\text{O}_7^{2-} + 2\text{H}^+ + 3\text{SO}_2 \rightarrow 2\text{Cr}^{3+} + \text{H}_2\text{O} + 3\text{SO}_4^{2-}\)</li>
+        </ul>
+        <p><strong>Uses:</strong> Primary standard in volumetric analysis, leather industry, pigments.</p>
+      </div>
+
+      <div class="card-sub">
+        <h3>6.2 Potassium Permanganate (\(\text{KMnO}_4\))</h3>
+        <p><strong>Ore:</strong> Pyrolusite (\(\text{MnO}_2\)) | <strong>Mn State:</strong> +7 | <strong>Colour:</strong> Dark purple</p>
+        <p><strong>Preparation Steps:</strong></p>
+        <ol>
+          <li>\(2\text{MnO}_2 + 4\text{KOH} + \text{O}_2 \rightarrow 2\text{K}_2\text{MnO}_4 \text{ (Green)} + 2\text{H}_2\text{O}\)</li>
+          <li>\(2\text{MnO}_4^{2-} \xrightarrow{\text{electrolytic oxidation}} 2\text{MnO}_4^- + 2e^-\)</li>
+        </ol>
+        <p><strong>Medium-Dependent Reduction of \(\text{MnO}_4^-\):</strong></p>
+        <table>
+          <thead>
+            <tr><th>Medium</th><th>Product</th><th>Final Mn State</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Acidic</strong></td><td>\(\text{Mn}^{2+}\)</td><td>+2</td></tr>
+            <tr><td><strong>Neutral / Weakly Alkaline</strong></td><td>\(\text{MnO}_2\) (brown/black)</td><td>+4</td></tr>
+            <tr><td><strong>Strongly Alkaline</strong></td><td>\(\text{MnO}_4^{2-}\) (green)</td><td>+6</td></tr>
+          </tbody>
+        </table>
+        <p><strong>Key Reactions:</strong></p>
+        <ul>
+          <li><strong>Acidic + \(\text{Fe}^{2+}\):</strong> \(\text{MnO}_4^- + 8\text{H}^+ + 5\text{Fe}^{2+} \rightarrow \text{Mn}^{2+} + 4\text{H}_2\text{O} + 5\text{Fe}^{3+}\)</li>
+          <li><strong>Acidic + Oxalate:</strong> \(2\text{MnO}_4^- + 16\text{H}^+ + 5\text{C}_2\text{O}_4^{2-} \rightarrow 2\text{Mn}^{2+} + 8\text{H}_2\text{O} + 10\text{CO}_2\)</li>
+          <li><strong>Acidic + \(\text{I}^-\):</strong> \(2\text{MnO}_4^- + 16\text{H}^+ + 10\text{I}^- \rightarrow 2\text{Mn}^{2+} + 8\text{H}_2\text{O} + 5\text{I}_2\)</li>
+          <li><strong>Neutral:</strong> \(2\text{MnO}_4^- + \text{H}_2\text{O} + 3e^- \rightarrow \text{MnO}_2 + 4\text{OH}^-\)</li>
+          <li><strong>Strongly Alkaline:</strong> \(\text{MnO}_4^- + e^- \rightarrow \text{MnO}_4^{2-}\)</li>
+        </ul>
+        <p><strong>Titration Facts:</strong> Acts as a <strong>self-indicator</strong>. Acidified using dilute \(\text{H}_2\text{SO}_4\) only—\(\text{HCl}\) is avoided because \(\text{Cl}^-\) oxidises to \(\text{Cl}_2\), and \(\text{HNO}_3\) is itself an oxidising agent. Also used as a disinfectant.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7 -->
+  <section id="comparisons">
+    <h2>7. High-Yield NEET Rapid-Fire Checklist</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>High-Yield Concept</th>
+          <th>Must-Remember NEET Fact</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Non-transition d-block elements</strong></td><td>\(\text{Zn, Cd, Hg}\) (completely filled \(d^{10}\) in ground state and +2 state)</td></tr>
+        <tr><td><strong>3d Configuration Exceptions</strong></td><td>\(\text{Cr } (3d^5 4s^1)\) and \(\text{Cu } (3d^{10} 4s^1)\)</td></tr>
+        <tr><td><strong>Highest Oxidation States</strong></td><td>3d series: \(\text{Mn } (+7)\) | Actinoids: \(\text{Np, Pu } (+7)\) | Lanthanoids: \(+3\) (most common), max \(+4\)</td></tr>
+        <tr><td><strong>Strongest Oxidising Agent (3d)</strong></td><td>\(\text{MnO}_4^-\) in acidic medium</td></tr>
+        <tr><td><strong>Key Ion &amp; Compound Colours</strong></td><td>\(\text{KMnO}_4\) (Purple), \(\text{MnO}_4^{2-}\) (Green), \(\text{MnO}_2\) (Brown/black), \(\text{K}_2\text{Cr}_2\text{O}_7\) (Orange), \(\text{CrO}_4^{2-}\) (Yellow), \(\text{Cr}^{3+}\) (Green)</td></tr>
+        <tr><td><strong>Colourless \(d^0 / d^{10}\) Ions</strong></td><td>\(\text{Sc}^{3+}\) (\(3d^0\)), \(\text{Ti}^{4+}\) (\(3d^0\)), \(\text{Cu}^+\) (\(3d^{10}\)), \(\text{Zn}^{2+}\) (\(3d^{10}\))</td></tr>
+        <tr><td><strong>Identical Atomic Radii Pairs</strong></td><td>\(\text{Zr &amp; Hf}\), \(\text{Nb &amp; Ta}\), \(\text{Mo &amp; W}\) (due to lanthanoid contraction)</td></tr>
+        <tr><td><strong>Root Cause of Contractions</strong></td><td>Poor nuclear shielding by \(4f\) (lanthanoid) and \(5f\) (actinoid) electrons</td></tr>
+        <tr><td><strong>Lanthanoid Hydroxide Basicity</strong></td><td>Decreases steadily from \(\text{La(OH)}_3\) (most basic) to \(\text{Lu(OH)}_3\) (least basic)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+</div>
+</body>
+</html>

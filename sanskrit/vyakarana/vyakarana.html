@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Sanskrit Vyakarana (व्याकरणम्) — foundational sutras, sandhi, karaka, samasa, and verb/noun forms.">
+    <title>Vyakarana | Sanskriti</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --ink: var(--site-text);
+            --muted: var(--site-muted);
+            --paper: var(--site-bg);
+            --card: var(--site-surface);
+            --line: var(--site-border);
+            --sidebar: var(--site-navy);
+            --sidebar-muted: var(--site-blue-soft);
+            --serif: "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif;
+            --bengali: "Noto Serif Bengali", "Noto Sans Bengali", serif;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: var(--serif);
+        }
+
+        .sidebar {
+            position: fixed;
+            inset: var(--site-header-height) auto 0 0;
+            z-index: 3;
+            display: flex;
+            width: 300px;
+            flex-direction: column;
+            padding: 30px 18px 24px;
+            overflow-y: auto;
+            background: var(--sidebar);
+            color: #f8fafc;
+        }
+
+        .brand {
+            margin: 0 0 30px 5px;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        .sidebar h2 {
+            margin: 0 0 7px 5px;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .sidebar-intro {
+            margin: 0 5px 20px;
+            color: var(--sidebar-muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+            line-height: 1.5;
+        }
+
+        .topic-nav {
+            display: grid;
+            align-content: start;
+            gap: 5px;
+        }
+
+        .topic-button {
+            width: 100%;
+            padding: 9px 12px;
+            border: 1px solid transparent;
+            border-radius: 7px;
+            background: transparent;
+            color: var(--sidebar-muted);
+            cursor: pointer;
+            font: inherit;
+            font-size: 0.94rem;
+            text-align: left;
+            line-height: 1.4;
+        }
+
+        .topic-button:hover,
+        .topic-button[aria-current="page"] {
+            border-color: #8da9c9;
+            background: var(--site-navy-deep);
+            color: #fff;
+        }
+
+        main {
+            width: min(100% - 300px, 1100px);
+            margin-left: 300px;
+            padding: 48px clamp(24px, 6vw, 76px) 80px;
+        }
+
+        .topline {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 32px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+        }
+
+        .topline a {
+            color: var(--site-navy);
+            text-decoration: none;
+        }
+
+        .topline a:hover { text-decoration: underline; }
+
+        .eyebrow {
+            margin: 0 0 10px;
+            color: var(--site-navy);
+            font-family: Arial, sans-serif;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 600;
+            line-height: 1.35;
+        }
+
+        .ornament {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 24px 0 28px;
+            color: var(--site-blue);
+        }
+
+        .ornament::before,
+        .ornament::after {
+            width: 44px;
+            height: 1px;
+            background: var(--line);
+            content: "";
+        }
+
+        .topic-heading {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .topic-heading h2 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .item-count {
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            white-space: nowrap;
+        }
+
+        .cards {
+            display: grid;
+            gap: 14px;
+        }
+
+        .rule-card {
+            padding: 19px 24px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: var(--card);
+            box-shadow: var(--site-shadow);
+        }
+
+        .rule-sutra {
+            margin: 0;
+            overflow-wrap: anywhere;
+            font-size: 1.15rem;
+            font-weight: 600;
+            line-height: 1.9;
+            white-space: pre-wrap;
+        }
+
+        .rule-example {
+            margin-top: 10px;
+            font-size: 1.05rem;
+            line-height: 1.9;
+            color: var(--site-navy);
+            white-space: pre-wrap;
+        }
+
+        .rule-bengali {
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid var(--line);
+            font-family: var(--bengali);
+            font-size: 1rem;
+            line-height: 1.85;
+            color: var(--muted);
+            white-space: pre-wrap;
+        }
+
+        .menu-button {
+            display: none;
+            padding: 8px 11px;
+            border: 1px solid var(--line);
+            border-radius: 7px;
+            background: var(--card);
+            color: var(--ink);
+            cursor: pointer;
+            font: inherit;
+        }
+
+        @media (max-width: 760px) {
+            .sidebar {
+                width: min(320px, 88vw);
+                transform: translateX(-100%);
+                transition: transform 180ms ease;
+            }
+
+            body.menu-open .sidebar {
+                transform: translateX(0);
+                box-shadow: 12px 0 30px rgb(0 0 0 / 18%);
+            }
+
+            main {
+                width: 100%;
+                margin-left: 0;
+                padding: 20px 18px 56px;
+            }
+
+            .menu-button { display: inline-block; }
+            .topline { margin-bottom: 28px; }
+            .rule-card { padding: 17px 16px; }
+        }
+    </style>
+    <link rel="stylesheet" href="../../site-theme.css">
+    <link rel="stylesheet" href="../../site-header.css">
+    <script src="../../site-header.js" defer></script>
+</head>
+<body>
+    <div data-site-header></div>
+
+    <aside class="sidebar" id="topic-sidebar" aria-label="Vyakarana navigation">
+        <a class="brand" href="../../index.html">Sanskriti</a>
+        <h2>व्याकरणम्</h2>
+        <p class="sidebar-intro">प्रकरणं चयनं कृत्वा पठतु</p>
+        <nav class="topic-nav" id="topic-list" aria-label="Vyakarana topics"></nav>
+    </aside>
+
+    <main>
+        <div class="topline">
+            <button class="menu-button" id="menu-button" type="button"
+                    aria-controls="topic-sidebar" aria-expanded="false">Topics</button>
+            <a href="../../index.html">Sanskriti</a>
+            <span aria-hidden="true">/</span>
+            <span>Vyakarana</span>
+        </div>
+
+        <header>
+            <p class="eyebrow">व्याकरणम्</p>
+            <h1>व्याकरणम्</h1>
+            <div class="ornament" aria-hidden="true">✦</div>
+        </header>
+
+        <section aria-labelledby="topic-title">
+            <div class="topic-heading">
+                <h2 id="topic-title">सन्धिः (Sandhi)</h2>
+                <span class="item-count" id="item-count"></span>
+            </div>
+            <div class="cards" id="cards" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <script>
+        const topics = [
+            {
+                title: "सन्धिः (Sandhi)",
+                items: [
+                    {
+                        sutra: "अकः सवर्णे दीर्घः (६.१.१०१)",
+                        example: "हिम + आलयः = हिमालयः | विद्या + आलयः = विद्यालयः",
+                        bengali: "অ, আ, ই, ঈ, উ, ঊ, ঋ, ৠ—এই স্বরবর্ণগুলোর পরে সবর্ণ দীর্ঘ স্বর এলে উভয়ের স্থানে একটি দীর্ঘ স্বর হয়।"
+                    },
+                    {
+                        sutra: "आद्गुणः (६.१.८७)",
+                        example: "देव + इन्द्रः = देवेन्द्रः | सूर्य + उदयः = सूर्योदयः | महा + ऋषिः = महर्षिः",
+                        bengali: "অ বা আ-এর পরে ই/ঈ থাকলে এ, উ/ঊ থাকলে ও, ঋ থাকলে অর এবং ৠ থাকলে আল হয়।"
+                    },
+                    {
+                        sutra: "वृद्धिरेचि (६.१.८८)",
+                        example: "एक + एकम् = एकैकम् | वन + औषधिः = वनौषधिः",
+                        bengali: "অ বা আ-এর পরে এ/ঐ থাকলে ঐ এবং ও/ঔ থাকলে ঔ হয়।"
+                    },
+                    {
+                        sutra: "इको यणचि (६.१.७७)",
+                        example: "इति + आदि = इत्यादि | सु + आगतम् = स्वागतम् | पितृ + आदेशः = पित्रादेशः",
+                        bengali: "ই/ঈ, উ/ঊ, ঋ/ৠ, ঌ-এর পরে অসমান স্বর থাকলে যথাক্রমে য্, ব্, র্, ল্ হয়।"
+                    },
+                    {
+                        sutra: "एचोऽयवायावः (६.१.७८)",
+                        example: "ने + अनम् = नयनम् | गै + अकः = गायकः | भो + अनम् = भवनम् | पौ + अकः = पावकः",
+                        bengali: "এ, ঐ, ও, ঔ-এর পরে স্বরবর্ণ থাকলে যথাক্রমে অয়্, আয়্, অব্, আব্ হয়।"
+                    },
+                    {
+                        sutra: "स्तोः श्चुना श्चुः (८.४.४०)",
+                        example: "रामस् + शेते = रामश्शेते | तत् + च = तच्च | सस् + चिनोति = शश्चिनोति",
+                        bengali: "দন্ত্য স্ বা ত-বর্গের পূর্বে বা পরে তালব্য শ্ বা চ-বর্গ থাকলে স্-এর স্থানে শ্ এবং ত-বর্গের স্থানে চ-বর্গ হয়।"
+                    },
+                    {
+                        sutra: "ष्टुना ष्टुः (८.४.४१)",
+                        example: "रामस् + षष्ठः = रामष् षष्ठः | तत् + टीका = तट्टीका | उद् + डीनम् = उड्डीनम्",
+                        bengali: "দন্ত্য স্ বা ত-বর্গের পূর্বে বা পরে মূর্ধন্য ষ বা ট-বর্গ থাকলে স্-এর স্থানে ষ এবং ত-বর্গের স্থানে ট-বর্গ হয়।"
+                    },
+                    {
+                        sutra: "झलां जश् झशि (८.४.५३)",
+                        example: "वाक् + ईशः = वागीशः | अच् + अन्तः = अजन्तः | जगत् + ईशः = जगदीशः",
+                        bengali: "ঝল্ (বর্গের ১ম–৪র্থ বর্ণ ও ষ্, স্, হ্)-এর পরে ঝশ্ (বর্গের ৩য়–৪র্থ বর্ণ) থাকলে ঝল্-এর স্থানে জশ্ (বর্গের ৩য় বর্ণ) হয়।"
+                    },
+                    {
+                        sutra: "खरि च (८.४.५५)",
+                        example: "लभ् + स्यते = लप्स्यते | विपद् + कालः = विपत्कालः | सदसत् + परम् = सदसत्परम्",
+                        bengali: "খর্ (বর্গের ১ম–২য় বর্ণ ও শ্, ষ্, স্)-এর পূর্বে ঝল্ থাকলে তা চর (বর্গের ১ম বর্ণ বা শ্, ষ্, স্)-এ পরিণত হয়।"
+                    },
+                    {
+                        sutra: "मोऽनुस्वारः (८.३.२३)",
+                        example: "हरिम् + वन्दे = हरिं वन्दे | सत्यम् + वद = सत्यं वद",
+                        bengali: "পদের অন্তে ম্-এর পরে কোনো হল্ (ব্যঞ্জনবর্ণ) থাকলে ম্-এর স্থানে অনুস্বার (ং) হয়।"
+                    },
+                    {
+                        sutra: "अनुस्वारस्य ययि परसवर्णः (८.४.५८)",
+                        example: "शम् + का = शङ्का | सम् + तापः = सन्तापः | सम् + बन्धः = सम्बन्धः",
+                        bengali: "অনুস্বারের পরে যয়্ (অন্তঃস্থ ও বর্গের ১ম–৪র্থ বর্ণ) থাকলে অনুস্বার পরবর্ণের অনুন্নাসিক রূপে পরিণত হয়।"
+                    },
+                    {
+                        sutra: "विसर्जनीयस्य सः (८.३.३४)",
+                        example: "विष्णुः + त्राता = विष्णुस्त्राता | रामः + च = रामश्च",
+                        bengali: "বিসর্গের পরে খর্ (বর্গের ১ম–২য় বর্ণ বা শ্, ষ্, স্) থাকলে বিসর্গ স্-এ পরিণত হয় (এবং পরে শ্/ষ্ এলে শ্/ষ্ হয়)।"
+                    },
+                    {
+                        sutra: "ससजुषो रुः (८.२.६६)",
+                        example: "मुनिः + अयम् = मुनिरयम् | भानुः + उदेति = भानुरुदेति",
+                        bengali: "পদান্ত স্ বা সাজুষ্ শব্দের স্-এর স্থানে রু (র্) হয়; স্বরবর্ণের পরে এলে র্ বহাল থাকে এবং পরে উ/উঃ থাকলে উ-কার লোপ পেয়ে দীর্ঘ হয়।"
+                    },
+                    {
+                        sutra: "अतो रोरप्लुतादप्लुते (६.१.११३)",
+                        example: "शिवः + अर्च्यः = शिवोऽर्च्यः | को + अपि = कोऽपि",
+                        bengali: "হ্রস্ব অ-কারের পরে রু (র্) এবং তার পরে হ্রস্ব অ-কার থাকলে রু-এর স্থানে উ হয়, অ+উ মিলে ও হয় এবং পরের অ লুপ্ত হয়ে অবগ্রহ (ऽ) চিহ্ন বসে।"
+                    },
+                    {
+                        sutra: "रो रि (८.३.१४)",
+                        example: "पुनः + रमते = पुनारमते | हरिः + रमते = हरी रमते",
+                        bengali: "পদান্ত র্-এর পরে র্ থাকলে পূর্বের র্ লোপ পায় এবং তার আগে হ্রস্ব স্বর (অ, ই, উ) থাকলে তা দীর্ঘ হয়।"
+                    },
+                    {
+                        sutra: "एङः पदान्तादति (६.१.१०९)",
+                        example: "ते + अपि = तेऽपि | सो + अवदत् = सोऽवदत्",
+                        bengali: "পদান্ত এ বা ও-এর পরে হ্রস্ব অ-কার থাকলে পরের অ লুপ্ত হয়ে পূর্বরূপ হয় এবং স্থানে অবগ্রহ (ऽ) বসে।"
+                    },
+                    {
+                        sutra: "तस्य लोपः (१.३.९) / लोपः शाकल्यस्य (८.३.१९)",
+                        example: "हरये + एहि = हरय एहि | गुरो + आगतम् = गुर आगतम्",
+                        bengali: "পদান্ত এ বা ও-এর পরে অ ভিন্ন অন্য কোনো স্বর থাকলে এ বা ও-এর স্থানে অব্/আব্ না হয়ে লোপ হয়।"
+                    },
+                    {
+                        sutra: "तोर्लि (८.४.६०)",
+                        example: "तत् + लीनः = तल्लीनः | उत् + लेखः = उल्लेखः",
+                        bengali: "ত-বর্গের পরে ল্ থাকলে ত-বর্গের স্থানে ল্ হয় (এবং ন্-এর পরে ল্ থাকলে অনুন্নাসিক লঁ হয়)।"
+                    },
+                    {
+                        sutra: "हशि च (६.१.११४)",
+                        example: "शिवः + वन्द्यः = शिवो वन्द्यः | बालः + हसति = बालो हसति",
+                        bengali: "হ্রস্ব অ-কারের পরে রু (র্) এবং তার পরে হশ্ (হ্, অন্তঃস্থ ও বর্গের ৩য়–৫ম বর্ণ) থাকলে রু-এর স্থানে উ হয় এবং অ+উ মিলে ও হয়।"
+                    },
+                    {
+                        sutra: "वा शरि (८.३.३६)",
+                        example: "हरिः + शेते = हरिश्शेते / हरिस्शेते | नामः + षष्ठः = नामष् षष्ठः / नामस्षष्ठः",
+                        bengali: "বিসর্গের পরে শর্ (শ্, ষ্, স্) থাকলে বিকল্পে বিসর্গ অপরিবর্তিত থাকে বা পরবর্ণের মতো শ্, ষ্, স্ হয়।"
+                    }
+                ]
+            },
+            {
+                title: "कारकम् (Karaka)",
+                items: [
+                    {
+                        sutra: "कर्तुरीप्सिततमं कर्म (१.४.४९) — द्वितीया",
+                        example: "बालः पुस्तकं पठति । ग्रामं गच्छति ।",
+                        bengali: "কর্তার ঈপ্সিততম বা প্রধান কর্মে দ্বিতীয়া বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "साधकतमं करणम् (१.४.४२) — तृतीया",
+                        example: "छात्रः कलमेन लिखति । रामेण बाणेन हतो वाली ।",
+                        bengali: "ক্রিয়ার সাধনে প্রধান সহায়ক কারককে করণ বলে এবং তাতে তৃতীয়া বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "कर्मणा यमभिप्रैति स सम्प्रदानम् (१.४.३२) — चतुर्थी",
+                        example: "राजा निर्धनाय धनं ददाति । शिष्यः गुरवे नमः ।",
+                        bengali: "যাকে উদ্দেশ্য করে দান বা ক্রিয়া করা হয়, সেটি সম্প্রদান এবং তাতে চতুর্থী বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "ध्रुवमपायेऽपादानम् (१.४.२४) — पञ्चमी",
+                        example: "वृक्षात् पत्रं पतति । ग्रामात् आगच्छति ।",
+                        bengali: "বিচ্ছিন্ন হওয়া বা নির্গত হওয়ার ক্ষেত্রে স্থির স্থানটি অপাদান এবং তাতে পঞ্চমী বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "अधिकरणम् (१.४.४५) / सप्तम्यधिकरणे च (२.३.३६) — सप्तमी",
+                        example: "सः गृहे वसति । मत्स्यः जले तरति ।",
+                        bengali: "ক্রিয়ার আধার বা স্থান/কালকে অধিকরণ বলে এবং তাতে সপ্তমী বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६) — प्रथमा",
+                        example: "रामः । लता । फलम् । तटः । द्रोणः व्रीहिः ।",
+                        bengali: "কেবল প্রাতিপাদিক অর্থ, লিঙ্গ, পরিমাণ ও বচন বোঝাতে প্রথমা বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "कर्तृकरणयोस्तृतीया (२.३.१८) — कर्तृवाच्ये तृतीया",
+                        example: "रामेण बाणः क्षिप्तः । तेन ग्रन्थः लिखितः ।",
+                        bengali: "কর্মবাচ্য ও ভাববাচ্যে অনুক্ত কর্তায় তৃতীয়া বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "अकथितं च (१.४.५१) — द्विकर्मक धातु",
+                        example: "गौः गां दोग्धि पयः । सः याचकान् धनं याचते ।",
+                        bengali: "দুহ্, যাচ্, পচ্, দণ্ড্, রুধ্, প্রচ্ছ্, চি, ব্রূ, শাস্, জি, মথ্ ও মুষ্—এই দ্বিকর্মক ধাতুর ক্ষেত্রে অপাদানাদি কারককে কর্ম বলে গণ্য করে দ্বিতীয়া বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "अधीगर्थदयेशां कर्मणि (२.३.५२) — षष्ठी/द्वितीया",
+                        example: "मातुः स्मरति । मातरं स्मरति ।",
+                        bengali: "অধী (স্মরণ করা), ই (স্মরণ করা), দয়া প্রভৃতি ধাতুর কর্মে ষষ্ঠী বা দ্বিতীয়া বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "अभितः परितः समयानिकषाहाप्रतियोगेऽपि (द्वितीया)",
+                        example: "ग्रामम् अभितः वृक्षाः सन्ति । विद्यालयं परितः वाटिका ।",
+                        bengali: "অভিতঃ (উভয় দিকে), পরিতঃ (চারদিকে), সময়া ও নিকষা (নিকটে), হা (ধিক্) এবং প্রতি শব্দের যোগে দ্বিতীয়া বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "सहयुक्तेऽप्रधाने (२.३.१९) — तृतीया",
+                        example: "पुत्रेण सह पिता गच्छति । रामेण साकम् सीता वने गता ।",
+                        bengali: "সহ, সমম্, সার্ধম্, সাকম্ শব্দের যোগে অপ্রধান কর্তায় বা সহযোগীতে তৃতীয়া বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "रुच्यर्थानां प्रीयमाणः (१.४.३३) — चतुर्थी",
+                        example: "बालकाय मोदकं रोचते । मह्यं संस्कृतं रोचते ।",
+                        bengali: "রুচ্ (ভালো লাগা) অর্থে যার কাছে ভালো লাগে, সেই প্রীয়মাণ কর্তায় চতুর্থী বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "क्रुधद्रुहेर्ष्यासूयार्थानां यं प्रति कोपः (१.४.३७) — चतुर्थी",
+                        example: "पिता पुत्राय क्रुध्यति । दुर्जनः सज्जनाय ईर्ष्याति ।",
+                        bengali: "ক্রুধ্ (ক্রুদ্ধ হওয়া), দ্রুহ্ (অপকার করা), ঈর্ষ্য্ (ঈর্ষা করা) ও অসূয়্ (দোষ ধরা) ধাতুর যোগে যার প্রতি ক্রোধ বা অসূয়া করা হয়, তাতে চতুর্থী বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "नमः स्वस्ति स्वाहा स्वधा अलं वषड्योगाच्च (२.३.१६) — चतुर्थी",
+                        example: "गुरवे नमः । प्रजाभ्यः स्वस्ति । अग्नये स्वाहा ।",
+                        bengali: "নমঃ, স্বস্তি, স্বাহা, স্বধা, অলম্ (যথেষ্ট/সমর্থ) এবং বষট্ শব্দের যোগে চতুর্থী বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "भीत्रार्थानां भयहेतुः (१.४.२५) — पञ्चमी",
+                        example: "बालः सिंहात् बिभेति । चौरात् त्रायते ।",
+                        bengali: "ভী (ভয় পাওয়া) ও ত্রা (রক্ষা করা) ধাতুর যোগে ভয়ের হেতু বা উৎস থেকে পঞ্চমী বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "आख्यातोपयोगे (१.४.२९) — पञ्चमी",
+                        example: "उपाध्यायात् अधीते । गुरोः शास्त्रं शृणोति ।",
+                        bengali: "নিয়মপূর্বক বিদ্যা বা শাস্ত্র যাঁর কাছ থেকে শেখা হয়, সেই আখ্যাত বা শিক্ষকে পঞ্চমী বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "जनिकर्तुः प्रकृतिः (१.४.३०) — पञ्चमी",
+                        example: "गोमयात् वृश्चिको जायते । हिमालयात् गङ्गा प्रभवति ।",
+                        bengali: "উৎপত্তি বা প্রসবের ক্ষেত্রে যার থেকে উৎপত্তি হয়, সেই প্রকৃতি বা মূল উৎসে পঞ্চমী বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "षष्ठी शेषे (२.३.५०) — षष्ठी",
+                        example: "रामस्य पुस्तकम् । वृक्षस्य शाखा ।",
+                        bengali: "কারক ও প্রাতিপাদিকার্থ ছাড়া অন্য সম্বন্ধ বা অবশিষ্ট অর্থে ষষ্ঠী বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "यस्य च भावेन भावलक्षणम् (२.३.३७) — षष्ठी/सप्तमी",
+                        example: "गोषु दुह्यमानासु गतः । गोषु दुह्यमानानां गतः ।",
+                        bengali: "একটি ক্রিয়ার দ্বারা অন্য ক্রিয়ার ভাব বা সময় বোঝালে, যে ক্রিয়ার দ্বারা তা বোঝায় তার কর্তা ও কর্মে সপ্তমী বা ষষ্ঠী বিভক্তি হয়।"
+                    },
+                    {
+                        sutra: "सम्बोधने च (२.३.४७) — प्रथमा (सम्बोधन)",
+                        example: "भो राम ! अत्र आगच्छ । हे छात्र ! पुस्तकं पठ ।",
+                        bengali: "কাউকে সম্বোধন করার অর্থে প্রথমা বিভক্তির সম্বোধন রূপ ব্যবহৃত হয়।"
+                    }
+                ]
+            },
+            {
+                title: "समासः (Samasa)",
+                items: [
+                    {
+                        sutra: "अव्ययीभावः (२.१.५)",
+                        example: "उपगङ्गमिति — गङ्गायाः समीपम् | यथाशक्ति — शक्तिम् अनतिक्रम्य",
+                        bengali: "পূর্বপদ অব্যয় হলে এবং সমস্তপদটি অব্যয়ের মতো কাজ করলে তাকে অব্যয়ীভাব সমাস বলে।"
+                    },
+                    {
+                        sutra: "तत्पुरुषः (२.१.२२)",
+                        example: "राजपुरुषः — राज्ञः पुरुषः | ग्रामगतः — ग्रामं गतः",
+                        bengali: "যে সমাসে পরপদের অর্থ প্রধান থাকে তাকে তৎপুরুষ সমাস বলে।"
+                    },
+                    {
+                        sutra: "द्वन्द्वश्च (२.२.२९)",
+                        example: "रामलक्ष्मणौ — रामः च लक्ष्मणः च | मातापितरौ — माता च पिता च",
+                        bengali: "উভয় পদের অর্থ প্রধান হলে এবং 'চ' (ও/এবং) অর্থে সমাস হলে তাকে দ্বন্দ্ব সমাস বলে।"
+                    },
+                    {
+                        sutra: "शेषो बहुव्रीहिः (२.२.२३)",
+                        example: "पीताम्बरः — पीतम् अम्बरं यस्य सः (विष्णुः)",
+                        bengali: "সমস্তপদটি সমস্যমান পদগুলোর অর্থ না বুঝিয়ে অন্য কোনো পদার্থকে বোঝালে তাকে বহুব্রীহি সমাস বলে।"
+                    },
+                    {
+                        sutra: "द्वितीया श्रितातीतपतितगतात्यस्तप्राप्तापन्नैः (२.१.२४)",
+                        example: "कृष्णश्रितः — कृष्णं श्रितः | ग्रामगतः — ग्रामं गतः | दुःखार्तः — दुःखम् अतीतः",
+                        bengali: "শ্রিত, অতীত, পতিত, গত, অত্যস্ত, প্রাপ্ত ও আপন্ন শব্দের সাথে দ্বিতীয়ার্হ পদের দ্বিতীয়া তৎপুরুষ সমাস হয়।"
+                    },
+                    {
+                        sutra: "तृतीया तत्कृतार्थेन गुणवचनेन (२.१.३०)",
+                        example: "शङ्कुलया खण्डः — शङ्कुलया कृतः खण्डः | धान्यार्थः — धान्येन अर्थः",
+                        bengali: "তৃতীয়ার্হ পদের সাথে 'কৃত' বা গুণবাচক শব্দের কিংবা 'অর্থ' শব্দের তৃতীয়া তৎপুরুষ সমাস হয়।"
+                    },
+                    {
+                        sutra: "चतुर्थी तदर्थार्थबलिहितसुखरक्षितैः (२.१.३६)",
+                        example: "यूपदारु — यूपाय दारु | गोहितम् — गावे हितम् | भूतबलिः — भूतेभ्यः बलिः",
+                        bengali: "চতুর্থী বিভক্তির পদের সাথে 'অর্থ', 'বলি', 'হিত', 'সুখ' ও 'রক্ষিত' শব্দের চতুর্থী তৎপুরুষ সমাস হয়।"
+                    },
+                    {
+                        sutra: "पञ्चमी भयेन (२.१.३७)",
+                        example: "चोरभयम् — चोरात् भयम् | व्याघ्रभीतिः — व्याघ्रात् भीतिः",
+                        bengali: "পঞ্চমী বিভক্তির পদের সাথে 'ভয়' বা ভয়বাচক শব্দের পঞ্চমী তৎপুরুষ সমাস হয়।"
+                    },
+                    {
+                        sutra: "षष्ठी (२.२.८)",
+                        example: "राजपुरुषः — राज्ञः पुरुषः | देवपूजा — देवस्य पूजा",
+                        bengali: "ষষ্ঠী বিভক্তির পদের সাথে সমর্থ সুবন্ত পদের ষষ্ঠী তৎপুরুষ সমাস হয়।"
+                    },
+                    {
+                        sutra: "सप्तमी शौण्डैः (२.१.४०)",
+                        example: "अक्षशौण्डः — अक्षेषु शौण्डः | कार्यदक्षः — कार्ये दक्षः",
+                        bengali: "সপ্তমী বিভক্তির পদের সাথে শৌণ্ড, দক্ষ, পটু, পণ্ডিত প্রভৃতি শব্দের সপ্তমী তৎপুরুষ সমাস হয়।"
+                    },
+                    {
+                        sutra: "नञ् (२.२.६)",
+                        example: "अब्राह्मणः — न ब्राह्मणः | अन्यायः — न न्यायः",
+                        bengali: "নঞ (ন/অ/অন) অব্যয়ের সাথে সমর্থ সুবন্ত পদের নঞ তৎপুরুষ সমাস হয়।"
+                    },
+                    {
+                        sutra: "उपपदमतिङ् (२.२.१९)",
+                        example: "कुम्भकारः — कुम्भं करोति इति | जलदः — जलं ददाति इति",
+                        bengali: "কৃৎ প্রত্যয়ান্ত পদের পূর্বে অবস্থানরত সুবন্ত পদকে উপপদ বলে এবং তার সাথে কৃদন্ত পদের উপপদ তৎপুরুষ সমাস হয়।"
+                    },
+                    {
+                        sutra: "विशेषणं विशेष्येण बहुलम् (२.१.५७)",
+                        example: "नीलोत्पलम् — नीलम् उत्पलम् | महापुरुषः — महान् पुरुषः",
+                        bengali: "যে তৎপুরুষ সমাসে পূর্বপদ বিশেষণ এবং পরপদ বিশেষ্য হয়, তাকে কর্মধারয় সমাস বলে।"
+                    },
+                    {
+                        sutra: "उपमानोपमानानि सामान्यवचनैः (२.१.५५)",
+                        example: "घनश्यामः — घन इव श्यामः | चन्द्रमुखम् — चन्द्र इव मुखम्",
+                        bengali: "উপমান ও উপমেয় পদের মধ্যে সাধারণ ধর্মবাচক বা তুলনাবাচক শব্দের যোগে কর্মধারয় সমাস হয়।"
+                    },
+                    {
+                        sutra: "उपमितं व्याघ्रादिभिः सामान्याप्रयोगे (२.१.५६)",
+                        example: "पुरुषव्याघ्रः — व्याघ्र इव पुरुषः | नरसिंहः — सिंह इव नरः",
+                        bengali: "সাধারণ ধর্মবাচক শব্দ উহ্য রেখে উপমেয় ও উপমানের মধ্যে যে কর্মধারয় সমাস হয়, তাকে উপমিত কর্মধারয় বলে।"
+                    },
+                    {
+                        sutra: "द्विगुश्च (२.१.५२) / सङ्ख्यापूर्वो द्विगुः",
+                        example: "पञ्चवटी — पञ्चानां वटानां समाहारः | त्रिभुवनम् — त्रयाणां भुवनानां समाहारः",
+                        bengali: "সংখ্যাবাচক পূর্বপদযুক্ত কর্মধারয় সমাসকে দ্বিগু সমাস বলে এবং এটি সাধারণত সমাহার অর্থে একবচনে ব্যবহৃত হয়।"
+                    },
+                    {
+                        sutra: "इतरेतरयोगद्वन्द्वः (२.२.२९)",
+                        example: "रामलक्ष्मणौ — रामः च लक्ष्मणः च | हरिशङ्करौ — हरिः च शङ्करः च",
+                        bengali: "যে দ্বন্দ্ব সমাসে সমস্যমান পদগুলো পরস্পর যুক্ত হয়ে সমষ্টিরূপে নয় বরং নিজ নিজ অর্থ বজায় রেখে দ্বিবচন বা বহুবচন হয়, তাকে ইতরেতর দ্বন্দ্ব বলে।"
+                    },
+                    {
+                        sutra: "समाहारो द्वन्द्वः (२.४.२)",
+                        example: "पाणिपादम् — पाणिः च पादौ च एतेषां समाहारः | अहोरात्रम् — अहः च रात्रिः च एतेषां समाहारः",
+                        bengali: "যে দ্বন্দ্ব সমাসে সমস্যমান পদগুলো মিলিত হয়ে একটি সমষ্টি বা সমাহার বোঝায় এবং ক্লীবলিঙ্গ একবচন হয়, তাকে সমাহার দ্বন্দ্ব বলে।"
+                    },
+                    {
+                        sutra: "अनेकमन्यपदार्थे (२.२.२४)",
+                        example: "पीताम्बरः — पीतम् अम्बरं यस्य सः | चक्रपाणिः — चक्रं पाणौ यस्य सः",
+                        bengali: "যে সমাসে সমস্যমান পদগুলোর কোনোটির অর্থ প্রধান না হয়ে অন্য কোনো পদার্থের বিশেষণরূপে কাজ করে, তাকে বহুব্রীহি সমাস বলে।"
+                    },
+                    {
+                        sutra: "सँज्ञायां (२.२.३८) / उपसर्गपूर्वो धातुः",
+                        example: "प्रहारः — प्र + हारः | विहारः — वि + हारः | संहारः — सम् + हारः",
+                        bengali: "ধাতু বা কৃদন্ত পদের পূর্বে উপসর্গ যুক্ত হয়ে অর্থের বিশেষত্ব বা নতুন সংজ্ঞা সৃষ্টি করে।"
+                    }
+                ]
+            },
+            {
+                title: "लकाराः (Verb Tenses & Moods)",
+                items: [
+                    {
+                        sutra: "लट् लकारः (वर्तमानकालः)",
+                        example: "सः गच्छति । तौ गच्छतः । ते गच्छन्ति ।",
+                        bengali: "বর্তমান কালের ক্রিয়া বোঝাতে লট্ লকার ব্যবহৃত হয়।"
+                    },
+                    {
+                        sutra: "लङ् लकारः (अनद्यतनभूतकालः)",
+                        example: "सः अगच्छत् । तौ अगच्छताम् । ते अगच्छन् ।",
+                        bengali: "আজকের দিন ব্যতীত অতীত কালের ক্রিয়া বোঝাতে লঙ্ লকার ব্যবহৃত হয়।"
+                    },
+                    {
+                        sutra: "लृट् लकारः (भविष्यत्कालः)",
+                        example: "सः गमिष्यति । तौ गमिष्यतः । ते गमिष्यन्ति ।",
+                        bengali: "ভবিষ্যৎ কালের ক্রিয়া বোঝাতে লৃট্ লকার ব্যবহৃত হয়।"
+                    },
+                    {
+                        sutra: "लोट् (आज्ञा) व विधिलिङ् (प्रेरणा/कर्तव्य)",
+                        example: "त्वम् आगच्छ । सः सत्यं वदेत् ।",
+                        bengali: "আদেশ/অনুরোধে লোট্ এবং উচিত/বিধি বোঝাতে বিধিলিঙ্ লকার ব্যবহৃত হয়।"
+                    },
+                    {
+                        sutra: "वर्तमाने लट् (३.२.१२३) — परस्मैपदम्",
+                        example: "अहं पठामि । आवां पठावः । वयं पठामः ।",
+                        bengali: "বর্তমান কালের পরস্মৈপদী ক্রিয়ায় উত্তম পুরুষের একবচন, দ্বিবচন ও বহুবচনে যথাক্রমে পঠামি, পঠাবঃ ও পঠামঃ হয়।"
+                    },
+                    {
+                        sutra: "वर्तमाने लट् — आत्मनेपदम्",
+                        example: "सः सेवते । तौ सेवेते । ते सेवन्ते ।",
+                        bengali: "বর্তমান কালের আত্মনেপদী ক্রিয়ায় প্রথম পুরুষের একবচন, দ্বিবচন ও বহুবচনে যথাক্রমে সেবতে, সেবেতে ও সেবন্তে হয়।"
+                    },
+                    {
+                        sutra: "अनद्यतने लङ् (३.२.१११) — अडागमः",
+                        example: "अहम् अपठम् । सः अलिखत् । तौ अलिखताम् ।",
+                        bengali: "লঙ্ লকারে ধাতুর পূর্বে 'অট্' (অ) আগম যুক্ত হয় এবং একবচন ও বহুবচনে হসন্ত রূপ দেখা যায়।"
+                    },
+                    {
+                        sutra: "लृट् शेषे च (३.३.१३) — भविष्यत्कालः",
+                        example: "सः पठिष्यति । अहं लेखिष्यामि । ते गमिष्यन्ति ।",
+                        bengali: "ভবিষ্যৎ কালের ক্রিয়া বোঝাতে ধাতুর পরে 'স্য' (ইষ্য/ষ্য) বিভক্তিযোগে লৃট্ লকারের রূপ গঠিত হয়।"
+                    },
+                    {
+                        sutra: "लोट् च (३.३.१६२) — आज्ञा, प्रार्थना व आशीः",
+                        example: "सः पठतु । युवां गच्छतम् । सः जीवतु ।",
+                        bengali: "আদেশ, অনুরোধ, অনুমতি বা আশীর্বাদ বোঝাতে লোট্ লকার ব্যবহৃত হয়।"
+                    },
+                    {
+                        sutra: "विधिलिङ् — विधि, निमन्त्रण, आमन्त्रण व सम्भावना",
+                        example: "त्वं सत्यं वद । वयं धर्मम् आचरेम ।",
+                        bengali: "কর্তব্য, বিধি, আমন্ত্রণ বা অনুরোধ বোঝাতে বিধিলিঙ্ লকার ব্যবহৃত হয়।"
+                    },
+                    {
+                        sutra: "लिट् — परोक्षे भूते (३.२.११५)",
+                        example: "सः उवाच । ते ऊचुः । सः चकार ।",
+                        bengali: "প্রত্যক্ষ নয় এমন দূর অতীত বা পরোক্ষ ভূতকাল বোঝাতে দ্বিত্বযোগে লিট্ লকার ব্যবহৃত হয়।"
+                    },
+                    {
+                        sutra: "लुङ् — भूते (३.२.११०)",
+                        example: "सः अभूत् । सः अगात् । सा अकरोत् ।",
+                        bengali: "সাধারণ বা অনির্দিষ্ট অতীতকাল বোঝাতে লুঙ্ লকার ব্যবহৃত হয়।"
+                    },
+                    {
+                        sutra: "लुट् — अनद्यतने भविष्यति (३.३.१५)",
+                        example: "सः गन्ता । सः भविष्यति । सः कर्ता ।",
+                        bengali: "আজকের দিন ব্যতীত পরবর্তী ভবিষ্যৎকাল বোঝাতে লুট্ লকার ব্যবহৃত হয়।"
+                    },
+                    {
+                        sutra: "आशीर्लिङ् — आशीषि (३.३.१७३)",
+                        example: "भूयात् । जीयात् । सः सुखी भूयात् ।",
+                        bengali: "আশীর্বাদ বা মঙ্গলকামনা বোঝাতে আশীর্লিঙ্ লকার ব্যবহৃত হয়।"
+                    },
+                    {
+                        sutra: "लेङ् — छन्दसि (३.४.७)",
+                        example: "अग्ने नय सुपथा राये अस्मान् ।",
+                        bengali: "বৈদিক সংহিতা বা ছন্দোভাষায় সঙ্কল্প, ইচ্ছা বা বিধি বোঝাতে লেট্ লকারের ব্যবহার দেখা যায়।"
+                    },
+                    {
+                        sutra: "लृङ् — भविष्यत्काले हेतुहेतुमद्भावः (३.३.१३९)",
+                        example: "यदि मेघः वर्षेत् तर्हि धान्यम् अभविष्यत् ।",
+                        bengali: "ভবিষ্যৎকালে কোনো শর্ত বা হেতু-হেতু-মদ্ভাব বোঝাতে লৃঙ্ লকার ব্যবহৃত হয়।"
+                    },
+                    {
+                        sutra: "माङ्‌योगे च (६.४.७४) — अडभावः",
+                        example: "मा गमः । मा कुरु । मा भैषीः ।",
+                        bengali: "'মা' অব্যয়ের যোগে নিষেধ বোঝাতে লঙ্ বা লুঙ্ লকার ব্যবহৃত হলে অনেক ক্ষেত্রে 'অট্' (অ) আগম হয় না।"
+                    },
+                    {
+                        sutra: "कर्तरि शप् (३.१.६८) — प्रथमगणः (भ्वादिगण)",
+                        example: "भवति । भवतः । भवन्ति ।",
+                        bengali: "কর্তৃবাচ্যে বর্তমান কালের রূপে প্রথম বা ভ্বাদি গণীয় ধাতুর ক্ষেত্রে 'শপ্' (অ) বিকরণ যুক্ত হয়।"
+                    },
+                    {
+                        sutra: "तुदादिगणः (६.१.७७/३.१.७७) — शः विकरणः",
+                        example: "तुदति । लिखति । विन्दति ।",
+                        bengali: "তুদাদি গণীয় ধাতুগুলোর ক্ষেত্রে 'শ' (অ) বিকরণ যুক্ত হয় এবং সাধারণত ধাতুর স্বরের গুণ হয় না।"
+                    },
+                    {
+                        sutra: "दिवादिगणः (३.१.६९) — श्यन् विकरणः",
+                        example: "नृत्यति । पश्यति । कुप्यति ।",
+                        bengali: "দিবাদি গণীয় ধাতুগুলোর ক্ষেত্রে 'শ্যন্' (য) বিকরণ যুক্ত হয়ে রূপ গঠিত হয়।"
+                    }
+                ]
+            }
+        ];
+
+        const topicList = document.getElementById("topic-list");
+        const topicTitle = document.getElementById("topic-title");
+        const cardsContainer = document.getElementById("cards");
+        const itemCount = document.getElementById("item-count");
+        const menuButton = document.getElementById("menu-button");
+
+        let activeIndex = 0;
+
+        function setActiveButton(index) {
+            topicList.querySelectorAll(".topic-button").forEach((btn) => {
+                if (Number(btn.dataset.index) === index) {
+                    btn.setAttribute("aria-current", "page");
+                } else {
+                    btn.removeAttribute("aria-current");
+                }
+            });
+        }
+
+        function renderTopic(index) {
+            const topic = topics[index];
+            if (!topic) return;
+
+            activeIndex = index;
+            setActiveButton(index);
+            topicTitle.textContent = topic.title;
+
+            const fragment = document.createDocumentFragment();
+            topic.items.forEach((entry) => {
+                const card = document.createElement("article");
+                card.className = "rule-card";
+
+                const sutraEl = document.createElement("p");
+                sutraEl.className = "rule-sutra";
+                sutraEl.textContent = entry.sutra;
+                card.append(sutraEl);
+
+                if (entry.example) {
+                    const exEl = document.createElement("p");
+                    exEl.className = "rule-example";
+                    exEl.textContent = entry.example;
+                    card.append(exEl);
+                }
+
+                if (entry.bengali) {
+                    const bnEl = document.createElement("div");
+                    bnEl.className = "rule-bengali";
+                    bnEl.textContent = entry.bengali;
+                    card.append(bnEl);
+                }
+
+                fragment.append(card);
+            });
+
+            cardsContainer.replaceChildren(fragment);
+            itemCount.textContent = `${topic.items.length} rules`;
+        }
+
+        function buildSidebar() {
+            topicList.replaceChildren();
+            topics.forEach((topic, index) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "topic-button";
+                btn.dataset.index = String(index);
+                btn.textContent = topic.title;
+                btn.addEventListener("click", () => {
+                    renderTopic(index);
+                    document.body.classList.remove("menu-open");
+                    menuButton.setAttribute("aria-expanded", "false");
+                });
+                topicList.append(btn);
+            });
+        }
+
+        menuButton.addEventListener("click", () => {
+            const isOpen = document.body.classList.toggle("menu-open");
+            menuButton.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        buildSidebar();
+        renderTopic(0);
+    </script>
+
+    
+</body>
+</html>
