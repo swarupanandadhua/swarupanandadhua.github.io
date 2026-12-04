@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Read Agastya chapters in Sanskrit and Bengali, organized by Adhyaya.">
-    <title>Agastya | Sanskriti</title>
+    <meta name="description" content="Read stories in Sanskrit and Bengali from stories.json.">
+    <title>Stories | Sanskriti</title>
     <style>
         :root {
             color-scheme: light;
@@ -255,48 +255,48 @@
             .para-card { padding: 17px 16px; }
         }
     </style>
-    <link rel="stylesheet" href="../site-theme.css">
-    <link rel="stylesheet" href="../site-header.css">
-    <script src="../site-header.js" defer></script>
+    <link rel="stylesheet" href="../../site-theme.css">
+    <link rel="stylesheet" href="../../site-header.css">
+    <script src="../../site-header.js" defer></script>
 </head>
 <body>
     <div data-site-header></div>
 
-    <aside class="sidebar" id="chapter-sidebar" aria-label="Agastya navigation">
+    <aside class="sidebar" id="chapter-sidebar" aria-label="Stories navigation">
         <a class="brand" href="../index.html">Sanskriti</a>
-        <h2>अगस्त्यः</h2>
-        <p class="sidebar-intro">अध्यायं चयनं कृत्वा पठतु</p>
-        <nav class="chapter-nav" id="chapter-list" aria-label="Chapters"></nav>
+        <h2>कथाः</h2>
+        <p class="sidebar-intro">कथां चयनं कृत्वा पठतु</p>
+        <nav class="chapter-nav" id="chapter-list" aria-label="Stories"></nav>
     </aside>
 
     <main>
         <div class="topline">
             <button class="menu-button" id="menu-button" type="button"
-                    aria-controls="chapter-sidebar" aria-expanded="false">Chapters</button>
-            <a href="../index.html">Sanskriti</a>
+                    aria-controls="chapter-sidebar" aria-expanded="false">Stories</button>
+            <a href="../../index.html">Sanskriti</a>
             <span aria-hidden="true">/</span>
-            <span>Agastya</span>
+            <span>Stories</span>
         </div>
 
         <header>
-            <p class="eyebrow">अगस्त्यः</p>
-            <h1>अगस्त्यः</h1>
+            <p class="eyebrow">कथाः</p>
+            <h1>कथाः</h1>
             <div class="ornament" aria-hidden="true">✦</div>
         </header>
 
         <section aria-labelledby="chapter-title">
             <div class="chapter-heading">
-                <h2 id="chapter-title">Loading chapter…</h2>
+                <h2 id="chapter-title">Loading story…</h2>
                 <span class="para-count" id="para-count"></span>
             </div>
             <div class="paragraphs" id="paragraphs" aria-live="polite">
-                <p class="status">Loading Agastya…</p>
+                <p class="status">Loading stories…</p>
             </div>
         </section>
     </main>
 
     <script>
-        const JSON_PATH = "agastya.json";
+        const JSON_PATH = "stories.json";
 
         const chapterList = document.getElementById("chapter-list");
         const chapterTitle = document.getElementById("chapter-title");
@@ -304,8 +304,8 @@
         const paraCount = document.getElementById("para-count");
         const menuButton = document.getElementById("menu-button");
 
-        let bookData = null;
-        let activeChapterIndex = null;
+        let storiesList = [];
+        let activeStoryIndex = null;
 
         function showStatus(message, isError = false) {
             const status = document.createElement("p");
@@ -315,18 +315,13 @@
             paraCount.textContent = "";
         }
 
-        function formatChapterLabel(chObj, fallbackNum) {
-            const num = chObj?.chapter ?? fallbackNum;
-            const code = String(num).padStart(2, "0");
-            const sa = chObj?.title?.sanskrit || "";
-            const bn = chObj?.title?.bengali || "";
-            if (sa && bn) return `${code}. ${sa} (${bn})`;
-            if (sa) return `${code}. ${sa}`;
-            if (bn) return `${code}. ${bn}`;
-            return `${code}. अध्याय ${code}`;
+        function formatStoryLabel(storyObj, index) {
+            const code = String(index + 1).padStart(2, "0");
+            const name = storyObj?.name || `कथा ${code}`;
+            return `${code}. ${name}`;
         }
 
-        function setActiveChapterButton(index) {
+        function setActiveStoryButton(index) {
             chapterList.querySelectorAll(".chapter-button").forEach((btn) => {
                 if (Number(btn.dataset.index) === index) {
                     btn.setAttribute("aria-current", "page");
@@ -340,9 +335,8 @@
             const card = document.createElement("article");
             card.className = "para-card";
 
-            const versions = paraObj?.versions || {};
-            const sanskritText = String(versions.sanskrit ?? "");
-            const bengaliText = String(versions.bengali ?? "");
+            const sanskritText = String(paraObj?.sanskrit ?? "");
+            const bengaliText = String(paraObj?.bengali ?? "");
 
             const saPara = document.createElement("p");
             saPara.className = "para-sanskrit";
@@ -369,21 +363,21 @@
             return card;
         }
 
-        function showChapter(index) {
-            if (!bookData || !Array.isArray(bookData.chapters)) return;
-            const ch = bookData.chapters[index];
-            if (!ch) {
-                showStatus("Chapter not found.", true);
+        function showStory(index) {
+            if (!Array.isArray(storiesList)) return;
+            const story = storiesList[index];
+            if (!story) {
+                showStatus("Story not found.", true);
                 return;
             }
 
-            activeChapterIndex = index;
-            setActiveChapterButton(index);
-            chapterTitle.textContent = formatChapterLabel(ch, index + 1);
+            activeStoryIndex = index;
+            setActiveStoryButton(index);
+            chapterTitle.textContent = formatStoryLabel(story, index);
 
-            const paras = Array.isArray(ch.paragraphs) ? ch.paragraphs : [];
+            const paras = Array.isArray(story.paragraphs) ? story.paragraphs : [];
             if (paras.length === 0) {
-                showStatus("No paragraphs available for this chapter yet.");
+                showStatus("No paragraphs available for this story yet.");
                 return;
             }
 
@@ -393,16 +387,16 @@
             paraCount.textContent = `${paras.length} paragraphs`;
         }
 
-        function buildSidebar(chapters) {
+        function buildSidebar(stories) {
             chapterList.replaceChildren();
-            chapters.forEach((ch, index) => {
+            stories.forEach((story, index) => {
                 const btn = document.createElement("button");
                 btn.type = "button";
                 btn.className = "chapter-button";
                 btn.dataset.index = String(index);
-                btn.textContent = formatChapterLabel(ch, index + 1);
+                btn.textContent = formatStoryLabel(story, index);
                 btn.addEventListener("click", () => {
-                    showChapter(index);
+                    showStory(index);
                     document.body.classList.remove("menu-open");
                     menuButton.setAttribute("aria-expanded", "false");
                 });
@@ -417,15 +411,16 @@
                     throw new Error(`Could not load ${JSON_PATH} (${response.status}).`);
                 }
                 const data = await response.json();
-                if (!Array.isArray(data.chapters)) {
-                    throw new Error("Invalid JSON structure: missing chapters array.");
+                const stories = Array.isArray(data) ? data : data?.stories;
+                if (!Array.isArray(stories)) {
+                    throw new Error("Invalid JSON structure: expected an array of stories.");
                 }
-                bookData = data;
-                buildSidebar(data.chapters);
-                if (data.chapters.length > 0) {
-                    showChapter(0);
+                storiesList = stories;
+                buildSidebar(storiesList);
+                if (storiesList.length > 0) {
+                    showStory(0);
                 } else {
-                    showStatus("No chapters found.");
+                    showStatus("No stories found.");
                 }
             } catch (err) {
                 console.error(err);

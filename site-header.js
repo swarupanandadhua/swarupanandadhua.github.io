@@ -19,9 +19,11 @@ headerMount.outerHTML = `
                         <ul class="site-dropdown-menu">
                             <li><a href="${siteUrl("sanskrit/vyakarana/vyakarana.html")}">Vyakarana</a></li>
                             <li><a href="${siteUrl("sanskrit/vyakarana/veda.html")}">Veda</a></li>
-                            <li><a href="${siteUrl("sanskrit/agastya.html")}">Agastya</a></li>
+                            <li><a href="${siteUrl("sanskrit/stories/agastya.html")}">Agastya</a></li>
+                            <li><a href="${siteUrl("sanskrit/stories/stories.html")}">Stories</a></li>
                             <li><a href="${siteUrl("sanskrit/bhagvad_gita.html")}">Bhagavad Gita</a></li>
-                            <li><a href="${siteUrl("sanskrit/mahabharata.html")}">Mahabharata</a></li>
+                            <li><a href="${siteUrl("sanskrit/ramayana/ramayana.html")}">Ramayana</a></li>
+                            <li><a href="${siteUrl("sanskrit/mahabharata/mahabharata.html")}">Mahabharata</a></li>
                             <li><a href="${siteUrl("sanskrit/shiva_samhita.html")}">Shiva Samhita</a></li>
                         </ul>
                     </details>
