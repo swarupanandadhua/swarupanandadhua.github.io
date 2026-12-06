@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read Stotram collection with Sanskrit verses and Hindi meanings.">
+    <title>Stotram | Sanskriti</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --ink: var(--site-text, #14263d);
+            --muted: var(--site-muted, #52647a);
+            --paper: var(--site-bg, #f7f9fc);
+            --card: var(--site-surface, #ffffff);
+            --blue: var(--site-blue, #2b527b);
+            --blue-dark: var(--site-navy, #162b44);
+            --line: var(--site-border, #dce4ee);
+            --sidebar: var(--site-navy, #162b44);
+            --sidebar-muted: var(--site-blue-soft, #dce8f5);
+            --serif: "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: var(--serif);
+        }
+
+        button,
+        input {
+            font: inherit;
+        }
+
+        .brand {
+            margin: 0 0 36px;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-decoration: none;
+            text-transform: uppercase;
+            display: inline-block;
+        }
+
+        .sidebar h2 {
+            margin: 0 0 8px;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .sidebar p {
+            margin: 0 0 26px;
+            color: var(--sidebar-muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.88rem;
+            line-height: 1.6;
+        }
+
+        .chapter-list {
+            display: grid;
+            gap: 8px;
+        }
+
+        .chapter-button {
+            display: flex;
+            width: 100%;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 13px;
+            border: 1px solid transparent;
+            border-radius: 8px;
+            background: transparent;
+            color: #f8fafc;
+            cursor: pointer;
+            text-align: left;
+            gap: 10px;
+            transition: background 160ms ease, border-color 160ms ease;
+        }
+
+        .chapter-button:hover,
+        .chapter-button[aria-current="page"] {
+            border-color: #8da9c9;
+            background: var(--blue-dark);
+        }
+
+        .chapter-count {
+            color: var(--sidebar-muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.78rem;
+            white-space: nowrap;
+        }
+
+        .sidebar-footer {
+            margin-top: auto;
+            padding-top: 30px;
+            color: var(--sidebar-muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.78rem;
+            line-height: 1.6;
+        }
+
+        .topline {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 34px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+        }
+
+        .topline a {
+            color: var(--blue-dark);
+            text-decoration: none;
+        }
+
+        .topline a:hover {
+            text-decoration: underline;
+        }
+
+        .eyebrow {
+            margin: 0 0 10px;
+            color: var(--blue-dark);
+            font-family: Arial, sans-serif;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 600;
+            line-height: 1.35;
+        }
+
+        .book-subtitle {
+            margin: 8px 0 0;
+            color: var(--muted);
+            font-size: 1.1rem;
+        }
+
+        .ornament {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 26px 0 30px;
+            color: var(--blue);
+        }
+
+        .ornament::before,
+        .ornament::after {
+            width: 44px;
+            height: 1px;
+            background: var(--line);
+            content: "";
+        }
+
+        .reader-note {
+            margin: -12px 0 28px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+            line-height: 1.5;
+        }
+
+        .chapter-heading {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 18px;
+            margin-bottom: 21px;
+        }
+
+        .chapter-heading h2 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .chapter-heading p {
+            margin: 0;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.86rem;
+        }
+
+        .search-wrap {
+            margin-bottom: 24px;
+        }
+
+        .search-wrap label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+        }
+
+        .search-wrap input {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            outline: none;
+            background: var(--card);
+            color: var(--ink);
+            font-family: Arial, sans-serif;
+        }
+
+        .search-wrap input:focus {
+            border-color: var(--blue);
+            box-shadow: 0 0 0 3px rgb(43 82 123 / 14%);
+        }
+
+        .verses {
+            display: grid;
+            gap: 15px;
+        }
+
+        .verse-card {
+            padding: 24px 26px 22px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: var(--card);
+            box-shadow: 0 5px 18px rgb(20 38 61 / 4%);
+        }
+
+        .verse-number {
+            display: inline-block;
+            margin-bottom: 13px;
+            color: var(--blue-dark);
+            font-family: Arial, sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+        }
+
+        .verse-note {
+            margin: 0 0 12px;
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .version-label {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 12px;
+            margin: 0 0 7px;
+            color: var(--blue-dark);
+            font-family: Arial, sans-serif;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+        }
+
+        .verse-text {
+            margin: 0;
+            color: var(--ink);
+            font-size: clamp(1.13rem, 2.2vw, 1.34rem);
+            line-height: 2;
+            white-space: pre-wrap;
+        }
+
+        .meaning-box {
+            margin-top: 18px;
+            padding: 14px 16px;
+            border-left: 3px solid var(--blue);
+            border-radius: 0 7px 7px 0;
+            background: var(--sidebar-muted);
+        }
+
+        .meaning-box .verse-text {
+            color: var(--blue-dark);
+            font-size: clamp(1rem, 1.8vw, 1.12rem);
+            line-height: 1.8;
+        }
+
+        .colophon {
+            margin-top: 20px;
+            padding: 16px 20px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: var(--card);
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .status {
+            padding: 24px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: var(--card);
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .status.error {
+            border-color: #d7a09a;
+            color: #8d3028;
+        }
+
+        @media (max-width: 760px) {
+            .topline {
+                margin-bottom: 30px;
+            }
+
+            .verse-card {
+                padding: 20px 18px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="../site-theme.css">
+    <link rel="stylesheet" href="../site-header.css">
+    <link rel="stylesheet" href="reader-ui.css">
+    <script src="../site-header.js" defer></script>
+</head>
+<body class="reader-page reader-page--compact">
+    <div data-site-header></div>
+    <aside class="sidebar reader-sidebar" id="chapter-sidebar" aria-label="Stotram navigation">
+        <a class="brand" href="../index.html">Sanskriti</a>
+        <h2 id="sidebar-title">स्तोत्र सङ्ग्रहः</h2>
+        <p id="sidebar-subtitle">मूलपाठः · हिन्दी भावार्थश्च</p>
+        <nav class="chapter-list" id="chapter-list" aria-label="Stotrams"></nav>
+        <div class="sidebar-footer">Select a स्तोत्र to begin reading.</div>
+    </aside>
+
+    <main class="reader-main">
+        <div class="topline">
+            <button class="menu-button reader-menu-button" id="menu-button" type="button" aria-controls="chapter-sidebar" aria-expanded="false">Stotrams</button>
+            <a href="../index.html">Sanskriti</a>
+            <span aria-hidden="true">/</span>
+            <span>Stotram</span>
+        </div>
+
+        <header>
+            <p class="eyebrow">स्तोत्र सङ्ग्रहः</p>
+            <h1 id="page-title">स्तोत्र सङ्ग्रहः</h1>
+            <p class="book-subtitle" id="book-subtitle">Stotram Collection · मूलपाठः · हिन्दी भावार्थः</p>
+            <div class="ornament" aria-hidden="true">✦</div>
+            <p class="reader-note">Texts and meanings are rendered directly from the source collection.</p>
+        </header>
+
+        <section aria-labelledby="chapter-title">
+            <div class="chapter-heading">
+                <h2 id="chapter-title">Loading verses…</h2>
+                <p id="verse-count" aria-live="polite"></p>
+            </div>
+            <div class="search-wrap">
+                <label for="verse-search">Search within this stotram</label>
+                <input id="verse-search" type="search" placeholder="Search Sanskrit text, Hindi meaning, or verse number" autocomplete="off">
+            </div>
+            <div class="verses" id="verses" aria-live="polite">
+                <p class="status">Loading stotrams…</p>
+            </div>
+            <div id="colophon-slot"></div>
+        </section>
+    </main>
+
+    <script src="reader-ui.js"></script>
+    <script>
+        const devanagariDigits = "०१२३४५६७८९";
+        const chapterList = document.getElementById("chapter-list");
+        const chapterTitle = document.getElementById("chapter-title");
+        const verseCount = document.getElementById("verse-count");
+        const versesContainer = document.getElementById("verses");
+        const colophonSlot = document.getElementById("colophon-slot");
+        const searchInput = document.getElementById("verse-search");
+        const menuButton = document.getElementById("menu-button");
+        const readerMenu = SiteReaderUI.initSidebar(document.getElementById("chapter-sidebar"), menuButton);
+
+        let stotramMap = new Map();
+        let activeId = null;
+
+        function toDevanagariDigits(value) {
+            return String(value).replace(/\d/g, (digit) => devanagariDigits[Number(digit)]);
+        }
+
+        function renderStotramList() {
+            chapterList.replaceChildren();
+            for (const [id, item] of stotramMap) {
+                const button = document.createElement("button");
+                button.className = "chapter-button";
+                button.type = "button";
+                button.dataset.stotramId = id;
+
+                const title = document.createElement("span");
+                title.textContent = item.title_sanskrit || item.title_english || id;
+
+                const count = document.createElement("span");
+                count.className = "chapter-count";
+                count.textContent = `${toDevanagariDigits(item.verses.length)} श्लोक`;
+
+                button.append(title, count);
+                button.addEventListener("click", () => {
+                    showStotram(id);
+                    readerMenu.close();
+                });
+                chapterList.append(button);
+            }
+        }
+
+        function makeVerseCard(verse) {
+            const card = document.createElement("article");
+            card.className = "verse-card";
+
+            const labelNum = verse.verse_label || toDevanagariDigits(verse.verse_number);
+            const number = document.createElement("span");
+            number.className = "verse-number";
+            number.textContent = `श्लोक ${labelNum}`;
+            card.append(number);
+
+            if (verse.note) {
+                const note = document.createElement("p");
+                note.className = "verse-note";
+                note.textContent = verse.note;
+                card.append(note);
+            }
+
+            const sktLabel = document.createElement("p");
+            sktLabel.className = "version-label";
+            sktLabel.textContent = "Original (मूल पाठ)";
+            card.append(sktLabel);
+
+            const sktText = document.createElement("p");
+            sktText.className = "verse-text";
+            sktText.textContent = Array.isArray(verse.sanskrit_lines) && verse.sanskrit_lines.length
+                ? verse.sanskrit_lines.join("\n")
+                : (verse.sanskrit_text || "");
+            card.append(sktText);
+
+            if (verse.meaning_hindi) {
+                const box = document.createElement("div");
+                box.className = "meaning-box";
+
+                const mLabel = document.createElement("p");
+                mLabel.className = "version-label";
+                mLabel.textContent = "Hindi Meaning (हिन्दी भावार्थ)";
+                box.append(mLabel);
+
+                const mText = document.createElement("p");
+                mText.className = "verse-text";
+                mText.textContent = verse.meaning_hindi;
+                box.append(mText);
+
+                card.append(box);
+            }
+
+            return card;
+        }
+
+        function renderVerses() {
+            const stotram = stotramMap.get(activeId);
+            const entries = stotram ? stotram.verses : [];
+            const query = searchInput.value.trim().toLocaleLowerCase();
+
+            const filtered = entries.filter((verse) => {
+                const skt = Array.isArray(verse.sanskrit_lines) ? verse.sanskrit_lines.join(" ") : (verse.sanskrit_text || "");
+                const hay = `${verse.verse_number} ${verse.verse_label || ""} ${skt} ${verse.meaning_hindi || ""} ${verse.note || ""}`.toLocaleLowerCase();
+                return hay.includes(query);
+            });
+
+            versesContainer.replaceChildren();
+            if (!filtered.length) {
+                const empty = document.createElement("p");
+                empty.className = "status";
+                empty.textContent = query ? "No verses match your search." : "No verses found in this stotram.";
+                versesContainer.append(empty);
+            } else {
+                const fragment = document.createDocumentFragment();
+                for (const verse of filtered) fragment.append(makeVerseCard(verse));
+                versesContainer.append(fragment);
+            }
+
+            verseCount.textContent = `${filtered.length} of ${entries.length} श्लोक`;
+        }
+
+        function showStotram(id) {
+            const stotram = stotramMap.get(id);
+            if (!stotram) return;
+            activeId = id;
+            chapterTitle.textContent = `${stotram.title_sanskrit} (${stotram.title_english})`;
+            searchInput.value = "";
+            colophonSlot.replaceChildren();
+            if (stotram.closing_colophon) {
+                const col = document.createElement("p");
+                col.className = "colophon";
+                col.textContent = stotram.closing_colophon;
+                colophonSlot.append(col);
+            }
+            window.scrollTo(0, 0);
+            SiteReaderUI.setCurrent(chapterList, ".chapter-button",
+                (button) => button.dataset.stotramId === id);
+            renderVerses();
+        }
+
+        searchInput.addEventListener("input", renderVerses);
+
+        SiteReaderUI.loadJson("stotram.json", (data) =>
+            data !== null && typeof data === "object" && Array.isArray(data.stotrams))
+            .then((data) => {
+                if (!data.stotrams.length) throw new Error("No stotrams found in stotram.json.");
+                stotramMap = new Map(data.stotrams.map((s) => [s.id, s]));
+                renderStotramList();
+                showStotram(data.stotrams[0].id);
+            })
+            .catch((error) => {
+                chapterTitle.textContent = "Unable to load stotrams";
+                verseCount.textContent = "";
+                SiteReaderUI.renderStatus(versesContainer,
+                    `${error.message} Serve this directory over a local web server so ./stotram.json can be fetched.`,
+                    { error: true });
+            });
+    </script>
+</body>
+</html>

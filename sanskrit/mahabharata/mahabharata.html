@@ -27,19 +27,6 @@
             font-family: var(--serif);
         }
 
-        .sidebar {
-            position: fixed;
-            inset: var(--site-header-height) auto 0 0;
-            z-index: 3;
-            display: flex;
-            width: 300px;
-            flex-direction: column;
-            padding: 30px 18px 24px;
-            overflow-y: auto;
-            background: var(--sidebar);
-            color: #f8fafc;
-        }
-
         .brand {
             margin: 0 0 30px 5px;
             color: #fff;
@@ -137,12 +124,6 @@
             border-color: #8da9c9;
             background: var(--site-navy-deep);
             color: #fff;
-        }
-
-        main {
-            width: min(100% - 300px, 1100px);
-            margin-left: 300px;
-            padding: 48px clamp(24px, 6vw, 76px) 80px;
         }
 
         .topline {
@@ -287,57 +268,29 @@
 
         .status.error { color: #8d3028; }
 
-        .menu-button {
-            display: none;
-            padding: 8px 11px;
-            border: 1px solid var(--line);
-            border-radius: 7px;
-            background: var(--card);
-            color: var(--ink);
-            cursor: pointer;
-            font: inherit;
-        }
-
         @media (max-width: 760px) {
-            .sidebar {
-                width: min(320px, 88vw);
-                transform: translateX(-100%);
-                transition: transform 180ms ease;
-            }
-
-            body.menu-open .sidebar {
-                transform: translateX(0);
-                box-shadow: 12px 0 30px rgb(0 0 0 / 18%);
-            }
-
-            main {
-                width: 100%;
-                margin-left: 0;
-                padding: 20px 18px 56px;
-            }
-
-            .menu-button { display: inline-block; }
             .topline { margin-bottom: 28px; }
             .verse-card { padding: 17px 16px; }
         }
     </style>
     <link rel="stylesheet" href="../../site-theme.css">
     <link rel="stylesheet" href="../../site-header.css">
+    <link rel="stylesheet" href="../reader-ui.css">
     <script src="../../site-header.js" defer></script>
 </head>
-<body>
+<body class="reader-page">
     <div data-site-header></div>
 
-    <aside class="sidebar" id="chapter-sidebar" aria-label="Mahabharata navigation">
+    <aside class="sidebar reader-sidebar" id="chapter-sidebar" aria-label="Mahabharata navigation">
         <a class="brand" href="../../index.html">Sanskriti</a>
         <h2>महाभारतम्</h2>
         <p class="sidebar-intro">पर्वम् चयनं कृत्वा अध्यायं पठतु</p>
         <nav class="parva-list" id="parva-list" aria-label="Parvas and Adhyayas"></nav>
     </aside>
 
-    <main>
+    <main class="reader-main">
         <div class="topline">
-            <button class="menu-button" id="menu-button" type="button"
+            <button class="menu-button reader-menu-button" id="menu-button" type="button"
                     aria-controls="chapter-sidebar" aria-expanded="false">Chapters</button>
             <a href="../../index.html">Sanskriti</a>
             <span aria-hidden="true">/</span>
@@ -361,6 +314,7 @@
         </section>
     </main>
 
+    <script src="../reader-ui.js"></script>
     <script>
         const parvas = [
             { file: "01", title: "आदिपर्वम्" },
@@ -388,6 +342,7 @@
         const versesContainer = document.getElementById("verses");
         const verseCount = document.getElementById("verse-count");
         const menuButton = document.getElementById("menu-button");
+        const readerMenu = SiteReaderUI.initSidebar(document.getElementById("chapter-sidebar"), menuButton);
 
         const parvaDataCache = new Map();
         let activeParvaFile = null;
@@ -395,10 +350,7 @@
         let currentRequest = null;
 
         function showStatus(message, isError = false) {
-            const status = document.createElement("p");
-            status.className = isError ? "status error" : "status";
-            status.textContent = message;
-            versesContainer.replaceChildren(status);
+            SiteReaderUI.renderStatus(versesContainer, message, { error: isError });
             verseCount.textContent = "";
         }
 
@@ -468,12 +420,9 @@
         }
 
         function setActiveAdhyayaButton(parvaFile, adhyayaIndex) {
-            document.querySelectorAll(".adhyaya-button").forEach((button) => {
-                const isActive = button.dataset.parvaFile === parvaFile
-                    && Number(button.dataset.adhyayaIndex) === adhyayaIndex;
-                if (isActive) button.setAttribute("aria-current", "page");
-                else button.removeAttribute("aria-current");
-            });
+            SiteReaderUI.setCurrent(parvaList, ".adhyaya-button", (button) =>
+                button.dataset.parvaFile === parvaFile
+                && Number(button.dataset.adhyayaIndex) === adhyayaIndex);
         }
 
         async function loadParva(parva) {
@@ -487,15 +436,8 @@
                 return globalData;
             }
 
-            const response = await fetch(`${parva.file}.json`);
-            if (!response.ok) {
-                throw new Error(`Could not load ${parva.file}.json (${response.status}).`);
-            }
-
-            const data = await response.json();
-            if (!Array.isArray(data.adhyayas)) {
-                throw new Error(`${parva.file}.json does not contain an adhyayas array.`);
-            }
+            const data = await SiteReaderUI.loadJson(`${parva.file}.json`,
+                (value) => Array.isArray(value?.adhyayas));
 
             parvaDataCache.set(parva.file, data);
             return data;
@@ -640,8 +582,7 @@
                 button.textContent = getAdhyayaLabel(adhyaya);
                 button.addEventListener("click", () => {
                     showAdhyaya(parva, index);
-                    document.body.classList.remove("menu-open");
-                    menuButton.setAttribute("aria-expanded", "false");
+                    readerMenu.close();
                 });
                 fragment.append(button);
             });
@@ -649,11 +590,6 @@
             container.replaceChildren(fragment);
             container.dataset.populated = "true";
         }
-
-        menuButton.addEventListener("click", () => {
-            const isOpen = document.body.classList.toggle("menu-open");
-            menuButton.setAttribute("aria-expanded", String(isOpen));
-        });
 
         buildSidebar();
 

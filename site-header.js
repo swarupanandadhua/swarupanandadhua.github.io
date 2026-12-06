@@ -11,20 +11,24 @@ if (!headerMount) {
 headerMount.outerHTML = `
     <header class="site-header">
         <a class="site-brand" href="${siteUrl("index.html")}">Sanskriti</a>
-        <nav class="site-nav" aria-label="Main navigation">
+        <button class="site-menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false">
+            <span class="site-menu-toggle-label">Menu</span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
             <ul>
                 <li>
                     <details class="site-dropdown">
                         <summary>Sanskrit</summary>
                         <ul class="site-dropdown-menu">
                             <li><a href="${siteUrl("sanskrit/vyakarana/vyakarana.html")}">Vyakarana</a></li>
-                            <li><a href="${siteUrl("sanskrit/vyakarana/veda.html")}">Veda</a></li>
+                            <li><a href="${siteUrl("sanskrit/veda/veda.html")}">Veda</a></li>
                             <li><a href="${siteUrl("sanskrit/stories/agastya.html")}">Agastya</a></li>
                             <li><a href="${siteUrl("sanskrit/stories/stories.html")}">Stories</a></li>
                             <li><a href="${siteUrl("sanskrit/bhagvad_gita.html")}">Bhagavad Gita</a></li>
                             <li><a href="${siteUrl("sanskrit/ramayana/ramayana.html")}">Ramayana</a></li>
                             <li><a href="${siteUrl("sanskrit/mahabharata/mahabharata.html")}">Mahabharata</a></li>
                             <li><a href="${siteUrl("sanskrit/shiva_samhita.html")}">Shiva Samhita</a></li>
+                            <li><a href="${siteUrl("sanskrit/stotram.html")}">Stotram</a></li>
                         </ul>
                     </details>
                 </li>
@@ -56,7 +60,7 @@ headerMount.outerHTML = `
                     <details class="site-dropdown">
                         <summary>Bengali</summary>
                         <ul class="site-dropdown-menu">
-                            <li><a href="${siteUrl("bengali/index.html")}">Stories</a></li>
+                            <li><a href="${siteUrl("sanskrit/stories/stories.html")}">Stories</a></li>
                         </ul>
                     </details>
                 </li>
@@ -66,24 +70,86 @@ headerMount.outerHTML = `
     </header>
 `;
 
-document.querySelectorAll(".site-dropdown").forEach((dropdown) => {
-    dropdown.addEventListener("mouseenter", () => {
-        dropdown.open = true;
-    });
+const siteHeader = document.querySelector(".site-header");
+const siteNavigation = document.getElementById("site-navigation");
+const siteMenuToggle = document.querySelector(".site-menu-toggle");
+const siteMobileQuery = window.matchMedia("(max-width: 760px)");
+const siteDropdowns = Array.from(document.querySelectorAll(".site-dropdown"));
 
-    dropdown.addEventListener("mouseleave", () => {
-        if (!dropdown.contains(document.activeElement)) {
-            dropdown.open = false;
-        }
-    });
+function setSiteMenuOpen(isOpen, { restoreFocus = false } = {}) {
+    const shouldOpen = isOpen && siteMobileQuery.matches;
+    siteHeader.classList.toggle("is-menu-open", shouldOpen);
+    siteMenuToggle.setAttribute("aria-expanded", String(shouldOpen));
+    siteNavigation.inert = siteMobileQuery.matches && !shouldOpen;
 
-    dropdown.addEventListener("focusin", () => {
-        dropdown.open = true;
-    });
+    if (shouldOpen) {
+        siteNavigation.querySelector("summary, a")?.focus();
+    } else if (restoreFocus) {
+        siteMenuToggle.focus();
+    }
+}
 
-    dropdown.addEventListener("focusout", (event) => {
-        if (!dropdown.contains(event.relatedTarget) && !dropdown.matches(":hover")) {
-            dropdown.open = false;
-        }
+function closeSiteDropdowns(except = null) {
+    for (const dropdown of siteDropdowns) {
+        if (dropdown !== except) dropdown.open = false;
+    }
+}
+
+for (const dropdown of siteDropdowns) {
+    const summary = dropdown.querySelector("summary");
+    summary.setAttribute("aria-expanded", String(dropdown.open));
+    dropdown.addEventListener("toggle", () => {
+        summary.setAttribute("aria-expanded", String(dropdown.open));
+        if (dropdown.open) closeSiteDropdowns(dropdown);
     });
+}
+
+siteMenuToggle.addEventListener("click", () => {
+    setSiteMenuOpen(siteMenuToggle.getAttribute("aria-expanded") !== "true");
 });
+
+document.addEventListener("keydown", (event) => {
+    const openDropdown = siteDropdowns.find((dropdown) => dropdown.open);
+    if (event.key === "Escape" && openDropdown) {
+        openDropdown.open = false;
+        openDropdown.querySelector("summary").focus();
+        event.preventDefault();
+        return;
+    }
+
+    if (event.key === "Escape" && siteHeader.classList.contains("is-menu-open")) {
+        setSiteMenuOpen(false, { restoreFocus: true });
+        event.preventDefault();
+        return;
+    }
+
+    if (event.key === "Tab" && siteHeader.classList.contains("is-menu-open")) {
+        const focusable = Array.from(siteNavigation.querySelectorAll("summary, a"))
+            .filter((element) => !element.closest(".site-dropdown-menu")?.closest(".site-dropdown:not([open])"));
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+            last?.focus();
+            event.preventDefault();
+        } else if (!event.shiftKey && document.activeElement === last) {
+            first?.focus();
+            event.preventDefault();
+        }
+    }
+});
+
+document.addEventListener("pointerdown", (event) => {
+    if (siteHeader.classList.contains("is-menu-open") && !siteHeader.contains(event.target)) {
+        setSiteMenuOpen(false);
+    }
+});
+
+siteNavigation.addEventListener("click", (event) => {
+    if (event.target.closest("a")) setSiteMenuOpen(false);
+});
+
+siteMobileQuery.addEventListener("change", () => {
+    setSiteMenuOpen(false);
+});
+
+siteNavigation.inert = siteMobileQuery.matches;

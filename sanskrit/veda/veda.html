@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ব্যাকরণ ও বৈদিক সূক্ত সংকলন — Vyakarana</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans Bengali', 'Noto Sans Devanagari', 'system-ui', 'sans-serif'],
+            bengali: ['Noto Sans Bengali', 'Inter', 'sans-serif'],
+            devanagari: ['Noto Sans Devanagari', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            paper: '#fbf9f5',
+            surface: '#ffffff',
+            ink: '#1c1917',
+            muted: '#57534e',
+            indigoDeep: '#1e2952',
+            indigoAccent: '#3730a3',
+            ochre: '#9a3412',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #fbf9f5;
+      color: #1c1917;
+      font-family: 'Noto Sans Bengali', 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+    }
+
+    .sanskrit-text {
+      font-family: 'Noto Sans Devanagari', 'Noto Sans Bengali', sans-serif;
+    }
+
+    .bengali-text {
+      font-family: 'Noto Sans Bengali', 'Inter', sans-serif;
+    }
+
+    aside::-webkit-scrollbar {
+      width: 6px;
+    }
+    aside::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    aside::-webkit-scrollbar-thumb {
+      background-color: rgba(120, 113, 108, 0.25);
+      border-radius: 9999px;
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      main {
+        margin-left: 0 !important;
+        padding: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-paper text-ink antialiased selection:bg-indigo-100 selection:text-indigo-950">
+  <!-- Mobile Top Header Bar -->
+  <header class="sticky top-0 z-30 flex items-center justify-between border-b border-stone-200/90 bg-white/95 px-4 py-3 backdrop-blur lg:hidden no-print">
+    <div class="flex items-center gap-3 min-w-0">
+      <button
+        id="mobileMenuBtn"
+        type="button"
+        aria-label="পাশের মেনু খুলুন বা বন্ধ করুন"
+        aria-expanded="false"
+        aria-controls="sidebarNav"
+        class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-stone-200 bg-stone-50 text-stone-800 transition hover:bg-stone-100 focus:outline-none focus:ring-2 focus:ring-indigo-600"
+      >
+        <svg id="menuIconOpen" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="menuIconClose" class="hidden h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="min-w-0">
+        <p class="truncate text-sm font-bold text-indigoDeep">ব্যাকরণ ও বৈদিক সূক্ত</p>
+        <p id="mobileCurrentTitle" class="truncate text-xs text-muted">লোড হচ্ছে...</p>
+      </div>
+    </div>
+    <span class="shrink-0 rounded-full bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigoAccent">
+      veda.html
+    </span>
+  </header>
+
+  <!-- Mobile Backdrop Overlay -->
+  <div
+    id="sidebarBackdrop"
+    class="fixed inset-0 z-30 hidden bg-stone-950/40 backdrop-blur-[1px] transition-opacity lg:hidden"
+    aria-hidden="true"
+  ></div>
+
+  <div class="mx-auto flex min-h-screen max-w-[1600px]">
+    <!-- Side Header / Sidebar Navigation -->
+    <aside
+      id="sidebarNav"
+      aria-label="সূচিপত্র ও বিভাগসমূহ"
+      class="fixed inset-y-0 left-0 z-40 flex w-80 max-w-[85vw] -translate-x-full flex-col border-r border-stone-200/90 bg-white transition-transform duration-200 ease-out lg:sticky lg:top-0 lg:h-screen lg:w-80 lg:shrink-0 lg:translate-x-0 no-print"
+    >
+      <!-- Sidebar Brand Header -->
+      <div class="border-b border-stone-200/80 bg-gradient-to-br from-indigoDeep via-indigo-900 to-stone-900 px-5 py-5 text-white">
+        <div class="flex items-center justify-between">
+          <span class="inline-flex items-center gap-1.5 rounded-md bg-white/15 px-2.5 py-0.5 text-[11px] font-medium tracking-wide text-indigo-100">
+            সংস্কৃত ও বৈদিক পাঠ
+          </span>
+          <button
+            id="closeSidebarBtn"
+            type="button"
+            aria-label="মেনু বন্ধ করুন"
+            class="rounded-lg p-1.5 text-indigo-200 hover:bg-white/10 hover:text-white lg:hidden"
+          >
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <p class="mt-2.5 text-lg font-bold leading-snug tracking-tight">
+          ব্যাকরণ ও বৈদিক সূক্ত সংকলন
+        </p>
+        <p class="mt-1 text-xs leading-relaxed text-indigo-200/90">
+          বৈদিক সূক্ত সূচী, নাসদীয় সূক্ত, ঋগ্বেদ ১০.১০০, পুরুষ সূক্ত ও উপনিষদ্
+        </p>
+      </div>
+
+      <!-- Search / Filter Box -->
+      <div class="border-b border-stone-200/80 bg-stone-50/70 p-3.5">
+        <label for="sectionSearchInput" class="sr-only">বিভাগ বা উপনিষদ্ খুঁজুন</label>
+        <div class="relative">
+          <input
+            id="sectionSearchInput"
+            type="search"
+            placeholder="বিভাগ বা উপনিষদ্ খুঁজুন..."
+            autocomplete="off"
+            class="w-full rounded-xl border border-stone-300 bg-white py-2.5 pl-9 pr-8 text-sm text-ink placeholder:text-stone-400 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+          />
+          <svg
+            class="pointer-events-none absolute left-3 top-3 h-4 w-4 text-stone-400"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 10a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+          <button
+            id="clearSearchBtn"
+            type="button"
+            title="অনুসন্ধান মুছুন"
+            aria-label="অনুসন্ধান মুছুন"
+            class="hidden absolute right-2 top-2.5 rounded-md p-0.5 text-stone-400 hover:bg-stone-100 hover:text-stone-700"
+          >
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <p id="searchStatusText" class="mt-1.5 px-1 text-[11px] text-stone-500">
+          veda.json থেকে তথ্য লোড হচ্ছে...
+        </p>
+      </div>
+
+      <!-- Navigation Section List -->
+      <nav id="sectionNavList" class="flex-1 space-y-1.5 overflow-y-auto p-3" aria-label="মূল বিভাগসমূহ">
+        <!-- Populated dynamically from veda.json -->
+      </nav>
+
+      <!-- Sidebar Footer -->
+      <div class="border-t border-stone-200/80 bg-stone-50 px-4 py-3 text-[11px] text-stone-500">
+        <div class="flex items-center justify-between">
+          <span>উৎস: veda.json</span>
+          <span id="footerCountsText" class="font-semibold text-stone-700">—</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Dynamic Content Area -->
+    <main class="min-w-0 flex-1 px-4 py-6 sm:px-7 sm:py-8 lg:px-10 lg:py-9">
+      <!-- Top Breadcrumb & Quick Section Switcher Bar -->
+      <div class="mb-6 flex flex-wrap items-center justify-between gap-3 border-b border-stone-200/80 pb-4">
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 text-xs font-medium text-indigoAccent">
+            <span id="topCategoryBadge" class="rounded-full bg-indigo-50 px-2.5 py-0.5">বিভাগ</span>
+            <span id="topSubBadge" class="text-stone-400">•</span>
+            <span id="topMetaBadge" class="truncate text-muted">সংকলন</span>
+          </div>
+          <h1 id="mainSectionTitle" class="mt-1.5 text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            লোড হচ্ছে...
+          </h1>
+        </div>
+
+        <!-- Prev / Next Section Controls -->
+        <div class="flex items-center gap-2 no-print">
+          <button
+            id="prevSectionBtn"
+            type="button"
+            class="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border border-stone-300 bg-white px-3.5 py-2 text-xs font-semibold text-stone-700 shadow-2xs transition hover:border-stone-400 hover:bg-stone-50 disabled:cursor-not-allowed disabled:opacity-40"
+          >
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+            <span>পূর্ববর্তী</span>
+          </button>
+          <button
+            id="nextSectionBtn"
+            type="button"
+            class="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border border-stone-300 bg-white px-3.5 py-2 text-xs font-semibold text-stone-700 shadow-2xs transition hover:border-stone-400 hover:bg-stone-50 disabled:cursor-not-allowed disabled:opacity-40"
+          >
+            <span>পরবর্তী</span>
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Content Container -->
+      <article id="contentMount" class="space-y-6">
+        <div class="rounded-2xl border border-stone-200 bg-white p-6 text-sm text-stone-600">
+          <span class="font-mono font-semibold text-indigoDeep">veda.json</span> ফাইল থেকে উপাত্ত পড়া হচ্ছে...
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <script>
+    const VEDA_DATA = {
+      sections: [],
+      upanishads: [],
+    };
+
+    const state = {
+      activeKind: 'section', // 'section' | 'upanishad'
+      activeId: null,
+      upanishadsExpanded: true,
+      searchQuery: '',
+      mobileOpen: false,
+    };
+
+    const sidebarNav = document.getElementById('sidebarNav');
+    const sectionNavList = document.getElementById('sectionNavList');
+    const contentMount = document.getElementById('contentMount');
+    const mainSectionTitle = document.getElementById('mainSectionTitle');
+    const topCategoryBadge = document.getElementById('topCategoryBadge');
+    const topMetaBadge = document.getElementById('topMetaBadge');
+    const mobileCurrentTitle = document.getElementById('mobileCurrentTitle');
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const closeSidebarBtn = document.getElementById('closeSidebarBtn');
+    const sidebarBackdrop = document.getElementById('sidebarBackdrop');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+    const sectionSearchInput = document.getElementById('sectionSearchInput');
+    const clearSearchBtn = document.getElementById('clearSearchBtn');
+    const searchStatusText = document.getElementById('searchStatusText');
+    const footerCountsText = document.getElementById('footerCountsText');
+    const prevSectionBtn = document.getElementById('prevSectionBtn');
+    const nextSectionBtn = document.getElementById('nextSectionBtn');
+
+    function escapeHTML(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function toBengaliDigits(num) {
+      const map = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+      return String(num).replace(/\d/g, (d) => map[Number(d)]);
+    }
+
+    /**
+     * Loads veda.json from local filesystem (file:// via XHR) with fallback to fetch().
+     */
+    function loadVedaJson(url = 'veda.json') {
+      return new Promise((resolve, reject) => {
+        if (window.location.protocol === 'file:') {
+          try {
+            const xhr = new XMLHttpRequest();
+            xhr.open('GET', url, true);
+            xhr.overrideMimeType('application/json; charset=utf-8');
+            xhr.onload = function () {
+              if ((xhr.status === 200 || xhr.status === 0) && xhr.responseText) {
+                try {
+                  resolve(JSON.parse(xhr.responseText));
+                } catch (parseErr) {
+                  reject(parseErr);
+                }
+              } else {
+                fetch(url)
+                  .then((r) => {
+                    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+                    return r.json();
+                  })
+                  .then(resolve)
+                  .catch(reject);
+              }
+            };
+            xhr.onerror = function () {
+              fetch(url)
+                .then((r) => {
+                  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+                  return r.json();
+                })
+                .then(resolve)
+                .catch(reject);
+            };
+            xhr.send();
+            return;
+          } catch (_) {
+            // Fall through to fetch
+          }
+        }
+
+        fetch(url)
+          .then((res) => {
+            if (!res.ok) throw new Error(`Failed to load ${url} (HTTP ${res.status})`);
+            return res.json();
+          })
+          .then(resolve)
+          .catch(reject);
+      });
+    }
+
+    function getOrderedNavItems() {
+      const items = [];
+      for (const s of VEDA_DATA.sections) {
+        items.push({ kind: 'section', id: s.id, data: s });
+      }
+      for (const u of VEDA_DATA.upanishads) {
+        items.push({ kind: 'upanishad', id: u.id, data: u });
+      }
+      return items;
+    }
+
+    function itemMatchesQuery(itemObj, query) {
+      if (!query) return true;
+      return JSON.stringify(itemObj).toLowerCase().includes(query.toLowerCase());
+    }
+
+    function setMobileSidebarOpen(isOpen, restoreFocus = false) {
+      state.mobileOpen = Boolean(isOpen);
+      if (state.mobileOpen) {
+        sidebarNav.classList.remove('-translate-x-full');
+        sidebarBackdrop.classList.remove('hidden');
+        menuIconOpen.classList.add('hidden');
+        menuIconClose.classList.remove('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+        sidebarNav.inert = false;
+        document.body.classList.add('overflow-hidden', 'lg:overflow-auto');
+        sidebarNav.querySelector('button:not(:disabled), input:not(:disabled), a[href]')?.focus();
+      } else {
+        sidebarNav.classList.add('-translate-x-full');
+        sidebarBackdrop.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        sidebarNav.inert = !window.matchMedia('(min-width: 1024px)').matches;
+        document.body.classList.remove('overflow-hidden', 'lg:overflow-auto');
+        if (restoreFocus) mobileMenuBtn.focus();
+      }
+    }
+
+    function renderSidebar() {
+      const q = state.searchQuery.trim();
+      clearSearchBtn.classList.toggle('hidden', q.length === 0);
+
+      const matchingSections = VEDA_DATA.sections.filter((sec) => itemMatchesQuery(sec, q));
+      const matchingUpanishads = VEDA_DATA.upanishads.filter((u) => itemMatchesQuery(u, q));
+
+      footerCountsText.textContent = `${toBengaliDigits(VEDA_DATA.sections.length)} বিভাগ • ${toBengaliDigits(VEDA_DATA.upanishads.length)} উপনিষদ্`;
+
+      if (!q) {
+        searchStatusText.textContent = `মোট ${toBengaliDigits(VEDA_DATA.sections.length)}টি বিভাগ ও ${toBengaliDigits(VEDA_DATA.upanishads.length)}টি উপনিষদ্`;
+      } else {
+        searchStatusText.textContent = `${toBengaliDigits(matchingSections.length)}টি বিভাগ ও ${toBengaliDigits(matchingUpanishads.length)}টি উপনিষদ্ মিলেছে`;
+      }
+
+      if (matchingSections.length === 0 && matchingUpanishads.length === 0) {
+        sectionNavList.innerHTML = `
+          <div class="rounded-xl border border-dashed border-stone-300 bg-stone-50 p-4 text-center">
+            <p class="text-sm font-medium text-stone-700">কোনো ফলাফল পাওয়া যায়নি</p>
+            <p class="mt-1 text-xs text-stone-500">ভিন্ন শব্দ বা উপনিষদের নাম লিখে খুঁজুন।</p>
+          </div>
+        `;
+        return;
+      }
+
+      const sectionButtonsHTML = matchingSections
+        .map((sec) => {
+          const isActive = state.activeKind === 'section' && sec.id === state.activeId;
+          return `
+            <button
+              type="button"
+              data-nav-kind="section"
+              data-nav-id="${escapeHTML(sec.id)}"
+              ${isActive ? 'aria-current="page"' : ''}
+              class="group flex w-full items-start gap-3 rounded-xl px-3.5 py-3 text-left transition ${
+                isActive
+                  ? 'bg-indigoDeep text-white shadow-sm'
+                  : 'text-stone-700 hover:bg-stone-100 hover:text-ink'
+              }"
+            >
+              <span
+                class="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-bold ${
+                  isActive
+                    ? 'bg-white/15 text-white'
+                    : 'bg-stone-100 text-stone-600 group-hover:bg-white'
+                }"
+              >
+                ${escapeHTML(sec.indexLabel)}
+              </span>
+              <span class="min-w-0 flex-1">
+                <span class="block text-sm font-semibold leading-snug ${
+                  isActive ? 'text-white' : 'text-ink'
+                }">
+                  ${escapeHTML(sec.shortTitle)}
+                </span>
+                <span class="mt-0.5 block truncate text-xs ${
+                  isActive ? 'text-indigo-200' : 'text-muted'
+                }">
+                  ${escapeHTML(sec.sidebarSubtitle)}
+                </span>
+              </span>
+            </button>
+          `;
+        })
+        .join('');
+
+      const isExpanded = q.length > 0 ? true : state.upanishadsExpanded;
+      const upanishadGroupActive = state.activeKind === 'upanishad';
+
+      const subEntriesHTML = matchingUpanishads
+        .map((u, idx) => {
+          const uData = u.data || {};
+          const title = uData.title || u.title || `উপনিষদ্ ${idx + 1}`;
+          const metaParts = [];
+          if (uData.veda || u.veda) metaParts.push(uData.veda || u.veda);
+          if (uData.category || u.category) metaParts.push(uData.category || u.category);
+          const subtitle = metaParts.length > 0 ? metaParts.join(' • ') : 'উপনিষদ্ পাঠ';
+          const isActive = state.activeKind === 'upanishad' && u.id === state.activeId;
+
+          return `
+            <button
+              type="button"
+              data-nav-kind="upanishad"
+              data-nav-id="${escapeHTML(u.id)}"
+              ${isActive ? 'aria-current="page"' : ''}
+              class="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-left text-xs sm:text-sm transition ${
+                isActive
+                  ? 'bg-ochre text-white font-semibold shadow-2xs'
+                  : 'text-stone-700 hover:bg-amber-50 hover:text-ochre'
+              }"
+            >
+              <span
+                class="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-md text-[11px] font-bold ${
+                  isActive ? 'bg-white/20 text-white' : 'bg-stone-100 text-stone-600'
+                }"
+              >
+                ${escapeHTML(toBengaliDigits(u.index || idx + 1))}
+              </span>
+              <span class="min-w-0 flex-1">
+                <span class="sanskrit-text block truncate font-semibold leading-snug">${escapeHTML(title)}</span>
+                <span class="block truncate text-[11px] ${isActive ? 'text-amber-100' : 'text-muted'}">${escapeHTML(subtitle)}</span>
+              </span>
+            </button>
+          `;
+        })
+        .join('');
+
+      const upanishadsGroupHTML =
+        matchingUpanishads.length > 0
+          ? `
+            <div class="pt-1">
+              <button
+                id="toggleUpanishadsGroupBtn"
+                type="button"
+                aria-expanded="${isExpanded ? 'true' : 'false'}"
+                aria-controls="upanishadsSubList"
+                class="flex w-full items-center justify-between gap-2.5 rounded-xl border px-3.5 py-3 text-left transition ${
+                  upanishadGroupActive
+                    ? 'border-amber-300 bg-amber-50/90 text-ochre'
+                    : 'border-stone-200/90 bg-stone-50/80 text-ink hover:bg-stone-100'
+                }"
+              >
+                <span class="flex items-center gap-3 min-w-0">
+                  <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-ochre text-xs font-bold text-white">
+                    উ
+                  </span>
+                  <span class="min-w-0">
+                    <span class="block text-sm font-bold leading-snug">উপনিষদ্ (Upanishads)</span>
+                    <span class="block truncate text-xs text-muted">${escapeHTML(toBengaliDigits(matchingUpanishads.length))}টি উপনিষদ্</span>
+                  </span>
+                </span>
+                <svg
+                  class="h-4 w-4 shrink-0 text-stone-500 transition-transform duration-200 ${isExpanded ? 'rotate-180' : ''}"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+
+              <div
+                id="upanishadsSubList"
+                class="${isExpanded ? 'mt-1.5 space-y-1 border-l-2 border-amber-300/80 pl-2.5 ml-3.5' : 'hidden'}"
+              >
+                ${subEntriesHTML}
+              </div>
+            </div>
+          `
+          : '';
+
+      sectionNavList.innerHTML = sectionButtonsHTML + upanishadsGroupHTML;
+
+      const toggleBtn = document.getElementById('toggleUpanishadsGroupBtn');
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+          state.upanishadsExpanded = !state.upanishadsExpanded;
+          renderSidebar();
+        });
+      }
+
+      sectionNavList.querySelectorAll('button[data-nav-kind]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const kind = btn.getAttribute('data-nav-kind');
+          const id = btn.getAttribute('data-nav-id');
+          selectItem(kind, id, true);
+        });
+      });
+    }
+
+    function renderVedicIndexSection(section) {
+      return `
+        <div class="space-y-6">
+          <div class="rounded-2xl border border-stone-200/90 bg-white p-4 shadow-2xs sm:p-5">
+            <p class="text-sm leading-relaxed text-muted">${escapeHTML(section.description)}</p>
+          </div>
+          ${(section.vedas || [])
+            .map((veda) => {
+              const headerCells = veda.hasReference
+                ? `
+                  <th class="px-4 py-3 w-16">No.</th>
+                  <th class="px-4 py-3">${escapeHTML(veda.secondColLabel)}</th>
+                  <th class="px-4 py-3">Reference</th>
+                  <th class="px-4 py-3">Main subject</th>
+                `
+                : `
+                  <th class="px-4 py-3 w-16">No.</th>
+                  <th class="px-4 py-3">${escapeHTML(veda.secondColLabel)}</th>
+                  <th class="px-4 py-3">Main subject</th>
+                `;
+
+              const bodyRows = (veda.rows || [])
+                .map((row) =>
+                  veda.hasReference
+                    ? `
+                      <tr class="border-b border-stone-100 transition hover:bg-indigo-50/35">
+                        <td class="px-4 py-3 text-sm font-semibold text-stone-500">${escapeHTML(row.no)}</td>
+                        <td class="sanskrit-text px-4 py-3 text-sm sm:text-base font-semibold text-indigoDeep">${escapeHTML(row.sukta)}</td>
+                        <td class="px-4 py-3 text-sm font-medium text-ochre whitespace-nowrap">${escapeHTML(row.ref)}</td>
+                        <td class="px-4 py-3 text-sm text-stone-800">${escapeHTML(row.subject)}</td>
+                      </tr>
+                    `
+                    : `
+                      <tr class="border-b border-stone-100 transition hover:bg-indigo-50/35">
+                        <td class="px-4 py-3 text-sm font-semibold text-stone-500">${escapeHTML(row.no)}</td>
+                        <td class="sanskrit-text px-4 py-3 text-sm sm:text-base font-semibold text-indigoDeep">${escapeHTML(row.sukta)}</td>
+                        <td class="px-4 py-3 text-sm text-stone-800">${escapeHTML(row.subject)}</td>
+                      </tr>
+                    `
+                )
+                .join('');
+
+              return `
+                <section class="rounded-2xl border border-stone-200/90 bg-white p-4 shadow-2xs sm:p-6">
+                  <div class="mb-4 flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-lg font-bold text-indigoDeep">${escapeHTML(veda.title)}</h3>
+                    <span class="rounded-full bg-stone-100 px-3 py-1 text-xs font-semibold text-stone-600">
+                      ${escapeHTML(toBengaliDigits((veda.rows || []).length))}টি সূক্ত / স্তুতি
+                    </span>
+                  </div>
+                  <div class="overflow-x-auto rounded-xl border border-stone-200">
+                    <table class="min-w-full border-collapse text-left">
+                      <thead>
+                        <tr class="border-b border-stone-200 bg-stone-50 text-xs font-bold tracking-wide text-stone-700">
+                          ${headerCells}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        ${bodyRows}
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
+              `;
+            })
+            .join('')}
+        </div>
+      `;
+    }
+
+    function renderMantraCard(m, headers = ['সংস্কৃত', 'বাংলা অর্থ']) {
+      const sanskritLines = (m.sanskrit || [])
+        .map((line) => `<p class="sanskrit-text text-base sm:text-lg font-semibold leading-relaxed text-indigoDeep">${escapeHTML(line)}</p>`)
+        .join('');
+
+      const wordRows = (m.wordMeanings || [])
+        .map(
+          ([skt, bng]) => `
+            <tr class="border-b border-stone-100 hover:bg-stone-50/80">
+              <td class="sanskrit-text px-3.5 py-2.5 text-sm font-semibold text-stone-900 align-top">${escapeHTML(skt)}</td>
+              <td class="bengali-text px-3.5 py-2.5 text-sm text-stone-700 align-top">${escapeHTML(bng)}</td>
+            </tr>
+          `
+        )
+        .join('');
+
+      const symbolListHTML = m.symbolNotes
+        ? `
+          <ul class="mt-3 space-y-1.5 rounded-xl border border-indigo-100 bg-indigo-50/40 p-3.5 text-sm text-stone-800">
+            ${m.symbolNotes
+              .map(
+                (item) => `
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-indigoAccent"></span>
+                    <span><strong class="font-bold text-indigoDeep">${escapeHTML(item.symbol)}</strong> — ${escapeHTML(item.meaning)}</span>
+                  </li>
+                `
+              )
+              .join('')}
+          </ul>
+        `
+        : '';
+
+      const philosophicalHTML = m.philosophical
+        ? `
+          <div class="mt-4 rounded-xl border border-stone-200/90 bg-stone-50/90 p-4">
+            ${
+              m.philosophicalTitle
+                ? `<h5 class="mb-1 text-xs font-bold uppercase tracking-wider text-indigoAccent">${escapeHTML(m.philosophicalTitle)}</h5>`
+                : ''
+            }
+            <p class="bengali-text text-sm leading-relaxed text-stone-700">${escapeHTML(m.philosophical)}</p>
+          </div>
+        `
+        : '';
+
+      return `
+        <div class="rounded-2xl border border-stone-200/90 bg-white p-4 shadow-2xs sm:p-6">
+          <div class="mb-3 flex items-center justify-between border-b border-stone-100 pb-2.5">
+            <h4 class="text-base font-bold text-ochre sm:text-lg">${escapeHTML(m.heading)}</h4>
+            <span class="rounded-md bg-stone-100 px-2.5 py-0.5 text-[11px] font-medium text-stone-600">সংস্কৃত • শব্দার্থ • ভাবার্থ</span>
+          </div>
+
+          <div class="rounded-xl border border-indigo-100 bg-indigo-50/40 p-4">
+            <p class="mb-1.5 text-xs font-bold uppercase tracking-wider text-indigoAccent">সংস্কৃত</p>
+            <div class="space-y-1">
+              ${sanskritLines}
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <p class="mb-2 text-xs font-bold uppercase tracking-wider text-stone-600">শব্দে শব্দে বাংলা অর্থ</p>
+            <div class="overflow-x-auto rounded-xl border border-stone-200">
+              <table class="min-w-full border-collapse text-left">
+                <thead>
+                  <tr class="border-b border-stone-200 bg-stone-50 text-xs font-bold text-stone-700">
+                    <th class="px-3.5 py-2.5 w-2/5">${escapeHTML(headers[0])}</th>
+                    <th class="px-3.5 py-2.5 w-3/5">${escapeHTML(headers[1])}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${wordRows}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="mt-4 rounded-xl border border-amber-200/80 bg-amber-50/50 p-4">
+            <h5 class="mb-1 text-xs font-bold uppercase tracking-wider text-ochre">${escapeHTML(m.bhabarthaLabel)}</h5>
+            <p class="bengali-text text-sm sm:text-base leading-relaxed text-stone-900">${escapeHTML(m.bhabartha)}</p>
+          </div>
+
+          ${symbolListHTML}
+          ${philosophicalHTML}
+        </div>
+      `;
+    }
+
+    function renderNasadiyaSection(section) {
+      const mantrasHTML = (section.mantras || []).map((m) => renderMantraCard(m)).join('');
+      const philosophyPointsHTML = (section.corePhilosophyPoints || [])
+        .map(
+          (pt) => `
+            <div class="rounded-xl border border-stone-200/90 bg-stone-50/80 p-4">
+              <div class="flex items-center gap-2.5">
+                <span class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-indigoDeep text-xs font-bold text-white">
+                  ${escapeHTML(pt.num)}
+                </span>
+                <h5 class="text-sm font-bold text-indigoDeep">${escapeHTML(pt.label)}</h5>
+              </div>
+              <p class="mt-2 text-sm leading-relaxed text-stone-700">${escapeHTML(pt.text)}</p>
+            </div>
+          `
+        )
+        .join('');
+
+      return `
+        <div class="space-y-6">
+          <div class="rounded-2xl border border-stone-200/90 bg-white p-5 shadow-2xs sm:p-6">
+            <h3 class="text-lg font-bold text-indigoDeep">নাসদীয় সূক্ত</h3>
+            <p class="mt-2 text-sm sm:text-base leading-relaxed text-stone-800">${escapeHTML(section.introText)}</p>
+            <p class="mt-3 rounded-xl bg-stone-50 px-4 py-2.5 text-xs sm:text-sm font-medium text-stone-600 border border-stone-200/70">
+              ${escapeHTML(section.orderNote)}
+            </p>
+          </div>
+
+          <div class="space-y-5">
+            ${mantrasHTML}
+          </div>
+
+          <section class="rounded-2xl border border-indigo-200/80 bg-white p-5 shadow-2xs sm:p-6">
+            <h3 class="text-lg font-bold text-indigoDeep">${escapeHTML(section.corePhilosophyTitle)}</h3>
+            <p class="mt-1.5 text-sm font-medium text-stone-700">${escapeHTML(section.corePhilosophyIntro)}</p>
+            <div class="mt-4 grid gap-3.5 sm:grid-cols-2">
+              ${philosophyPointsHTML}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderRigveda10100Section(section) {
+      const mantrasHTML = (section.mantras || [])
+        .map((m) => renderMantraCard(m, ['সংস্কৃত শব্দ', 'বাংলা অর্থ']))
+        .join('');
+
+      return `
+        <div class="space-y-6">
+          <div class="rounded-2xl border border-amber-200/90 bg-amber-50/60 p-5 shadow-2xs sm:p-6">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-ochre">পাঠ ও নির্ভুলতা সংক্রান্ত টীকা</h3>
+          </div>
+          <div class="space-y-5">
+            ${mantrasHTML}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderPurushaSuktaSection(section) {
+      const subsectionsHTML = (section.subsections || [])
+        .map((sub) => {
+          const mantrasHTML = (sub.mantras || [])
+            .map((m) => renderMantraCard(m, m.tableHeaders || ['সংস্কৃত শব্দ', 'বাংলা অর্থ']))
+            .join('');
+
+          return `
+            <section class="space-y-4">
+              <div class="flex items-center gap-3 border-b border-stone-200 pb-2.5">
+                <span class="h-6 w-1.5 rounded-full bg-indigoDeep"></span>
+                <h3 class="text-xl font-bold text-indigoDeep">${escapeHTML(sub.title)}</h3>
+              </div>
+              <div class="space-y-5">
+                ${mantrasHTML}
+              </div>
+            </section>
+          `;
+        })
+        .join('');
+
+      return `
+        <div class="space-y-7">
+          <div class="rounded-2xl border border-stone-200/90 bg-white p-5 shadow-2xs sm:p-6">
+            <div class="inline-block rounded-lg bg-indigo-50 px-3 py-1 text-xs sm:text-sm font-semibold text-indigoDeep">
+              ${escapeHTML(section.metadataLine)}
+            </div>
+            <p class="mt-3 text-sm font-bold text-ochre">${escapeHTML(section.mainSubject)}</p>
+            <p class="mt-3 text-sm sm:text-base leading-relaxed text-stone-800">${escapeHTML(section.introParagraph)}</p>
+            <div class="mt-4 rounded-xl border border-stone-200 bg-stone-50 p-4 text-xs sm:text-sm font-medium leading-relaxed text-stone-700">
+              ${escapeHTML(section.importantInfo)}
+            </div>
+          </div>
+
+          ${subsectionsHTML}
+        </div>
+      `;
+    }
+
+    function renderVerseList(verses, labelPrefix = 'মন্ত্র') {
+      return (verses || [])
+        .map((v, i) => {
+          const num = v.verse ?? v.mantra ?? i + 1;
+          const variantHTML = v.variant
+            ? `<p class="mt-2 rounded-lg bg-amber-50 px-3 py-1.5 text-xs text-ochre border border-amber-200/70"><strong class="font-semibold">পাঠান্তর:</strong> <span class="sanskrit-text">${escapeHTML(v.variant)}</span></p>`
+            : '';
+          return `
+            <div class="rounded-xl border border-stone-200/90 bg-stone-50/60 p-4">
+              <div class="mb-1.5 flex items-center justify-between">
+                <span class="rounded-md bg-white px-2.5 py-0.5 text-xs font-bold text-indigoAccent border border-stone-200">
+                  ${escapeHTML(labelPrefix)} ${escapeHTML(num)}
+                </span>
+              </div>
+              <p class="sanskrit-text text-base sm:text-lg font-medium leading-loose text-ink">${escapeHTML(v.text)}</p>
+              ${variantHTML}
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    function renderKhandasBlock(khandas) {
+      return (khandas || [])
+        .map((kh, idx) => {
+          const heading = kh.title || `खण्डः ${kh.khanda ?? idx + 1}`;
+          let bodyHTML = '';
+          if (kh.type === 'prose' || (typeof kh.text === 'string' && !kh.verses)) {
+            bodyHTML = `<p class="sanskrit-text text-base sm:text-lg leading-loose text-ink rounded-xl border border-stone-200/80 bg-stone-50/50 p-4">${escapeHTML(kh.text || '')}</p>`;
+          } else {
+            bodyHTML = `<div class="space-y-3">${renderVerseList(kh.verses || [], 'মন্ত্র / श्लोक')}</div>`;
+          }
+          return `
+            <section class="rounded-2xl border border-stone-200/90 bg-white p-4 shadow-2xs sm:p-6">
+              <h3 class="mb-3.5 border-b border-stone-100 pb-2 text-lg font-bold text-indigoDeep">${escapeHTML(heading)}</h3>
+              ${bodyHTML}
+            </section>
+          `;
+        })
+        .join('');
+    }
+
+    /**
+     * Renders a single Upanishad object from upanishads.json faithfully across all structural shapes.
+     */
+    function renderUpanishadDetail(uItem) {
+      const u = uItem.data || uItem;
+      const parts = [];
+
+      // Header / Metadata card
+      const badges = [];
+      if (u.veda) {
+        badges.push(`<span class="rounded-full bg-indigo-50 px-3 py-1 text-xs font-bold text-indigoDeep border border-indigo-200/70">वेदः ${escapeHTML(u.veda)}</span>`);
+      }
+      if (u.category) {
+        badges.push(`<span class="rounded-full bg-amber-50 px-3 py-1 text-xs font-bold text-ochre border border-amber-200/70">${escapeHTML(u.category)}</span>`);
+      }
+
+      parts.push(`
+        <div class="rounded-2xl border border-stone-200/90 bg-white p-5 shadow-2xs sm:p-6">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="sanskrit-text text-2xl font-bold text-indigoDeep">${escapeHTML(u.title || '')}</h2>
+            <div class="flex flex-wrap gap-2">${badges.join('')}</div>
+          </div>
+          ${
+            u.invocation
+              ? `<div class="mt-4 rounded-xl border border-indigo-100 bg-indigo-50/40 p-4">
+                   <p class="mb-1 text-xs font-bold uppercase tracking-wider text-indigoAccent">मङ्गलाचरणम् / Invocation</p>
+                   <p class="sanskrit-text text-base sm:text-lg font-semibold leading-relaxed text-indigoDeep">${escapeHTML(u.invocation)}</p>
+                 </div>`
+              : ''
+          }
+          ${
+            u.mangala_verse
+              ? `<div class="mt-4 rounded-xl border border-indigo-100 bg-indigo-50/40 p-4">
+                   <p class="mb-1 text-xs font-bold uppercase tracking-wider text-indigoAccent">मङ्गलश्लोकः</p>
+                   <p class="sanskrit-text text-base sm:text-lg font-semibold leading-relaxed text-indigoDeep">${escapeHTML(u.mangala_verse)}</p>
+                 </div>`
+              : ''
+          }
+          ${
+            u.preamble
+              ? `<p class="sanskrit-text mt-4 rounded-xl bg-stone-50 px-4 py-2.5 text-sm sm:text-base font-semibold text-stone-800 border border-stone-200/70">${escapeHTML(u.preamble)}</p>`
+              : ''
+          }
+        </div>
+      `);
+
+      // Opening Shanti Mantra
+      if (u.shanti_mantra && u.shanti_mantra.opening) {
+        parts.push(`
+          <section class="rounded-2xl border border-amber-200/80 bg-amber-50/50 p-4 shadow-2xs sm:p-6">
+            <h3 class="mb-2 text-xs font-bold uppercase tracking-wider text-ochre">आरम्भ शान्ति मन्त्रः</h3>
+            <p class="sanskrit-text text-base sm:text-lg font-medium leading-loose text-ink">${escapeHTML(u.shanti_mantra.opening)}</p>
+          </section>
+        `);
+      }
+
+      // Direct mantras array (e.g. Mandukya, Isha)
+      if (Array.isArray(u.mantras) && u.mantras.length > 0) {
+        parts.push(`
+          <section class="rounded-2xl border border-stone-200/90 bg-white p-4 shadow-2xs sm:p-6">
+            <h3 class="mb-4 border-b border-stone-100 pb-2 text-lg font-bold text-indigoDeep">मन्त्राः (${escapeHTML(toBengaliDigits(u.mantras.length))})</h3>
+            <div class="space-y-3">
+              ${renderVerseList(u.mantras, 'मन्त्रः')}
+            </div>
+          </section>
+        `);
+      }
+
+      // Direct prose block or object (e.g. Atmabodha, Atma)
+      if (u.prose) {
+        if (typeof u.prose === 'string') {
+          parts.push(`
+            <section class="rounded-2xl border border-stone-200/90 bg-white p-4 shadow-2xs sm:p-6">
+              <h3 class="mb-3 border-b border-stone-100 pb-2 text-lg font-bold text-indigoDeep">गद्यभागः</h3>
+              <p class="sanskrit-text text-base sm:text-lg leading-loose text-ink">${escapeHTML(u.prose)}</p>
+            </section>
+          `);
+        } else if (typeof u.prose === 'object') {
+          parts.push(`
+            <section class="rounded-2xl border border-stone-200/90 bg-white p-4 shadow-2xs sm:p-6 space-y-4">
+              <h3 class="border-b border-stone-100 pb-2 text-lg font-bold text-indigoDeep">गद्यभागः</h3>
+              ${u.prose.opening ? `<p class="sanskrit-text text-base sm:text-lg leading-loose text-ink">${escapeHTML(u.prose.opening)}</p>` : ''}
+              ${u.prose.closing ? `<p class="sanskrit-text rounded-xl bg-stone-50 p-3.5 text-base font-semibold leading-relaxed text-indigoDeep border border-stone-200/70">${escapeHTML(u.prose.closing)}</p>` : ''}
+            </section>
+          `);
+        }
+      }
+
+      // Direct verses array (e.g. Atmabodha, Atma, Brahmavidya)
+      if (Array.isArray(u.verses) && u.verses.length > 0) {
+        parts.push(`
+          <section class="rounded-2xl border border-stone-200/90 bg-white p-4 shadow-2xs sm:p-6">
+            <h3 class="mb-4 border-b border-stone-100 pb-2 text-lg font-bold text-indigoDeep">श्लोकाः / मन्त्राः (${escapeHTML(toBengaliDigits(u.verses.length))})</h3>
+            <div class="space-y-3">
+              ${renderVerseList(u.verses, 'श्लोकः')}
+            </div>
+          </section>
+        `);
+      }
+
+      // Top-level khandas (e.g. Kena, Brahma)
+      if (Array.isArray(u.khandas) && u.khandas.length > 0) {
+        parts.push(renderKhandasBlock(u.khandas));
+      }
+
+      // Adhyayas (e.g. Aitareya)
+      if (Array.isArray(u.adhyayas) && u.adhyayas.length > 0) {
+        parts.push(
+          u.adhyayas
+            .map(
+              (ad, idx) => `
+                <section class="rounded-2xl border border-stone-200/90 bg-white p-4 shadow-2xs sm:p-6 space-y-4">
+                  <h3 class="border-b border-stone-200 pb-2 text-xl font-bold text-indigoDeep">${escapeHTML(ad.title || `अध्यायः ${ad.adhyaya ?? idx + 1}`)}</h3>
+                  ${renderKhandasBlock(ad.khandas || [])}
+                </section>
+              `
+            )
+            .join('')
+        );
+      }
+
+      // Mundakas (e.g. Mundaka)
+      if (Array.isArray(u.mundakas) && u.mundakas.length > 0) {
+        parts.push(
+          u.mundakas
+            .map(
+              (md, idx) => `
+                <section class="rounded-2xl border border-stone-200/90 bg-white p-4 shadow-2xs sm:p-6 space-y-4">
+                  <h3 class="border-b border-stone-200 pb-2 text-xl font-bold text-indigoDeep">${escapeHTML(md.title || `मुण्डकम् ${md.mundaka ?? idx + 1}`)}</h3>
+                  ${renderKhandasBlock(md.khandas || [])}
+                </section>
+              `
+            )
+            .join('')
+        );
+      }
+
+      // Prashnas (e.g. Prashna)
+      if (Array.isArray(u.prashnas) && u.prashnas.length > 0) {
+        parts.push(
+          u.prashnas
+            .map(
+              (pr, idx) => `
+                <section class="rounded-2xl border border-stone-200/90 bg-white p-4 shadow-2xs sm:p-6 space-y-4">
+                  <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-2">
+                    <h3 class="text-xl font-bold text-indigoDeep">${escapeHTML(pr.title || `प्रश्नः ${pr.prashna ?? idx + 1}`)}</h3>
+                    ${pr.questioner ? `<span class="rounded-lg bg-stone-100 px-3 py-1 text-xs font-semibold text-stone-700">प्रश्नकर्ता: <span class="sanskrit-text">${escapeHTML(pr.questioner)}</span></span>` : ''}
+                  </div>
+                  <div class="space-y-3">
+                    ${renderVerseList(pr.verses || [], 'मन्त्रः')}
+                  </div>
+                </section>
+              `
+            )
+            .join('')
+        );
+      }
+
+      // Chapters (e.g. Shvetashvatara, Katha, Yogakundalini)
+      if (Array.isArray(u.chapters) && u.chapters.length > 0) {
+        parts.push(
+          u.chapters
+            .map((ch, idx) => {
+              const inner = [];
+              if (ch.preamble) {
+                inner.push(`<p class="sanskrit-text rounded-xl bg-stone-50 px-4 py-2 text-sm font-semibold text-stone-800 border border-stone-200/70">${escapeHTML(ch.preamble)}</p>`);
+              }
+              if (Array.isArray(ch.verses) && ch.verses.length > 0) {
+                inner.push(`<div class="space-y-3">${renderVerseList(ch.verses, 'मन्त्रः')}</div>`);
+              }
+              if (Array.isArray(ch.vallis) && ch.vallis.length > 0) {
+                inner.push(
+                  ch.vallis
+                    .map(
+                      (vl, vIdx) => `
+                        <div class="rounded-xl border border-stone-200 bg-stone-50/40 p-4 space-y-3">
+                          <h4 class="text-base font-bold text-ochre">${escapeHTML(vl.title || `वल्ली ${vl.valli ?? vIdx + 1}`)}</h4>
+                          <div class="space-y-3">${renderVerseList(vl.verses || [], 'मन्त्रः')}</div>
+                          ${vl.colophon ? `<p class="sanskrit-text text-xs font-semibold text-stone-600 pt-1">${escapeHTML(vl.colophon)}</p>` : ''}
+                        </div>
+                      `
+                    )
+                    .join('')
+                );
+              }
+              if (ch.colophon) {
+                inner.push(`<p class="sanskrit-text text-xs font-semibold text-stone-600">${escapeHTML(ch.colophon)}</p>`);
+              }
+
+              return `
+                <section class="rounded-2xl border border-stone-200/90 bg-white p-4 shadow-2xs sm:p-6 space-y-4">
+                  <h3 class="border-b border-stone-200 pb-2 text-xl font-bold text-indigoDeep">${escapeHTML(ch.title || `अध्यायः ${ch.chapter ?? idx + 1}`)}</h3>
+                  ${inner.join('')}
+                </section>
+              `;
+            })
+            .join('')
+        );
+      }
+
+      // Vallis directly under Upanishad (e.g. Taittiriya)
+      if (Array.isArray(u.vallis) && u.vallis.length > 0) {
+        parts.push(
+          u.vallis
+            .map((vl, vIdx) => {
+              const anuvakasHTML = (vl.anuvakas || [])
+                .map((an, aIdx) => {
+                  const num = an.anuvaka ?? aIdx + 1;
+                  return `
+                    <div class="rounded-xl border border-stone-200/90 bg-stone-50/60 p-4 space-y-2">
+                      <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="rounded-md bg-white px-2.5 py-0.5 text-xs font-bold text-indigoAccent border border-stone-200">
+                          अनुवाकः ${escapeHTML(num)}
+                        </span>
+                        ${an.topic ? `<span class="text-xs font-semibold text-ochre">${escapeHTML(an.topic)}</span>` : ''}
+                      </div>
+                      <p class="sanskrit-text text-base sm:text-lg leading-loose text-ink">${escapeHTML(an.text || '')}</p>
+                      ${an.note ? `<p class="text-xs text-stone-600">${escapeHTML(an.note)}</p>` : ''}
+                      ${an.colophon ? `<p class="sanskrit-text text-xs font-semibold text-stone-500">${escapeHTML(an.colophon)}</p>` : ''}
+                    </div>
+                  `;
+                })
+                .join('');
+
+              return `
+                <section class="rounded-2xl border border-stone-200/90 bg-white p-4 shadow-2xs sm:p-6 space-y-4">
+                  <h3 class="border-b border-stone-200 pb-2 text-xl font-bold text-indigoDeep">${escapeHTML(vl.title || `वल्ली ${vl.valli ?? vIdx + 1}`)}</h3>
+                  ${vl.shanti_mantra ? `<p class="sanskrit-text rounded-xl bg-amber-50/60 p-3.5 text-sm sm:text-base font-medium text-ink border border-amber-200/70">${escapeHTML(vl.shanti_mantra)}</p>` : ''}
+                  <div class="space-y-3">${anuvakasHTML}</div>
+                  ${vl.colophon ? `<p class="sanskrit-text text-xs font-semibold text-stone-600">${escapeHTML(vl.colophon)}</p>` : ''}
+                </section>
+              `;
+            })
+            .join('')
+        );
+      }
+
+      // Closing Shanti Mantra, Epilogue, Refrain, Closing, Colophon
+      const tailBlocks = [];
+      if (u.shanti_mantra && u.shanti_mantra.closing) {
+        tailBlocks.push(`
+          <div class="rounded-xl border border-amber-200/80 bg-amber-50/50 p-4">
+            <p class="mb-1 text-xs font-bold uppercase tracking-wider text-ochre">समापन शान्ति मन्त्रः</p>
+            <p class="sanskrit-text text-base sm:text-lg font-medium leading-loose text-ink">${escapeHTML(u.shanti_mantra.closing)}</p>
+          </div>
+        `);
+      }
+      if (u.epilogue) {
+        tailBlocks.push(`<p class="sanskrit-text text-base font-semibold text-indigoDeep">${escapeHTML(u.epilogue)}</p>`);
+      }
+      if (u.closing_refrain) {
+        tailBlocks.push(`<p class="sanskrit-text text-base font-semibold text-indigoDeep">${escapeHTML(u.closing_refrain)}</p>`);
+      }
+      if (u.closing) {
+        tailBlocks.push(`<p class="sanskrit-text text-base font-semibold text-indigoDeep">${escapeHTML(u.closing)}</p>`);
+      }
+      if (u.colophon) {
+        tailBlocks.push(`<p class="sanskrit-text rounded-xl bg-stone-100 px-4 py-2.5 text-sm sm:text-base font-bold text-stone-800">${escapeHTML(u.colophon)}</p>`);
+      }
+
+      if (tailBlocks.length > 0) {
+        parts.push(`
+          <section class="rounded-2xl border border-stone-200/90 bg-white p-5 shadow-2xs sm:p-6 space-y-3">
+            ${tailBlocks.join('')}
+          </section>
+        `);
+      }
+
+      return `<div class="space-y-6">${parts.join('')}</div>`;
+    }
+
+    function renderMainContent() {
+      const ordered = getOrderedNavItems();
+      if (ordered.length === 0) {
+        contentMount.innerHTML = `
+          <div class="rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm text-ochre">
+            কোনো তথ্য পাওয়া যায়নি। অনুগ্রহ করে <code class="font-mono">veda.json</code> ফাইলটি পরীক্ষা করুন।
+          </div>
+        `;
+        return;
+      }
+
+      let currentIndex = ordered.findIndex(
+        (it) => it.kind === state.activeKind && it.id === state.activeId
+      );
+      if (currentIndex < 0) {
+        currentIndex = 0;
+        state.activeKind = ordered[0].kind;
+        state.activeId = ordered[0].id;
+      }
+
+      const currentItem = ordered[currentIndex];
+      prevSectionBtn.disabled = currentIndex <= 0;
+      nextSectionBtn.disabled = currentIndex >= ordered.length - 1;
+
+      if (currentItem.kind === 'section') {
+        const section = currentItem.data;
+        mainSectionTitle.textContent = section.fullTitle;
+        topCategoryBadge.textContent = section.categoryBadge;
+        topMetaBadge.textContent = section.metaBadge;
+        mobileCurrentTitle.textContent = section.shortTitle;
+        document.title = `${section.shortTitle} — ব্যাকরণ ও বৈদিক সূক্ত সংকলন`;
+
+        if (section.id === 'vedic-sukta-index') {
+          contentMount.innerHTML = renderVedicIndexSection(section);
+        } else if (section.id === 'nasadiya-sukta') {
+          contentMount.innerHTML = renderNasadiyaSection(section);
+        } else if (section.id === 'rigveda-10-100') {
+          contentMount.innerHTML = renderRigveda10100Section(section);
+        } else if (section.id === 'purusha-sukta') {
+          contentMount.innerHTML = renderPurushaSuktaSection(section);
+        } else {
+          contentMount.innerHTML = `<div class="rounded-2xl border border-stone-200 bg-white p-6 text-sm text-stone-700">${escapeHTML(section.description || '')}</div>`;
+        }
+      } else {
+        const uItem = currentItem.data;
+        const u = uItem.data || uItem;
+        const title = u.title || uItem.title || 'উপনিষদ্';
+        const veda = u.veda || uItem.veda || '';
+        const cat = u.category || uItem.category || '';
+        const metaText = [veda, cat].filter(Boolean).join(' • ') || 'উপনিষদ্ সংকলন';
+
+        mainSectionTitle.textContent = title;
+        topCategoryBadge.textContent = 'উপনিষদ্';
+        topMetaBadge.textContent = metaText;
+        mobileCurrentTitle.textContent = title;
+        document.title = `${title} — উপনিষদ্ সংকলন`;
+
+        contentMount.innerHTML = renderUpanishadDetail(uItem);
+      }
+    }
+
+    function selectItem(kind, id, closeDrawer = false) {
+      const ordered = getOrderedNavItems();
+      const found = ordered.find((it) => it.kind === kind && it.id === id);
+      if (!found) return;
+      state.activeKind = kind;
+      state.activeId = id;
+      if (kind === 'upanishad') {
+        state.upanishadsExpanded = true;
+      }
+      renderSidebar();
+      renderMainContent();
+      if (closeDrawer) {
+        setMobileSidebarOpen(false, true);
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    mobileMenuBtn.addEventListener('click', () => setMobileSidebarOpen(!state.mobileOpen));
+    closeSidebarBtn.addEventListener('click', () => setMobileSidebarOpen(false, true));
+    sidebarBackdrop.addEventListener('click', () => setMobileSidebarOpen(false, true));
+
+    document.addEventListener('keydown', (event) => {
+      if (!state.mobileOpen) return;
+      if (event.key === 'Escape') {
+        setMobileSidebarOpen(false, true);
+        event.preventDefault();
+        return;
+      }
+      if (event.key !== 'Tab') return;
+      const focusable = Array.from(
+        sidebarNav.querySelectorAll(
+          'a[href], button:not(:disabled), input:not(:disabled), select:not(:disabled), textarea:not(:disabled), [tabindex]:not([tabindex="-1"])'
+        )
+      ).filter((element) => !element.hidden && element.getClientRects().length > 0);
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        last?.focus();
+        event.preventDefault();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        first?.focus();
+        event.preventDefault();
+      }
+    });
+
+    document.addEventListener('pointerdown', (event) => {
+      if (
+        state.mobileOpen &&
+        !sidebarNav.contains(event.target) &&
+        !mobileMenuBtn.contains(event.target)
+      ) {
+        setMobileSidebarOpen(false);
+      }
+    });
+
+    const desktopSidebar = window.matchMedia('(min-width: 1024px)');
+    sidebarNav.inert = !desktopSidebar.matches;
+    desktopSidebar.addEventListener('change', () => setMobileSidebarOpen(false));
+
+    sectionSearchInput.addEventListener('input', (e) => {
+      state.searchQuery = e.target.value || '';
+      renderSidebar();
+    });
+
+    clearSearchBtn.addEventListener('click', () => {
+      state.searchQuery = '';
+      sectionSearchInput.value = '';
+      renderSidebar();
+      sectionSearchInput.focus();
+    });
+
+    prevSectionBtn.addEventListener('click', () => {
+      const ordered = getOrderedNavItems();
+      const idx = ordered.findIndex((it) => it.kind === state.activeKind && it.id === state.activeId);
+      if (idx > 0) {
+        selectItem(ordered[idx - 1].kind, ordered[idx - 1].id, false);
+      }
+    });
+
+    nextSectionBtn.addEventListener('click', () => {
+      const ordered = getOrderedNavItems();
+      const idx = ordered.findIndex((it) => it.kind === state.activeKind && it.id === state.activeId);
+      if (idx >= 0 && idx < ordered.length - 1) {
+        selectItem(ordered[idx + 1].kind, ordered[idx + 1].id, false);
+      }
+    });
+
+    // Boot from veda.json
+    loadVedaJson('veda.json')
+      .then((jsonData) => {
+        VEDA_DATA.sections = Array.isArray(jsonData.sections) ? jsonData.sections : [];
+        VEDA_DATA.upanishads = Array.isArray(jsonData.upanishads) ? jsonData.upanishads : [];
+        const ordered = getOrderedNavItems();
+        if (ordered.length > 0) {
+          state.activeKind = ordered[0].kind;
+          state.activeId = ordered[0].id;
+        }
+        renderSidebar();
+        renderMainContent();
+      })
+      .catch((err) => {
+        searchStatusText.textContent = 'veda.json লোড করা যায়নি';
+        contentMount.innerHTML = `
+          <div class="rounded-2xl border border-red-200 bg-red-50 p-5 text-sm text-red-800 space-y-2">
+            <p class="font-bold">veda.json ফাইল লোড করতে সমস্যা হয়েছে</p>
+            <p class="font-mono text-xs">${escapeHTML(err && err.message ? err.message : String(err))}</p>
+            <p class="text-xs text-red-700">নিশ্চিত করুন যে <code class="font-mono">veda.json</code> একই ডিরেক্টরিতে রয়েছে।</p>
+          </div>
+        `;
+      });
+  </script>
+</body>
+</html>

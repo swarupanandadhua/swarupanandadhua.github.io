@@ -36,19 +36,6 @@
             font: inherit;
         }
 
-        .sidebar {
-            position: fixed;
-            inset: var(--site-header-height) auto 0 0;
-            z-index: 3;
-            display: flex;
-            width: 280px;
-            flex-direction: column;
-            padding: 34px 22px 24px;
-            overflow-y: auto;
-            background: var(--sidebar);
-            color: #f8fafc;
-        }
-
         .brand {
             margin: 0 0 36px;
             color: #fff;
@@ -113,12 +100,6 @@
             font-family: Arial, sans-serif;
             font-size: 0.78rem;
             line-height: 1.6;
-        }
-
-        main {
-            width: min(100% - 280px, 1000px);
-            margin-left: 280px;
-            padding: 52px clamp(24px, 7vw, 88px) 80px;
         }
 
         .topline {
@@ -342,38 +323,7 @@
             color: #8d3028;
         }
 
-        .menu-button {
-            display: none;
-            padding: 8px 11px;
-            border: 1px solid var(--line);
-            border-radius: 7px;
-            background: var(--card);
-            color: var(--ink);
-            cursor: pointer;
-        }
-
         @media (max-width: 760px) {
-            .sidebar {
-                width: min(300px, 86vw);
-                transform: translateX(-100%);
-                transition: transform 180ms ease;
-            }
-
-            body.menu-open .sidebar {
-                transform: translateX(0);
-                box-shadow: 12px 0 30px rgb(0 0 0 / 18%);
-            }
-
-            main {
-                width: 100%;
-                margin-left: 0;
-                padding: 22px 20px 56px;
-            }
-
-            .menu-button {
-                display: inline-block;
-            }
-
             .topline {
                 margin-bottom: 30px;
             }
@@ -405,11 +355,12 @@
     </style>
     <link rel="stylesheet" href="../site-theme.css">
     <link rel="stylesheet" href="../site-header.css">
+    <link rel="stylesheet" href="reader-ui.css">
     <script src="../site-header.js" defer></script>
 </head>
-<body>
+<body class="reader-page reader-page--compact">
     <div data-site-header></div>
-    <aside class="sidebar" id="chapter-sidebar" aria-label="Chapter navigation">
+    <aside class="sidebar reader-sidebar" id="chapter-sidebar" aria-label="Chapter navigation">
         <a class="brand" href="../index.html">Sanskriti</a>
         <h2>श्रीमद्भगवद्गीता</h2>
         <p>मूलपाठः, सन्धिविच्छेदः, शब्दार्थाश्च</p>
@@ -417,9 +368,9 @@
         <div class="sidebar-footer">Select an अध्याय to begin reading.</div>
     </aside>
 
-    <main>
+    <main class="reader-main">
         <div class="topline">
-            <button class="menu-button" id="menu-button" type="button" aria-controls="chapter-sidebar" aria-expanded="false">Chapters</button>
+            <button class="menu-button reader-menu-button" id="menu-button" type="button" aria-controls="chapter-sidebar" aria-expanded="false">Chapters</button>
             <a href="../index.html">Sanskriti</a>
             <span aria-hidden="true">/</span>
             <span>Bhagavad Gita</span>
@@ -448,6 +399,7 @@
         </section>
     </main>
 
+    <script src="reader-ui.js"></script>
     <script>
         const devanagariDigits = "०१२३४५६७८९";
         const chapterList = document.getElementById("chapter-list");
@@ -456,6 +408,7 @@
         const versesContainer = document.getElementById("verses");
         const searchInput = document.getElementById("verse-search");
         const menuButton = document.getElementById("menu-button");
+        const readerMenu = SiteReaderUI.initSidebar(document.getElementById("chapter-sidebar"), menuButton);
         const chapters = new Map();
         let activeChapter = null;
 
@@ -502,11 +455,15 @@
                 button.className = "chapter-button";
                 button.type = "button";
                 button.dataset.chapter = chapter;
-                button.innerHTML = `<span>अध्याय ${toDevanagariDigits(chapter)}</span><span class="chapter-count">${entries.length} श्लोक</span>`;
+                const title = document.createElement("span");
+                title.textContent = `अध्याय ${toDevanagariDigits(chapter)}`;
+                const count = document.createElement("span");
+                count.className = "chapter-count";
+                count.textContent = `${entries.length} श्लोक`;
+                button.append(title, count);
                 button.addEventListener("click", () => {
                     showChapter(chapter);
-                    document.body.classList.remove("menu-open");
-                    menuButton.setAttribute("aria-expanded", "false");
+                    readerMenu.close();
                 });
                 chapterList.append(button);
             }
@@ -599,27 +556,15 @@
             chapterTitle.textContent = `अध्याय ${toDevanagariDigits(chapter)}`;
             searchInput.value = "";
             window.scrollTo(0, 0);
-            for (const button of chapterList.querySelectorAll(".chapter-button")) {
-                if (button.dataset.chapter === chapter) {
-                    button.setAttribute("aria-current", "page");
-                } else {
-                    button.removeAttribute("aria-current");
-                }
-            }
+            SiteReaderUI.setCurrent(chapterList, ".chapter-button",
+                (button) => button.dataset.chapter === chapter);
             renderVerses();
         }
 
-        menuButton.addEventListener("click", () => {
-            const isOpen = document.body.classList.toggle("menu-open");
-            menuButton.setAttribute("aria-expanded", String(isOpen));
-        });
         searchInput.addEventListener("input", renderVerses);
 
-        fetch("./bhagvad_gita.json")
-            .then((response) => {
-                if (!response.ok) throw new Error(`Could not load the verses (${response.status}).`);
-                return response.json();
-            })
+        SiteReaderUI.loadJson("./bhagvad_gita.json", (data) =>
+            data !== null && typeof data === "object" && !Array.isArray(data))
             .then((data) => {
                 loadVerses(data);
                 if (!chapters.size) throw new Error("The JSON file did not contain any numbered verses.");
@@ -629,10 +574,9 @@
             .catch((error) => {
                 chapterTitle.textContent = "Unable to load the verses";
                 verseCount.textContent = "";
-                const message = document.createElement("p");
-                message.className = "status error";
-                message.textContent = `${error.message} Open this page through a local web server, such as VS Code Live Server, and check that bhagvad_gita.json is available.`;
-                versesContainer.replaceChildren(message);
+                SiteReaderUI.renderStatus(versesContainer,
+                    `${error.message} Open this page through a local web server, such as VS Code Live Server, and check that bhagvad_gita.json is available.`,
+                    { error: true });
             });
     </script>
 </body>
