@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read stories in Sanskrit and Bengali from stories.json.">
+    <title>Stories | Sanskriti</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --ink: var(--site-text);
+            --muted: var(--site-muted);
+            --paper: var(--site-bg);
+            --card: var(--site-surface);
+            --line: var(--site-border);
+            --sidebar: var(--site-navy);
+            --sidebar-muted: var(--site-blue-soft);
+            --serif: "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif;
+            --bengali: "Noto Serif Bengali", "Noto Sans Bengali", serif;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: var(--serif);
+        }
+
+        .brand {
+            margin: 0 0 30px 5px;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        .sidebar h2 {
+            margin: 0 0 7px 5px;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .sidebar-intro {
+            margin: 0 5px 20px;
+            color: var(--sidebar-muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+            line-height: 1.5;
+        }
+
+        .chapter-nav {
+            display: grid;
+            align-content: start;
+            gap: 5px;
+        }
+
+        .chapter-button {
+            width: 100%;
+            padding: 9px 12px;
+            border: 1px solid transparent;
+            border-radius: 7px;
+            background: transparent;
+            color: var(--sidebar-muted);
+            cursor: pointer;
+            font: inherit;
+            font-size: 0.94rem;
+            text-align: left;
+            line-height: 1.4;
+        }
+
+        .chapter-button:hover,
+        .chapter-button[aria-current="page"] {
+            border-color: #8da9c9;
+            background: var(--site-navy-deep);
+            color: #fff;
+        }
+
+        .topline {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 32px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+        }
+
+        .topline a {
+            color: var(--site-navy);
+            text-decoration: none;
+        }
+
+        .topline a:hover { text-decoration: underline; }
+
+        .eyebrow {
+            margin: 0 0 10px;
+            color: var(--site-navy);
+            font-family: Arial, sans-serif;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 600;
+            line-height: 1.35;
+        }
+
+        .ornament {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 24px 0 28px;
+            color: var(--site-blue);
+        }
+
+        .ornament::before,
+        .ornament::after {
+            width: 44px;
+            height: 1px;
+            background: var(--line);
+            content: "";
+        }
+
+        .chapter-heading {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .chapter-heading h2 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .para-count {
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            white-space: nowrap;
+        }
+
+        .paragraphs {
+            display: grid;
+            gap: 14px;
+        }
+
+        .para-card {
+            padding: 19px 24px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: var(--card);
+            box-shadow: var(--site-shadow);
+        }
+
+        .para-sanskrit {
+            margin: 0;
+            overflow-wrap: anywhere;
+            font-size: 1.12rem;
+            line-height: 2;
+            white-space: pre-wrap;
+        }
+
+        .para-bengali {
+            margin-top: 14px;
+            padding-top: 12px;
+            border-top: 1px solid var(--line);
+            font-family: var(--bengali);
+            font-size: 1rem;
+            line-height: 1.85;
+            color: var(--muted);
+            white-space: pre-wrap;
+        }
+
+        .para-bengali-label {
+            margin: 0 0 6px;
+            color: var(--site-navy);
+            font-family: Arial, sans-serif;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .status {
+            margin: 0;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .status.error { color: #8d3028; }
+
+        @media (max-width: 760px) {
+            .topline { margin-bottom: 28px; }
+            .para-card { padding: 17px 16px; }
+        }
+    </style>
+    <link rel="stylesheet" href="../../site-theme.css">
+    <link rel="stylesheet" href="../../site-header.css">
+    <link rel="stylesheet" href="../reader-ui.css">
+    <script src="../../site-header.js" defer></script>
+</head>
+<body class="reader-page">
+    <div data-site-header></div>
+
+    <aside class="sidebar reader-sidebar" id="chapter-sidebar" aria-label="Stories navigation">
+        <a class="brand" href="../../index.html">Sanskriti</a>
+        <h2>कथाः</h2>
+        <p class="sidebar-intro">कथां चयनं कृत्वा पठतु</p>
+        <nav class="chapter-nav" id="chapter-list" aria-label="Stories"></nav>
+    </aside>
+
+    <main class="reader-main">
+        <div class="topline">
+            <button class="menu-button reader-menu-button" id="menu-button" type="button"
+                    aria-controls="chapter-sidebar" aria-expanded="false">Stories</button>
+            <a href="../../index.html">Sanskriti</a>
+            <span aria-hidden="true">/</span>
+            <span>Stories</span>
+        </div>
+
+        <header>
+            <p class="eyebrow">कथाः</p>
+            <h1>कथाः</h1>
+            <div class="ornament" aria-hidden="true">✦</div>
+        </header>
+
+        <section aria-labelledby="chapter-title">
+            <div class="chapter-heading">
+                <h2 id="chapter-title">Loading story…</h2>
+                <span class="para-count" id="para-count"></span>
+            </div>
+            <div class="paragraphs" id="paragraphs" aria-live="polite">
+                <p class="status">Loading stories…</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../reader-ui.js"></script>
+    <script>
+        const JSON_PATH = "ramayana_stories.json";
+
+        const chapterList = document.getElementById("chapter-list");
+        const chapterTitle = document.getElementById("chapter-title");
+        const paragraphsContainer = document.getElementById("paragraphs");
+        const paraCount = document.getElementById("para-count");
+        const menuButton = document.getElementById("menu-button");
+        const readerMenu = SiteReaderUI.initSidebar(document.getElementById("chapter-sidebar"), menuButton);
+
+        let storiesList = [];
+        let activeStoryIndex = null;
+
+        function showStatus(message, isError = false) {
+            SiteReaderUI.renderStatus(paragraphsContainer, message, { error: isError });
+            paraCount.textContent = "";
+        }
+
+        function formatStoryLabel(storyObj, index) {
+            const code = String(index + 1).padStart(2, "0");
+            const name = storyObj?.name || `कथा ${code}`;
+            return `${code}. ${name}`;
+        }
+
+        function setActiveStoryButton(index) {
+            SiteReaderUI.setCurrent(chapterList, ".chapter-button",
+                (button) => Number(button.dataset.index) === index);
+        }
+
+        function makeParagraphCard(paraObj) {
+            const card = document.createElement("article");
+            card.className = "para-card";
+
+            const sanskritText = String(paraObj?.sanskrit ?? "");
+            const bengaliText = String(paraObj?.bengali ?? "");
+
+            const saPara = document.createElement("p");
+            saPara.className = "para-sanskrit";
+            saPara.textContent = sanskritText;
+            card.append(saPara);
+
+            if (bengaliText) {
+                const bnBlock = document.createElement("div");
+                bnBlock.className = "para-bengali";
+
+                const label = document.createElement("p");
+                label.className = "para-bengali-label";
+                label.textContent = "Bengali";
+                bnBlock.append(label);
+
+                const bnText = document.createElement("p");
+                bnText.style.margin = "0";
+                bnText.textContent = bengaliText;
+                bnBlock.append(bnText);
+
+                card.append(bnBlock);
+            }
+
+            return card;
+        }
+
+        function showStory(index) {
+            if (!Array.isArray(storiesList)) return;
+            const story = storiesList[index];
+            if (!story) {
+                showStatus("Story not found.", true);
+                return;
+            }
+
+            activeStoryIndex = index;
+            setActiveStoryButton(index);
+            chapterTitle.textContent = formatStoryLabel(story, index);
+
+            const paras = Array.isArray(story.paragraphs) ? story.paragraphs : [];
+            if (paras.length === 0) {
+                showStatus("No paragraphs available for this story yet.");
+                return;
+            }
+
+            const fragment = document.createDocumentFragment();
+            paras.forEach((p) => fragment.append(makeParagraphCard(p)));
+            paragraphsContainer.replaceChildren(fragment);
+            paraCount.textContent = `${paras.length} paragraphs`;
+        }
+
+        function buildSidebar(stories) {
+            chapterList.replaceChildren();
+            stories.forEach((story, index) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "chapter-button";
+                btn.dataset.index = String(index);
+                btn.textContent = formatStoryLabel(story, index);
+                btn.addEventListener("click", () => {
+                    showStory(index);
+                    readerMenu.close();
+                });
+                chapterList.append(btn);
+            });
+        }
+
+        async function init() {
+            try {
+                const data = await SiteReaderUI.loadJson(JSON_PATH,
+                    (value) => Array.isArray(value) || Array.isArray(value?.stories));
+                const stories = Array.isArray(data) ? data : data?.stories;
+                storiesList = stories;
+                buildSidebar(storiesList);
+                if (storiesList.length > 0) {
+                    showStory(0);
+                } else {
+                    showStatus("No stories found.");
+                }
+            } catch (err) {
+                console.error(err);
+                const hint = window.location.protocol === "file:"
+                    ? " (Opening via file:// may block fetch()—serve over http://localhost.)"
+                    : "";
+                showStatus(`Unable to load ${JSON_PATH}.${hint}`, true);
+            }
+        }
+
+        init();
+    </script>
+</body>
+</html>
