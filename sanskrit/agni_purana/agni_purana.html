@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read the Sanskrit verses of the Agni Purana, organized by Adhyaya.">
+    <title>Agni Purana | Sanskriti</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --ink: var(--site-text);
+            --muted: var(--site-muted);
+            --paper: var(--site-bg);
+            --card: var(--site-surface);
+            --line: var(--site-border);
+            --sidebar: var(--site-navy);
+            --sidebar-muted: var(--site-blue-soft);
+            --serif: "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: var(--serif);
+        }
+
+        .brand {
+            margin: 0 0 30px 5px;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        .sidebar h2 {
+            margin: 0 0 7px 5px;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .sidebar-intro {
+            margin: 0 5px 20px;
+            color: var(--sidebar-muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+            line-height: 1.5;
+        }
+
+        .adhyaya-list {
+            display: grid;
+            align-content: start;
+            gap: 3px;
+            max-height: calc(100vh - 190px);
+            overflow-y: auto;
+            padding-right: 5px;
+        }
+
+        .adhyaya-button {
+            width: 100%;
+            padding: 8px 9px;
+            border: 1px solid transparent;
+            border-radius: 6px;
+            background: transparent;
+            color: var(--sidebar-muted);
+            cursor: pointer;
+            font: inherit;
+            font-size: 0.91rem;
+            text-align: left;
+        }
+
+        .adhyaya-button:hover,
+        .adhyaya-button[aria-current="page"] {
+            border-color: #8da9c9;
+            background: var(--site-navy-deep);
+            color: #fff;
+        }
+
+        .topline {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 32px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+        }
+
+        .topline a {
+            color: var(--site-navy);
+            text-decoration: none;
+        }
+
+        .topline a:hover { text-decoration: underline; }
+
+        .eyebrow {
+            margin: 0 0 10px;
+            color: var(--site-navy);
+            font-family: Arial, sans-serif;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 600;
+            line-height: 1.35;
+        }
+
+        .ornament {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 24px 0 28px;
+            color: var(--site-blue);
+        }
+
+        .ornament::before,
+        .ornament::after {
+            width: 44px;
+            height: 1px;
+            background: var(--line);
+            content: "";
+        }
+
+        .chapter-heading {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .chapter-heading h2 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .verse-count {
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            white-space: nowrap;
+        }
+
+        .verses {
+            display: grid;
+            gap: 14px;
+        }
+
+        .verse-card {
+            padding: 19px 24px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: var(--card);
+            box-shadow: var(--site-shadow);
+        }
+
+        .verse-text {
+            margin: 0;
+            overflow-wrap: anywhere;
+            font-size: 1.12rem;
+            line-height: 2;
+            white-space: pre-wrap;
+        }
+
+        .sandhi-vichched {
+            display: block;
+            margin-top: 14px;
+            padding: 11px 14px;
+            border-left: 3px solid var(--site-blue);
+            border-radius: 6px;
+            background: rgb(141 169 201 / 13%);
+            color: inherit;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background 150ms ease, border-color 150ms ease;
+        }
+
+        .sandhi-vichched:hover {
+            background: rgb(141 169 201 / 24%);
+            border-left-color: var(--site-navy);
+        }
+
+        .sandhi-vichched:focus-visible {
+            outline: 2px solid var(--site-blue);
+            outline-offset: 3px;
+        }
+
+        .sandhi-title {
+            margin: 0 0 6px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .sandhi-text {
+            margin: 0;
+            color: var(--ink);
+            font-size: 0.99rem;
+            line-height: 1.85;
+            overflow-wrap: anywhere;
+            white-space: pre-wrap;
+        }
+
+        .status {
+            margin: 0;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .status.error { color: #8d3028; }
+
+        @media (max-width: 760px) {
+            .topline { margin-bottom: 28px; }
+            .verse-card { padding: 17px 16px; }
+        }
+    </style>
+    <link rel="stylesheet" href="../../site-theme.css">
+    <link rel="stylesheet" href="../../site-header.css">
+    <link rel="stylesheet" href="../reader-ui.css">
+    <script src="../../site-header.js" defer></script>
+</head>
+<body class="reader-page">
+    <div data-site-header></div>
+
+    <aside class="sidebar reader-sidebar" id="chapter-sidebar" aria-label="Agni Purana navigation">
+        <a class="brand" href="../../index.html">Sanskriti</a>
+        <h2>अग्निपुराणम्</h2>
+        <p class="sidebar-intro">अध्यायं चयनं कृत्वा पठतु · ३८३ अध्यायाः</p>
+        <nav class="adhyaya-list" id="adhyaya-list" aria-label="Adhyayas"></nav>
+    </aside>
+
+    <main class="reader-main">
+        <div class="topline">
+            <button class="menu-button reader-menu-button" id="menu-button" type="button"
+                    aria-controls="chapter-sidebar" aria-expanded="false">Chapters</button>
+            <a href="../../index.html">Sanskriti</a>
+            <span aria-hidden="true">/</span>
+            <span>Agni Purana</span>
+        </div>
+
+        <header>
+            <p class="eyebrow">अग्निपुराणम्</p>
+            <h1>अग्निपुराणम्</h1>
+            <div class="ornament" aria-hidden="true">✦</div>
+        </header>
+
+        <section aria-labelledby="chapter-title">
+            <div class="chapter-heading">
+                <h2 id="chapter-title">Loading verses…</h2>
+                <span class="verse-count" id="verse-count"></span>
+            </div>
+            <div class="verses" id="verses" aria-live="polite">
+                <p class="status">Loading the Agni Purana...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../reader-ui.js"></script>
+    <script>
+        // Keep this JSON file beside agni_purana_reader.html.
+        const DATA_URL = "001-100.json";
+        const TOTAL_ADHYAYAS = 383;
+        const DEVANAGARI_DIGITS = "०१२३४५६७८९";
+
+        const adhyayaList = document.getElementById("adhyaya-list");
+        const chapterTitle = document.getElementById("chapter-title");
+        const versesContainer = document.getElementById("verses");
+        const verseCount = document.getElementById("verse-count");
+        const menuButton = document.getElementById("menu-button");
+        const readerMenu = SiteReaderUI.initSidebar(
+            document.getElementById("chapter-sidebar"),
+            menuButton
+        );
+
+        let chapterDataPromise = null;
+        let activeRequest = 0;
+
+        function toDevanagariNumber(number) {
+            return String(number)
+                .padStart(3, "0")
+                .replace(/[0-9]/g, digit => DEVANAGARI_DIGITS[Number(digit)]);
+        }
+
+        function getAdhyayaLabel(chapterId) {
+            return `अध्यायः ${chapterId}`;
+        }
+
+        function showStatus(message, isError = false) {
+            SiteReaderUI.renderStatus(versesContainer, message, { error: isError });
+            verseCount.textContent = "";
+        }
+
+        async function loadChapterData() {
+            if (!chapterDataPromise) {
+                chapterDataPromise = SiteReaderUI.loadJson(
+                    DATA_URL,
+                    value => Array.isArray(value)
+                ).then(chapters => {
+                    const chapterMap = new Map();
+                    chapters.forEach(chapter => {
+                        const chapterId = String(chapter?.["अध्यायः"] ?? "");
+                        if (chapterId) chapterMap.set(chapterId, chapter);
+                    });
+                    return chapterMap;
+                }).catch(error => {
+                    chapterDataPromise = null;
+                    throw error;
+                });
+            }
+            return chapterDataPromise;
+        }
+
+        function makeSandhiVichchedSection(sandhiVichched, sanskrit) {
+            const text = String(sandhiVichched ?? "").trim();
+            const verse = String(sanskrit ?? "").trim();
+            if (!text) return null;
+
+            // ChatGPT opens in a new tab with the verse-specific question pre-filled.
+            const prompt = [
+                "Give the word-by-word meaning in Bengali of this Sanskrit verse from the Agni Purana.",
+                "Use the supplied sandhi-vicched to identify the words. For every word, in verse order, provide its form as it appears, its split form where applicable, grammatical analysis (case, number, gender, or verb form as applicable), and its meaning. Do not omit any word. Then provide a literal translation and the overall meaning.",
+                "",
+                "Original Sanskrit verse:",
+                verse,
+                "",
+                "Sandhi-vicched:",
+                text
+            ].join("\n");
+
+            const section = document.createElement("a");
+            section.className = "sandhi-vichched";
+            section.href = `https://chatgpt.com/?q=${encodeURIComponent(prompt)}`;
+            section.target = "_blank";
+            section.rel = "noopener noreferrer";
+            section.title = "Open ChatGPT for the word-by-word meaning of this verse";
+            section.setAttribute("aria-label", "Ask ChatGPT for the word-by-word meaning of this verse");
+
+            const heading = document.createElement("p");
+            heading.className = "sandhi-title";
+            heading.textContent = "Sandhi Vichched · Click for word-by-word meaning";
+
+            const paragraph = document.createElement("p");
+            paragraph.className = "sandhi-text";
+            paragraph.textContent = text;
+
+            section.append(heading, paragraph);
+            return section;
+        }
+
+        function makeVerseCard(verseObject) {
+            const card = document.createElement("article");
+            card.className = "verse-card";
+
+            const paragraph = document.createElement("p");
+            paragraph.className = "verse-text";
+            paragraph.textContent = String(verseObject?.sanskrit ?? "");
+            card.append(paragraph);
+
+            const sandhiSection = makeSandhiVichchedSection(verseObject?.sandhi_vicched, verseObject?.sanskrit);
+            if (sandhiSection) card.append(sandhiSection);
+
+            return card;
+        }
+
+        function setActiveAdhyayaButton(chapterId) {
+            SiteReaderUI.setCurrent(adhyayaList, ".adhyaya-button", button =>
+                button.dataset.chapterId === chapterId
+            );
+        }
+
+        async function showAdhyaya(chapterNumber) {
+            const requestId = ++activeRequest;
+            const chapterId = toDevanagariNumber(chapterNumber);
+            const label = getAdhyayaLabel(chapterId);
+
+            setActiveAdhyayaButton(chapterId);
+            chapterTitle.textContent = label;
+            showStatus("Loading adhyaya…");
+
+            try {
+                const chapters = await loadChapterData();
+                if (requestId !== activeRequest) return;
+
+                const adhyaya = chapters.get(chapterId);
+                if (!adhyaya) {
+                    showStatus("Content not available for this chapter yet.");
+                    return;
+                }
+
+                const verses = Array.isArray(adhyaya.verses) ? adhyaya.verses : [];
+                if (verses.length === 0) {
+                    showStatus("No verses found in this adhyaya.");
+                    return;
+                }
+
+                const fragment = document.createDocumentFragment();
+                verses.forEach(verse => fragment.append(makeVerseCard(verse)));
+
+                versesContainer.replaceChildren(fragment);
+                verseCount.textContent = `${verses.length} verses`;
+                chapterTitle.textContent = getAdhyayaLabel(
+                    String(adhyaya["अध्यायः"] ?? chapterId)
+                );
+            } catch (error) {
+                if (requestId !== activeRequest) return;
+                console.error(error);
+                const hint = window.location.protocol === "file:"
+                    ? " Open this page through a local web server (http://localhost) so the browser can load the JSON file."
+                    : " Check that agni_purana_001-050.json is in the same folder as this HTML file.";
+                showStatus(`Unable to load the Agni Purana JSON.${hint}`, true);
+            }
+        }
+
+        function buildSidebar() {
+            const fragment = document.createDocumentFragment();
+
+            for (let chapterNumber = 1; chapterNumber <= TOTAL_ADHYAYAS; chapterNumber++) {
+                const chapterId = toDevanagariNumber(chapterNumber);
+                const button = document.createElement("button");
+                button.className = "adhyaya-button";
+                button.type = "button";
+                button.dataset.chapterId = chapterId;
+                button.textContent = getAdhyayaLabel(chapterId);
+                button.addEventListener("click", () => {
+                    showAdhyaya(chapterNumber);
+                    readerMenu.close();
+                });
+                fragment.append(button);
+            }
+
+            adhyayaList.replaceChildren(fragment);
+        }
+
+        buildSidebar();
+        showAdhyaya(1);
+    </script>
+</body>
+</html>

@@ -219,44 +219,45 @@
         }
 
         .sandhi-vichched {
+            display: block;
             margin-top: 14px;
-            padding-top: 12px;
-            border-top: 1px solid var(--line);
+            padding: 11px 14px;
+            border-left: 3px solid var(--site-blue);
+            border-radius: 6px;
+            background: rgb(141 169 201 / 13%);
+            color: inherit;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background 150ms ease, border-color 150ms ease;
+        }
+
+        .sandhi-vichched:hover {
+            background: rgb(141 169 201 / 24%);
+            border-left-color: var(--site-navy);
+        }
+
+        .sandhi-vichched:focus-visible {
+            outline: 2px solid var(--site-blue);
+            outline-offset: 3px;
         }
 
         .sandhi-title {
-            margin: 0 0 8px;
+            margin: 0 0 6px;
             color: var(--muted);
             font-family: Arial, sans-serif;
-            font-size: 0.78rem;
+            font-size: 0.74rem;
             font-weight: 700;
             letter-spacing: 0.08em;
             text-transform: uppercase;
         }
 
-        .sandhi-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px 14px;
+        .sandhi-text {
             margin: 0;
-            padding: 0;
-            list-style: none;
-        }
-
-        .sandhi-item {
-            font-size: 0.96rem;
-            line-height: 1.5;
-        }
-
-        .sandhi-word {
-            font-weight: 600;
-            color: var(--site-navy);
-        }
-
-        .sandhi-meaning {
-            color: var(--muted);
-            font-family: Arial, sans-serif;
-            font-size: 0.86rem;
+            color: var(--ink);
+            font-size: 0.99rem;
+            line-height: 1.85;
+            overflow-wrap: anywhere;
+            white-space: pre-wrap;
         }
 
         .status {
@@ -271,6 +272,17 @@
         @media (max-width: 760px) {
             .topline { margin-bottom: 28px; }
             .verse-card { padding: 17px 16px; }
+        }
+    
+        :root { --site-text:#243247; --site-muted:#64748b; --site-bg:#f8fafc; --site-surface:#fff; --site-border:#dbe3ed; --site-navy:#18334f; --site-navy-deep:#10253b; --site-blue:#527da8; --site-blue-soft:#c8d9eb; --site-shadow:0 2px 8px #00000008; }
+        .reader-sidebar { position:fixed; inset:0 auto 0 0; width:270px; overflow:auto; background:var(--sidebar); color:white; padding:24px 16px; z-index:10; }
+        .reader-main { margin-left:270px; padding:36px clamp(20px,5vw,72px); max-width:1200px; }
+        .reader-menu-button { display:none; }
+        @media(max-width:760px) {
+            .reader-sidebar { display:none; }
+            .reader-sidebar.local-open { display:block; }
+            .reader-main { margin-left:0; padding:20px; }
+            .reader-menu-button { display:inline-block; position:relative; z-index:11; }
         }
     </style>
     <link rel="stylesheet" href="../../site-theme.css">
@@ -317,13 +329,13 @@
     <script src="../reader-ui.js"></script>
     <script>
         const kandas = [
-            { file: "01", title: "बालकाण्डम्" },
-            { file: "02", title: "अयोध्याकाण्डम्" },
-            { file: "03", title: "अरण्यकाण्डम्" },
-            { file: "04", title: "किष्किन्धाकाण्डम्" },
-            { file: "05", title: "सुन्दरकाण्डम्" },
-            { file: "06", title: "युद्धकाण्डम्" },
-            { file: "07", title: "उत्तरकाण्डम्" }
+            { file: "01_balakanda", title: "बालकाण्डम्" },
+            { file: "02_ayodhyakanda", title: "अयोध्याकाण्डम्" },
+            { file: "03_aranyakanda", title: "अरण्यकाण्डम्" },
+            { file: "04_kishkindhakanda", title: "किष्किन्धाकाण्डम्" },
+            { file: "05_sundarakanda", title: "सुन्दरकाण्डम्" },
+            { file: "06_yuddhakanda", title: "युद्धकाण्डम्" },
+            { file: "07_uttarakanda", title: "उत्तरकाण्डम्" }
         ];
 
         const kandaList = document.getElementById("kanda-list");
@@ -331,7 +343,34 @@
         const versesContainer = document.getElementById("verses");
         const verseCount = document.getElementById("verse-count");
         const menuButton = document.getElementById("menu-button");
-        const readerMenu = SiteReaderUI.initSidebar(document.getElementById("chapter-sidebar"), menuButton);
+        const readerUI = window.SiteReaderUI ?? {
+            initSidebar(sidebar, button) {
+                const close = () => { sidebar.classList.remove("local-open"); button.setAttribute("aria-expanded", "false"); };
+                button.addEventListener("click", () => {
+                    const open = sidebar.classList.toggle("local-open");
+                    button.setAttribute("aria-expanded", String(open));
+                });
+                return { close };
+            },
+            renderStatus(container, message, { error } = {}) {
+                const p = document.createElement("p"); p.className = error ? "status error" : "status";
+                p.textContent = message; container.replaceChildren(p);
+            },
+            setCurrent(container, selector, predicate) {
+                container.querySelectorAll(selector).forEach(button => {
+                    if (predicate(button)) button.setAttribute("aria-current", "page");
+                    else button.removeAttribute("aria-current");
+                });
+            },
+            async loadJson(url, validate) {
+                const response = await fetch(url);
+                if (!response.ok) throw new Error(`HTTP ${response.status}: ${url}`);
+                const data = await response.json();
+                if (!validate(data)) throw new Error(`Invalid JSON structure: ${url}`);
+                return data;
+            }
+        };
+        const readerMenu = readerUI.initSidebar(document.getElementById("chapter-sidebar"), menuButton);
 
         const kandaDataCache = new Map();
         let activeKandaFile = null;
@@ -339,7 +378,7 @@
         let currentRequest = null;
 
         function showStatus(message, isError = false) {
-            SiteReaderUI.renderStatus(versesContainer, message, { error: isError });
+            readerUI.renderStatus(versesContainer, message, { error: isError });
             verseCount.textContent = "";
         }
 
@@ -347,49 +386,50 @@
             if (sarga.title && sarga.title !== String(sarga.sarga)) {
                 return sarga.title;
             }
-            return `सर्गः ${sarga.sarga ?? sarga.adhyaya ?? ""}`.trim();
+            return `सर्गः ${sarga["सर्गः"] ?? sarga.sarga ?? sarga.adhyaya ?? ""}`.trim();
         }
 
         function getSargasArray(data) {
+            if (Array.isArray(data)) return data;
             if (Array.isArray(data?.sargas)) return data.sargas;
             if (Array.isArray(data?.adhyayas)) return data.adhyayas;
             return null;
         }
 
-        function makeSandhiVichchedSection(sandhiVichched) {
-            const section = document.createElement("div");
+        function makeSandhiVichchedSection(sandhiVichched, sanskrit) {
+            const text = String(sandhiVichched ?? "").trim();
+            const verse = String(sanskrit ?? "").trim();
+            if (!text) return null;
+
+            // ChatGPT opens in a new tab with the verse-specific question pre-filled.
+            const prompt = [
+                "Give the word-by-word meaning in Bengali of this Sanskrit verse from the Ramayana.",
+                "Use the supplied sandhi-vicched to identify the words. For every word, in verse order, provide its form as it appears, its split form where applicable, grammatical analysis (case, number, gender, or verb form as applicable), and its meaning. Do not omit any word. Then provide a literal translation and the overall meaning.",
+                "",
+                "Original Sanskrit verse:",
+                verse,
+                "",
+                "Sandhi-vicched:",
+                text
+            ].join("\n");
+
+            const section = document.createElement("a");
             section.className = "sandhi-vichched";
+            section.href = `https://chatgpt.com/?q=${encodeURIComponent(prompt)}`;
+            section.target = "_blank";
+            section.rel = "noopener noreferrer";
+            section.title = "Open ChatGPT for the word-by-word meaning of this verse";
+            section.setAttribute("aria-label", "Ask ChatGPT for the word-by-word meaning of this verse");
 
             const heading = document.createElement("p");
             heading.className = "sandhi-title";
-            heading.textContent = "Sandhi Vichched";
-            section.append(heading);
+            heading.textContent = "Sandhi Vichched · Click for word-by-word meaning";
 
-            const list = document.createElement("ul");
-            list.className = "sandhi-list";
+            const paragraph = document.createElement("p");
+            paragraph.className = "sandhi-text";
+            paragraph.textContent = text;
 
-            sandhiVichched.forEach((entry) => {
-                if (!entry || typeof entry !== "object") return;
-
-                const item = document.createElement("li");
-                item.className = "sandhi-item";
-
-                const wordSpan = document.createElement("span");
-                wordSpan.className = "sandhi-word";
-                wordSpan.textContent = String(entry.word ?? "");
-                item.append(wordSpan);
-
-                if (entry.meaning) {
-                    const meaningSpan = document.createElement("span");
-                    meaningSpan.className = "sandhi-meaning";
-                    meaningSpan.textContent = ` — ${String(entry.meaning)}`;
-                    item.append(meaningSpan);
-                }
-
-                list.append(item);
-            });
-
-            section.append(list);
+            section.append(heading, paragraph);
             return section;
         }
 
@@ -399,23 +439,17 @@
 
             const paragraph = document.createElement("p");
             paragraph.className = "verse-text";
-
-            const lines = Array.isArray(verseObject.verse)
-                ? verseObject.verse
-                : [String(verseObject.verse ?? "")];
-
-            paragraph.textContent = lines.join("\n");
+            paragraph.textContent = String(verseObject?.sanskrit ?? "");
             card.append(paragraph);
 
-            if (Array.isArray(verseObject.sandhi_vichched) && verseObject.sandhi_vichched.length > 0) {
-                card.append(makeSandhiVichchedSection(verseObject.sandhi_vichched));
-            }
+            const sandhiSection = makeSandhiVichchedSection(verseObject?.sandhi_vichhed ?? verseObject?.sandhi_vicched ?? verseObject?.sandhi_vichched, verseObject?.sanskrit);
+            if (sandhiSection) card.append(sandhiSection);
 
             return card;
         }
 
         function setActiveSargaButton(kandaFile, sargaIndex) {
-            SiteReaderUI.setCurrent(kandaList, ".sarga-button", (button) =>
+            readerUI.setCurrent(kandaList, ".sarga-button", (button) =>
                 button.dataset.kandaFile === kandaFile
                 && Number(button.dataset.sargaIndex) === sargaIndex);
         }
@@ -431,8 +465,10 @@
                 return globalData;
             }
 
-            const data = await SiteReaderUI.loadJson(`${kanda.file}.json`,
-                (value) => getSargasArray(value) !== null);
+            const response = await fetch(`${kanda.file}.json`);
+            if (!response.ok) throw new Error(`HTTP ${response.status}: ${kanda.file}.json`);
+            const data = await response.json();
+            if (!getSargasArray(data)) throw new Error("Invalid Kanda JSON structure.");
 
             kandaDataCache.set(kanda.file, data);
             return data;
@@ -487,7 +523,7 @@
                 if (requestSignal.aborted) return;
                 console.error(error);
                 const hint = window.location.protocol === "file:"
-                    ? " (Opening via file:// blocks automatic fetch() of ramayana/01.json in most browsers—serve over http://localhost to fetch JSON automatically.)"
+                    ? " (Opening via file:// blocks automatic fetch() of the JSON files in most browsers—serve over http://localhost to fetch JSON automatically.)"
                     : "";
                 showStatus(`Unable to load ${getSargaLabel({ sarga: sargaIndex + 1 })}.${hint}`, true);
             }
@@ -532,6 +568,7 @@
 
                     if (kandaDataCache.has(kanda.file)) {
                         populateSargas(kanda, kandaDataCache.get(kanda.file), sargaList);
+                        if (activeKandaFile !== kanda.file) showSarga(kanda, 0);
                         return;
                     }
 

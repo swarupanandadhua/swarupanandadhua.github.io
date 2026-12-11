@@ -18,17 +18,27 @@ headerMount.outerHTML = `
             <ul>
                 <li>
                     <details class="site-dropdown">
+                        <summary>Purana</summary>
+                        <ul class="site-dropdown-menu">
+                            <li><a href="${siteUrl("sanskrit/shrimad_bhagavadam/shrimad_bhagavadam.html")}">Shrimad Bhagavadam</a></li>
+                            <li><a href="${siteUrl("sanskrit/agni_purana/agni_purana.html")}">Agni Purana</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li>
+                    <details class="site-dropdown">
                         <summary>Sanskrit</summary>
                         <ul class="site-dropdown-menu">
+                            <li><a href="${siteUrl("sanskrit/yoga/yoga.html")}">Yoga</a></li>
+                            <li><a href="${siteUrl("sanskrit/gita/gita.html")}">Gita</a></li>
                             <li><a href="${siteUrl("sanskrit/vyakarana/vyakarana.html")}">Vyakarana</a></li>
                             <li><a href="${siteUrl("sanskrit/veda/veda.html")}">Veda</a></li>
                             <li><a href="${siteUrl("sanskrit/stories/agastya.html")}">Agastya</a></li>
                             <li><a href="${siteUrl("sanskrit/stories/mahabharata_stories.html")}">Mahabharata Stories</a></li>
                             <li><a href="${siteUrl("sanskrit/stories/ramayana_stories.html")}">Ramayana Stories</a></li>
-                            <li><a href="${siteUrl("sanskrit/bhagvad_gita.html")}">Bhagavad Gita</a></li>
                             <li><a href="${siteUrl("sanskrit/ramayana/ramayana.html")}">Ramayana</a></li>
+                            <li><a href="${siteUrl("sanskrit/brihat_parashara_hora_shastram.html")}">Brihat Parashara Hora Shastram</a></li>
                             <li><a href="${siteUrl("sanskrit/mahabharata/mahabharata.html")}">Mahabharata</a></li>
-                            <li><a href="${siteUrl("sanskrit/shiva_samhita.html")}">Shiva Samhita</a></li>
                             <li><a href="${siteUrl("sanskrit/stotram.html")}">Stotram</a></li>
                         </ul>
                     </details>

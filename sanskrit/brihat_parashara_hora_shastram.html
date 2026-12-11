@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read the Sanskrit verses of the Brihat Parashara Hora Shastram, organized by Adhyaya.">
+    <title>Brihat Parashara Hora Shastram | Sanskriti</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --ink: var(--site-text);
+            --muted: var(--site-muted);
+            --paper: var(--site-bg);
+            --card: var(--site-surface);
+            --line: var(--site-border);
+            --sidebar: var(--site-navy);
+            --sidebar-muted: var(--site-blue-soft);
+            --serif: "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: var(--serif);
+        }
+
+        .brand {
+            margin: 0 0 30px 5px;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        .sidebar h2 {
+            margin: 0 0 7px 5px;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .sidebar-intro {
+            margin: 0 5px 20px;
+            color: var(--sidebar-muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+            line-height: 1.5;
+        }
+
+        .adhyaya-list {
+            display: grid;
+            align-content: start;
+            gap: 3px;
+            max-height: calc(100vh - 190px);
+            overflow-y: auto;
+            padding-right: 5px;
+        }
+
+        .adhyaya-button {
+            width: 100%;
+            padding: 8px 9px;
+            border: 1px solid transparent;
+            border-radius: 6px;
+            background: transparent;
+            color: var(--sidebar-muted);
+            cursor: pointer;
+            font: inherit;
+            font-size: 0.91rem;
+            text-align: left;
+        }
+
+        .adhyaya-button:hover,
+        .adhyaya-button[aria-current="page"] {
+            border-color: #8da9c9;
+            background: var(--site-navy-deep);
+            color: #fff;
+        }
+
+        .topline {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 32px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+        }
+
+        .topline a {
+            color: var(--site-navy);
+            text-decoration: none;
+        }
+
+        .topline a:hover { text-decoration: underline; }
+
+        .eyebrow {
+            margin: 0 0 10px;
+            color: var(--site-navy);
+            font-family: Arial, sans-serif;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 600;
+            line-height: 1.35;
+        }
+
+        .ornament {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 24px 0 28px;
+            color: var(--site-blue);
+        }
+
+        .ornament::before,
+        .ornament::after {
+            width: 44px;
+            height: 1px;
+            background: var(--line);
+            content: "";
+        }
+
+        .chapter-heading {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .chapter-heading h2 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .verse-count {
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            white-space: nowrap;
+        }
+
+        .verses {
+            display: grid;
+            gap: 14px;
+        }
+
+        .verse-card {
+            padding: 19px 24px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: var(--card);
+            box-shadow: var(--site-shadow);
+        }
+
+        .verse-text {
+            margin: 0;
+            overflow-wrap: anywhere;
+            font-size: 1.12rem;
+            line-height: 2;
+            white-space: pre-wrap;
+        }
+
+        .sandhi-vichched {
+            display: block;
+            margin-top: 14px;
+            padding: 11px 14px;
+            border-left: 3px solid var(--site-blue);
+            border-radius: 6px;
+            background: rgb(141 169 201 / 13%);
+            color: inherit;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background 150ms ease, border-color 150ms ease;
+        }
+
+        .sandhi-vichched:hover {
+            background: rgb(141 169 201 / 24%);
+            border-left-color: var(--site-navy);
+        }
+
+        .sandhi-vichched:focus-visible {
+            outline: 2px solid var(--site-blue);
+            outline-offset: 3px;
+        }
+
+        .sandhi-title {
+            margin: 0 0 6px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .sandhi-text {
+            margin: 0;
+            color: var(--ink);
+            font-size: 0.99rem;
+            line-height: 1.85;
+            overflow-wrap: anywhere;
+            white-space: pre-wrap;
+        }
+
+        .status {
+            margin: 0;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .status.error { color: #8d3028; }
+
+        @media (max-width: 760px) {
+            .topline { margin-bottom: 28px; }
+            .verse-card { padding: 17px 16px; }
+        }
+    </style>
+    <link rel="stylesheet" href="../site-theme.css">
+    <link rel="stylesheet" href="../site-header.css">
+    <link rel="stylesheet" href="reader-ui.css">
+    <script src="../site-header.js" defer></script>
+</head>
+<body class="reader-page">
+    <div data-site-header></div>
+
+    <aside class="sidebar reader-sidebar" id="chapter-sidebar" aria-label="Brihat Parashara Hora Shastram navigation">
+        <a class="brand" href="../index.html">Sanskriti</a>
+        <h2>बृहत्पाराशरहोराशास्त्रम्</h2>
+        <p class="sidebar-intro">अध्यायं चयनं कृत्वा पठतु · ९७ अध्यायाः</p>
+        <nav class="adhyaya-list" id="adhyaya-list" aria-label="Adhyayas"></nav>
+    </aside>
+
+    <main class="reader-main">
+        <div class="topline">
+            <button class="menu-button reader-menu-button" id="menu-button" type="button"
+                    aria-controls="chapter-sidebar" aria-expanded="false">Chapters</button>
+            <a href="../index.html">Sanskriti</a>
+            <span aria-hidden="true">/</span>
+            <span>Brihat Parashara Hora Shastram</span>
+        </div>
+
+        <header>
+            <p class="eyebrow">बृहत्पाराशरहोराशास्त्रम्</p>
+            <h1>बृहत्पाराशरहोराशास्त्रम्</h1>
+            <h3>॥ ॐ श्रीगणेशाय नमः ॥</h3>
+            <h4>गजाननं भूतगणादिसेवितं कपित्थजम्बूफलसारभक्षणम् ।</h4>
+            <h4>उमासुतं शोकविनाशकारणं नमामि विघ्नेश्वरपादपङ्कजम् ॥</h4>
+
+            <div class="ornament" aria-hidden="true">✦</div>
+        </header>
+
+        <section aria-labelledby="chapter-title">
+            <div class="chapter-heading">
+                <h2 id="chapter-title">Loading verses…</h2>
+                <span class="verse-count" id="verse-count"></span>
+            </div>
+
+            <div class="verses" id="verses" aria-live="polite">
+                <p class="status">Loading the Brihat Parashara Hora Shastram...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="reader-ui.js"></script>
+    <script>
+        // Keep this JSON file beside brihat_parashara_hora_shastram.html.
+        const DATA_URL = "brihat_parashara_hora_shastram.json";
+        const TOTAL_ADHYAYAS = 97;
+        const CHAPTER_LABELS = ["१ - सृष्टिक्रमकथनाध्यायः", "२ - अथावतारकथनाध्यायः", "३ - अथ ग्रहगुणस्वरूपाध्यायः", "४ - अथ राशिस्वरूपाध्यायः", "५ - अथ विशेषलग्नाध्यायः", "६ - अथ षोडशवर्गाध्यायः", "७ - अथ वर्गविवेकाध्यायः", "८ - अथ राशिदृष्टिकथनाध्यायः", "९ - अथारिष्टाध्यायः", "१० - अथाऽरिष्टभङ्गाध्यायः", "११ - अथ भावविवेकाध्यायः", "१२ - अथ तनुभावफलाध्यायः", "१३ - अथ धनभावफलाध्यायः", "१४ - अथ सहजभावफलाध्यायः", "१५ - अथ सुखभावफलाध्यायः", "१६ - अथ पञ्चमभावफलाध्यायः", "१७ - अथ षष्ठभावफलाध्यायः", "१८ - अथ जायाभावफलाध्यायः", "१९ - अथ आयुर्भावफलाध्यायः", "२० - अथ भाग्यभावफलाध्यायः", "२१ - अथ कर्मभावफलाध्यायः", "२२ - अथ लाभभावफलाध्यायः", "२३ - अथ व्ययभावफलाध्यायः", "२४ - अथ भावेशफलाध्यायः", "२५ - अथाऽप्रकाशग्रहफलाध्यायः", "२६ - अथे ग्रहस्फुटदृष्टिकथनाध्ययाः", "२७ - अथ स्पष्टबलाध्यायः", "२८ - अथेष्टकष्टाध्यायः", "२९ - अथ पदाध्यायः", "३० - अथोपपदाध्यायः", "३१ - अथाऽर्गलाध्यायः", "३२ - अथ कारकाध्यायः", "३३ - अथ कारकांशफलाध्यायः", "३४ - अथ योगकारकाध्यायः", "३५ - अथ नाभसयोगाध्यायः", "३६ - अथ विविधयोगाध्यायः", "३७ - अथ चन्द्रयोगाध्यायः", "३८ - अथ रवियोगाध्यायः", "३९ - अथ राजयोगाध्यायः", "४० - अथ राजसम्बन्धयोगाध्यायः", "४१ - अथ विशेषधनयोगाऽध्यायः", "४२ - अथ दारिद्र्ययोगाध्यायः", "४३ - अथायुर्दायाध्यायः", "४४ - अथ मारकभेदाध्यायः", "४५ - अथ ग्रहावस्थाध्यायः", "४६ - अथ दशाध्याय", "४७ - अथ दशाफलाद्यायः", "४८ - अथ विशेषनक्षत्रदशाफलाध्यायः", "४९ - अथ कालचक्रदशाफलाध्यायः", "५० - अथ चरादिदशाफलाध्यायः", "५१ - अथाऽन्तर्दशाध्यायः", "५२ - अथ विंशोत्तरीमतेन सूर्यदशान्तर्दशाफलाध्यायः", "५३ - अथ चन्द्रान्तर्दशाफलाध्यायः", "५४ - अथ कुजदशान्तर्दशाफलाध्यायः", "५५ - अथ रह्वन्तर्दशाफलाध्यायः", "५६ - अथ जीवान्तर्दशाफलाध्यायः", "५७ - अथ शन्यन्तर्दशाफलाध्यायः", "५८ - अथ बुधान्तर्दशाफलाध्यायः", "५९ - अथ केत्वन्तर्दशाफलाध्यायः", "६० - अथ शुक्रान्तर्दशाफलाध्यायः", "६१ - अथ प्रत्यन्तर्दशाफलाध्यायः", "६२ - अथ सूक्ष्मान्तर्दशाध्यायः", "६३ - अथ प्राणदशाफलाध्यायः", "६४ - अथ कालचक्रान्तर्दशाफलाध्यायः", "६५ - अथ कालचक्रनवांशदशाफलाध्यायः", "६६ - अथाष्टकवर्गाध्यायः", "६७ - अथ त्रिकोणशोधनाध्यायः", "६८ - अथैकाधिपत्यशोधनाध्यायः", "६९ - अथ पिण्डसाधनाध्यायः", "७० - अथाऽष्टकवर्गफलाध्यायः", "७१ - अथाऽष्टवर्गायुर्दायाध्यायः", "७२ - अथ समुदायाष्टकवर्गाध्यायः", "७३ - अथ रश्मिफलाध्यायः", "७४ - अथ सुदर्शनचक्रफलाध्यायः", "७५ - अथ पंचमहापुरुषलक्षणाध्यायः", "७६ - अथ पंचमहाभूतफलाध्यायः", "७७ - अथ सत्त्वादिगुणफलाध्यायः", "७८ - अथ नष्टजातकाध्यायः", "७९ - अथ प्रव्रज्यायोगाध्यायः", "८० - अथ स्त्रीजातकाध्यायः", "८१ - अथ अंगलक्षणफलाध्यायः", "८२ - अथ तिलादिलांछनफलाध्यायः", "८३ - अथ पूर्वजन्मशापद्योतनाध्यायः", "८४ - अथ ग्रहशान्त्यध्यायः", "८५ - अथऽशुभजन्मकथनाध्यायः", "८६ - अथ दर्शजन्मशान्त्यध्यायः", "८७ - अथ कृष्णचतुर्दशीजन्म शान्त्यध्यायः", "८८ - अथ भर्दावमदुर्योगशान्त्यध्यायः", "८९ - अथैक नक्षत्र जातशान्त्यध्यायः", "९० - अथ संक्रान्तिजन्मशान्त्यध्यायः", "९१ - अथ ग्रहणजातशान्त्यध्यायः", "९२ - अथ गण्डान्तजातशान्त्यध्यायः", "९३ - अथ अभुक्तमूलशान्त्यध्यायः", "९४ - अथ ज्येष्ठादि गण्डशान्त्यध्यायः", "९५ - अथ त्रीतरजन्मशान्त्यध्यायः", "९६ - अथ प्रसवविकारशान्त्यध्यायः", "९७ - अथोपसंहाराध्यायः"];
+        const DEVANAGARI_DIGITS = "०१२३४५६७८९";
+
+        const adhyayaList = document.getElementById("adhyaya-list");
+        const chapterTitle = document.getElementById("chapter-title");
+        const versesContainer = document.getElementById("verses");
+        const verseCount = document.getElementById("verse-count");
+        const menuButton = document.getElementById("menu-button");
+        const readerMenu = window.SiteReaderUI ? SiteReaderUI.initSidebar(
+            document.getElementById("chapter-sidebar"),
+            menuButton
+        ) : { close() {} };
+
+        let chapterDataPromise = null;
+        let activeRequest = 0;
+
+        function toDevanagariNumber(number) {
+            return String(number)
+                
+                .replace(/[0-9]/g, digit => DEVANAGARI_DIGITS[Number(digit)]);
+        }
+
+        function getAdhyayaLabel(chapterId) {
+            return `${CHAPTER_LABELS.find(label => label.split(" - ")[0] === chapterId) ?? chapterId}`;
+        }
+
+        function showStatus(message, isError = false) {
+            const p = document.createElement("p"); p.className = isError ? "status error" : "status"; p.textContent = message; versesContainer.replaceChildren(p);
+            verseCount.textContent = "";
+        }
+
+        async function loadChapterData() {
+            if (!chapterDataPromise) {
+                chapterDataPromise = fetch(DATA_URL).then(response => { if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json(); }).then(chapters => {
+                    const chapterMap = new Map();
+                    chapters.forEach(chapter => {
+                        const chapterId = String(chapter?.["अध्यायः"] ?? "");
+                        if (chapterId) chapterMap.set(chapterId.split(" - ")[0], chapter);
+                    });
+                    return chapterMap;
+                }).catch(error => {
+                    chapterDataPromise = null;
+                    throw error;
+                });
+            }
+            return chapterDataPromise;
+        }
+
+        function makeMeaningLink(sanskrit) {
+            const prompt = "Give the word-by-word meaning in English of this Sanskrit verse from the Brihat Parashara Hora Shastram. Provide sandhi-vicched, grammatical analysis of every word, literal translation and overall meaning. Do not omit any word.\n\n" + sanskrit;
+            const link = document.createElement("a");
+            link.className = "sandhi-vichched sandhi-title";
+            link.href = `https://chatgpt.com/?q=${encodeURIComponent(prompt)}`;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "Ask ChatGPT · Word-by-word meaning";
+            return link;
+        }
+
+        function makeVerseCard(verseObject) {
+            const card = document.createElement("article");
+            card.className = "verse-card";
+
+            const paragraph = document.createElement("p");
+            paragraph.className = "verse-text";
+            paragraph.textContent = String(verseObject?.sanskrit ?? "");
+            card.append(paragraph);
+
+            card.append(makeMeaningLink(paragraph.textContent));
+
+            return card;
+        }
+
+        function setActiveAdhyayaButton(chapterId) {
+            adhyayaList.querySelectorAll(".adhyaya-button").forEach(button => { if (button.dataset.chapterId === chapterId) button.setAttribute("aria-current", "page"); else button.removeAttribute("aria-current"); });
+        }
+
+        async function showAdhyaya(chapterNumber) {
+            const requestId = ++activeRequest;
+            const chapterId = toDevanagariNumber(chapterNumber);
+            const label = getAdhyayaLabel(chapterId);
+
+            setActiveAdhyayaButton(chapterId);
+            chapterTitle.textContent = label;
+            showStatus("Loading adhyaya…");
+
+            try {
+                const chapters = await loadChapterData();
+                if (requestId !== activeRequest) return;
+
+                const adhyaya = chapters.get(chapterId);
+                if (!adhyaya) {
+                    showStatus("Content not available for this chapter yet.");
+                    return;
+                }
+
+                const verses = Array.isArray(adhyaya.verses) ? adhyaya.verses : [];
+                if (verses.length === 0) {
+                    showStatus("No verses found in this adhyaya.");
+                    return;
+                }
+
+                const fragment = document.createDocumentFragment();
+                verses.forEach(verse => fragment.append(makeVerseCard(verse)));
+
+                versesContainer.replaceChildren(fragment);
+                verseCount.textContent = `${verses.length} verses`;
+                chapterTitle.textContent = getAdhyayaLabel(
+                    chapterId
+                );
+            } catch (error) {
+                if (requestId !== activeRequest) return;
+                console.error(error);
+                const hint = window.location.protocol === "file:"
+                    ? " Open this page through a local web server (http://localhost) so the browser can load the JSON file."
+                    : " Check that brihat_parashara_hora_shastram.json is in the same folder as this HTML file.";
+                showStatus(`Unable to load the Brihat Parashara Hora Shastram JSON.${hint}`, true);
+            }
+        }
+
+        function buildSidebar() {
+            const fragment = document.createDocumentFragment();
+
+            for (let chapterNumber = 1; chapterNumber <= TOTAL_ADHYAYAS; chapterNumber++) {
+                const chapterId = toDevanagariNumber(chapterNumber);
+                const button = document.createElement("button");
+                button.className = "adhyaya-button";
+                button.type = "button";
+                button.dataset.chapterId = chapterId;
+                button.textContent = getAdhyayaLabel(chapterId);
+                button.addEventListener("click", () => {
+                    showAdhyaya(chapterNumber);
+                    readerMenu.close();
+                });
+                fragment.append(button);
+            }
+
+            adhyayaList.replaceChildren(fragment);
+        }
+
+        buildSidebar();
+        showAdhyaya(1);
+    </script>
+</body>
+</html>
