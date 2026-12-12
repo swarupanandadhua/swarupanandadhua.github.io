@@ -71,7 +71,7 @@ headerMount.outerHTML = `
                     <details class="site-dropdown">
                         <summary>Bengali</summary>
                         <ul class="site-dropdown-menu">
-                            <li><a href="${siteUrl("sanskrit/stories/stories.html")}">Stories</a></li>
+                            <li><a href="${siteUrl("bengali/bengali_stories.html")}">Bengali Stories</a></li>
                         </ul>
                     </details>
                 </li>

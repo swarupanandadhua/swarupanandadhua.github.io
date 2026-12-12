@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read Bengali stories in Sanskrit and Bengali, organized by book and chapter.">
+    <title>Bengali Stories | Sanskriti</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --ink: var(--site-text);
+            --muted: var(--site-muted);
+            --paper: var(--site-bg);
+            --card: var(--site-surface);
+            --line: var(--site-border);
+            --sidebar: var(--site-navy);
+            --sidebar-muted: var(--site-blue-soft);
+            --serif: "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: var(--serif);
+        }
+
+        .brand {
+            margin: 0 0 30px 5px;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        .sidebar h2 {
+            margin: 0 0 7px 5px;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .sidebar-intro {
+            margin: 0 5px 20px;
+            color: var(--sidebar-muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+            line-height: 1.5;
+        }
+
+        .parva-list {
+            display: grid;
+            align-content: start;
+            gap: 7px;
+        }
+
+        .parva-group {
+            overflow: hidden;
+            border: 1px solid rgb(255 255 255 / 12%);
+            border-radius: 8px;
+        }
+
+        .parva-button {
+            display: flex;
+            width: 100%;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 11px 12px;
+            border: 0;
+            background: transparent;
+            color: #f8fafc;
+            cursor: pointer;
+            font: inherit;
+            text-align: left;
+        }
+
+        .parva-button:hover,
+        .parva-button[aria-expanded="true"] {
+            background: var(--site-navy-deep);
+        }
+
+        .parva-button .chevron {
+            flex: 0 0 auto;
+            font-family: Arial, sans-serif;
+            font-size: 0.85rem;
+            transition: transform 160ms ease;
+        }
+
+        .parva-button[aria-expanded="true"] .chevron {
+            transform: rotate(90deg);
+        }
+
+        .adhyaya-list {
+            display: none;
+            padding: 3px 7px 8px 13px;
+            background: rgb(0 0 0 / 12%);
+        }
+
+        .parva-group.is-expanded .adhyaya-list {
+            display: grid;
+            gap: 3px;
+        }
+
+        .adhyaya-button {
+            width: 100%;
+            padding: 8px 9px;
+            border: 1px solid transparent;
+            border-radius: 6px;
+            background: transparent;
+            color: var(--sidebar-muted);
+            cursor: pointer;
+            font: inherit;
+            font-size: 0.91rem;
+            text-align: left;
+        }
+
+        .adhyaya-button:hover,
+        .adhyaya-button[aria-current="page"] {
+            border-color: #8da9c9;
+            background: var(--site-navy-deep);
+            color: #fff;
+        }
+
+        .topline {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 32px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+        }
+
+        .topline a {
+            color: var(--site-navy);
+            text-decoration: none;
+        }
+
+        .topline a:hover { text-decoration: underline; }
+
+        .eyebrow {
+            margin: 0 0 10px;
+            color: var(--site-navy);
+            font-family: Arial, sans-serif;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 600;
+            line-height: 1.35;
+        }
+
+        .ornament {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 24px 0 28px;
+            color: var(--site-blue);
+        }
+
+        .ornament::before,
+        .ornament::after {
+            width: 44px;
+            height: 1px;
+            background: var(--line);
+            content: "";
+        }
+
+        .chapter-heading {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .chapter-heading h2 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .verse-count {
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            white-space: nowrap;
+        }
+
+        .verses {
+            display: grid;
+            gap: 14px;
+        }
+
+        .verse-card {
+            padding: 19px 24px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: var(--card);
+            box-shadow: var(--site-shadow);
+        }
+
+        .verse-text {
+            margin: 0;
+            overflow-wrap: anywhere;
+            font-size: 1.12rem;
+            line-height: 2;
+            white-space: pre-wrap;
+        }
+
+        .sandhi-vichched {
+            margin-top: 14px;
+            padding-top: 12px;
+            border-top: 1px solid var(--line);
+        }
+
+        .sandhi-title {
+            margin: 0 0 8px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .sandhi-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 14px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .sandhi-item {
+            font-size: 0.96rem;
+            line-height: 1.5;
+        }
+
+        .sandhi-word {
+            font-weight: 600;
+            color: var(--site-navy);
+        }
+
+        .sandhi-meaning {
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.86rem;
+        }
+
+        .status {
+            margin: 0;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .status.error { color: #8d3028; }
+
+        @media (max-width: 760px) {
+            .topline { margin-bottom: 28px; }
+            .verse-card { padding: 17px 16px; }
+        }
+        [lang="bn"] { font-family: "Noto Serif Bengali", "Nirmala UI", "Kohinoor Bangla", serif; }
+        .bengali-text { color: var(--muted); }
+        .parva-button[aria-current="page"] { background: var(--site-navy-deep); }
+        .episode-bengali { display: block; font-size: .85em; margin-top: 4px; }
+        .book-bengali { margin: 6px 0 0; font-size: 1.2rem; }
+    </style>
+    <link rel="stylesheet" href="../site-theme.css">
+    <link rel="stylesheet" href="../site-header.css">
+    <script src="../site-header.js" defer></script>
+    <link rel="stylesheet" href="../reader-ui.css">
+</head>
+<body class="reader-page">
+    <div data-site-header></div>
+
+    <aside class="sidebar reader-sidebar" id="chapter-sidebar" aria-label="Story navigation">
+        <a class="brand" href="../index.html">Sanskriti</a>
+        <h2>कथासङ्ग्रहः</h2>
+        <p class="sidebar-intro">पुस्तकं भागं च चित्वा कथां पठतु</p>
+        <nav class="parva-list" id="parva-list" aria-label="Books and chapters"></nav>
+    </aside>
+
+    <main class="reader-main">
+        <div class="topline">
+            <button class="menu-button reader-menu-button" id="menu-button" type="button"
+                    aria-controls="chapter-sidebar" aria-expanded="false">Books</button>
+            <a href="../index.html">Sanskriti</a>
+            <span aria-hidden="true">/</span>
+            <span>Bengali Stories</span>
+        </div>
+
+        <header>
+            <p class="eyebrow">कथासङ्ग्रहः</p>
+            <h1 id="book-sanskrit">कथासङ्ग्रहः</h1>
+            <p class="book-bengali" id="book-bengali" lang="bn">বাংলা গল্পসমগ্র</p>
+            <div class="ornament" aria-hidden="true">✦</div>
+        </header>
+
+        <section aria-labelledby="chapter-title">
+            <div class="chapter-heading">
+                <h2 id="chapter-title">Loading story…</h2>
+                <span class="verse-count" id="verse-count"></span>
+            </div>
+            <div class="verses" id="verses" aria-live="polite">
+                <p class="status">Loading stories…</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../reader-ui.js"></script>
+    <script>
+        const parvaList = document.getElementById("parva-list");
+        const chapterTitle = document.getElementById("chapter-title");
+        const versesContainer = document.getElementById("verses");
+        const verseCount = document.getElementById("verse-count");
+        const menuButton = document.getElementById("menu-button");
+        const readerMenu = window.SiteReaderUI?.initSidebar(document.getElementById("chapter-sidebar"), menuButton);
+        let books = [];
+
+        function textElement(tag, text, className, lang) {
+            const element = document.createElement(tag);
+            element.textContent = text ?? "";
+            if (className) element.className = className;
+            if (lang) element.lang = lang;
+            return element;
+        }
+
+        function showStatus(message, error = false) {
+            versesContainer.replaceChildren(textElement("p", message, error ? "status error" : "status"));
+            verseCount.textContent = "";
+        }
+
+        function makeParagraphCard(paragraph) {
+            const card = document.createElement("article");
+            card.className = "verse-card";
+            card.append(textElement("p", paragraph.sanskrit, "verse-text", "sa"));
+            const translation = document.createElement("div");
+            translation.className = "sandhi-vichched";
+            translation.append(textElement("p", "বাংলা", "sandhi-title", "bn"));
+            translation.append(textElement("p", paragraph.bengali, "verse-text bengali-text", "bn"));
+            card.append(translation);
+            return card;
+        }
+
+        function bilingualTitle(name) {
+            const title = document.createElement("span");
+            title.append(textElement("span", name.sanskrit, "", "sa"),
+                textElement("span", name.bengali, "episode-bengali", "bn"));
+            return title;
+        }
+
+        function expandBook(index) {
+            parvaList.querySelectorAll(".parva-group").forEach((group, i) => {
+                const expanded = i === index;
+                group.classList.toggle("is-expanded", expanded);
+                group.querySelector(".parva-button").setAttribute("aria-expanded", String(expanded));
+            });
+        }
+
+        function showParva(bookIndex, chapterIndex) {
+            const book = books[bookIndex];
+            const parva = book.parvas[chapterIndex];
+            expandBook(bookIndex);
+            document.getElementById("book-sanskrit").textContent = book.book_name.sanskrit;
+            document.getElementById("book-bengali").textContent = book.book_name.bengali;
+            chapterTitle.replaceChildren(bilingualTitle(parva.parva_name));
+            parvaList.querySelectorAll(".adhyaya-button").forEach(button => {
+                if (+button.dataset.book === bookIndex && +button.dataset.chapter === chapterIndex)
+                    button.setAttribute("aria-current", "page");
+                else button.removeAttribute("aria-current");
+            });
+            if (!parva.paragraphs.length) { showStatus("No paragraphs found in this chapter."); return; }
+            const fragment = document.createDocumentFragment();
+            parva.paragraphs.forEach(paragraph => fragment.append(makeParagraphCard(paragraph)));
+            versesContainer.replaceChildren(fragment);
+            verseCount.textContent = `${parva.paragraphs.length} paragraphs`;
+        }
+
+        function buildSidebar() {
+            parvaList.replaceChildren();
+            books.forEach((book, bi) => {
+                const group = document.createElement("section");
+                group.className = "parva-group";
+                const toggle = document.createElement("button");
+                toggle.className = "parva-button";
+                toggle.type = "button";
+                toggle.setAttribute("aria-expanded", "false");
+                toggle.setAttribute("aria-controls", `book-chapters-${bi}`);
+                const chevron = textElement("span", "›", "chevron");
+                chevron.setAttribute("aria-hidden", "true");
+                toggle.append(bilingualTitle(book.book_name), chevron);
+                const chapters = document.createElement("div");
+                chapters.className = "adhyaya-list";
+                chapters.id = `book-chapters-${bi}`;
+                toggle.addEventListener("click", () => expandBook(group.classList.contains("is-expanded") ? -1 : bi));
+                book.parvas.forEach((parva, ci) => {
+                    const button = document.createElement("button");
+                    button.type = "button";
+                    button.className = "adhyaya-button";
+                    button.dataset.book = bi;
+                    button.dataset.chapter = ci;
+                    button.append(bilingualTitle(parva.parva_name));
+                    button.addEventListener("click", () => {
+                        showParva(bi, ci);
+                        readerMenu?.close();
+                        window.scrollTo(0, 0);
+                    });
+                    chapters.append(button);
+                });
+                if (!book.parvas.length) chapters.append(textElement("p", "No chapters available.", "sidebar-intro"));
+                group.append(toggle, chapters);
+                parvaList.append(group);
+            });
+        }
+
+        function validName(value) {
+            return typeof value?.sanskrit === "string" && typeof value?.bengali === "string";
+        }
+        function validBook(value) {
+            return validName(value?.book_name) && Array.isArray(value.parvas) && value.parvas.every(p =>
+                validName(p?.parva_name) && Array.isArray(p.paragraphs) && p.paragraphs.every(validName));
+        }
+        function normalize(value) {
+            if (validBook(value)) return [value];
+            const list = Array.isArray(value) ? value : value?.books;
+            if (!Array.isArray(list) || !list.every(validBook)) throw new Error("Invalid story JSON structure");
+            return list;
+        }
+        function validLibrary(value) {
+            try { normalize(value); return true; } catch { return false; }
+        }
+        async function init() {
+            try {
+                let data;
+                if (validLibrary(window.BENGALI_STORIES_DATA)) data = window.BENGALI_STORIES_DATA;
+                else if (validLibrary(window.MONER_DOSOR_DATA)) data = window.MONER_DOSOR_DATA;
+                else if (window.SiteReaderUI?.loadJson) data = await SiteReaderUI.loadJson("bengali_stories.json", validLibrary);
+                else {
+                    const response = await fetch("bengali_stories.json");
+                    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                    data = await response.json();
+                }
+                books = normalize(data);
+                buildSidebar();
+                const first = books.findIndex(book => book.parvas.length);
+                if (first >= 0) showParva(first, 0);
+                else { chapterTitle.textContent = "No chapters available"; showStatus("No chapters available."); }
+            } catch (error) {
+                console.error(error);
+                chapterTitle.textContent = "Unable to load stories";
+                showStatus("Check that bengali_stories.json is beside this HTML file." +
+                    (location.protocol === "file:" ? " Open the website through a local HTTP server instead of file://." : ""), true);
+            }
+        }
+        init();
+    </script>
+</body>
+</html>
