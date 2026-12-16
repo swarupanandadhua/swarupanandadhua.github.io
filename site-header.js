@@ -20,8 +20,8 @@ headerMount.outerHTML = `
                     <details class="site-dropdown">
                         <summary>Purana</summary>
                         <ul class="site-dropdown-menu">
-                            <li><a href="${siteUrl("sanskrit/shrimad_bhagavadam/shrimad_bhagavadam.html")}">Shrimad Bhagavadam</a></li>
-                            <li><a href="${siteUrl("sanskrit/agni_purana/agni_purana.html")}">Agni Purana</a></li>
+                            <li><a href="${siteUrl("purana/shrimad_bhagavadam/shrimad_bhagavadam.html")}">Shrimad Bhagavadam</a></li>
+                            <li><a href="${siteUrl("purana/agni_purana/agni_purana.html")}">Agni Purana</a></li>
                         </ul>
                     </details>
                 </li>
@@ -29,16 +29,16 @@ headerMount.outerHTML = `
                     <details class="site-dropdown">
                         <summary>Sanskrit</summary>
                         <ul class="site-dropdown-menu">
-                            <li><a href="${siteUrl("sanskrit/yoga/yoga.html")}">Yoga</a></li>
-                            <li><a href="${siteUrl("sanskrit/gita/gita.html")}">Gita</a></li>
+                            <li><a href="${siteUrl("yoga/yoga.html")}">Yoga</a></li>
+                            <li><a href="${siteUrl("gita/gita.html")}">Gita</a></li>
                             <li><a href="${siteUrl("sanskrit/vyakarana/vyakarana.html")}">Vyakarana</a></li>
-                            <li><a href="${siteUrl("sanskrit/veda/veda.html")}">Veda</a></li>
+                            <li><a href="${siteUrl("veda/veda.html")}">Veda</a></li>
                             <li><a href="${siteUrl("sanskrit/stories/agastya.html")}">Agastya</a></li>
-                            <li><a href="${siteUrl("sanskrit/stories/mahabharata_stories.html")}">Mahabharata Stories</a></li>
-                            <li><a href="${siteUrl("sanskrit/stories/ramayana_stories.html")}">Ramayana Stories</a></li>
-                            <li><a href="${siteUrl("sanskrit/ramayana/ramayana.html")}">Ramayana</a></li>
+                            <li><a href="${siteUrl("epics/mahabharata_stories.html")}">Mahabharata Stories</a></li>
+                            <li><a href="${siteUrl("epics/ramayana_stories.html")}">Ramayana Stories</a></li>
+                            <li><a href="${siteUrl("epics/ramayana.html")}">Ramayana</a></li>
                             <li><a href="${siteUrl("sanskrit/brihat_parashara_hora_shastram.html")}">Brihat Parashara Hora Shastram</a></li>
-                            <li><a href="${siteUrl("sanskrit/mahabharata/mahabharata.html")}">Mahabharata</a></li>
+                            <li><a href="${siteUrl("epics/mahabharata.html")}">Mahabharata</a></li>
                             <li><a href="${siteUrl("sanskrit/stotram.html")}">Stotram</a></li>
                         </ul>
                     </details>
@@ -48,11 +48,10 @@ headerMount.outerHTML = `
                         <summary>Biology</summary>
                         <ul class="site-dropdown-menu">
                             <li><a href="${siteUrl("biology/animal-kingdom-mcq.html")}">Animal Kingdom (MCQ)</a></li>
-                            <li><a href="${siteUrl("biology/biotech-applications.html")}">Biotech Applications</a></li>
-                            <li><a href="${siteUrl("biology/biodiversity-conservation.html")}">Biodiversity Conservation</a></li>
-
-
                             <li><a href="${siteUrl("biology/excretion-mcq.html")}">Excretion (MCQ)</a></li>
+                            
+                            <li><a href="${siteUrl("biology/biotech-applications.html")}">Biotech Applications (Notes)</a></li>
+                            <li><a href="${siteUrl("biology/biodiversity-conservation.html")}">Biodiversity Conservation (Notes)</a></li>
                         </ul>
                     </details>
                 </li>
@@ -60,10 +59,11 @@ headerMount.outerHTML = `
                     <details class="site-dropdown">
                         <summary>Chemistry</summary>
                         <ul class="site-dropdown-menu">
-                            <li><a href="${siteUrl("chemistry/periodic-table-allen.html")}">Periodic Table (ALLEN)</a></li>
-                            <li><a href="${siteUrl("chemistry/chemical-bonding-allen.html")}">Chemical Bonding (ALLEN)</a></li>
-                            <li><a href="${siteUrl("chemistry/p-block.html")}">p-Block</a></li>
-                            <li><a href="${siteUrl("chemistry/d-f-block.html")}">d,f-Block</a></li>
+                            <li><a href="${siteUrl("chemistry/periodic-table-allen.html")}">Periodic Table Questions (ALLEN)</a></li>
+                            <li><a href="${siteUrl("chemistry/chemical-bonding-allen.html")}">Chemical Bonding Questions (ALLEN)</a></li>
+                            <li><a href="${siteUrl("chemistry/p-block-notes.html")}">p-Block (Notes)</a></li>
+                            <li><a href="${siteUrl("chemistry/d-f-block-notes.html")}">d,f-Block (Notes)</a></li>
+                            <li><a href="${siteUrl("chemistry/organic-chemistry-notes.html")}">Organic Chemistry (Notes)</a></li>
                         </ul>
                     </details>
                 </li>
@@ -106,12 +106,63 @@ function closeSiteDropdowns(except = null) {
     }
 }
 
+// Keep desktop dropdowns inside the visible viewport.
+function positionSiteDropdown(dropdown) {
+    const menu = dropdown.querySelector('.site-dropdown-menu');
+    menu.style.left = '';
+    menu.style.right = '';
+    if (siteMobileQuery.matches || !dropdown.open) return;
+    const anchor = dropdown.getBoundingClientRect();
+    const width = menu.getBoundingClientRect().width;
+    const viewport = document.documentElement.clientWidth;
+    const gutter = 8;
+    let left = anchor.left;
+    if (left + width > viewport - gutter) left = anchor.right - width;
+    left = Math.max(gutter, Math.min(left, viewport - gutter - width));
+    const parent = menu.offsetParent;
+    if (!parent) return;
+    const origin = parent.getBoundingClientRect().left + parent.clientLeft;
+    menu.style.left = `${left - origin}px`;
+    menu.style.right = 'auto';
+}
+
+window.addEventListener('resize', () => {
+    siteDropdowns.forEach(positionSiteDropdown);
+});
+
 for (const dropdown of siteDropdowns) {
     const summary = dropdown.querySelector("summary");
     summary.setAttribute("aria-expanded", String(dropdown.open));
+    const hoverEnabled = (event) =>
+        !siteMobileQuery.matches && event.pointerType === "mouse";
+
+    dropdown.addEventListener("pointerenter", (event) => {
+        if (!hoverEnabled(event)) return;
+        closeSiteDropdowns(dropdown);
+        dropdown.open = true;
+        positionSiteDropdown(dropdown);
+    });
+
+    dropdown.addEventListener("pointerleave", (event) => {
+        if (hoverEnabled(event)) dropdown.open = false;
+    });
+
+    summary.addEventListener("click", (event) => {
+        if (!siteMobileQuery.matches && event.detail > 0 &&
+            event.pointerType === "mouse") {
+            event.preventDefault();
+            closeSiteDropdowns(dropdown);
+            dropdown.open = true;
+        positionSiteDropdown(dropdown);
+        }
+    });
+
     dropdown.addEventListener("toggle", () => {
         summary.setAttribute("aria-expanded", String(dropdown.open));
-        if (dropdown.open) closeSiteDropdowns(dropdown);
+        if (dropdown.open) {
+            closeSiteDropdowns(dropdown);
+            positionSiteDropdown(dropdown);
+        }
     });
 }
 
@@ -160,6 +211,8 @@ siteNavigation.addEventListener("click", (event) => {
 });
 
 siteMobileQuery.addEventListener("change", () => {
+    closeSiteDropdowns();
+    siteDropdowns.forEach(positionSiteDropdown);
     setSiteMenuOpen(false);
 });
 

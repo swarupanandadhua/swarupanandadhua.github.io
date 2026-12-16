@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width,initial-scale=1" name="viewport" />
+  <title>Organic Chemistry</title>
+  <link href="../site-theme.css" rel="stylesheet" />
+  <link href="../site-header.css" rel="stylesheet" />
+  <script defer="" src="../site-header.js"></script>
+  <style>
+    :root {
+      --bg: var(--site-bg, #f3f6fb);
+      --surface: var(--site-surface, #ffffff);
+      --navy: var(--site-navy, #14263d);
+      --blue: var(--site-blue, #2b527b);
+      --blue-soft: var(--site-blue-soft, #e8eff7);
+      --border: var(--site-border, #d7e0eb);
+      --text: var(--site-text, #202a38);
+      --muted: #55657a;
+      --accent-in: #0d7a5f;
+      --accent-out: #1d5bbf;
+      --accent-active: #d95d1e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 14.5px/1.55 system-ui, -apple-system, sans-serif;
+    }
+    .organic-layout {
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      align-items: start;
+    }
+    .organic-nav {
+      position: sticky;
+      top: var(--site-header-height, 48px);
+      height: calc(100vh - var(--site-header-height, 48px));
+      overflow: auto;
+      background: var(--navy);
+      padding: 18px 12px;
+      color: #fff;
+    }
+    .organic-nav strong {
+      display: block;
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+      padding: 0 6px;
+      letter-spacing: 0.02em;
+    }
+    .organic-nav a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      border: 1px solid #ffffff26;
+      border-radius: 7px;
+      padding: 8px 10px;
+      margin: 5px 0;
+      font-size: 0.86rem;
+      transition: background 0.15s;
+    }
+    .organic-nav a:hover, .organic-nav a:focus {
+      background: var(--blue);
+    }
+    .organic-toggle {
+      display: none;
+      margin: 12px;
+      padding: 9px 14px;
+      background: var(--navy);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .organic-main {
+      padding: 20px 24px;
+      max-width: 1360px;
+      min-width: 0;
+    }
+    .organic-main h1 {
+      font-size: 24px;
+      margin: 0 0 14px;
+    }
+    .organic-main section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+      scroll-margin-top: 68px;
+    }
+    .organic-main h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 7px;
+    }
+    .organic-main h3 {
+      margin: 14px 0 6px;
+      font-size: 15px;
+      color: var(--navy);
+    }
+    .organic-main p { margin: 6px 0; }
+    .organic-main table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 8px 0;
+      font-size: 13px;
+    }
+    .organic-main th, .organic-main td {
+      border: 1px solid var(--border);
+      padding: 6px 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .organic-main th {
+      background: var(--navy);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* --- INTERACTIVE REACTION GRAPH --- */
+    .graph-shell {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #f8fafd;
+      overflow: hidden;
+      margin: 10px 0;
+      display: flex;
+      flex-direction: column;
+    }
+    /* Fullscreen Mode (Supports both Native Fullscreen API & CSS Viewport Fallback) */
+    .graph-shell.is-fullscreen,
+    .graph-shell:fullscreen {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      margin: 0;
+      border-radius: 0;
+      border: none;
+      width: 100vw;
+      height: 100vh;
+      background: #f8fafd;
+    }
+    .graph-shell.is-fullscreen .graph-workspace,
+    .graph-shell:fullscreen .graph-workspace {
+      flex: 1;
+      height: calc(100vh - 86px);
+      max-height: none;
+    }
+    .graph-shell.is-fullscreen .graph-viewport,
+    .graph-shell:fullscreen .graph-viewport,
+    .graph-shell.is-fullscreen .graph-inspector,
+    .graph-shell:fullscreen .graph-inspector {
+      max-height: none;
+      height: 100%;
+    }
+
+    .graph-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 14px;
+      background: var(--navy);
+      color: #fff;
+    }
+    .graph-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .graph-tab {
+      background: #ffffff1a;
+      color: #fff;
+      border: 1px solid #ffffff33;
+      border-radius: 6px;
+      padding: 5px 11px;
+      font-size: 12.5px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+    .graph-tab.active {
+      background: #fff;
+      color: var(--navy);
+      font-weight: 700;
+    }
+    .graph-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .graph-search {
+      padding: 5px 9px;
+      border-radius: 6px;
+      border: 1px solid #ffffff44;
+      background: #ffffff18;
+      color: #fff;
+      font-size: 12.5px;
+      width: 185px;
+    }
+    .graph-search::placeholder { color: #cbd6e6; }
+    .graph-btn {
+      background: var(--blue);
+      color: #fff;
+      border: 1px solid #ffffff33;
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 12px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-weight: 500;
+    }
+    .graph-btn:hover { background: #376696; }
+    .graph-btn.btn-fs {
+      background: #1f6f5b;
+      border-color: #ffffff44;
+      font-weight: 600;
+    }
+    .graph-btn.btn-fs:hover { background: #26876f; }
+
+    .graph-legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 6px 14px;
+      background: var(--blue-soft);
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .legend-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .legend-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+
+    .graph-workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 350px;
+      min-height: 600px;
+    }
+    .graph-viewport {
+      position: relative;
+      overflow: auto;
+      background-image: radial-gradient(#cbd6e6 1px, transparent 1px);
+      background-size: 22px 22px;
+      max-height: 700px;
+    }
+    .graph-canvas {
+      position: relative;
+      transform-origin: 0 0;
+      transition: transform 0.12s ease-out;
+    }
+    svg.graph-edges {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    .edge-group {
+      pointer-events: stroke;
+      cursor: pointer;
+      transition: opacity 0.18s;
+    }
+    .edge-path {
+      fill: none;
+      stroke: #7a8fa6;
+      stroke-width: 2;
+      transition: stroke 0.18s, stroke-width 0.18s;
+    }
+    .edge-hit {
+      fill: none;
+      stroke: transparent;
+      stroke-width: 16;
+      pointer-events: stroke;
+    }
+    .edge-pill {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      background: #ffffffed;
+      border: 1px solid #b8c7d9;
+      border-radius: 6px;
+      padding: 3px 7px;
+      font-size: 10.5px;
+      line-height: 1.25;
+      color: var(--navy);
+      cursor: pointer;
+      max-width: 175px;
+      text-align: center;
+      box-shadow: 0 1px 4px rgba(20, 38, 61, 0.09);
+      transition: all 0.18s;
+      z-index: 2;
+    }
+    .edge-pill b { display: block; font-size: 10.5px; }
+    .edge-pill span { color: #3c4f66; font-size: 9.8px; }
+    .edge-pill:hover {
+      border-color: var(--accent-active);
+      z-index: 6;
+      transform: translate(-50%, -50%) scale(1.04);
+    }
+
+    /* Node Cards */
+    .mol-node {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      background: #fff;
+      border: 2px solid #8fa3ba;
+      border-radius: 10px;
+      padding: 7px 11px;
+      min-width: 118px;
+      max-width: 162px;
+      text-align: center;
+      cursor: pointer;
+      box-shadow: 0 2px 7px rgba(20, 38, 61, 0.1);
+      transition: all 0.18s;
+      z-index: 4;
+      user-select: none;
+    }
+    .mol-node:hover {
+      border-color: var(--navy);
+      transform: translate(-50%, -50%) scale(1.04);
+      z-index: 8;
+    }
+    .mol-node svg {
+      width: 66px;
+      height: 56px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      display: block;
+      margin: 0 auto 3px;
+      overflow: visible;
+    }
+    .mol-node svg text {
+      fill: currentColor;
+      stroke: none;
+      font: 700 10px Arial, sans-serif;
+    }
+    .mol-node .node-formula {
+      font-weight: 700;
+      font-size: 12.5px;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+    .mol-node .node-name {
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.25;
+      margin-top: 2px;
+    }
+
+    /* Highlight & Dim States */
+    .graph-canvas.has-selection .mol-node,
+    .graph-canvas.has-selection .edge-group,
+    .graph-canvas.has-selection .edge-pill {
+      opacity: 0.16;
+    }
+    .mol-node.is-selected {
+      opacity: 1 !important;
+      border-color: var(--accent-active);
+      background: #fff8f3;
+      box-shadow: 0 0 0 3px rgba(217, 93, 30, 0.24);
+      z-index: 9;
+    }
+    .mol-node.is-neighbor-out {
+      opacity: 1 !important;
+      border-color: var(--accent-out);
+      background: #f2f7ff;
+    }
+    .mol-node.is-neighbor-in {
+      opacity: 1 !important;
+      border-color: var(--accent-in);
+      background: #f0fbf7;
+    }
+    .edge-group.is-out, .edge-pill.is-out { opacity: 1 !important; z-index: 6; }
+    .edge-group.is-out .edge-path { stroke: var(--accent-out); stroke-width: 2.6; }
+    .edge-pill.is-out { border-color: var(--accent-out); background: #f2f7ff; }
+
+    .edge-group.is-in, .edge-pill.is-in { opacity: 1 !important; z-index: 6; }
+    .edge-group.is-in .edge-path { stroke: var(--accent-in); stroke-width: 2.6; }
+    .edge-pill.is-in { border-color: var(--accent-in); background: #f0fbf7; }
+
+    .edge-group.is-active-edge, .edge-pill.is-active-edge { opacity: 1 !important; z-index: 10; }
+    .edge-group.is-active-edge .edge-path { stroke: var(--accent-active); stroke-width: 3.2; }
+    .edge-pill.is-active-edge {
+      border-color: var(--accent-active);
+      background: #fff5ee;
+      box-shadow: 0 0 0 3px rgba(217, 93, 30, 0.22);
+    }
+
+    /* Inspector Panel */
+    .graph-inspector {
+      border-left: 1px solid var(--border);
+      background: #fff;
+      padding: 15px;
+      overflow-y: auto;
+      max-height: 700px;
+      font-size: 13px;
+    }
+    .inspector-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: var(--blue-soft);
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .inspector-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 0 0 8px;
+    }
+    .rx-box {
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 9px 10px;
+      margin-bottom: 8px;
+      background: #fafcff;
+      cursor: pointer;
+      transition: border-color 0.15s;
+    }
+    .rx-box:hover { border-color: var(--blue); }
+    .rx-box.in { border-left: 4px solid var(--accent-in); }
+    .rx-box.out { border-left: 4px solid var(--accent-out); }
+    .rx-box.active { border-left: 4px solid var(--accent-active); background: #fff9f5; }
+    .rx-box-head { font-weight: 700; color: var(--navy); font-size: 13px; }
+    .rx-box-reag { color: #1d4e89; font-weight: 600; font-size: 12px; margin: 2px 0; }
+    .rx-box-note { color: #364559; font-size: 12px; margin-top: 4px; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 960px) {
+      .graph-workspace { grid-template-columns: 1fr; }
+      .graph-inspector { border-left: none; border-top: 1px solid var(--border); max-height: none; }
+    }
+    @media (max-width: 760px) {
+      .organic-layout { display: block; }
+      .organic-toggle { display: block; }
+      .organic-nav { display: none; position: static; height: auto; }
+      .organic-nav.open { display: block; }
+      .organic-main { padding: 12px; }
+      .organic-main section { padding: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div data-site-header=""></div>
+  <button aria-controls="organic-nav" aria-expanded="false" class="organic-toggle">Chapters</button>
+
+  <div class="organic-layout">
+    <aside aria-label="Chapter navigation" class="organic-nav" id="organic-nav">
+      <strong>Organic Chemistry</strong>
+      <a href="#s-graph">Interactive Reaction Graph</a>
+      <a href="#s0">General organic chemistry</a>
+      <a href="#s1">Hydrocarbons</a>
+      <a href="#s2">Haloalkanes and haloarenes</a>
+      <a href="#s3">Alcohols, phenols and ethers</a>
+      <a href="#s4">Aldehydes and ketones</a>
+      <a href="#s8">Carboxylic acids</a>
+      <a href="#s5">Amines and diazonium salts</a>
+      <a href="#s6">Biomolecules</a>
+      <a href="#s7">Practical organic chemistry</a>
+      <a href="#source-note">Editorial notes</a>
+    </aside>
+
+    <main class="organic-main">
+      <h1>Organic Chemistry</h1>
+
+      <!-- UNIFIED INTERACTIVE REACTION GRAPH -->
+      <section id="s-graph">
+        <h2>Connected Reaction Network</h2>
+        <p>Click any <strong>functional group / molecule</strong> to highlight all its preparations (green) and reactions (blue), or click any <strong>reaction arrow</strong> to inspect reagents, stereochemistry, selectivity, and exceptions directly.</p>
+
+        <div class="graph-shell" id="graph-shell">
+          <div class="graph-toolbar">
+            <div class="graph-tabs" role="tablist">
+              <button class="graph-tab active" data-map="aliphatic">Aliphatic Conversion Web</button>
+              <button class="graph-tab" data-map="aromatic">Aromatic &amp; Diazonium Web</button>
+              <button class="graph-tab" data-map="glucose">Glucose Reactions</button>
+            </div>
+            <div class="graph-controls">
+              <input type="search" class="graph-search" id="graph-search" placeholder="Filter reaction or reagent..." />
+              <button class="graph-btn" id="zoom-out" type="button" title="Zoom Out">−</button>
+              <button class="graph-btn" id="zoom-in" type="button" title="Zoom In">+</button>
+              <button class="graph-btn" id="graph-reset" type="button">Reset</button>
+              <button class="graph-btn btn-fs" id="graph-fullscreen" type="button" title="Toggle Full Screen (or press Esc to exit)">⛶ Full Screen</button>
+            </div>
+          </div>
+          <div class="graph-legend">
+            <div class="legend-items">
+              <span><i class="legend-dot" style="background:var(--accent-active)"></i>Selected Node / Reaction</span>
+              <span><i class="legend-dot" style="background:var(--accent-in)"></i>Preparation (Incoming)</span>
+              <span><i class="legend-dot" style="background:var(--accent-out)"></i>Reaction (Outgoing)</span>
+            </div>
+            <span id="zoom-label">Zoom: 100%</span>
+          </div>
+          <div class="graph-workspace">
+            <div class="graph-viewport" id="graph-viewport">
+              <div class="graph-canvas" id="graph-canvas"></div>
+            </div>
+            <aside class="graph-inspector" id="graph-inspector" aria-live="polite"></aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- GENERAL ORGANIC CHEMISTRY -->
+      <section id="s0">
+        <h2>General organic chemistry</h2>
+        <p>Carbon forms σ bonds by head-on overlap and π bonds by sideways overlap. sp³: tetrahedral (109.5°); sp²: trigonal planar (120°); sp: linear (180°).</p>
+        <table>
+          <thead><tr><th>Concept</th><th>Key facts</th></tr></thead>
+          <tbody>
+            <tr><td>Inductive effect</td><td>Permanent polarization through σ bonds; decreases with distance. −I: NO₂, CN, COOH, halogens; +I: alkyl groups.</td></tr>
+            <tr><td>Resonance</td><td>Delocalization stabilizes conjugated systems; contributors differ only in electron positions.</td></tr>
+            <tr><td>Hyperconjugation</td><td>Delocalization of adjacent C–H σ electrons into a π system or vacant p orbital.</td></tr>
+            <tr><td>Intermediates</td><td>Simple alkyl carbocations and radicals: 3° &gt; 2° &gt; 1° &gt; methyl; simple alkyl carbanions generally reverse. Resonance can override these orders.</td></tr>
+            <tr><td>Acidity</td><td>Carboxylic acids &gt; phenols &gt; alcohols; electron-withdrawing groups stabilize conjugate bases.</td></tr>
+            <tr><td>Electrophiles / nucleophiles</td><td>Electrophiles accept electron pairs (NO₂⁺, BF₃); nucleophiles donate (OH⁻, CN⁻, NH₃).</td></tr>
+          </tbody>
+        </table>
+        <h3>Isomerism and nomenclature</h3>
+        <p>Chain, position, functional and metameric isomerism; geometrical E/Z requires distinct substituents on each alkene carbon. Optical isomerism: non-superimposable mirror images; a tetrahedral carbon with four different groups is a common stereocentre. Meso compounds are achiral despite stereocentres.</p>
+        <p>Choose the parent containing the principal functional group; assign its lowest locant, then multiple bonds and substituents. Common suffix priority: COOH &gt; SO₃H &gt; ester &gt; acyl halide &gt; amide &gt; CN &gt; CHO &gt; ketone &gt; OH &gt; NH₂.</p>
+      </section>
+
+      <!-- HYDROCARBONS -->
+      <section id="s1">
+        <h2>Hydrocarbons</h2>
+        <p>All alkane, alkene, alkyne, and benzene conversion pathways are mapped in the <a href="#s-graph" data-jump-map="aliphatic">Aliphatic</a> and <a href="#s-graph" data-jump-map="aromatic">Aromatic</a> graphs above. Special preparations &amp; industrial/named conversions:</p>
+        <table>
+          <thead><tr><th>Preparation / special conversion</th><th>Key equation or condition</th></tr></thead>
+          <tbody>
+            <tr><td>Carbides</td><td>CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂; Mg₂C₃ + 4H₂O → 2Mg(OH)₂ + propyne</td></tr>
+            <tr><td>Double elimination</td><td>Vicinal/geminal dihalide → vinyl halide (alc. KOH) → alkyne (NaNH₂)</td></tr>
+            <tr><td>Tetrahalide dehalogenation</td><td>Vicinal tetrahalide + Zn → alkyne</td></tr>
+            <tr><td>Kolbe electrolysis of maleate/fumarate</td><td>Ethyne at anode</td></tr>
+            <tr><td>Frankland</td><td>2RX + Zn → R–R + ZnX₂ (alcohol)</td></tr>
+            <tr><td>Corey–House</td><td>R₂CuLi + R′X → R–R′; methyl/primary RX preferred</td></tr>
+            <tr><td>Controlled oxidation</td><td>CH₄ → CH₃OH (Cu, 523 K, 100 atm); CH₄ → HCHO (Mo oxide); ethane → ethanoic acid (Mn acetate); tertiary C–H → tertiary alcohol (KMnO₄)</td></tr>
+            <tr><td>Desulfonation &amp; trimerisation</td><td>Benzenesulfonic acid → benzene (dilute acid/steam); propyne → mesitylene (1,3,5-trimethylbenzene, red-hot Fe tube, 873 K)</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- HALOALKANES & HALOARENES -->
+      <section id="s2">
+        <h2>Haloalkanes and haloarenes</h2>
+        <h3>Substitution and elimination mechanisms</h3>
+        <table>
+          <thead><tr><th>Feature</th><th>SN1</th><th>SN2</th></tr></thead>
+          <tbody>
+            <tr><td>Steps</td><td>Carbocation; two steps</td><td>Concerted backside attack; five-coordinate transition state</td></tr>
+            <tr><td>Rate</td><td>k[RX]</td><td>k[RX][Nu]</td></tr>
+            <tr><td>Order</td><td>3° &gt; 2° &gt; 1° &gt; methyl</td><td>methyl &gt; 1° &gt; 2° &gt; 3°</td></tr>
+            <tr><td>Stereochemistry</td><td>Racemisation, often unequal</td><td>Walden inversion</td></tr>
+            <tr><td>Solvent</td><td>Polar protic</td><td>Polar aprotic: DMSO, DMF, acetone</td></tr>
+            <tr><td>Rearrangement</td><td>Possible</td><td>None</td></tr>
+          </tbody>
+        </table>
+        <p>Benzylic/allylic halides react readily; vinyl/aryl halides resist ordinary SN1/SN2. Bridgehead halides resist both; neopentyl is very slow in SN2; C–F is strong. E1: carbocation, weak base/heat, rearrangement. E2: strong base, anti-periplanar β-H/X; Zaitsev major, bulky base favours Hofmann. E1cB: carbanion intermediate.</p>
+        <p><strong>SNAr addition–elimination (activated haloarenes):</strong> o/p NO₂ stabilises Meisenheimer intermediate; p-NO₂ (NaOH, 443 K), 2,4-di-NO₂ (Na₂CO₃, 368 K), 2,4,6-tri-NO₂ (warm water → picric acid). Haloarenes undergo EAS mainly para; Friedel–Crafts may be difficult.</p>
+      </section>
+
+      <!-- ALCOHOLS, PHENOLS & ETHERS -->
+      <section id="s3">
+        <h2>Alcohols, phenols and ethers</h2>
+        <p>Alcohol R–OH; phenol Ar–OH; ether R–O–R′. Oxygen approximately sp³; alcohol C–O–H ~108.9°, ether C–O–C ~111.7° (steric repulsion). O–H acidity: methanol &gt; 1° &gt; 2° &gt; 3°; phenol more acidic by phenoxide resonance; reacts with NaOH unlike ordinary alcohols.</p>
+        <p><strong>Key notes &amp; industrial routes:</strong> Lucas test (conc. HCl + ZnCl₂): 3° instant turbidity; 2° ~5 min; 1° none at room temperature. Benzenesulfonate fused with NaOH, then acidified → phenol. Salicylic acid + acetic anhydride → aspirin (acetylation). Anisole + HI → phenol + CH₃I (aryl–O bond remains intact); anisole directs EAS ortho/para.</p>
+      </section>
+
+      <!-- ALDEHYDES & KETONES -->
+      <section id="s4">
+        <h2>Aldehydes and ketones</h2>
+        <p>Carbonyl reactivity: HCHO &gt; other aldehydes &gt; ketones (steric and +I effects). Benzaldehyde is meta-directing (−I, −M); nitration/bromination yield meta products. Aldol addition requires α-H (mixed aldol may give four products if both partners enolisable; intramolecular aldol favours 5/6-membered rings). Cross Cannizzaro with HCHO gives formate + other aldehyde’s alcohol.</p>
+        <div class="grid-2">
+          <div>
+            <h3>Carbonyl derivatives (pH ~4.5)</h3>
+            <p>R₂C=O + H₂N–Z → R₂C=N–Z + H₂O</p>
+            <table>
+              <thead><tr><th>Reagent</th><th>Product</th></tr></thead>
+              <tbody>
+                <tr><td>NH₃</td><td>Imine</td></tr>
+                <tr><td>RNH₂</td><td>Schiff base</td></tr>
+                <tr><td>NH₂OH</td><td>Oxime</td></tr>
+                <tr><td>NH₂NH₂</td><td>Hydrazone</td></tr>
+                <tr><td>PhNHNH₂</td><td>Phenylhydrazone</td></tr>
+                <tr><td>2,4-DNPH (Brady)</td><td>2,4-dinitrophenylhydrazone; yellow/orange/red ppt (colour depends on conjugation)</td></tr>
+                <tr><td>NH₂NHCONH₂</td><td>Semicarbazone</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>Distinguishing tests</h3>
+            <table>
+              <thead><tr><th>Test</th><th>Reagent / observation</th><th>Scope</th></tr></thead>
+              <tbody>
+                <tr><td>Tollens</td><td>[Ag(NH₃)₂]⁺; silver mirror</td><td>Aliphatic and aromatic aldehydes; some α-hydroxy ketones</td></tr>
+                <tr><td>Fehling</td><td>CuSO₄ + alkaline tartrate; brick-red Cu₂O</td><td>Aliphatic aldehydes; aromatic aldehydes generally negative</td></tr>
+                <tr><td>Benedict</td><td>CuSO₄ + citrate + carbonate; red Cu₂O</td><td>Reducing sugars / aliphatic aldehydes</td></tr>
+                <tr><td>Iodoform</td><td>I₂ / NaOH; yellow CHI₃ (mp ~119°C)</td><td>CH₃CO– or CH₃CH(OH)–; also ethanol and ethanal</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- CARBOXYLIC ACIDS -->
+      <section id="s8">
+        <h2>Carboxylic acids</h2>
+        <p>Acidity follows carboxylate stability: EWG increases, EDG decreases. DNP: closer, more numerous, stronger EWG increases acidity (F &gt; Cl &gt; Br &gt; I). Ortho-substituted benzoic acids generally more acidic (ortho effect; multiple steric/electronic factors). Vigorous ketone oxidation cleaves C–C; Popoff rule: carbonyl preferentially stays with smaller alkyl group.</p>
+        <p>Acyl substitution: nucleophilic addition → tetrahedral intermediate → leaving-group elimination. Reactivity: acid chloride &gt; anhydride &gt; ester &gt; amide. Hydrolysis of esters/amides gives acid (or carboxylate in base). β-keto acids decarboxylate on heating. Phthalic acid + NH₃, heat → phthalimide.</p>
+        <div class="grid-2">
+          <table>
+            <thead><tr><th>Hydroxy acid</th><th>Heating product</th></tr></thead>
+            <tbody>
+              <tr><td>α</td><td>Lactide (six-membered cyclic diester)</td></tr>
+              <tr><td>β</td><td>α,β-unsaturated acid</td></tr>
+              <tr><td>γ</td><td>Five-membered lactone</td></tr>
+              <tr><td>δ</td><td>Six-membered lactone</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <thead><tr><th>HOOC(CH₂)ₙCOOH</th><th>n</th><th>Heating product</th></tr></thead>
+            <tbody>
+              <tr><td>Oxalic</td><td>0</td><td>CO + CO₂ + H₂O</td></tr>
+              <tr><td>Malonic</td><td>1</td><td>CH₃COOH + CO₂</td></tr>
+              <tr><td>Succinic</td><td>2</td><td>Five-membered anhydride</td></tr>
+              <tr><td>Glutaric</td><td>3</td><td>Six-membered anhydride</td></tr>
+              <tr><td>Adipic</td><td>4</td><td>Cyclopentanone + CO₂ + H₂O</td></tr>
+              <tr><td>Pimelic</td><td>5</td><td>Cyclohexanone + CO₂ + H₂O</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- AMINES & DIAZONIUM SALTS -->
+      <section id="s5">
+        <h2>Amines and diazonium salts</h2>
+        <p>1° RNH₂; 2° R₂NH; 3° R₃N; quaternary salt R₄N⁺X⁻. Basicity: gas 3° &gt; 2° &gt; 1° &gt; NH₃; water methyl 2° &gt; 1° &gt; 3° &gt; NH₃ (213), ethyl 2° &gt; 3° &gt; 1° &gt; NH₃ (231): +I, solvation, steric effects. Aliphatic amines &gt; aniline; pyridine &gt; aniline &gt; pyrrole (lone pair aromatic in pyrrole). Guanidine strongly basic by conjugate-acid resonance.</p>
+        <p><strong>Aniline reactivity notes:</strong> No Friedel–Crafts (AlCl₃ binds nitrogen and deactivates ring). Sulfonation gives sulfanilic acid on heating. Keep diazonium salts cold (273–278 K) before use.</p>
+        <table>
+          <thead><tr><th>Test</th><th>1°</th><th>2°</th><th>3°</th></tr></thead>
+          <tbody>
+            <tr><td>Carbylamine: CHCl₃ + alc. KOH, heat</td><td>RNC, foul odour</td><td>Negative</td><td>Negative</td></tr>
+            <tr><td>HNO₂ (aliphatic)</td><td>ROH + N₂</td><td>Yellow oily N-nitrosamine</td><td>Trialkylammonium nitrite</td></tr>
+            <tr><td>Hinsberg: PhSO₂Cl</td><td>Sulfonamide soluble in NaOH; precipitates on acidification</td><td>Sulfonamide insoluble in NaOH</td><td>No reaction; dissolves in dilute acid</td></tr>
+            <tr><td>Acylation: RCOCl / anhydride</td><td>Amide</td><td>Amide</td><td>No N–H, no ordinary acylation</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- BIOMOLECULES -->
+      <section id="s6">
+        <h2>Biomolecules</h2>
+        <h3>Carbohydrates</h3>
+        <p>Polyhydroxy aldehydes/ketones or compounds yielding them on hydrolysis. Cₓ(H₂O)ᵧ is not a reliable definition (HCHO and acetic acid fit; rhamnose and deoxyribose do not). Mono: no hydrolysis; oligo: 2–10 units; poly: &gt;10. Sugars generally sweet, crystalline, soluble; polysaccharides generally not sweet. Reducing sugars have free anomeric centre; all monosaccharides, maltose and lactose reduce Tollens/Fehling; sucrose does not. D/L refers to penultimate OH right/left in Fischer projection, not optical rotation. (See <a href="#s-graph" data-jump-map="glucose">Glucose Reactions</a> in the interactive graph.)</p>
+        <table>
+          <thead><tr><th>Sugar</th><th>Units / linkage</th><th>Property</th></tr></thead>
+          <tbody>
+            <tr><td>Sucrose</td><td>α-D-glucose (1→2) β-D-fructose</td><td>Nonreducing; +66.5° → glucose +52.7° and D-fructose −92.4°; invert sugar is hydrolysate</td></tr>
+            <tr><td>Maltose</td><td>Glucose α(1→4) glucose</td><td>Reducing</td></tr>
+            <tr><td>Lactose</td><td>Galactose β(1→4) glucose</td><td>Reducing; galactose C4 epimer of glucose</td></tr>
+            <tr><td>Amylose</td><td>α(1→4) glucose, linear; 15–20% of starch</td><td>Water soluble; iodine blue-black</td></tr>
+            <tr><td>Amylopectin</td><td>α(1→4), α(1→6) branches; 80–85%</td><td>Water insoluble</td></tr>
+            <tr><td>Cellulose</td><td>β(1→4) glucose, linear</td><td>Rigid, insoluble; intra/interchain H bonds</td></tr>
+            <tr><td>Glycogen</td><td>α(1→4), α(1→6), highly branched</td><td>Animal storage</td></tr>
+          </tbody>
+        </table>
+        <div class="grid-2">
+          <div>
+            <h3>Amino acids and proteins</h3>
+            <p>α-amino acid H₂N–CH(R)–COOH ⇌ ⁺H₃N–CH(R)–COO⁻ (zwitterion). Glycine achiral; other standard amino acids generally L. Peptide bond –CO–NH– forms by condensation.</p>
+            <table>
+              <thead><tr><th>Structure</th><th>Key feature</th></tr></thead>
+              <tbody>
+                <tr><td>Primary</td><td>Amino acid sequence</td></tr>
+                <tr><td>Secondary</td><td>α-helix / β-sheet; backbone H bonds</td></tr>
+                <tr><td>Tertiary</td><td>3D fold; H bonds, ionic, van der Waals, disulfide</td></tr>
+                <tr><td>Quaternary</td><td>Multiple subunits; haemoglobin</td></tr>
+                <tr><td>Denaturation</td><td>Loss of higher structure/activity; primary usually intact; boiled egg, curdling</td></tr>
+              </tbody>
+            </table>
+            <p>Enzymes: highly specific biocatalysts, mostly globular proteins (lock-and-key/induced fit). Vitamins: fat soluble A,D,E,K; water soluble B,C (C deficiency: scurvy).</p>
+          </div>
+          <div>
+            <h3>Nucleic acids</h3>
+            <table>
+              <thead><tr><th>Feature</th><th>DNA</th><th>RNA</th></tr></thead>
+              <tbody>
+                <tr><td>Sugar</td><td>β-D-2-deoxyribose</td><td>β-D-ribose</td></tr>
+                <tr><td>Bases</td><td>A,G,C,T</td><td>A,G,C,U</td></tr>
+                <tr><td>Structure</td><td>Double helix</td><td>Usually single strand</td></tr>
+              </tbody>
+            </table>
+            <p>Purines A,G; pyrimidines C,T,U. Nucleoside = base + sugar at C1′; nucleotide = nucleoside + phosphate (usually C5′). 3′–5′ phosphodiester bonds. A–T: 2 H bonds; G–C: 3.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRACTICAL ORGANIC CHEMISTRY -->
+      <section id="s7">
+        <h2>Practical organic chemistry</h2>
+        <h3>Qualitative analysis</h3>
+        <p>Lassaigne fusion converts covalent N/S/halogens to ionic salts. Before AgNO₃ test boil extract with HNO₃ to remove CN⁻ and S²⁻ interference (AgCN white, Ag₂S black).</p>
+        <table>
+          <thead><tr><th>Element</th><th>Reagent / conversion</th><th>Observation / exception</th></tr></thead>
+          <tbody>
+            <tr><td>C</td><td>Heat with CuO → CO₂; limewater</td><td>White CaCO₃; excess CO₂ gives soluble Ca(HCO₃)₂</td></tr>
+            <tr><td>H</td><td>Heat with CuO → H₂O; anhydrous CuSO₄</td><td>White → blue CuSO₄·5H₂O; CuO reduced to Cu</td></tr>
+            <tr><td>N</td><td>Na fusion → NaCN; fresh FeSO₄, boil, acidify</td><td>Prussian blue Fe₄[Fe(CN)₆]₃; diazo compounds may fail</td></tr>
+            <tr><td>S</td><td>Na fusion → Na₂S; acetic acid + lead acetate</td><td>Black PbS</td></tr>
+            <tr><td>S (alternative)</td><td>Sodium nitroprusside Na₂[Fe(CN)₅NO]</td><td>Violet Na₄[Fe(CN)₅NOS]</td></tr>
+            <tr><td>N + S</td><td>NaSCN + FeCl₃</td><td>Blood red ferric thiocyanate; excess Na → NaCN + Na₂S</td></tr>
+            <tr><td>Cl</td><td>Na fusion → NaCl; HNO₃ then AgNO₃</td><td>White AgCl, soluble in NH₄OH</td></tr>
+            <tr><td>Br</td><td>Same treatment</td><td>Pale yellow AgBr, partly soluble in concentrated ammonia</td></tr>
+            <tr><td>I</td><td>Same treatment</td><td>Yellow AgI, insoluble in ammonia</td></tr>
+            <tr><td>F</td><td>Same treatment</td><td>AgF soluble; no precipitate</td></tr>
+            <tr><td>P</td><td>Oxidise with Na₂O₂ or HNO₃; ammonium molybdate/HNO₃</td><td>Canary yellow (NH₄)₃PO₄·12MoO₃</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Quantitative analysis</h3>
+        <p>w = sample mass (g); m = mass of measured product (g). All mass-ratio formulas below multiply by 100. Dumas: correct moist gas pressure by subtracting vapour pressure, then use combined gas law. Kjeldahl generally unsuitable for nitro, azo and ring nitrogen (e.g. pyridine).</p>
+        <table>
+          <thead><tr><th>Method</th><th>Measurement / principle</th><th>Percentage</th></tr></thead>
+          <tbody>
+            <tr><td>Liebig combustion</td><td>CuO; CO₂ and H₂O collected</td><td>C = (12/44)(mCO₂/w)×100; H = (2/18)(mH₂O/w)×100</td></tr>
+            <tr><td>Carius halogens</td><td>Fuming HNO₃ + AgNO₃, sealed tube</td><td>Cl = (35.5/143.5)(mAgCl/w)×100; Br = (80/188)(mAgBr/w)×100; I = (127/235)(mAgI/w)×100</td></tr>
+            <tr><td>Carius sulfur</td><td>Oxidise with fuming HNO₃; precipitate BaSO₄ using BaCl₂</td><td>S = (32/233)(mBaSO₄/w)×100</td></tr>
+            <tr><td>Phosphorus</td><td>Mg₂P₂O₇ or ammonium phosphomolybdate</td><td>P = (62/222)(mMg₂P₂O₇/w)×100</td></tr>
+            <tr><td>Dumas nitrogen</td><td>CuO in CO₂; KOH absorbs CO₂; dry N₂ volume V at STP (mL)</td><td>N = (28/22400)(V/w)×100</td></tr>
+            <tr><td>Kjeldahl nitrogen</td><td>Conc. H₂SO₄ → (NH₄)₂SO₄; NaOH liberates NH₃; back titration</td><td>N = 1.4 NV/w; N = acid normality, V = mL acid consumed</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Purification</h3>
+        <table>
+          <thead><tr><th>Method</th><th>Principle / example</th></tr></thead>
+          <tbody>
+            <tr><td>Sublimation</td><td>Sublimable solid separated from non-sublimable impurities</td></tr>
+            <tr><td>Crystallisation</td><td>Differential solubility; benzoic acid, sugar</td></tr>
+            <tr><td>Simple distillation</td><td>Widely separated boiling points; chloroform 334 K / aniline 457 K</td></tr>
+            <tr><td>Fractional distillation</td><td>Close boiling points; fractionating column; petroleum</td></tr>
+            <tr><td>Vacuum distillation</td><td>Heat-sensitive high-boiling liquid; glycerol from spent lye</td></tr>
+            <tr><td>Steam distillation</td><td>Steam-volatile, water-immiscible substance; aniline</td></tr>
+            <tr><td>Differential extraction</td><td>Partition between immiscible solvents; NaHCO₃ extracts benzoic acid from phenol</td></tr>
+            <tr><td>Chromatography</td><td>Differential adsorption/partition between stationary/mobile phases; silica or alumina in column/TLC</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- EDITORIAL NOTES -->
+      <section id="source-note">
+        <h2>Editorial notes</h2>
+        <p>Condensed from supplied chapter notes and existing GOC material. Corrected selected source inaccuracies: D-fructose (not L) in sucrose hydrolysis; invert sugar is the hydrolysate; DIBAL-H scope limited here to standard ester/nitrile reductions; ordinary Grignard over-addition to acid chlorides; Cannizzaro applies to non-enolisable aldehydes; Ullmann produces CuI, not CuI₂; Rosenmund and Lindlar catalysts are distinct; 2,4-DNPH colours are not fixed by compound class; SN1 racemisation need not be exactly 50:50. Distillation temperature gap is a guideline, not a universal cutoff. Other source generalisations have been qualified where needed.</p>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    // Mobile nav toggle
+    const toggle = document.querySelector('.organic-toggle'), nav = document.querySelector('.organic-nav');
+    toggle.addEventListener('click', () => {
+      toggle.setAttribute('aria-expanded', String(nav.classList.toggle('open')));
+    });
+    nav.addEventListener('click', e => {
+      if (e.target.closest('a')) {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Helper: Procedural inline SVG generator for substituted benzene rings
+    function ringSVG(subs = {}) {
+      let extra = '';
+      if (subs.top) extra += `<line x1="45" y1="14" x2="45" y2="5"/><text x="45" y="3" text-anchor="middle">${subs.top}</text>`;
+      if (subs.tr) extra += `<line x1="63.2" y1="24.5" x2="71" y2="20"/><text x="72" y="23" text-anchor="start">${subs.tr}</text>`;
+      if (subs.bot) extra += `<line x1="45" y1="56" x2="45" y2="65"/><text x="45" y="74" text-anchor="middle">${subs.bot}</text>`;
+      if (subs.tl) extra += `<line x1="26.8" y1="24.5" x2="19" y2="20"/><text x="18" y="23" text-anchor="end">${subs.tl}</text>`;
+      return `<svg viewBox="0 0 90 76" aria-hidden="true">
+        <polygon points="45,14 63.2,24.5 63.2,45.5 45,56 26.8,45.5 26.8,24.5"/>
+        <circle cx="45" cy="35" r="12.5"/>${extra}
+      </svg>`;
+    }
+
+    // Complete Graph Data with generous spacing & non-overlapping edge curves
+    const GRAPHS = {
+      aliphatic: {
+        width: 1520,
+        height: 1120,
+        nodes: [
+          { id: 'alkyne',      x: 140,  y: 130,  formula: 'RC≡CR′',              name: 'Alkyne' },
+          { id: 'alkene',      x: 490,  y: 130,  formula: 'RCH=CHR′',            name: 'Alkene' },
+          { id: 'alkane',      x: 920,  y: 90,   formula: 'R–H / R–R',           name: 'Alkane' },
+          { id: 'diol',        x: 1310, y: 140,  formula: 'Vicinal Diol',        name: '1,2-Diol' },
+          { id: 'allyl_br',    x: 140,  y: 340,  formula: 'Allylic Br',          name: 'Allylic Bromide' },
+          { id: 'halo',        x: 490,  y: 420,  formula: 'R–X',                 name: 'Alkyl Halide' },
+          { id: 'alcohol',     x: 920,  y: 420,  formula: 'R–OH',                name: 'Alcohol (1°/2°/3°)' },
+          { id: 'ether',       x: 1350, y: 340,  formula: 'R–O–R′',              name: 'Ether' },
+          { id: 'grignard',    x: 140,  y: 590,  formula: 'R–MgX',               name: 'Grignard Reagent' },
+          { id: 'nitrile',     x: 490,  y: 710,  formula: 'R–CN / R–NC',         name: 'Nitrile / Isocyanide' },
+          { id: 'carbonyl',    x: 920,  y: 710,  formula: 'R₂C=O / RCHO',        name: 'Aldehyde / Ketone' },
+          { id: 'aldol_prod',  x: 1350, y: 630,  formula: 'β-OH / α,β-unsat',    name: 'Aldol / Cannizzaro' },
+          { id: 'phthalimide', x: 140,  y: 980,  formula: 'Phthalimide',         name: 'Gabriel Precursor' },
+          { id: 'amine',       x: 490,  y: 980,  formula: 'R–NH₂',               name: 'Amine (1°/2°/3°)' },
+          { id: 'acid',        x: 920,  y: 1000, formula: 'R–COOH',              name: 'Carboxylic Acid' },
+          { id: 'acyl',        x: 1350, y: 860,  formula: 'RCOCl / Ester / Anh', name: 'Acyl Derivatives' },
+          { id: 'amide',       x: 1350, y: 1030, formula: 'R–CONH₂',             name: 'Amide' }
+        ],
+        edges: [
+          // Alkyne -> Alkene / Alkane / Carbonyl
+          { from: 'alkyne', to: 'alkene', curve: 0, name: 'Lindlar / Birch Reduction', reagent: 'H₂/Pd-CaCO₃ (cis) | Na/liq. NH₃ (trans)', note: 'Lindlar gives cis alkene; dissolving metal (Na or Li / liq. NH₃) gives trans alkene. Terminal alkynes have acidic sp C–H (50% s); NaNH₂ gives alkynide for chain extension with 1° RX.' },
+          { from: 'alkyne', to: 'alkane', curve: -95, name: 'Complete Hydrogenation', reagent: 'Excess H₂ / Ni, Pt or Pd', note: 'Saturates both π bonds completely to alkane.' },
+          { from: 'alkyne', to: 'carbonyl', curve: -210, name: 'Kucherov Hydration', reagent: 'HgSO₄ / H₂SO₄, H₂O', note: 'Proceeds via enol tautomerism → ketone (ethyne specifically gives ethanal).' },
+
+          // Alkene <-> Alkane / Halo / Alcohol / Diol / Carbonyl
+          { from: 'alkene', to: 'alkane', curve: 0, name: 'Catalytic Hydrogenation', reagent: 'H₂ / Ni, Pt or Pd', note: 'Syn addition of H₂ across double bond.' },
+          { from: 'alkene', to: 'halo', curve: -55, name: 'HX / Kharasch / X₂ Addn', reagent: 'HX (Mark.) | HBr/peroxide | Br₂/CCl₄', note: 'HX may rearrange; peroxide effect works only with HBr. Br₂/CCl₄ gives anti vicinal dibromide via bromonium ion and decolourises bromine.' },
+          { from: 'halo', to: 'alkene', curve: -55, name: 'Dehydrohalogenation (E2)', reagent: 'Alcoholic KOH, heat', note: 'Anti-periplanar β-H elimination; Zaitsev major, bulky base favours Hofmann.' },
+          { from: 'alkene', to: 'allyl_br', curve: 0, name: 'Allylic Bromination', reagent: 'NBS / hν', note: 'Selective radical substitution at allylic C–H without adding across double bond.' },
+          { from: 'alkene', to: 'alcohol', curve: -50, name: 'Hydration / OMDM / HBO', reagent: 'H₂O/H⁺ | Hg(OAc)₂ | BH₃, H₂O₂/OH⁻', note: 'Acid hydration (rearranges) & OMDM (no rearrangement) give Markovnikov alcohol; Hydroboration–oxidation (syn) gives anti-Markovnikov alcohol.' },
+          { from: 'alcohol', to: 'alkene', curve: -50, name: 'Acid Dehydration', reagent: 'Conc. H₂SO₄, 443 K (or Cu/Ag, 573 K for 3°)', note: 'Carbocation stability 3° > 2° > 1°; primary dehydration generally concerted.' },
+          { from: 'alkene', to: 'diol', curve: -65, name: 'Syn / Anti Hydroxylation', reagent: 'Cold dil. KMnO₄ or OsO₄ | Peracid; H₃O⁺', note: 'Baeyer reagent (cold dil. alkaline KMnO₄) loses purple colour and forms syn vicinal diol.' },
+          { from: 'alkene', to: 'carbonyl', curve: 145, name: 'Reductive Ozonolysis', reagent: '1. O₃; 2. Zn / H₂O or Me₂S', note: 'Cleaves C=C into aldehydes and/or ketones. (Oxidative ozonolysis with H₂O₂ gives carboxylic acids / ketones).' },
+
+          // Alkane <-> Halo
+          { from: 'alkane', to: 'halo', curve: -45, name: 'Radical Halogenation', reagent: 'Cl₂ or Br₂ / hν', note: 'Reactivity F₂ > Cl₂ > Br₂ > I₂; bromination is selective 3° > 2° > 1°. (Other alkane reactions: AlCl₃/HCl isomerisation, Cr₂O₃/V₂O₅ aromatisation of C₆+, cracking).' },
+          { from: 'halo', to: 'alkane', curve: -45, name: 'Wurtz Coupling', reagent: '2 Na / dry ether', note: 'Forms symmetric even-carbon alkanes (R–R); no methane; mixed RX gives mixtures.' },
+
+          // Halo <-> Alcohol / Grignard / Nitrile / Amine
+          { from: 'halo', to: 'alcohol', curve: -45, name: 'Aqueous Hydrolysis', reagent: 'Aqueous KOH (or moist Ag₂O)', note: 'Nucleophilic substitution (SN1 for 3°, SN2 for 1°).' },
+          { from: 'alcohol', to: 'halo', curve: -45, name: 'Lucas / PX₃ / Darzens', reagent: 'HCl+ZnCl₂ | PCl₃/PCl₅ | SOCl₂/py', note: 'SOCl₂ preferred (gaseous SO₂ + HCl by-products). Finkelstein (NaI/dry acetone) gives R–I; Swarts (AgF/SbF₃) gives R–F.' },
+          { from: 'halo', to: 'grignard', curve: 0, name: 'Grignard Formation', reagent: 'Mg / dry ether', note: 'Moisture sensitive; proton donors immediately quench R–MgX to alkane (R–H).' },
+          { from: 'halo', to: 'nitrile', curve: 0, name: 'Cyanation / Isocyanide', reagent: 'KCN → R–CN | AgCN → R–NC', note: 'Ambident nucleophile: ionic KCN attacks via C (adds 1 carbon); covalent AgCN attacks via N.' },
+          { from: 'halo', to: 'amine', curve: -120, name: 'Ammonolysis', reagent: 'Excess alcoholic NH₃', note: 'With excess RX, gives successive 2°, 3° amines and quaternary ammonium salts (R₄N⁺X⁻).' },
+
+          // Alcohol <-> Ether / Carbonyl
+          { from: 'alcohol', to: 'ether', curve: -42, name: 'Williamson / Dehydration', reagent: 'Na → R–O⁻ + R′X (1°) | H₂SO₄, 413 K', note: 'Williamson is SN2 (1°/Me RX preferred; 3° RX eliminates). 413 K dehydration works for symmetrical 1° ethers.' },
+          { from: 'ether', to: 'alcohol', curve: -42, name: 'HI / HBr Cleavage', reagent: '1 eq. HI or HBr (excess → RX + R′X)', note: 'SN2 at less hindered alkyl group; tertiary alkyl group favours SN1.' },
+          { from: 'alcohol', to: 'carbonyl', curve: -50, name: 'Mild Oxidation / Cu 573 K', reagent: 'PCC, PDC, anh. CrO₃ | MnO₂ (allylic)', note: '1° alcohol → aldehyde; 2° alcohol → ketone; 3° alcohol resists ordinary oxidation (dehydrates to alkene with Cu/573 K).' },
+          { from: 'carbonyl', to: 'alcohol', curve: -50, name: 'Reduction / Grignard Addn', reagent: 'LiAlH₄, NaBH₄, H₂/Ni | R′MgX; H₃O⁺', note: 'Aldehyde → 1°, ketone → 2° alcohol. Grignard: HCHO → 1°, other aldehydes → 2°, ketones → 3° alcohol.' },
+
+          // Grignard -> Alcohol / Acid
+          { from: 'grignard', to: 'alcohol', curve: 85, name: 'Nucleophilic Addition', reagent: 'Aldehyde / Ketone / Epoxide; H₃O⁺', note: 'Forms new C–C bond.' },
+          { from: 'grignard', to: 'acid', curve: 145, name: 'Carboxylation', reagent: 'CO₂ (dry ice); H₃O⁺', note: 'Adds one carbon to form carboxylic acid.' },
+
+          // Nitrile -> Carbonyl / Acid / Amide / Amine
+          { from: 'nitrile', to: 'carbonyl', curve: 0, name: 'Stephen / DIBAL-H / Grignard', reagent: 'SnCl₂/HCl | DIBAL-H | R′MgX; H₃O⁺', note: 'Stephen and DIBAL-H give R–CHO; Grignard addition followed by hydrolysis gives ketone R–COR′.' },
+          { from: 'nitrile', to: 'acid', curve: 35, name: 'Complete Hydrolysis', reagent: 'H⁺ or OH⁻, heat; acidify', note: 'Converts –CN completely to –COOH (+1 carbon relative to parent RX).' },
+          { from: 'nitrile', to: 'amide', curve: 105, name: 'Partial Hydrolysis', reagent: 'Controlled H₂O / H⁺ (or alk. H₂O₂)', note: 'Stops at primary amide R–CONH₂.' },
+          { from: 'nitrile', to: 'amine', curve: 0, name: 'Mendius Reduction', reagent: 'Na / EtOH, LiAlH₄ or H₂ / Ni', note: 'Retains the nitrile carbon to give R–CH₂NH₂.' },
+
+          // Carbonyl -> Alkane / Aldol / Acid
+          { from: 'carbonyl', to: 'alkane', curve: 195, name: 'Clemmensen / Wolff–Kishner', reagent: 'Zn(Hg)/HCl | NH₂NH₂, KOH | HI/red P', note: 'Deoxygenates C=O completely to –CH₂– hydrocarbon.' },
+          { from: 'carbonyl', to: 'aldol_prod', curve: 0, name: 'Aldol / Cannizzaro / Haloform', reagent: 'Dil. NaOH (α-H) | Conc. NaOH | X₂/OH⁻', note: 'Aldol (α-H): β-OH carbonyl → α,β-unsat. on heating. Cannizzaro (no α-H): disproportionation to RCOO⁻ + RCH₂OH. Haloform (RCOCH₃): RCOO⁻ + CHX₃.' },
+          { from: 'carbonyl', to: 'acid', curve: -45, name: 'Tollens / Strong Oxidation', reagent: '[Ag(NH₃)₂]⁺ or KMnO₄ / K₂Cr₂O₇ / HNO₃', note: 'Aldehydes oxidise easily; vigorous ketone oxidation cleaves C–C (Popoff rule: carbonyl stays with smaller alkyl group).' },
+          { from: 'alcohol', to: 'acid', curve: 165, name: 'Strong Oxidation (1°)', reagent: 'KMnO₄ / K₂Cr₂O₇ / Jones / HNO₃', note: 'Oxidises 1° alcohols directly to carboxylic acids.' },
+
+          // Acid <-> Acyl / Amide / Alcohol / Alkane / Halo / Amine
+          { from: 'acid', to: 'alcohol', curve: 115, name: 'Carboxylic Acid Reduction', reagent: 'LiAlH₄ or BH₃ / THF', note: 'BH₃ selectively reduces –COOH; NaBH₄ does not reduce acids.' },
+          { from: 'acid', to: 'alkane', curve: 265, name: 'Soda-lime / Kolbe Electrolysis', reagent: 'NaOH/CaO, heat (−1 C) | Aq. RCOONa', note: 'Soda-lime decarboxylation removes 1 carbon (sodium benzoate → benzene); Kolbe electrolysis couples radicals at anode (favours 1°/2°).' },
+          { from: 'acid', to: 'halo', curve: 145, name: 'Hunsdiecker Reaction', reagent: 'RCOOAg, Br₂ / CCl₄, heat', note: 'Decarboxylative bromination: gives RBr (−1 C) + CO₂ + AgBr.' },
+          { from: 'acid', to: 'acyl', curve: 0, name: 'Acyl Chloride / Ester / Anh.', reagent: 'SOCl₂ | R′OH/H₂SO₄ | P₂O₅, heat', note: 'Fischer esterification is reversible (ester O comes from alcohol). Also HVZ (Br₂/red P; H₂O) gives α-halo acid RCHXCOOH; NaHCO₃ gives CO₂ effervescence.' },
+          { from: 'acyl', to: 'carbonyl', curve: 0, name: 'Rosenmund / R′₂Cd / DIBAL-H', reagent: 'H₂/Pd–BaSO₄ | R′₂Cd | DIBAL-H', note: 'HCHO cannot be made by Rosenmund (HCOCl unstable). Ordinary Grignard over-adds to acid chlorides.' },
+          { from: 'acid', to: 'amide', curve: 0, name: 'Amide Formation', reagent: 'NH₃ → ammonium salt; heat', note: 'Dehydrates ammonium carboxylate to primary amide.' },
+          { from: 'amide', to: 'amine', curve: 85, name: 'LiAlH₄ / Hofmann Bromamide', reagent: 'LiAlH₄ (same C) | Br₂ + 4 NaOH (−1 C)', note: 'LiAlH₄ reduces C=O to CH₂ (same C count); Hofmann bromamide degrades RCONH₂ to RNH₂ with 1 fewer carbon.' },
+          { from: 'phthalimide', to: 'amine', curve: 0, name: 'Gabriel Phthalimide Synthesis', reagent: '1. KOH; 2. RX (SN2); 3. NaOH', note: 'Yields pure 1° aliphatic amines; does not work with aryl, vinyl, 3°, or bridgehead halides.' }
+        ]
+      },
+
+      aromatic: {
+        width: 1500,
+        height: 1060,
+        nodes: [
+          { id: 'ethyne',    x: 130,  y: 140, formula: '3 HC≡CH',           name: 'Ethyne' },
+          { id: 'benzene',   x: 470,  y: 280, svg: ringSVG(),               name: 'Benzene' },
+          { id: 'sulfonic',  x: 130,  y: 360, svg: ringSVG({ top: 'SO₃H' }), name: 'Benzenesulfonic Acid' },
+          { id: 'haloarene', x: 470,  y: 620, svg: ringSVG({ top: 'X' }),    name: 'Haloarene (Ar–X)' },
+          { id: 'cumene',    x: 130,  y: 640, svg: ringSVG({ top: 'CH(CH₃)₂' }), name: 'Cumene' },
+          { id: 'phenol',    x: 470,  y: 940, svg: ringSVG({ top: 'OH' }),   name: 'Phenol' },
+          { id: 'salicyl',   x: 130,  y: 940, svg: ringSVG({ top: 'OH', tr: 'CHO/COOH' }), name: 'Salicylaldehyde / Acid' },
+          { id: 'toluene',   x: 880,  y: 110, svg: ringSVG({ top: 'CH₃' }),  name: 'Toluene / Alkylbenzene' },
+          { id: 'benzald',   x: 1330, y: 110, svg: ringSVG({ top: 'CHO' }),  name: 'Benzaldehyde' },
+          { id: 'acetoph',   x: 880,  y: 290, svg: ringSVG({ top: 'COR' }),  name: 'Aryl Ketone' },
+          { id: 'benzoic',   x: 1330, y: 310, svg: ringSVG({ top: 'COOH' }), name: 'Benzoic Acid' },
+          { id: 'nitro',     x: 880,  y: 480, svg: ringSVG({ top: 'NO₂' }),  name: 'Nitrobenzene' },
+          { id: 'aniline',   x: 880,  y: 720, svg: ringSVG({ top: 'NH₂' }),  name: 'Aniline' },
+          { id: 'diazo',     x: 1330, y: 720, svg: ringSVG({ top: 'N₂⁺Cl⁻' }), name: 'Diazonium Salt' },
+          { id: 'azodye',    x: 1330, y: 970, formula: 'Ar–N=N–Ar′',        name: 'Azo Dyes' }
+        ],
+        edges: [
+          // Benzene prep & EAS
+          { from: 'ethyne', to: 'benzene', curve: 0, name: 'Cyclic Trimerisation', reagent: 'Red-hot Fe tube, 873 K', note: 'Propyne similarly gives mesitylene (1,3,5-trimethylbenzene).' },
+          { from: 'benzene', to: 'sulfonic', curve: -45, name: 'Sulfonation', reagent: 'Oleum (H₂SO₄ + SO₃)', note: 'Reversible; desulfonation back to benzene occurs with dilute acid / steam.' },
+          { from: 'sulfonic', to: 'benzene', curve: -45, name: 'Desulfonation', reagent: 'Dilute H₂SO₄ / steam, heat', note: 'Removes –SO₃H group cleanly.' },
+          { from: 'benzene', to: 'haloarene', curve: -45, name: 'EAS Halogenation', reagent: 'X₂ / FeX₃ (dark, cold)', note: 'Halogens deactivate (−I) yet direct ortho/para (+M).' },
+          { from: 'benzene', to: 'toluene', curve: -40, name: 'Friedel–Crafts Alkylation', reagent: 'RX / AlCl₃', note: 'Carbocation intermediate may rearrange; fails on strongly deactivated rings (NO₂) or aniline.' },
+          { from: 'benzene', to: 'acetoph', curve: 0, name: 'Friedel–Crafts Acylation', reagent: 'RCOCl / AlCl₃ (acylium RCO⁺)', note: 'No rearrangement; stops at monoacylation.' },
+          { from: 'benzene', to: 'benzald', curve: -135, name: 'Gattermann–Koch', reagent: 'CO + HCl / AlCl₃, CuCl', note: 'Formylates benzene directly to benzaldehyde.' },
+          { from: 'benzene', to: 'nitro', curve: 25, name: 'Nitration', reagent: 'Conc. HNO₃ + conc. H₂SO₄ (NO₂⁺)', note: 'NO₂ is strongly deactivating and meta-directing.' },
+
+          // Haloarene conversions
+          { from: 'haloarene', to: 'phenol', curve: -40, name: 'Dow Process', reagent: 'NaOH, 623 K, 300 atm; H⁺', note: 'Proceeds via benzyne pathway. (Also Fittig: 2 ArX + Na → Ar–Ar; Wurtz–Fittig: ArX + RX + Na → Ar–R; Ullmann: 2 ArI + Cu → Ar–Ar + CuI).' },
+
+          // Phenol prep & reactions
+          { from: 'cumene', to: 'phenol', curve: 0, name: 'Cumene Process', reagent: 'O₂ → cumene hydroperoxide; H⁺', note: 'Commercial synthesis yielding phenol + acetone.' },
+          { from: 'phenol', to: 'benzene', curve: -115, name: 'Zn Dust Distillation', reagent: 'Zn dust, heat', note: 'Deoxygenates phenol to benzene.' },
+          { from: 'phenol', to: 'salicyl', curve: 0, name: 'Reimer–Tiemann / Kolbe', reagent: 'CHCl₃/NaOH | CCl₄/OH⁻ or CO₂/NaOH', note: 'Reimer–Tiemann uses dichlorocarbene (:CCl₂) to give salicylaldehyde; Kolbe–Schmitt gives salicylic acid (→ aspirin with Ac₂O).' },
+
+          // Toluene -> Benzaldehyde / Benzoic acid
+          { from: 'toluene', to: 'benzald', curve: 0, name: 'Etard / CrO₃-Ac₂O / Cl₂-hν', reagent: 'CrO₂Cl₂/CS₂ | CrO₃/Ac₂O | Cl₂/hν, H₂O', note: 'Stops oxidation at the aldehyde stage.' },
+          { from: 'toluene', to: 'benzoic', curve: 35, name: 'Side-Chain Oxidation', reagent: 'Alkaline KMnO₄, heat; H⁺', note: 'Requires at least one benzylic H; oxidises any alkyl side chain all the way to –COOH.' },
+
+          // Nitro -> Aniline -> Diazonium -> Everything
+          { from: 'nitro', to: 'aniline', curve: 0, name: 'Nitro Reduction', reagent: 'Fe/HCl, Sn/HCl, Zn/HCl, H₂/Ni or LiAlH₄', note: 'Fe/HCl is preferred industrially (FeCl₂ hydrolyses to regenerate HCl).' },
+          { from: 'aniline', to: 'diazo', curve: 0, name: 'Diazotisation', reagent: 'NaNO₂ + 2 HCl, 273–278 K', note: 'Must stay cold (0–5 °C). Other aniline reactions: Br₂ water → 2,4,6-tribromoaniline (white ppt); Ac₂O protection → para-bromo/nitroaniline.' },
+
+          // Diazonium Hub
+          { from: 'diazo', to: 'haloarene', curve: 55, name: 'Sandmeyer / Gattermann / Balz', reagent: 'CuX/HX | Cu/HX | KI (ArI) | HBF₄, heat (ArF)', note: 'Replaces –N₂⁺ with Cl, Br, I, F (or –CN via CuCN) with N₂ gas evolution.' },
+          { from: 'diazo', to: 'phenol', curve: 120, name: 'Diazonium Hydrolysis', reagent: 'Warm H₂O', note: 'Clean laboratory route to phenol.' },
+          { from: 'diazo', to: 'benzene', curve: 195, name: 'Reductive Deamination', reagent: 'H₃PO₂ or CH₃CH₂OH', note: 'Removes –N₂⁺ completely (useful for meta-disubstituted syntheses via aniline).' },
+          { from: 'diazo', to: 'azodye', curve: 0, name: 'Azo Coupling', reagent: 'Phenol (pH 9–10) | Aniline (pH 4–5)', note: 'Electrophilic attack by ArN₂⁺; retains N=N bridge to form brightly coloured azo dyes (orange with phenol, yellow with aniline).' }
+        ]
+      },
+
+      glucose: {
+        width: 1080,
+        height: 640,
+        nodes: [
+          { id: 'glu',          x: 240, y: 320, formula: 'CHO–(CHOH)₄–CH₂OH',       name: 'D-Glucose (Aldohexose)' },
+          { id: 'hexane',       x: 780, y: 75,  formula: 'CH₃–(CH₂)₄–CH₃',          name: 'n-Hexane' },
+          { id: 'oxime',        x: 780, y: 175, formula: 'CH=NOH–(CHOH)₄–CH₂OH',    name: 'Glucose Oxime' },
+          { id: 'cyanohydrin',  x: 780, y: 275, formula: 'NC–CH(OH)–(CHOH)₄–CH₂OH', name: 'Glucose Cyanohydrin' },
+          { id: 'gluconic',     x: 780, y: 375, formula: 'COOH–(CHOH)₄–CH₂OH',      name: 'Gluconic Acid' },
+          { id: 'saccharic',    x: 780, y: 475, formula: 'COOH–(CHOH)₄–COOH',       name: 'Saccharic (Glucaric) Acid' },
+          { id: 'pentaacetate', x: 780, y: 575, formula: 'CHO–(CHOAc)₄–CH₂OAc',     name: 'Glucose Pentaacetate' }
+        ],
+        edges: [
+          { from: 'glu', to: 'hexane', curve: -35, name: 'Prolonged HI Reduction', reagent: 'HI / red P, prolonged heat', note: 'Proves all six carbon atoms are linked in a straight unbranched chain.' },
+          { from: 'glu', to: 'oxime', curve: -18, name: 'Oxime Formation', reagent: 'NH₂OH', note: 'Confirms presence of a carbonyl (>C=O) group.' },
+          { from: 'glu', to: 'cyanohydrin', curve: -6, name: 'Cyanohydrin Formation', reagent: 'HCN', note: 'Confirms carbonyl group; product has 5 chiral centres.' },
+          { from: 'glu', to: 'gluconic', curve: 6, name: 'Mild Oxidation', reagent: 'Br₂ water', note: 'Oxidises only –CHO to –COOH, proving the carbonyl is an aldehyde.' },
+          { from: 'glu', to: 'saccharic', curve: 18, name: 'Strong Oxidation', reagent: 'Conc. HNO₃', note: 'Oxidises both –CHO and primary –CH₂OH to dicarboxylic acid.' },
+          { from: 'glu', to: 'pentaacetate', curve: 35, name: 'Acetylation', reagent: 'Acetic anhydride (Ac₂O)', note: 'Confirms the presence of five –OH groups (4 chiral centres open-chain, 5 cyclic α/β anomers).' }
+        ]
+      }
+    };
+
+    // Graph Engine
+    const shell = document.getElementById('graph-shell');
+    const viewport = document.getElementById('graph-viewport');
+    const canvas = document.getElementById('graph-canvas');
+    const inspector = document.getElementById('graph-inspector');
+    const searchInput = document.getElementById('graph-search');
+    const zoomLabel = document.getElementById('zoom-label');
+    const fsBtn = document.getElementById('graph-fullscreen');
+
+    let currentMapKey = 'aliphatic';
+    let selectedNodeId = null;
+    let selectedEdgeIdx = null;
+    let zoomLevel = 0.85; // Start slightly zoomed out so broad network fits comfortably
+
+    function applyZoom() {
+      const map = GRAPHS[currentMapKey];
+      canvas.style.width = map.width + 'px';
+      canvas.style.height = map.height + 'px';
+      canvas.style.transform = `scale(${zoomLevel})`;
+      zoomLabel.textContent = `Zoom: ${Math.round(zoomLevel * 100)}%`;
+    }
+
+    function getNode(map, id) {
+      return map.nodes.find(n => n.id === id);
+    }
+
+    function computeCurve(from, to, curve) {
+      const mx = (from.x + to.x) / 2;
+      const my = (from.y + to.y) / 2;
+      const dx = to.x - from.x;
+      const dy = to.y - from.y;
+      const len = Math.hypot(dx, dy) || 1;
+      const nx = -dy / len;
+      const ny = dx / len;
+      const cx = mx + nx * curve;
+      const cy = my + ny * curve;
+      const lx = 0.25 * from.x + 0.5 * cx + 0.25 * to.x;
+      const ly = 0.25 * from.y + 0.5 * cy + 0.25 * to.y;
+      return {
+        d: `M ${from.x} ${from.y} Q ${cx} ${cy} ${to.x} ${to.y}`,
+        lx,
+        ly
+      };
+    }
+
+    function renderGraph() {
+      const map = GRAPHS[currentMapKey];
+      const query = searchInput.value.trim().toLowerCase();
+      applyZoom();
+
+      let svgPaths = `
+        <defs>
+          <marker id="arrow-default" viewBox="0 0 10 10" refX="28" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#7a8fa6"/>
+          </marker>
+          <marker id="arrow-out" viewBox="0 0 10 10" refX="28" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5bbf"/>
+          </marker>
+          <marker id="arrow-in" viewBox="0 0 10 10" refX="28" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0d7a5f"/>
+          </marker>
+          <marker id="arrow-active" viewBox="0 0 10 10" refX="28" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#d95d1e"/>
+          </marker>
+        </defs>`;
+
+      let pillsHtml = '';
+      const activeNodes = new Set();
+      const outNodes = new Set();
+      const inNodes = new Set();
+
+      if (selectedNodeId) activeNodes.add(selectedNodeId);
+      if (selectedEdgeIdx !== null && map.edges[selectedEdgeIdx]) {
+        activeNodes.add(map.edges[selectedEdgeIdx].from);
+        activeNodes.add(map.edges[selectedEdgeIdx].to);
+      }
+
+      map.edges.forEach((edge, idx) => {
+        const from = getNode(map, edge.from);
+        const to = getNode(map, edge.to);
+        if (!from || !to) return;
+        const { d, lx, ly } = computeCurve(from, to, edge.curve || 0);
+
+        const matchesSearch = query && (
+          edge.name.toLowerCase().includes(query) ||
+          edge.reagent.toLowerCase().includes(query) ||
+          edge.note.toLowerCase().includes(query)
+        );
+
+        let cls = '';
+        let marker = 'url(#arrow-default)';
+        if (selectedEdgeIdx === idx || matchesSearch) {
+          cls = 'is-active-edge';
+          marker = 'url(#arrow-active)';
+        } else if (selectedNodeId) {
+          if (edge.from === selectedNodeId) {
+            cls = 'is-out';
+            marker = 'url(#arrow-out)';
+            outNodes.add(edge.to);
+          } else if (edge.to === selectedNodeId) {
+            cls = 'is-in';
+            marker = 'url(#arrow-in)';
+            inNodes.add(edge.from);
+          }
+        }
+
+        svgPaths += `
+          <g class="edge-group ${cls}" data-edge="${idx}">
+            <path class="edge-hit" d="${d}"/>
+            <path class="edge-path" d="${d}" marker-end="${marker}"/>
+          </g>`;
+
+        pillsHtml += `
+          <div class="edge-pill ${cls}" data-edge="${idx}" style="left:${lx}px;top:${ly}px">
+            <b>${edge.name}</b>
+            <span>${edge.reagent}</span>
+          </div>`;
+      });
+
+      const nodesHtml = map.nodes.map(node => {
+        const matchesNodeSearch = query && (
+          (node.formula && node.formula.toLowerCase().includes(query)) ||
+          node.name.toLowerCase().includes(query)
+        );
+        let cls = '';
+        if (activeNodes.has(node.id) || matchesNodeSearch) cls = 'is-selected';
+        else if (outNodes.has(node.id)) cls = 'is-neighbor-out';
+        else if (inNodes.has(node.id)) cls = 'is-neighbor-in';
+
+        return `
+          <div class="mol-node ${cls}" data-node="${node.id}" style="left:${node.x}px;top:${node.y}px">
+            ${node.svg ? node.svg : `<div class="node-formula">${node.formula}</div>`}
+            <div class="node-name">${node.name}</div>
+          </div>`;
+      }).join('');
+
+      const hasSelection = Boolean(selectedNodeId || selectedEdgeIdx !== null || query);
+      canvas.classList.toggle('has-selection', hasSelection);
+      canvas.innerHTML = `<svg class="graph-edges">${svgPaths}</svg>${pillsHtml}${nodesHtml}`;
+      renderInspector();
+    }
+
+    function renderInspector() {
+      const map = GRAPHS[currentMapKey];
+
+      if (selectedEdgeIdx !== null && map.edges[selectedEdgeIdx]) {
+        const edge = map.edges[selectedEdgeIdx];
+        const from = getNode(map, edge.from);
+        const to = getNode(map, edge.to);
+        inspector.innerHTML = `
+          <span class="inspector-badge">Selected Reaction</span>
+          <h3 class="inspector-title">${edge.name}</h3>
+          <div class="rx-box active">
+            <div class="rx-box-head">${from.name} → ${to.name}</div>
+            <div class="rx-box-reag">Reagents / Conditions: ${edge.reagent}</div>
+            <div class="rx-box-note">${edge.note}</div>
+          </div>
+          <p style="font-size:12px;color:var(--muted)">Click either molecule below to explore its full network:</p>
+          <button class="graph-btn" type="button" onclick="selectNode('${from.id}')">Focus ${from.name}</button>
+          <button class="graph-btn" type="button" onclick="selectNode('${to.id}')">Focus ${to.name}</button>
+        `;
+        return;
+      }
+
+      if (selectedNodeId) {
+        const node = getNode(map, selectedNodeId);
+        const incoming = map.edges.map((e, i) => ({ ...e, i })).filter(e => e.to === selectedNodeId);
+        const outgoing = map.edges.map((e, i) => ({ ...e, i })).filter(e => e.from === selectedNodeId);
+
+        inspector.innerHTML = `
+          <span class="inspector-badge">Selected Functional Group</span>
+          <h3 class="inspector-title">${node.name} ${node.formula ? `(${node.formula})` : ''}</h3>
+          <p style="font-size:12px;color:var(--muted);margin-bottom:8px">
+            <strong>${incoming.length}</strong> preparation(s) &bull; <strong>${outgoing.length}</strong> reaction(s)
+          </p>
+          ${outgoing.length ? `<h4 style="margin:8px 0 4px;color:var(--accent-out);font-size:12.5px">Reactions (Outgoing)</h4>` : ''}
+          ${outgoing.map(e => `
+            <div class="rx-box out" onclick="selectEdge(${e.i})">
+              <div class="rx-box-head">${e.name} → ${getNode(map, e.to).name}</div>
+              <div class="rx-box-reag">${e.reagent}</div>
+              <div class="rx-box-note">${e.note}</div>
+            </div>`).join('')}
+          ${incoming.length ? `<h4 style="margin:10px 0 4px;color:var(--accent-in);font-size:12.5px">Preparations (Incoming)</h4>` : ''}
+          ${incoming.map(e => `
+            <div class="rx-box in" onclick="selectEdge(${e.i})">
+              <div class="rx-box-head">${getNode(map, e.from).name} → ${e.name}</div>
+              <div class="rx-box-reag">${e.reagent}</div>
+              <div class="rx-box-note">${e.note}</div>
+            </div>`).join('')}
+        `;
+        return;
+      }
+
+      inspector.innerHTML = `
+        <span class="inspector-badge">Reaction Inspector</span>
+        <h3 class="inspector-title">Select a Node or Arrow</h3>
+        <p>Every reaction arrow embeds its reagents and conditions directly on the graph. Select any node (e.g. <strong>Alkene</strong>, <strong>Alcohol</strong>, <strong>Diazonium Salt</strong>) to isolate its incoming and outgoing pathways and read stereochemistry, selectivity, and mechanism notes here.</p>
+        <p style="font-size:12px;color:var(--muted)">Tip: Click <strong>⛶ Full Screen</strong> in the top bar for a full-viewport workspace with the Reaction Inspector side-by-side.</p>
+      `;
+    }
+
+    window.selectNode = function(id) {
+      selectedEdgeIdx = null;
+      selectedNodeId = (selectedNodeId === id) ? null : id;
+      renderGraph();
+    };
+
+    window.selectEdge = function(idx) {
+      selectedNodeId = null;
+      selectedEdgeIdx = (selectedEdgeIdx === idx) ? null : idx;
+      renderGraph();
+    };
+
+    canvas.addEventListener('click', e => {
+      const nodeEl = e.target.closest('.mol-node');
+      if (nodeEl) {
+        selectNode(nodeEl.dataset.node);
+        return;
+      }
+      const edgeEl = e.target.closest('[data-edge]');
+      if (edgeEl) {
+        selectEdge(Number(edgeEl.dataset.edge));
+      }
+    });
+
+    document.querySelectorAll('.graph-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.graph-tab').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentMapKey = btn.dataset.map;
+        selectedNodeId = null;
+        selectedEdgeIdx = null;
+        zoomLevel = (currentMapKey === 'glucose') ? 1.0 : 0.85;
+        renderGraph();
+      });
+    });
+
+    document.querySelectorAll('[data-jump-map]').forEach(link => {
+      link.addEventListener('click', () => {
+        const targetMap = link.dataset.jumpMap;
+        const tab = document.querySelector(`.graph-tab[data-map="${targetMap}"]`);
+        if (tab) tab.click();
+      });
+    });
+
+    document.getElementById('zoom-in').addEventListener('click', () => {
+      zoomLevel = Math.min(1.5, +(zoomLevel + 0.1).toFixed(2));
+      applyZoom();
+    });
+
+    document.getElementById('zoom-out').addEventListener('click', () => {
+      zoomLevel = Math.max(0.55, +(zoomLevel - 0.1).toFixed(2));
+      applyZoom();
+    });
+
+    document.getElementById('graph-reset').addEventListener('click', () => {
+      selectedNodeId = null;
+      selectedEdgeIdx = null;
+      searchInput.value = '';
+      zoomLevel = (currentMapKey === 'glucose') ? 1.0 : 0.85;
+      renderGraph();
+    });
+
+    searchInput.addEventListener('input', () => {
+      selectedNodeId = null;
+      selectedEdgeIdx = null;
+      renderGraph();
+    });
+
+    // Full Screen Toggle (Hybrid Native Fullscreen + CSS Fixed Fallback)
+    function updateFullscreenUI(active) {
+      shell.classList.toggle('is-fullscreen', active);
+      document.body.style.overflow = active ? 'hidden' : '';
+      fsBtn.textContent = active ? '✕ Exit Full Screen' : '⛶ Full Screen';
+      if (active && zoomLevel < 0.95) {
+        zoomLevel = 0.95;
+        applyZoom();
+      }
+    }
+
+    fsBtn.addEventListener('click', async () => {
+      const isCurrentlyFs = Boolean(document.fullscreenElement) || shell.classList.contains('is-fullscreen');
+      if (!isCurrentlyFs) {
+        try {
+          if (shell.requestFullscreen) {
+            await shell.requestFullscreen();
+          }
+          updateFullscreenUI(true);
+        } catch {
+          updateFullscreenUI(true);
+        }
+      } else {
+        if (document.fullscreenElement && document.exitFullscreen) {
+          await document.exitFullscreen().catch(() => {});
+        }
+        updateFullscreenUI(false);
+      }
+    });
+
+    document.addEventListener('fullscreenchange', () => {
+      if (!document.fullscreenElement) {
+        updateFullscreenUI(false);
+      }
+    });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && shell.classList.contains('is-fullscreen')) {
+        updateFullscreenUI(false);
+      }
+    });
+
+    renderGraph();
+  </script>
+</body>
+</html>

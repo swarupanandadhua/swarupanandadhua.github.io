@@ -273,16 +273,16 @@
             .verse-card { padding: 17px 16px; }
         }
     </style>
-    <link rel="stylesheet" href="../../site-theme.css">
-    <link rel="stylesheet" href="../../site-header.css">
-    <link rel="stylesheet" href="../../reader-ui.css">
-    <script src="../../site-header.js" defer></script>
+    <link rel="stylesheet" href="../site-theme.css">
+    <link rel="stylesheet" href="../site-header.css">
+    <link rel="stylesheet" href="../reader-ui.css">
+    <script src="../site-header.js" defer></script>
 </head>
 <body class="reader-page">
     <div data-site-header></div>
 
     <aside class="sidebar reader-sidebar" id="chapter-sidebar" aria-label="Mahabharata navigation">
-        <a class="brand" href="../../index.html">Sanskriti</a>
+        <a class="brand" href="../index.html">Sanskriti</a>
         <h2>महाभारतम्</h2>
         <p class="sidebar-intro">पर्वम् चयनं कृत्वा अध्यायं पठतु</p>
         <nav class="parva-list" id="parva-list" aria-label="Parvas and Adhyayas"></nav>
@@ -292,7 +292,7 @@
         <div class="topline">
             <button class="menu-button reader-menu-button" id="menu-button" type="button"
                     aria-controls="chapter-sidebar" aria-expanded="false">Chapters</button>
-            <a href="../../index.html">Sanskriti</a>
+            <a href="../index.html">Sanskriti</a>
             <span aria-hidden="true">/</span>
             <span>Mahabharata</span>
         </div>
@@ -314,27 +314,27 @@
         </section>
     </main>
 
-    <script src="../../reader-ui.js"></script>
+    <script src="../reader-ui.js"></script>
     <script>
         const parvas = [
-            { file: "01", title: "आदिपर्वम्" },
-            { file: "02", title: "सभापर्वम्" },
-            { file: "03", title: "आरण्यकपर्वम्" },
-            { file: "04", title: "विराटपर्वम्" },
-            { file: "05", title: "उद्योगपर्वम्" },
-            { file: "06", title: "भीष्मपर्वम्" },
-            { file: "07", title: "द्रोणपर्वम्" },
-            { file: "08", title: "कर्णपर्वम्" },
-            { file: "09", title: "शल्यपर्वम्" },
-            { file: "10", title: "सौप्तिकपर्वम्" },
-            { file: "11", title: "स्त्रीपर्वम्" },
-            { file: "12", title: "शान्तिपर्वम्" },
-            { file: "13", title: "अनुशासनपर्वम्" },
-            { file: "14", title: "अश्वमेधिकपर्वम्" },
-            { file: "15", title: "आश्रमवासिकपर्वम्" },
-            { file: "16", title: "मौसलपर्वम्" },
-            { file: "17", title: "महाप्रस्थानिकपर्वम्" },
-            { file: "18", title: "स्वर्गारोहणपर्वम्" }
+            { file: "mahabharata_parva_01", title: "आदिपर्वम्" },
+            { file: "mahabharata_parva_02", title: "सभापर्वम्" },
+            { file: "mahabharata_parva_03", title: "आरण्यकपर्वम्" },
+            { file: "mahabharata_parva_04", title: "विराटपर्वम्" },
+            { file: "mahabharata_parva_05", title: "उद्योगपर्वम्" },
+            { file: "mahabharata_parva_06", title: "भीष्मपर्वम्" },
+            { file: "mahabharata_parva_07", title: "द्रोणपर्वम्" },
+            { file: "mahabharata_parva_08", title: "कर्णपर्वम्" },
+            { file: "mahabharata_parva_09", title: "शल्यपर्वम्" },
+            { file: "mahabharata_parva_10", title: "सौप्तिकपर्वम्" },
+            { file: "mahabharata_parva_11", title: "स्त्रीपर्वम्" },
+            { file: "mahabharata_parva_12", title: "शान्तिपर्वम्" },
+            { file: "mahabharata_parva_13", title: "अनुशासनपर्वम्" },
+            { file: "mahabharata_parva_14", title: "अश्वमेधिकपर्वम्" },
+            { file: "mahabharata_parva_15", title: "आश्रमवासिकपर्वम्" },
+            { file: "mahabharata_parva_16", title: "मौसलपर्वम्" },
+            { file: "mahabharata_parva_17", title: "महाप्रस्थानिकपर्वम्" },
+            { file: "mahabharata_parva_18", title: "स्वर्गारोहणपर्वम्" }
         ];
 
         const parvaList = document.getElementById("parva-list");
@@ -491,7 +491,7 @@
                 if (requestSignal.aborted) return;
                 console.error(error);
                 const hint = window.location.protocol === "file:"
-                    ? " (Opening via file:// blocks automatic fetch() of mahabharata/01.json in most browsers—serve over http://localhost to fetch JSON automatically.)"
+                    ? " (Opening via file:// blocks automatic fetch() of mahabharata_parva_01.json in most browsers—serve over http://localhost to fetch JSON automatically.)"
                     : "";
                 showStatus(`Unable to load ${getAdhyayaLabel({ adhyaya: adhyayaIndex + 1 })}.${hint}`, true);
             }

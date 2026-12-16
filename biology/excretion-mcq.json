@@ -1,0 +1,1562 @@
+[
+  {
+    "set": 1,
+    "num": 1,
+    "q": "Which nitrogenous waste requires the largest amount of water for elimination?",
+    "opts": [
+      "Ammonia",
+      "Urea",
+      "Uric acid",
+      "Creatinine"
+    ],
+    "a": 0,
+    "explanation": "Ammonia is highly toxic and requires a large amount of water for elimination."
+  },
+  {
+    "set": 1,
+    "num": 2,
+    "q": "The process of excreting ammonia as the major nitrogenous waste is called:",
+    "opts": [
+      "Ureotelism",
+      "Ammonotelism",
+      "Uricotelism",
+      "Osmoregulation"
+    ],
+    "a": 1,
+    "explanation": "Ammonotelism is the process of excreting ammonia."
+  },
+  {
+    "set": 1,
+    "num": 3,
+    "q": "Which combination consists entirely of ammonotelic animals?",
+    "opts": [
+      "Mammals, birds and reptiles",
+      "Many bony fishes, aquatic amphibians and aquatic insects",
+      "Marine fishes, mammals and land snails",
+      "Birds, insects and terrestrial amphibians"
+    ],
+    "a": 1,
+    "explanation": "Many bony fishes, aquatic amphibians and aquatic insects are ammonotelic."
+  },
+  {
+    "set": 1,
+    "num": 4,
+    "q": "In many ammonotelic animals, ammonia is generally eliminated through body surfaces or gills. Which statement is correct?",
+    "opts": [
+      "It is converted into urea in kidneys",
+      "It is excreted by diffusion, often as ammonium ions",
+      "It is eliminated exclusively through the urinary bladder",
+      "It requires extensive filtration by complex kidneys"
+    ],
+    "a": 1,
+    "explanation": "Ammonia is readily soluble and diffuses across body or gill surfaces, often as ammonium ions. Kidneys have no significant role."
+  },
+  {
+    "set": 1,
+    "num": 5,
+    "q": "Which statement correctly describes ureotelic animals?",
+    "opts": [
+      "They convert ammonia into urea in the liver, which is subsequently filtered by kidneys",
+      "They convert ammonia into uric acid in kidneys",
+      "They excrete ammonia directly through gills",
+      "They eliminate nitrogenous wastes exclusively as insoluble pellets"
+    ],
+    "a": 0,
+    "explanation": "Ammonia is converted into urea in the liver, released into blood and filtered by kidneys."
+  },
+  {
+    "set": 1,
+    "num": 6,
+    "q": "Which group is correctly classified as uricotelic?",
+    "opts": [
+      "Mammals, marine fishes and terrestrial amphibians",
+      "Reptiles, birds, land snails and insects",
+      "Bony fishes, aquatic amphibians and aquatic insects",
+      "Earthworms, flatworms and prawns"
+    ],
+    "a": 1,
+    "explanation": "Reptiles, birds, land snails and insects excrete uric acid, generally as pellets or paste."
+  },
+  {
+    "set": 1,
+    "num": 7,
+    "q": "Which excretory structure is primarily concerned with ionic and fluid-volume regulation in Platyhelminthes?",
+    "opts": [
+      "Nephridia",
+      "Malpighian tubules",
+      "Protonephridia or flame cells",
+      "Green glands"
+    ],
+    "a": 2,
+    "explanation": "Protonephridia primarily perform osmoregulation."
+  },
+  {
+    "set": 1,
+    "num": 8,
+    "q": "Match the excretory structures with their respective animal groups: 1. Nephridia 2. Malpighian tubules 3. Antennal glands",
+    "opts": [
+      "Earthworms – Cockroaches – Prawns",
+      "Cockroaches – Earthworms – Prawns",
+      "Earthworms – Prawns – Cockroaches",
+      "Prawns – Cockroaches – Earthworms"
+    ],
+    "a": 0,
+    "explanation": "Nephridia occur in earthworms, Malpighian tubules in insects and antennal glands in crustaceans."
+  },
+  {
+    "set": 1,
+    "num": 9,
+    "q": "Which correctly describes the anatomical position of human kidneys?",
+    "opts": [
+      "Between first thoracic and fifth lumbar vertebrae",
+      "Between last thoracic and third lumbar vertebrae, close to dorsal inner abdominal wall",
+      "Between third lumbar and fifth sacral vertebrae",
+      "Between last cervical and first thoracic vertebrae"
+    ],
+    "a": 1,
+    "explanation": "Kidneys are situated between the levels of the last thoracic and third lumbar vertebrae."
+  },
+  {
+    "set": 1,
+    "num": 10,
+    "q": "Which gives the correct approximate dimensions and average weight of an adult human kidney?",
+    "opts": [
+      "10–12 cm length, 5–7 cm width, 2–3 cm thickness; 120–170 g",
+      "5–7 cm length, 10–12 cm width, 2–3 cm thickness; 120–170 g",
+      "10–12 cm length, 2–3 cm width, 5–7 cm thickness; 120–170 g",
+      "10–12 cm length, 5–7 cm width, 2–3 cm thickness; 200–250 g"
+    ],
+    "a": 0,
+    "explanation": "NCERT gives 10–12 cm length, 5–7 cm width, 2–3 cm thickness and 120–170 g average weight."
+  },
+  {
+    "set": 1,
+    "num": 11,
+    "q": "The hilum of the human kidney is best described as:",
+    "opts": [
+      "The broad funnel-shaped space containing calyces",
+      "The notch on the inner concave surface through which ureter, blood vessels and nerves pass",
+      "The outer tough covering of the kidney",
+      "The conical masses projecting into calyces"
+    ],
+    "a": 1,
+    "explanation": "The hilum is the notch on the inner concave surface of the kidney."
+  },
+  {
+    "set": 1,
+    "num": 12,
+    "q": "Which statement correctly describes the internal organisation of the human kidney?",
+    "opts": [
+      "The outer medulla and inner cortex are separated by renal columns",
+      "The inner medulla contains medullary pyramids, while cortex extends between them as Columns of Bertini",
+      "The renal pelvis forms the outermost covering",
+      "Renal columns are extensions of medulla into cortex"
+    ],
+    "a": 1,
+    "explanation": "The cortex extends between medullary pyramids as renal columns called Columns of Bertini."
+  },
+  {
+    "set": 1,
+    "num": 13,
+    "q": "Which correctly identifies the two major components of a nephron?",
+    "opts": [
+      "Renal pelvis and collecting duct",
+      "Glomerulus and renal tubule",
+      "Bowman's capsule and renal pelvis",
+      "Afferent arteriole and efferent arteriole"
+    ],
+    "a": 1,
+    "explanation": "Each nephron consists of a glomerulus and a renal tubule."
+  },
+  {
+    "set": 1,
+    "num": 14,
+    "q": "The glomerulus is a tuft of capillaries formed by which vessel, and blood leaves it through which vessel?",
+    "opts": [
+      "Efferent arteriole; afferent arteriole",
+      "Afferent arteriole; efferent arteriole",
+      "Renal vein; renal artery",
+      "Peritubular capillary; vasa recta"
+    ],
+    "a": 1,
+    "explanation": "The afferent arteriole forms the glomerular capillaries; the efferent arteriole carries blood away."
+  },
+  {
+    "set": 1,
+    "num": 15,
+    "q": "The glomerulus together with Bowman's capsule is called:",
+    "opts": [
+      "Juxtaglomerular apparatus",
+      "Malpighian body or renal corpuscle",
+      "Peritubular capillary network",
+      "Medullary pyramid"
+    ],
+    "a": 1,
+    "explanation": "The glomerulus enclosed by Bowman's capsule forms the Malpighian body or renal corpuscle."
+  },
+  {
+    "set": 1,
+    "num": 16,
+    "q": "Which is the correct sequence through which filtrate passes after entering Bowman's capsule?",
+    "opts": [
+      "PCT → Henle's loop → DCT → Collecting duct",
+      "DCT → PCT → Henle's loop → Collecting duct",
+      "Henle's loop → DCT → PCT → Collecting duct",
+      "PCT → DCT → Henle's loop → Collecting duct"
+    ],
+    "a": 0,
+    "explanation": "The sequence is PCT, Henle's loop, DCT and collecting duct."
+  },
+  {
+    "set": 1,
+    "num": 17,
+    "q": "Which part of the nephron dips into the medulla, while the Malpighian corpuscle, PCT and DCT are situated in the cortex?",
+    "opts": [
+      "Bowman's capsule",
+      "Proximal convoluted tubule",
+      "Loop of Henle",
+      "Distal convoluted tubule"
+    ],
+    "a": 2,
+    "explanation": "The loop of Henle dips into the medulla."
+  },
+  {
+    "set": 1,
+    "num": 18,
+    "q": "Which statement correctly distinguishes cortical and juxtamedullary nephrons?",
+    "opts": [
+      "Cortical nephrons have long loops extending deep into medulla",
+      "Juxtamedullary nephrons have short loops extending slightly into medulla",
+      "Cortical nephrons have short loops, while juxtamedullary nephrons have long loops extending deep into medulla",
+      "Both types have loops of approximately identical length"
+    ],
+    "a": 2,
+    "explanation": "Cortical nephrons have short loops; juxtamedullary nephrons have long loops extending deep into the medulla."
+  },
+  {
+    "set": 1,
+    "num": 19,
+    "q": "Which statement about the vasa recta is correct?",
+    "opts": [
+      "It is formed by the afferent arteriole and surrounds Bowman's capsule",
+      "It is formed by a minute vessel of the peritubular capillary network running parallel to the loop of Henle in a U-shaped manner",
+      "It is absent in juxtamedullary nephrons but prominent in cortical nephrons",
+      "It is a straight collecting duct opening into the renal pelvis"
+    ],
+    "a": 1,
+    "explanation": "The vasa recta is a U-shaped capillary arrangement running parallel to Henle's loop. It is absent or highly reduced in cortical nephrons."
+  },
+  {
+    "set": 1,
+    "num": 20,
+    "q": "Which correctly describes the three major processes involved in urine formation?",
+    "opts": [
+      "Glomerular filtration, tubular reabsorption and tubular secretion",
+      "Glomerular secretion, tubular filtration and tubular digestion",
+      "Ultrafiltration, micturition and osmoregulation",
+      "Reabsorption, respiration and glomerular secretion"
+    ],
+    "a": 0,
+    "explanation": "Urine formation involves glomerular filtration, reabsorption and secretion."
+  },
+  {
+    "set": 2,
+    "num": 21,
+    "q": "On an average, how much blood is filtered by the kidneys per minute?",
+    "opts": [
+      "500–600 mL",
+      "700–800 mL",
+      "1100–1200 mL",
+      "1500–1600 mL"
+    ],
+    "a": 2,
+    "explanation": "Approximately 1100–1200 mL of blood is filtered by the kidneys per minute."
+  },
+  {
+    "set": 2,
+    "num": 22,
+    "q": "The volume of blood filtered by the kidneys per minute constitutes approximately what fraction of the blood pumped out by each ventricle per minute?",
+    "opts": [
+      "One-tenth",
+      "One-fifth",
+      "One-third",
+      "One-half"
+    ],
+    "a": 1,
+    "explanation": "The filtered volume constitutes roughly one-fifth of the blood pumped out by each ventricle per minute."
+  },
+  {
+    "set": 2,
+    "num": 23,
+    "q": "Glomerular filtration occurs through how many layers?",
+    "opts": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "a": 2,
+    "explanation": "The three layers are glomerular capillary endothelium, basement membrane and Bowman's capsule epithelium."
+  },
+  {
+    "set": 2,
+    "num": 24,
+    "q": "Which of the following is NOT one of the three filtration layers involved in glomerular filtration?",
+    "opts": [
+      "Endothelium of glomerular blood vessels",
+      "Epithelium of Bowman's capsule",
+      "Basement membrane",
+      "Peritubular capillary endothelium"
+    ],
+    "a": 3,
+    "explanation": "The three filtration layers do not include the peritubular capillary endothelium."
+  },
+  {
+    "set": 2,
+    "num": 25,
+    "q": "The epithelial cells of Bowman's capsule are called:",
+    "opts": [
+      "Podocytes",
+      "Mesangial cells",
+      "Juxtaglomerular cells",
+      "Principal cells"
+    ],
+    "a": 0,
+    "explanation": "The epithelial cells of Bowman's capsule are called podocytes."
+  },
+  {
+    "set": 2,
+    "num": 26,
+    "q": "The minute spaces present between the intricately arranged podocytes are called:",
+    "opts": [
+      "Renal pores",
+      "Filtration slits or slit pores",
+      "Medullary channels",
+      "Glomerular ducts"
+    ],
+    "a": 1,
+    "explanation": "Podocytes leave minute spaces called filtration slits or slit pores."
+  },
+  {
+    "set": 2,
+    "num": 27,
+    "q": "Which of the following plasma constituents is normally prevented from passing into Bowman's capsule during glomerular filtration?",
+    "opts": [
+      "Glucose",
+      "Amino acids",
+      "Plasma proteins",
+      "Mineral ions"
+    ],
+    "a": 2,
+    "explanation": "Almost all plasma constituents except proteins pass into Bowman's capsule."
+  },
+  {
+    "set": 2,
+    "num": 28,
+    "q": "Glomerular filtration is considered an ultrafiltration process primarily because:",
+    "opts": [
+      "Only water is filtered",
+      "Blood is filtered so finely that almost all plasma constituents except proteins pass through",
+      "Only nitrogenous wastes pass into the filtrate",
+      "Filtration occurs without blood pressure"
+    ],
+    "a": 1,
+    "explanation": "The filtration membrane permits nearly all plasma constituents except proteins to enter the filtrate."
+  },
+  {
+    "set": 2,
+    "num": 29,
+    "q": "The amount of filtrate formed by the kidneys per minute is called:",
+    "opts": [
+      "Renal blood flow",
+      "Glomerular filtration rate",
+      "Tubular secretion rate",
+      "Urinary excretion rate"
+    ],
+    "a": 1,
+    "explanation": "GFR is the amount of filtrate formed by the kidneys per minute."
+  },
+  {
+    "set": 2,
+    "num": 30,
+    "q": "The approximate normal GFR in a healthy individual is:",
+    "opts": [
+      "75 mL/min",
+      "100 mL/min",
+      "125 mL/min",
+      "200 mL/min"
+    ],
+    "a": 2,
+    "explanation": "The normal GFR is approximately 125 mL/min."
+  },
+  {
+    "set": 2,
+    "num": 31,
+    "q": "The approximate volume of filtrate formed by the kidneys in one day in a healthy individual is:",
+    "opts": [
+      "90 litres",
+      "125 litres",
+      "150 litres",
+      "180 litres"
+    ],
+    "a": 3,
+    "explanation": "A GFR of approximately 125 mL/min produces about 180 litres of filtrate per day."
+  },
+  {
+    "set": 2,
+    "num": 32,
+    "q": "The juxtaglomerular apparatus (JGA) is formed by cellular modifications in which structures?",
+    "opts": [
+      "PCT and efferent arteriole",
+      "DCT and afferent arteriole",
+      "Loop of Henle and renal vein",
+      "Collecting duct and efferent arteriole"
+    ],
+    "a": 1,
+    "explanation": "JGA is formed by cellular modifications in the DCT and afferent arteriole at their point of contact."
+  },
+  {
+    "set": 2,
+    "num": 33,
+    "q": "A fall in GFR activates JG cells to release which substance?",
+    "opts": [
+      "Aldosterone",
+      "ADH",
+      "Renin",
+      "Atrial natriuretic factor"
+    ],
+    "a": 2,
+    "explanation": "A fall in GFR stimulates JG cells to release renin, helping restore GFR."
+  },
+  {
+    "set": 2,
+    "num": 34,
+    "q": "Approximately what percentage of the glomerular filtrate is reabsorbed by the renal tubules?",
+    "opts": [
+      "50%",
+      "75%",
+      "90%",
+      "99%"
+    ],
+    "a": 3,
+    "explanation": "Nearly 99% of the filtrate is reabsorbed by renal tubules."
+  },
+  {
+    "set": 2,
+    "num": 35,
+    "q": "Which of the following substances are actively reabsorbed from the filtrate?",
+    "opts": [
+      "Glucose, amino acids and Na+",
+      "Nitrogenous wastes only",
+      "Urea and creatinine only",
+      "CO2 and ammonia only"
+    ],
+    "a": 0,
+    "explanation": "Glucose, amino acids and Na+ are examples of substances actively reabsorbed."
+  },
+  {
+    "set": 2,
+    "num": 36,
+    "q": "According to NCERT, nitrogenous wastes are reabsorbed by which transport mechanism?",
+    "opts": [
+      "Active transport",
+      "Passive transport",
+      "Primary active transport only",
+      "Endocytosis"
+    ],
+    "a": 1,
+    "explanation": "NCERT identifies nitrogenous wastes as being reabsorbed through passive transport."
+  },
+  {
+    "set": 2,
+    "num": 37,
+    "q": "During tubular secretion, which combination of substances is secreted into the filtrate?",
+    "opts": [
+      "Glucose, amino acids and Na+",
+      "H+, K+ and ammonia",
+      "Water, glucose and bicarbonate",
+      "Calcium, glucose and amino acids"
+    ],
+    "a": 1,
+    "explanation": "Tubular cells secrete H+, K+ and ammonia into the filtrate."
+  },
+  {
+    "set": 2,
+    "num": 38,
+    "q": "Which epithelial lining characterises the proximal convoluted tubule (PCT)?",
+    "opts": [
+      "Simple squamous epithelium",
+      "Simple cuboidal brush-border epithelium",
+      "Stratified squamous epithelium",
+      "Ciliated columnar epithelium"
+    ],
+    "a": 1,
+    "explanation": "PCT is lined by simple cuboidal brush-border epithelium, increasing the surface area for reabsorption."
+  },
+  {
+    "set": 2,
+    "num": 39,
+    "q": "Approximately what percentage of electrolytes and water is reabsorbed by the PCT?",
+    "opts": [
+      "20–30%",
+      "40–50%",
+      "70–80%",
+      "90–100%"
+    ],
+    "a": 2,
+    "explanation": "PCT reabsorbs approximately 70–80% of electrolytes and water."
+  },
+  {
+    "set": 2,
+    "num": 40,
+    "q": "Which combination correctly describes the role of PCT in maintaining acid-base and ionic balance?",
+    "opts": [
+      "Secretion of H+ and ammonia; absorption of HCO3−",
+      "Absorption of H+ and ammonia; secretion of HCO3−",
+      "Secretion of Na+ and K+ only",
+      "Absorption of urea and secretion of glucose"
+    ],
+    "a": 0,
+    "explanation": "PCT selectively secretes hydrogen ions and ammonia into the filtrate and absorbs bicarbonate ions from it."
+  },
+  {
+    "set": 3,
+    "num": 41,
+    "q": "Which statement correctly describes reabsorption in the descending limb of Henle's loop?",
+    "opts": [
+      "Permeable to water but almost impermeable to electrolytes",
+      "Impermeable to water but permeable to electrolytes",
+      "Permeable to both water and electrolytes equally",
+      "Impermeable to both water and electrolytes"
+    ],
+    "a": 0,
+    "explanation": "The descending limb is permeable to water but almost impermeable to electrolytes."
+  },
+  {
+    "set": 3,
+    "num": 42,
+    "q": "As filtrate moves down the descending limb of Henle's loop, it becomes concentrated because:",
+    "opts": [
+      "Electrolytes enter the filtrate",
+      "Water moves out of the filtrate",
+      "Water enters the filtrate",
+      "Urea is completely removed"
+    ],
+    "a": 1,
+    "explanation": "Water leaves the descending limb due to the osmotic gradient, concentrating the filtrate."
+  },
+  {
+    "set": 3,
+    "num": 43,
+    "q": "Which statement correctly describes the ascending limb of Henle's loop?",
+    "opts": [
+      "Permeable to water and impermeable to electrolytes",
+      "Impermeable to water but allows electrolyte transport",
+      "Permeable to water but allows only passive glucose transport",
+      "Impermeable to both water and electrolytes"
+    ],
+    "a": 1,
+    "explanation": "The ascending limb is impermeable to water but allows active or passive transport of electrolytes."
+  },
+  {
+    "set": 3,
+    "num": 44,
+    "q": "As concentrated filtrate moves upward through the ascending limb of Henle's loop, it becomes diluted because:",
+    "opts": [
+      "Water enters the filtrate",
+      "Electrolytes move out into the medullary fluid",
+      "Urea enters the filtrate",
+      "Proteins enter the filtrate"
+    ],
+    "a": 1,
+    "explanation": "Electrolytes leave the ascending limb, while water cannot follow, diluting the filtrate."
+  },
+  {
+    "set": 3,
+    "num": 45,
+    "q": "Which region of Henle's loop has minimum reabsorption?",
+    "opts": [
+      "Descending limb",
+      "Ascending limb",
+      "Both limbs equally",
+      "Neither limb"
+    ],
+    "a": 1,
+    "explanation": "NCERT states that reabsorption is minimum in the ascending limb."
+  },
+  {
+    "set": 3,
+    "num": 46,
+    "q": "The major role of Henle's loop in kidney function is:",
+    "opts": [
+      "Formation of glucose",
+      "Maintenance of high osmolarity of medullary interstitial fluid",
+      "Secretion of bile",
+      "Production of renin"
+    ],
+    "a": 1,
+    "explanation": "Henle's loop plays a significant role in maintaining high medullary interstitial osmolarity."
+  },
+  {
+    "set": 3,
+    "num": 47,
+    "q": "Which of the following correctly describes the function of the distal convoluted tubule (DCT)?",
+    "opts": [
+      "Complete reabsorption of all filtered glucose",
+      "Conditional reabsorption of Na+ and water",
+      "Exclusive filtration of plasma proteins",
+      "Formation of the glomerular capillaries"
+    ],
+    "a": 1,
+    "explanation": "Conditional reabsorption of sodium and water takes place in the DCT."
+  },
+  {
+    "set": 3,
+    "num": 48,
+    "q": "Which combination of substances can be selectively secreted by the DCT?",
+    "opts": [
+      "H+, K+ and NH3",
+      "Glucose, amino acids and proteins",
+      "Na+, glucose and bicarbonate",
+      "Water, oxygen and carbon dioxide"
+    ],
+    "a": 0,
+    "explanation": "DCT selectively secretes hydrogen, potassium and ammonia to maintain pH and ionic balance."
+  },
+  {
+    "set": 3,
+    "num": 49,
+    "q": "Which of the following substances can be reabsorbed by the DCT?",
+    "opts": [
+      "HCO3−",
+      "Haemoglobin",
+      "Plasma proteins",
+      "Bile pigments"
+    ],
+    "a": 0,
+    "explanation": "DCT is capable of bicarbonate reabsorption."
+  },
+  {
+    "set": 3,
+    "num": 50,
+    "q": "The collecting duct extends from:",
+    "opts": [
+      "Inner medulla to renal artery",
+      "Cortex to inner parts of medulla",
+      "Renal pelvis to urinary bladder",
+      "Glomerulus to Bowman's capsule"
+    ],
+    "a": 1,
+    "explanation": "The collecting duct extends from the cortex to the inner parts of the medulla."
+  },
+  {
+    "set": 3,
+    "num": 51,
+    "q": "Large amounts of water can be reabsorbed from which nephron segment to produce concentrated urine?",
+    "opts": [
+      "Glomerulus",
+      "Collecting duct",
+      "Afferent arteriole",
+      "Bowman's capsule"
+    ],
+    "a": 1,
+    "explanation": "The collecting duct allows large amounts of water to be reabsorbed."
+  },
+  {
+    "set": 3,
+    "num": 52,
+    "q": "A small amount of urea passes from the collecting duct into which region?",
+    "opts": [
+      "Glomerular capillaries",
+      "Medullary interstitium",
+      "Renal artery",
+      "Cortical blood vessels only"
+    ],
+    "a": 1,
+    "explanation": "Small amounts of urea enter the medullary interstitium and help maintain its osmolarity."
+  },
+  {
+    "set": 3,
+    "num": 53,
+    "q": "The counter-current mechanism in mammals primarily involves:",
+    "opts": [
+      "PCT and DCT",
+      "Two limbs of Henle's loop and two limbs of vasa recta",
+      "Glomerulus and Bowman's capsule",
+      "Collecting duct and renal pelvis"
+    ],
+    "a": 1,
+    "explanation": "The counter-current mechanism involves Henle's loop and vasa recta."
+  },
+  {
+    "set": 3,
+    "num": 54,
+    "q": "The filtrate flows in opposite directions through the two limbs of:",
+    "opts": [
+      "PCT",
+      "Henle's loop",
+      "Collecting duct",
+      "Bowman's capsule"
+    ],
+    "a": 1,
+    "explanation": "The descending and ascending limbs of Henle's loop carry filtrate in opposite directions."
+  },
+  {
+    "set": 3,
+    "num": 55,
+    "q": "The blood flows in a counter-current pattern through:",
+    "opts": [
+      "Glomerular capillaries",
+      "Two limbs of vasa recta",
+      "Renal artery and renal vein",
+      "Peritubular capillaries surrounding PCT only"
+    ],
+    "a": 1,
+    "explanation": "Blood in the two limbs of vasa recta flows in opposite directions."
+  },
+  {
+    "set": 3,
+    "num": 56,
+    "q": "The osmolarity of the kidney interstitium increases approximately from which value in the cortex to which value in the inner medulla?",
+    "opts": [
+      "100 to 300 mOsmol L−1",
+      "300 to 1200 mOsmol L−1",
+      "600 to 1800 mOsmol L−1",
+      "1200 to 300 mOsmol L−1"
+    ],
+    "a": 1,
+    "explanation": "The gradient increases from approximately 300 mOsmol L−1 in the cortex to 1200 mOsmol L−1 in the inner medulla."
+  },
+  {
+    "set": 3,
+    "num": 57,
+    "q": "Which two substances are primarily responsible for establishing the medullary osmolarity gradient?",
+    "opts": [
+      "Glucose and amino acids",
+      "NaCl and urea",
+      "Calcium and phosphate",
+      "Proteins and bicarbonate"
+    ],
+    "a": 1,
+    "explanation": "The osmolarity gradient is mainly caused by NaCl and urea."
+  },
+  {
+    "set": 3,
+    "num": 58,
+    "q": "NaCl transported by the ascending limb of Henle's loop is exchanged with which structure?",
+    "opts": [
+      "Descending limb of vasa recta",
+      "Ascending limb of vasa recta",
+      "Glomerular capillaries",
+      "PCT"
+    ],
+    "a": 0,
+    "explanation": "NaCl transported by the ascending limb of Henle's loop is exchanged with the descending limb of vasa recta."
+  },
+  {
+    "set": 3,
+    "num": 59,
+    "q": "Small amounts of urea enter which part of Henle's loop before being transported back to the interstitium by the collecting tubule?",
+    "opts": [
+      "Thick descending limb",
+      "Thin ascending limb",
+      "Thick ascending limb",
+      "Entire PCT"
+    ],
+    "a": 1,
+    "explanation": "Urea enters the thin segment of the ascending limb of Henle's loop."
+  },
+  {
+    "set": 3,
+    "num": 60,
+    "q": "Human kidneys can produce urine concentrated to approximately how many times the concentration of the initial filtrate?",
+    "opts": [
+      "Two times",
+      "Three times",
+      "Four times",
+      "Ten times"
+    ],
+    "a": 2,
+    "explanation": "Human kidneys can produce urine nearly four times more concentrated than the initial filtrate formed."
+  },
+  {
+    "set": 4,
+    "num": 61,
+    "q": "The functioning of human kidneys is monitored and regulated by hormonal feedback mechanisms involving:",
+    "opts": [
+      "Hypothalamus, JGA and heart",
+      "Liver, pancreas and spleen",
+      "Thyroid, thymus and adrenal medulla",
+      "Pituitary gland and lungs only"
+    ],
+    "a": 0,
+    "explanation": "Kidney function is regulated through hormonal feedback mechanisms involving the hypothalamus, JGA and, to some extent, the heart."
+  },
+  {
+    "set": 4,
+    "num": 62,
+    "q": "Osmoreceptors are activated by changes in:",
+    "opts": [
+      "Blood volume, body fluid volume and ionic concentration",
+      "Blood glucose and oxygen concentration only",
+      "Body temperature and respiratory rate",
+      "Plasma protein concentration only"
+    ],
+    "a": 0,
+    "explanation": "Osmoreceptors respond to changes in blood volume, body fluid volume and ionic concentration."
+  },
+  {
+    "set": 4,
+    "num": 63,
+    "q": "Excessive loss of fluid from the body stimulates the hypothalamus to release:",
+    "opts": [
+      "Aldosterone",
+      "Antidiuretic hormone",
+      "Renin",
+      "Atrial natriuretic factor"
+    ],
+    "a": 1,
+    "explanation": "Fluid loss activates osmoreceptors, stimulating the hypothalamus to release ADH."
+  },
+  {
+    "set": 4,
+    "num": 64,
+    "q": "ADH is also known as:",
+    "opts": [
+      "Vasopressin",
+      "Angiotensin II",
+      "Aldosterone",
+      "Renin"
+    ],
+    "a": 0,
+    "explanation": "Antidiuretic hormone is also called vasopressin."
+  },
+  {
+    "set": 4,
+    "num": 65,
+    "q": "ADH is released from which structure?",
+    "opts": [
+      "Anterior pituitary",
+      "Neurohypophysis",
+      "Adrenal cortex",
+      "Adrenal medulla"
+    ],
+    "a": 1,
+    "explanation": "ADH is released from the neurohypophysis."
+  },
+  {
+    "set": 4,
+    "num": 66,
+    "q": "The primary effect of ADH on the nephron is:",
+    "opts": [
+      "Reduction of water reabsorption",
+      "Facilitation of water reabsorption from later parts of the tubule",
+      "Complete inhibition of tubular secretion",
+      "Increased glucose filtration"
+    ],
+    "a": 1,
+    "explanation": "ADH facilitates water reabsorption from the latter parts of the nephron, preventing diuresis."
+  },
+  {
+    "set": 4,
+    "num": 67,
+    "q": "An increase in body fluid volume causes:",
+    "opts": [
+      "Increased ADH release",
+      "Suppression of ADH release",
+      "Increased renin release in every case",
+      "Increased ammonia secretion"
+    ],
+    "a": 1,
+    "explanation": "Increased body fluid volume switches off osmoreceptor stimulation and suppresses ADH release."
+  },
+  {
+    "set": 4,
+    "num": 68,
+    "q": "Besides its effect on water reabsorption, ADH can increase blood pressure by:",
+    "opts": [
+      "Dilating blood vessels",
+      "Constriction of blood vessels",
+      "Increasing bile secretion",
+      "Inhibiting glomerular blood flow"
+    ],
+    "a": 1,
+    "explanation": "ADH has vasoconstrictory effects on blood vessels, increasing blood pressure."
+  },
+  {
+    "set": 4,
+    "num": 69,
+    "q": "An increase in blood pressure caused by ADH can increase GFR because it:",
+    "opts": [
+      "Decreases glomerular blood flow",
+      "Increases glomerular blood flow",
+      "Completely stops filtration",
+      "Reduces renal blood supply"
+    ],
+    "a": 1,
+    "explanation": "Increased blood pressure can increase glomerular blood flow and thereby GFR."
+  },
+  {
+    "set": 4,
+    "num": 70,
+    "q": "A fall in glomerular blood flow, glomerular blood pressure or GFR activates:",
+    "opts": [
+      "Podocytes",
+      "JG cells",
+      "Collecting duct cells exclusively",
+      "Hepatocytes"
+    ],
+    "a": 1,
+    "explanation": "A fall in glomerular blood flow, pressure or GFR activates juxtaglomerular cells."
+  },
+  {
+    "set": 4,
+    "num": 71,
+    "q": "Renin acts on which substance present in blood to initiate the renin–angiotensin mechanism?",
+    "opts": [
+      "Angiotensin II",
+      "Angiotensinogen",
+      "Aldosterone",
+      "Antidiuretic hormone"
+    ],
+    "a": 1,
+    "explanation": "Renin converts angiotensinogen into angiotensin I."
+  },
+  {
+    "set": 4,
+    "num": 72,
+    "q": "Which is the correct sequence in the renin–angiotensin pathway?",
+    "opts": [
+      "Renin → angiotensinogen → angiotensin II → angiotensin I",
+      "Angiotensinogen → renin action → angiotensin I → angiotensin II",
+      "Angiotensin I → aldosterone → renin → angiotensinogen",
+      "Aldosterone → angiotensinogen → renin → angiotensin II"
+    ],
+    "a": 1,
+    "explanation": "Renin converts angiotensinogen into angiotensin I, which is further converted into angiotensin II."
+  },
+  {
+    "set": 4,
+    "num": 73,
+    "q": "Angiotensin II is best described as:",
+    "opts": [
+      "A powerful vasodilator",
+      "A powerful vasoconstrictor",
+      "A hormone that directly inhibits aldosterone",
+      "An enzyme that destroys renin"
+    ],
+    "a": 1,
+    "explanation": "Angiotensin II is a powerful vasoconstrictor that increases glomerular blood pressure and GFR."
+  },
+  {
+    "set": 4,
+    "num": 74,
+    "q": "Angiotensin II stimulates which part of the adrenal gland to release aldosterone?",
+    "opts": [
+      "Adrenal medulla",
+      "Adrenal cortex",
+      "Pituitary gland",
+      "Hypothalamus"
+    ],
+    "a": 1,
+    "explanation": "Angiotensin II activates the adrenal cortex to release aldosterone."
+  },
+  {
+    "set": 4,
+    "num": 75,
+    "q": "The primary action of aldosterone on the nephron is:",
+    "opts": [
+      "Increased reabsorption of Na+ and water from distal parts of the tubule",
+      "Increased secretion of glucose into filtrate",
+      "Inhibition of water reabsorption throughout the nephron",
+      "Complete inhibition of sodium reabsorption"
+    ],
+    "a": 0,
+    "explanation": "Aldosterone promotes Na+ and water reabsorption from distal parts of the nephron."
+  },
+  {
+    "set": 4,
+    "num": 76,
+    "q": "Activation of the renin–angiotensin mechanism ultimately tends to:",
+    "opts": [
+      "Decrease blood pressure and GFR",
+      "Increase blood pressure and GFR",
+      "Stop tubular reabsorption",
+      "Suppress aldosterone secretion"
+    ],
+    "a": 1,
+    "explanation": "Angiotensin II increases glomerular blood pressure and aldosterone promotes sodium and water reabsorption, increasing blood pressure and GFR."
+  },
+  {
+    "set": 4,
+    "num": 77,
+    "q": "An increase in blood flow to the atria of the heart can cause the release of:",
+    "opts": [
+      "ADH",
+      "Renin",
+      "Atrial natriuretic factor",
+      "Angiotensinogen"
+    ],
+    "a": 2,
+    "explanation": "Increased atrial blood flow stimulates the release of ANF."
+  },
+  {
+    "set": 4,
+    "num": 78,
+    "q": "Atrial natriuretic factor (ANF) causes:",
+    "opts": [
+      "Vasoconstriction and increased blood pressure",
+      "Vasodilation and decreased blood pressure",
+      "Increased renin secretion",
+      "Increased aldosterone secretion"
+    ],
+    "a": 1,
+    "explanation": "ANF causes vasodilation, thereby decreasing blood pressure."
+  },
+  {
+    "set": 4,
+    "num": 79,
+    "q": "ANF acts as a check on which mechanism?",
+    "opts": [
+      "Counter-current mechanism",
+      "Renin–angiotensin mechanism",
+      "Micturition reflex",
+      "Glomerular filtration membrane"
+    ],
+    "a": 1,
+    "explanation": "ANF acts as a check on the renin–angiotensin mechanism."
+  },
+  {
+    "set": 4,
+    "num": 80,
+    "q": "Which of the following correctly matches the hormone with its principal action?",
+    "opts": [
+      "ADH – promotes water reabsorption; Aldosterone – promotes Na+ and water reabsorption; ANF – vasodilation",
+      "ADH – promotes sodium loss; Aldosterone – vasodilation; ANF – vasoconstriction",
+      "ADH – inhibits water reabsorption; Aldosterone – inhibits sodium reabsorption; ANF – renin release",
+      "ADH – converts angiotensinogen; Aldosterone – releases renin; ANF – water reabsorption"
+    ],
+    "a": 0,
+    "explanation": "ADH promotes water reabsorption, aldosterone promotes Na+ and water reabsorption, and ANF causes vasodilation."
+  },
+  {
+    "set": 5,
+    "num": 81,
+    "q": "A healthy individual has a GFR of 125 mL/min. Approximately how much filtrate is produced in 24 hours?",
+    "opts": [
+      "90 L",
+      "125 L",
+      "150 L",
+      "180 L"
+    ],
+    "a": 3,
+    "explanation": "125 × 60 × 24 = 180,000 mL or 180 L per day."
+  },
+  {
+    "set": 5,
+    "num": 82,
+    "q": "If approximately 180 litres of filtrate are formed daily and 1.5 litres of urine are excreted, what percentage of filtrate is reabsorbed?",
+    "opts": [
+      "90%",
+      "95%",
+      "99.17%",
+      "99.99%"
+    ],
+    "a": 2,
+    "explanation": "Reabsorbed = 178.5 L; percentage = (178.5/180) × 100 = 99.17%, approximately 99%."
+  },
+  {
+    "set": 5,
+    "num": 83,
+    "q": "Which of the following is the principal site of reabsorption of essential nutrients in the nephron?",
+    "opts": [
+      "PCT",
+      "Ascending limb of Henle's loop",
+      "DCT",
+      "Collecting duct"
+    ],
+    "a": 0,
+    "explanation": "Nearly all essential nutrients are reabsorbed in the PCT."
+  },
+  {
+    "set": 5,
+    "num": 84,
+    "q": "Which statement about the brush-border epithelium of PCT is correct?",
+    "opts": [
+      "It decreases surface area for filtration",
+      "It increases surface area for reabsorption",
+      "It prevents all electrolyte transport",
+      "It facilitates only passive diffusion of water"
+    ],
+    "a": 1,
+    "explanation": "The brush border increases the surface area available for reabsorption."
+  },
+  {
+    "set": 5,
+    "num": 85,
+    "q": "Which of the following is correctly matched with its mode of reabsorption according to NCERT?",
+    "opts": [
+      "Glucose – passive",
+      "Amino acids – active",
+      "Nitrogenous wastes – active",
+      "Water – exclusively active"
+    ],
+    "a": 1,
+    "explanation": "Glucose and amino acids are actively reabsorbed; nitrogenous wastes are reabsorbed passively."
+  },
+  {
+    "set": 5,
+    "num": 86,
+    "q": "Which combination of processes helps PCT maintain pH and ionic balance?",
+    "opts": [
+      "Secretion of H+ and ammonia and absorption of HCO3−",
+      "Secretion of HCO3− and absorption of H+",
+      "Secretion of glucose and absorption of proteins",
+      "Secretion of Na+ and absorption of ammonia"
+    ],
+    "a": 0,
+    "explanation": "PCT selectively secretes H+ and ammonia and absorbs bicarbonate."
+  },
+  {
+    "set": 5,
+    "num": 87,
+    "q": "A filtrate sample becomes progressively more concentrated as it travels down the descending limb of Henle's loop. The most direct explanation is:",
+    "opts": [
+      "Active transport of NaCl into the filtrate",
+      "Water moves out while electrolytes largely remain",
+      "Water moves in from the medulla",
+      "Active secretion of glucose"
+    ],
+    "a": 1,
+    "explanation": "The descending limb is permeable to water but almost impermeable to electrolytes."
+  },
+  {
+    "set": 5,
+    "num": 88,
+    "q": "Why does filtrate become progressively diluted while moving through the ascending limb of Henle's loop?",
+    "opts": [
+      "Water is reabsorbed along with electrolytes",
+      "Electrolytes leave while water cannot follow",
+      "Urea enters in large amounts",
+      "The ascending limb is permeable to water"
+    ],
+    "a": 1,
+    "explanation": "The ascending limb is impermeable to water but permits electrolyte transport."
+  },
+  {
+    "set": 5,
+    "num": 89,
+    "q": "Which statement correctly describes the counter-current arrangement?",
+    "opts": [
+      "Filtrate and blood flow in the same direction in both structures",
+      "Filtrate flows oppositely in Henle's limbs and blood flows oppositely in vasa recta",
+      "Blood flows through Henle's loop and filtrate through vasa recta",
+      "Both filtrate and blood flow in a single direction"
+    ],
+    "a": 1,
+    "explanation": "Opposite flow occurs between the limbs of Henle's loop and between the limbs of vasa recta."
+  },
+  {
+    "set": 5,
+    "num": 90,
+    "q": "Which of the following is primarily responsible for maintaining the osmotic gradient in the renal medulla?",
+    "opts": [
+      "Glucose and amino acids",
+      "NaCl and urea",
+      "Proteins and glucose",
+      "Calcium and bicarbonate"
+    ],
+    "a": 1,
+    "explanation": "NaCl and urea are the principal contributors to the medullary osmolarity gradient."
+  },
+  {
+    "set": 5,
+    "num": 91,
+    "q": "The osmolarity of the medullary interstitium increases from approximately 300 to 1200 mOsmol L−1. What is the significance of this gradient?",
+    "opts": [
+      "It prevents filtration at the glomerulus",
+      "It facilitates water movement from the collecting duct and concentrates urine",
+      "It prevents all tubular secretion",
+      "It causes glucose to enter the collecting duct"
+    ],
+    "a": 1,
+    "explanation": "The interstitial gradient facilitates water reabsorption from the collecting duct."
+  },
+  {
+    "set": 5,
+    "num": 92,
+    "q": "Which statement regarding NaCl movement in the counter-current mechanism is correct?",
+    "opts": [
+      "NaCl is transported by the ascending limb of Henle's loop and exchanged with the descending limb of vasa recta",
+      "NaCl is transported only by the descending limb of Henle's loop",
+      "NaCl is transported from the collecting duct directly into glomerular blood",
+      "NaCl is completely removed from the medullary interstitium"
+    ],
+    "a": 0,
+    "explanation": "NaCl moves from the ascending limb of Henle's loop into the interstitium and is exchanged with the descending vasa recta."
+  },
+  {
+    "set": 5,
+    "num": 93,
+    "q": "Which statement correctly describes urea recycling in the counter-current mechanism?",
+    "opts": [
+      "Large amounts of urea enter the glomerulus from the collecting duct",
+      "Small amounts of urea enter the thin ascending limb of Henle's loop and return to the interstitium through the collecting tubule",
+      "Urea is completely prevented from entering the medulla",
+      "Urea moves exclusively through the renal artery"
+    ],
+    "a": 1,
+    "explanation": "Small amounts of urea enter the thin ascending limb and are transported back to the interstitium by the collecting tubule."
+  },
+  {
+    "set": 5,
+    "num": 94,
+    "q": "Vasa recta is absent or highly reduced in which type of nephron?",
+    "opts": [
+      "Juxtamedullary nephrons",
+      "Cortical nephrons",
+      "Both types equally",
+      "All nephrons"
+    ],
+    "a": 1,
+    "explanation": "Vasa recta is absent or highly reduced in cortical nephrons."
+  },
+  {
+    "set": 5,
+    "num": 95,
+    "q": "Which nephron type contributes significantly to the production of concentrated urine because of its long loop of Henle?",
+    "opts": [
+      "Cortical nephron",
+      "Juxtamedullary nephron",
+      "Both have identical roles",
+      "Nephron without a glomerulus"
+    ],
+    "a": 1,
+    "explanation": "Juxtamedullary nephrons have long loops extending deep into the medulla, supporting the medullary osmotic gradient."
+  },
+  {
+    "set": 5,
+    "num": 96,
+    "q": "A person produces a highly concentrated urine. Which combination of events best supports this outcome?",
+    "opts": [
+      "Reduced medullary osmolarity and reduced water reabsorption",
+      "Maintained medullary osmolarity gradient and increased water reabsorption",
+      "Increased glomerular protein filtration and reduced secretion",
+      "Complete inhibition of collecting duct function"
+    ],
+    "a": 1,
+    "explanation": "A maintained medullary gradient promotes water reabsorption from the collecting duct."
+  },
+  {
+    "set": 5,
+    "num": 97,
+    "q": "Which statement about DCT-mediated reabsorption is correct?",
+    "opts": [
+      "Reabsorption of Na+ and water is always fixed",
+      "Conditional reabsorption of Na+ and water takes place",
+      "DCT does not participate in ionic balance",
+      "DCT is the only site of glucose reabsorption"
+    ],
+    "a": 1,
+    "explanation": "DCT carries out conditional reabsorption of Na+ and water."
+  },
+  {
+    "set": 5,
+    "num": 98,
+    "q": "Which of the following is a function shared by PCT, DCT and collecting duct?",
+    "opts": [
+      "Selective secretion of substances involved in maintaining acid-base balance",
+      "Formation of glomerular capillaries",
+      "Complete prevention of water reabsorption",
+      "Production of erythropoietin"
+    ],
+    "a": 0,
+    "explanation": "These tubular segments participate in acid-base regulation through selective secretion of ions such as H+."
+  },
+  {
+    "set": 5,
+    "num": 99,
+    "q": "During tubular secretion, H+, K+ and NH3 are added to the filtrate. The principal physiological significance is:",
+    "opts": [
+      "Maintenance of ionic and acid-base balance of body fluids",
+      "Formation of plasma proteins",
+      "Increase in glucose concentration in blood",
+      "Production of bile pigments"
+    ],
+    "a": 0,
+    "explanation": "Tubular secretion contributes to ionic and acid-base balance."
+  },
+  {
+    "set": 5,
+    "num": 100,
+    "q": "Human kidneys can concentrate urine nearly four times compared with the initial filtrate. Which pair of structures is especially important in establishing the mechanism underlying this ability?",
+    "opts": [
+      "PCT and DCT",
+      "Henle's loop and vasa recta",
+      "Glomerulus and Bowman's capsule",
+      "Renal pelvis and urinary bladder"
+    ],
+    "a": 1,
+    "explanation": "Henle's loop and vasa recta establish and maintain the counter-current mechanism."
+  },
+  {
+    "set": 6,
+    "num": 101,
+    "q": "Which statement best describes the relationship between glomerular filtration and tubular reabsorption?",
+    "opts": [
+      "Both processes move substances from blood into the nephron lumen.",
+      "Filtration moves substances into the nephron, while reabsorption returns selected substances to blood.",
+      "Filtration is selective, while reabsorption is completely non-selective.",
+      "Both processes occur exclusively in the renal corpuscle."
+    ],
+    "a": 1,
+    "explanation": "Glomerular filtration transfers substances from blood into the filtrate. Tubular reabsorption selectively returns useful substances from the filtrate to the blood."
+  },
+  {
+    "set": 6,
+    "num": 102,
+    "q": "A substance is filtered at the glomerulus and then completely reabsorbed under normal conditions. Which statement is correct?",
+    "opts": [
+      "It will normally be absent from the final urine.",
+      "It will be present in urine at the same concentration as in plasma.",
+      "It will be secreted into the collecting duct.",
+      "It will remain confined to the glomerular filtrate."
+    ],
+    "a": 0,
+    "explanation": "A completely reabsorbed filtered substance does not normally appear in the final urine."
+  },
+  {
+    "set": 6,
+    "num": 103,
+    "q": "Which combination correctly describes the major reabsorptive role of the PCT?",
+    "opts": [
+      "Reabsorption of nearly all essential nutrients and most water and electrolytes",
+      "Reabsorption of only water and urea",
+      "Reabsorption of only sodium and potassium",
+      "Reabsorption of most proteins and blood cells"
+    ],
+    "a": 0,
+    "explanation": "The PCT reabsorbs nearly all essential nutrients and 70–80% of electrolytes and water."
+  },
+  {
+    "set": 6,
+    "num": 104,
+    "q": "The brush-border structure of PCT cells primarily helps by:",
+    "opts": [
+      "Increasing the surface area available for reabsorption.",
+      "Preventing all movement of water.",
+      "Producing the medullary osmotic gradient.",
+      "Filtering plasma proteins."
+    ],
+    "a": 0,
+    "explanation": "The brush border increases the surface area of the PCT, supporting extensive reabsorption."
+  },
+  {
+    "set": 6,
+    "num": 105,
+    "q": "Which event is most directly associated with the descending limb of the loop of Henle?",
+    "opts": [
+      "Movement of water out of the filtrate into the surrounding medulla",
+      "Active transport of large quantities of water into the filtrate",
+      "Complete impermeability to water",
+      "Secretion of all filtered glucose"
+    ],
+    "a": 0,
+    "explanation": "The descending limb is permeable to water, allowing water to move out into the hyperosmotic medullary interstitium."
+  },
+  {
+    "set": 6,
+    "num": 106,
+    "q": "A change selectively prevents water from leaving the descending limb of Henle's loop. Which process would be directly impaired?",
+    "opts": [
+      "Concentration of the tubular fluid as it descends into the medulla",
+      "Dilution of tubular fluid in the ascending limb",
+      "Filtration across the glomerular membrane",
+      "Secretion of hydrogen ions in the PCT"
+    ],
+    "a": 0,
+    "explanation": "Water normally leaves the descending limb, concentrating the tubular fluid as it moves deeper into the medulla."
+  },
+  {
+    "set": 6,
+    "num": 107,
+    "q": "Which feature of the ascending limb helps make the filtrate more dilute?",
+    "opts": [
+      "It allows water to leave freely.",
+      "It transports NaCl out while being impermeable to water.",
+      "It allows urea to enter freely from the cortex.",
+      "It reabsorbs glucose but not salts."
+    ],
+    "a": 1,
+    "explanation": "The ascending limb is impermeable to water. NaCl moves out of the filtrate, thereby diluting it."
+  },
+  {
+    "set": 6,
+    "num": 108,
+    "q": "If salt transport from the ascending limb were substantially reduced, what would be the most direct consequence?",
+    "opts": [
+      "The medullary osmotic gradient would be weakened.",
+      "The glomerular filtration membrane would disappear.",
+      "The PCT would stop reabsorbing glucose.",
+      "The collecting duct would become impermeable to all substances."
+    ],
+    "a": 0,
+    "explanation": "NaCl transport from the ascending limb contributes to the high osmolarity of the medullary interstitium."
+  },
+  {
+    "set": 6,
+    "num": 109,
+    "q": "Which pairing correctly identifies the two components of the kidney's counter-current system?",
+    "opts": [
+      "PCT and DCT",
+      "Loop of Henle and vasa recta",
+      "Glomerulus and Bowman's capsule",
+      "Collecting duct and ureter"
+    ],
+    "a": 1,
+    "explanation": "The loop of Henle and vasa recta function as counter-current systems."
+  },
+  {
+    "set": 6,
+    "num": 110,
+    "q": "The counter-current arrangement is effective mainly because:",
+    "opts": [
+      "The two limbs carry fluid in opposite directions and lie close to one another.",
+      "Both limbs carry fluid in the same direction.",
+      "The vasa recta prevents all blood flow through the medulla.",
+      "The loop of Henle is located entirely in the cortex."
+    ],
+    "a": 0,
+    "explanation": "Opposite flow in closely positioned limbs supports the establishment and maintenance of the medullary osmotic gradient."
+  },
+  {
+    "set": 6,
+    "num": 111,
+    "q": "Which substance contributes to the medullary osmotic gradient along with NaCl?",
+    "opts": [
+      "Glucose",
+      "Urea",
+      "Haemoglobin",
+      "Bilirubin"
+    ],
+    "a": 1,
+    "explanation": "Both NaCl and urea contribute to the high osmolarity of the medullary interstitium."
+  },
+  {
+    "set": 6,
+    "num": 112,
+    "q": "What is the significance of the close association between the loop of Henle and vasa recta?",
+    "opts": [
+      "It helps establish and maintain the medullary osmotic gradient.",
+      "It allows blood cells to enter the nephron lumen.",
+      "It prevents filtration at the glomerulus.",
+      "It makes the cortex more concentrated than the medulla."
+    ],
+    "a": 0,
+    "explanation": "Their counter-current arrangement helps maintain the medullary osmotic gradient needed for urine concentration."
+  },
+  {
+    "set": 6,
+    "num": 113,
+    "q": "Which statement about the vasa recta is correct?",
+    "opts": [
+      "It forms part of the counter-current exchange system.",
+      "It is the site of ultrafiltration.",
+      "It is the initial segment of the nephron.",
+      "It directly produces urine by secreting urea into the ureter."
+    ],
+    "a": 0,
+    "explanation": "The vasa recta participates in counter-current exchange and helps preserve the medullary gradient."
+  },
+  {
+    "set": 6,
+    "num": 114,
+    "q": "A disruption of the medullary osmotic gradient would most directly reduce the kidney's ability to:",
+    "opts": [
+      "Produce concentrated urine.",
+      "Filter blood cells at the glomerulus.",
+      "Form the renal corpuscle.",
+      "Reabsorb all glucose in the PCT."
+    ],
+    "a": 0,
+    "explanation": "The osmotic gradient provides the driving force for water reabsorption from the collecting duct and is essential for producing concentrated urine."
+  },
+  {
+    "set": 6,
+    "num": 115,
+    "q": "Which sequence best represents the route followed by filtrate after it leaves the proximal convoluted tubule?",
+    "opts": [
+      "DCT → loop of Henle → collecting duct",
+      "Loop of Henle → DCT → collecting duct",
+      "Collecting duct → loop of Henle → DCT",
+      "Glomerulus → collecting duct → DCT"
+    ],
+    "a": 1,
+    "explanation": "After the PCT, filtrate passes through the loop of Henle, then the DCT, and subsequently the collecting duct."
+  },
+  {
+    "set": 6,
+    "num": 116,
+    "q": "Which nephron segment is associated with conditional reabsorption of sodium and water and maintenance of pH and ionic balance?",
+    "opts": [
+      "DCT",
+      "Bowman's capsule",
+      "Glomerulus",
+      "Afferent arteriole"
+    ],
+    "a": 0,
+    "explanation": "The DCT performs conditional reabsorption of sodium and water and contributes to maintenance of pH and ionic balance."
+  },
+  {
+    "set": 6,
+    "num": 117,
+    "q": "Which set of substances is associated with selective secretion by renal tubules?",
+    "opts": [
+      "H⁺, K⁺ and ammonia",
+      "Glucose, amino acids and vitamins",
+      "Oxygen, haemoglobin and platelets",
+      "Only water and sodium chloride"
+    ],
+    "a": 0,
+    "explanation": "Tubular secretion of H⁺, K⁺ and ammonia helps maintain ionic and acid-base balance."
+  },
+  {
+    "set": 6,
+    "num": 118,
+    "q": "Which combination correctly describes the collecting duct?",
+    "opts": [
+      "It allows substantial water reabsorption and contributes to urine concentration.",
+      "It performs the initial ultrafiltration of blood.",
+      "It reabsorbs all filtered glucose.",
+      "It is impermeable to water under all conditions."
+    ],
+    "a": 0,
+    "explanation": "The collecting duct permits substantial water reabsorption and helps concentrate urine. It also allows some urea to pass into the medullary interstitium."
+  },
+  {
+    "set": 6,
+    "num": 119,
+    "q": "The movement of a small amount of urea from the collecting duct into the medullary interstitium is important because it:",
+    "opts": [
+      "Contributes to the medullary osmotic gradient.",
+      "Directly increases glomerular filtration pressure.",
+      "Prevents sodium chloride from leaving the ascending limb.",
+      "Stops tubular secretion."
+    ],
+    "a": 0,
+    "explanation": "Urea recycling contributes to the high osmolarity of the medullary interstitium, supporting urine concentration."
+  },
+  {
+    "set": 6,
+    "num": 120,
+    "q": "Which of the following correctly links tubular secretion with kidney function?",
+    "opts": [
+      "Secretion of H⁺ and K⁺ helps regulate ionic and acid-base balance.",
+      "Secretion of glucose is the principal mechanism of nutrient conservation.",
+      "Secretion occurs only in Bowman's capsule.",
+      "Secretion prevents the formation of filtrate."
+    ],
+    "a": 0,
+    "explanation": "Tubular secretion of H⁺, K⁺ and ammonia helps maintain ionic balance and pH while contributing to the composition of final urine."
+  }
+]
