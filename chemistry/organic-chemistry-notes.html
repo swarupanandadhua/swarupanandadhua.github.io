@@ -913,7 +913,7 @@
           { id: 'nitro',     x: 880,  y: 480, svg: ringSVG({ top: 'NO₂' }),  name: 'Nitrobenzene' },
           { id: 'aniline',   x: 880,  y: 720, svg: ringSVG({ top: 'NH₂' }),  name: 'Aniline' },
           { id: 'diazo',     x: 1330, y: 720, svg: ringSVG({ top: 'N₂⁺Cl⁻' }), name: 'Diazonium Salt' },
-          { id: 'azodye',    x: 1330, y: 970, formula: 'Ar–N=N–Ar′',        name: 'Azo Dyes' }
+          { id: 'azodye',    x: 1330, y: 970, formula: 'Ar–N=N–Ar′',        name: 'Azo Dyes (Phenol: Oranze, Aniline: Yellow)' }
         ],
         edges: [
           // Benzene prep & EAS
@@ -943,7 +943,7 @@
           { from: 'aniline', to: 'diazo', curve: 0, name: 'Diazotisation', reagent: 'NaNO₂ + 2 HCl, 273–278 K', note: 'Must stay cold (0–5 °C). Other aniline reactions: Br₂ water → 2,4,6-tribromoaniline (white ppt); Ac₂O protection → para-bromo/nitroaniline.' },
 
           // Diazonium Hub
-          { from: 'diazo', to: 'haloarene', curve: 55, name: 'Sandmeyer / Gattermann / Balz', reagent: 'CuX/HX | Cu/HX | KI (ArI) | HBF₄, heat (ArF)', note: 'Replaces –N₂⁺ with Cl, Br, I, F (or –CN via CuCN) with N₂ gas evolution.' },
+          { from: 'diazo', to: 'haloarene', curve: 55, name: 'Sandmeyer / Gattermann / Balz / --', reagent: 'Cu2X2/HX | Cu/HX | HBF₄, heat (ArF) | KI (ArI)', note: 'Replaces –N₂⁺ with Cl, Br, I, F (or –CN via CuCN) with N₂ gas evolution.' },
           { from: 'diazo', to: 'phenol', curve: 120, name: 'Diazonium Hydrolysis', reagent: 'Warm H₂O', note: 'Clean laboratory route to phenol.' },
           { from: 'diazo', to: 'benzene', curve: 195, name: 'Reductive Deamination', reagent: 'H₃PO₂ or CH₃CH₂OH', note: 'Removes –N₂⁺ completely (useful for meta-disubstituted syntheses via aniline).' },
           { from: 'diazo', to: 'azodye', curve: 0, name: 'Azo Coupling', reagent: 'Phenol (pH 9–10) | Aniline (pH 4–5)', note: 'Electrophilic attack by ArN₂⁺; retains N=N bridge to form brightly coloured azo dyes (orange with phenol, yellow with aniline).' }
