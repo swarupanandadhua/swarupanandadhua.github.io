@@ -1,0 +1,118 @@
+body {
+            margin: 0;
+        }
+
+        main {
+            width: min(1120px, calc(100% - 40px));
+            margin: 0 auto;
+            padding: clamp(32px, 6vw, 72px) 0 80px;
+        }
+
+        .page-heading {
+            margin-bottom: 32px;
+            text-align: center;
+        }
+
+        .page-heading h1 {
+            margin: 0 0 10px;
+            font-size: clamp(2rem, 5vw, 3rem);
+        }
+
+        .page-heading p {
+            max-width: 650px;
+            margin: 0 auto;
+            color: var(--site-muted);
+            line-height: 1.7;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+            gap: 22px;
+        }
+
+        .video-card {
+            overflow: hidden;
+            border: 1px solid var(--site-border);
+            border-radius: var(--site-radius);
+            background: var(--site-surface);
+            box-shadow: var(--site-shadow);
+        }
+
+        .video-stage {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            background: var(--site-navy-deep);
+        }
+
+        .video-stage iframe,
+        .video-play {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .video-play {
+            position: relative;
+            padding: 0;
+            overflow: hidden;
+            background: var(--site-navy-deep);
+            color: #fff;
+            cursor: pointer;
+        }
+
+        .video-play img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.82;
+            transition: opacity 160ms ease, transform 160ms ease;
+        }
+
+        .video-play:hover img,
+        .video-play:focus-visible img {
+            opacity: 1;
+            transform: scale(1.03);
+        }
+
+        .play-icon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            display: grid;
+            width: 60px;
+            height: 44px;
+            place-items: center;
+            border-radius: 12px;
+            background: #e62117;
+            color: #fff;
+            font-size: 1.4rem;
+            transform: translate(-50%, -50%);
+        }
+
+        .video-info {
+            padding: 16px 18px 18px;
+        }
+
+        .video-info h2 {
+            margin: 0 0 7px;
+            font-size: 1.05rem;
+            line-height: 1.45;
+        }
+
+        .video-info p {
+            margin: 0;
+            color: var(--site-muted);
+            font-size: 0.9rem;
+        }
+
+        .page-note {
+            margin: 28px 0 0;
+            color: var(--site-muted);
+            font-size: 0.85rem;
+            line-height: 1.6;
+            text-align: center;
+        }

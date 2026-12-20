@@ -1,0 +1,11 @@
+{
+  "books": [
+    {
+      "id": "shri_parashurama_kalpasutram",
+      "file": "shri_parashurama_kalpasutram.json",
+      "label": "श्रीपरशुरामकल्पसूत्रम्",
+      "name": "Shri Parashurama Kalpasutram"
+    }
+  ],
+  "note": "All eighteen numbered sections, from both parts of the uploaded text."
+}

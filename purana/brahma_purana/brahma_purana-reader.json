@@ -1,0 +1,17 @@
+{
+  "books": [
+    {
+      "id": "brahma-purana",
+      "file": "brahma-purana.json",
+      "label": "ब्रह्मपुराणम्",
+      "name": "Brahma Purana"
+    },
+    {
+      "id": "brahma-purana-anvaya",
+      "file": "brahma-purana-anvaya.json",
+      "label": "ब्रह्मपुराणम् · पदच्छेद-पाठान्तरम्",
+      "name": "Brahma Purana"
+    }
+  ],
+  "note": "The primary Sanskrit text has 246 chapters. The uploaded companion text covers 49 chapters and sometimes differs from the primary text. Only confidently matched readings are shown together; the companion remains independently readable."
+}

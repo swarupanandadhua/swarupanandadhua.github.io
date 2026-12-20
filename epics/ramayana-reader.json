@@ -1,0 +1,46 @@
+{
+  "books": [
+    {
+      "id": "01_balakanda",
+      "file": "01_balakanda.json",
+      "label": "बालकाण्डम्",
+      "name": "Ramayana"
+    },
+    {
+      "id": "02_ayodhyakanda",
+      "file": "02_ayodhyakanda.json",
+      "label": "अयोध्याकाण्डम्",
+      "name": "Ramayana"
+    },
+    {
+      "id": "03_aranyakanda",
+      "file": "03_aranyakanda.json",
+      "label": "अरण्यकाण्डम्",
+      "name": "Ramayana"
+    },
+    {
+      "id": "04_kishkindhakanda",
+      "file": "04_kishkindhakanda.json",
+      "label": "किष्किन्धाकाण्डम्",
+      "name": "Ramayana"
+    },
+    {
+      "id": "05_sundarakanda",
+      "file": "05_sundarakanda.json",
+      "label": "सुन्दरकाण्डम्",
+      "name": "Ramayana"
+    },
+    {
+      "id": "06_yuddhakanda",
+      "file": "06_yuddhakanda.json",
+      "label": "युद्धकाण्डम्",
+      "name": "Ramayana"
+    },
+    {
+      "id": "07_uttarakanda",
+      "file": "07_uttarakanda.json",
+      "label": "उत्तरकाण्डम्",
+      "name": "Ramayana"
+    }
+  ]
+}

@@ -1,0 +1,1637 @@
+{
+  "title": "अथर्ववेदः · शौनकसंहिता · काण्डम् १",
+  "edition": "Śaunaka",
+  "kanda": 1,
+  "groups": [
+    {
+      "id": "atharvaveda-01-001",
+      "title": "सूक्तम् १ · वाचस्पति और श्रुतज्ञान",
+      "number": 1,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "ये त्रि॑ष॒प्ताः प॑रि॒यन्ति॒ विश्वा॑ रू॒पाणि॒ बिभ्र॑तः।\nवा॒चस्पति॒र्बला॒ तेषां॑ त॒न्वो॑ अ॒द्य द॑धातु मे ।।",
+          "iast": "ye tri̭ṣa̱ptāḥ pa̭ri̱yanti̱ viśvā̭ rū̱pāṇi̱ bibhra̭taḥ|\nvā̱caspati̱rbalā̱ teṣā̭ṃ ta̱nvo̭ a̱dya da̭dhātu me ||",
+          "meaning_hi": "(ये) जो पदार्थ (त्रि-सप्ताः) १-सब के संतारक, रक्षक परमेश्वर के सम्बन्ध में, यद्वा, २-रतनीय जगत् [यद्वा, तीन से सम्बन्धी ३-तीनों काल, भूत, वर्तमान, और भविष्यत्। ४-तीनों लोक, स्वर्ग, मध्य, और भूलोक। ५-तीनों गुण, सत्व, रज और तम। ६-ईश्वर, जीव, और प्रकृति। यद्वा, तीन और सात = दस। ७-चार दिशा, चार विदिशा, एक ऊपर की और एक नीचे की दिशा। ८-पांच ज्ञान इन्द्रिय, अर्थात् कान, त्वचा, नेत्र, जिह्वा, नासिका, और पांच कर्म इन्द्रिय, अर्थात् वाक्, हाथ, पांव, पायु, उपस्थ। यद्वा, तीन गुणित सात = इक्कीस। ९-महाभूत ५ + प्राण ५ + ज्ञान इन्द्रिय ५ + कर्म इन्द्रिय ५ + अन्तः करण १ इत्यादि] के सम्बन्धमें [वर्तमान] होकर, (विश्वा = विश्वानि) सब (रूपाणि) वस्तुओं को (बिभ्रतः) धारण करते हुये (परि) सब ओर (यन्ति) व्याप्त हैं। (वाचस्पतिः) वेदरूप वाणी का स्वामी परमेश्वर (तेषाम्) उन के (तन्वः) शारीरिक (बला = बलानि) बलोंको (अद्य) आज (मे) मेरे लिये (दधातु) दान करे ॥१॥",
+          "meaning_en": "The thrice seven that go about, bearing all forms — let the lord of speech assign to me today their powers, [their] selves (tanū́).",
+          "word_meanings": {
+            "त्रिषप्ताः": "तीन गुने सात; जिनका संकेत है, उस पर मतभेद हैं",
+            "विश्वा रूपाणि": "सभी रूप",
+            "वाचस्पतिः": "वाणी का अधिपति",
+            "दधातु": "स्थापित करे या प्रदान करे"
+          }
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "पुन॒रेहि॑ वचस्पते दे॒वेन॒ मन॑सा स॒ह।\nवसो॑ष्पते॒ नि र॑मय॒ मय्ये॒वास्तु॒ मयि॑ श्रु॒तम् ।।",
+          "iast": "puna̱rehi̭ vacaspate de̱vena̱ mana̭sā sa̱ha|\nvaso̭ṣpate̱ ni ra̭maya̱ mayye̱vāstu̱ mayi̭ śru̱tam ||",
+          "meaning_hi": "(वाचस्पते) हे वाणी के स्वामी परमेश्वर! तू (पुनः) वारंवार (एहि) आ। (वसोः पते) हे श्रेष्ठ गुणके रक्षक! (देवेन) प्रकाशमय (मनसा सह) मन के साथ (नि) निरन्तर (रमय) [मुझे] रमण करा, (मयि) मुझ में वर्तमान (श्रुतम्) वेदविज्ञान (मयि) मुझ में (एव) ही (अस्तु) रहे ॥२॥",
+          "meaning_en": "Come again, lord of speech, together with divine mind; lord of good, make [it] stay (ni-ram); in me, in myself be what is heard."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "इ॒हैवाभि वि त॑नू॒भे आर्त्नी॑ इव॒ ज्यया॑।\nवा॒चस्पति॒र्नि य॑छतु॒ मय्ये॒वास्तु॒ मयि॑ श्रु॒तम् ।।",
+          "iast": "i̱haivābhi vi ta̭nū̱bhe ārtnī̭ iva̱ jyayā̭|\nvā̱caspati̱rni ya̭chatu̱ mayye̱vāstu̱ mayi̭ śru̱tam ||",
+          "meaning_hi": "(इह) इस के ऊपर (एव) ही (अभि) चारों ओर से (वि तनु) तू अच्छे प्रकार तान, (इव) जैसे (उभे) दोनों (आर्त्नी) धनुष कोटियें (ज्यया) जय के साधन, चिल्लाके साथ [तन जाती हैं]। (वाचस्पतिः) वाणी का स्वामी (नियच्छतु) नियम में रक्खे, (मयि) मुझ में वर्तमान (श्रुतम्) वेद विज्ञान (मयि) मुझ में (एव) ही (अस्तु) रहे ॥३॥",
+          "meaning_en": "Just here stretch thou on, as it were the two tips of the bow with the bow-string; let the lord of speech make fast (ni-yam); in me, in myself, be what is heard."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "उप॑हूतो वा॒चस्पति॒रुपा॒स्मान्वा॒चस्पति॑र्ह्वयताम्।\nसं श्रु॒तेन॑ गमेमहि॒ मा श्रु॒तेन॒ वि रा॑धिषि ।।",
+          "iast": "upa̭hūto vā̱caspati̱rupā̱smānvā̱caspati̭rhvayatām|\nsaṃ śru̱tena̭ gamemahi̱ mā śru̱tena̱ vi rā̭dhiṣi ||",
+          "meaning_hi": "(वाचस्पतिः) वाणीका स्वामी, परमेश्वर (उपहूतः) समीप बुलाया गया है, (वाचस्पतिः) वाणी का स्वामी (अस्मान्) हम को (उपह्वयताम्) समीप बुलावे। (श्रुतेन) वेद विज्ञान से (संगमेमहि) हम मिले रहें। (श्रुतेन) वेद विज्ञान से (मा वि राधिषि) मैं अलग न हो जाऊं ॥४॥",
+          "meaning_en": "Called on is the lord of speech; on us let the lord of speech call; may we be united with (sam-gam) what is heard; let me not be parted with what is heard."
+        }
+      ],
+      "overall_meaning_hi": "वाणी के अधिपति से शक्ति और स्मरण की याचना है, ताकि सुना और सीखा गया ज्ञान साधक में स्थिर रहे।"
+    },
+    {
+      "id": "atharvaveda-01-002",
+      "title": "सूक्तम् २",
+      "number": 2,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "वि॒द्मा श॒रस्य॑ पि॒तरं॑ प॒र्जन्यं॒ भूरि॑धायसम्।\nवि॒द्मो ष्व॑स्य मा॒तरं॑ पृथि॒वीं भूरि॑वर्पसम् ।।",
+          "iast": "vi̱dmā śa̱rasya̭ pi̱tara̭ṃ pa̱rjanya̱ṃ bhūri̭dhāyasam|\nvi̱dmo ṣva̭sya mā̱tara̭ṃ pṛthi̱vīṃ bhūri̭varpasam ||",
+          "meaning_hi": "(शरस्य) शत्रुनाशक [बाणधारी] शूर पुरुष के (पितरम्) रक्षक, पिता, (पर्जन्यम्) सींचनेवाले मेघरूप (भूरिधायसम्) बहुत प्रकार से पोषण करनेवाले [परमेश्वर] को (विद्म) हम जानते हैं। (अस्य) इस शूर की (मातरम्) माननीया माता, (पृथिवीम्) विख्यात वा विस्तीर्ण पृथिवीरूप (भूरिवर्पसम्) अनेक वस्तुओं से युक्त [ईश्वर] को (सु) भली-भाँति (विद्म उ) हम जानते ही हैं ॥१॥",
+          "meaning_en": "We know the reed's father, Parjanya the much-nourishing; and we know well its mother, the earth of many aspects."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "ज्या॑के॒ परि॑ णो न॒माश्मा॑नं त॒न्वं॑ कृधि।\nवी॒डुर्वरी॒यो ऽरा॑ती॒रप॒ द्वेषां॒स्या कृ॑धि ।।",
+          "iast": "jyā̭ke̱ pari̭ ṇo na̱māśmā̭naṃ ta̱nva̭ṃ kṛdhi|\nvī̱ḍurvarī̱yo 'rā̭tī̱rapa̱ dveṣā̱ṃsyā kṛ̭dhi ||",
+          "meaning_hi": "[हे इन्द्र] (ज्याके) जय के लिये (नः) हमको (परि) सर्वथा (नम) तू झुका, (तन्वम्) [हमारे] शरीर को (अश्मानम्) पत्थर सा [सुदृढ़] (कृधि) बना दे। (वीडुः) तू दृढ़ होकर (अरातीः) विरोधों और (द्वेषांसि) द्वेषों को (अप=अपहृत्य) हटाकर (वरीयः) बहुत दूर (आकृधि) कर दे ॥२॥ अथवा, (ज्याके) दोनों जय के साधनों [मेघ और भूमि] को (नः परि) हमारी ओर (नम) तू झुका। यह अर्थ प्रयुक्त करो ॥",
+          "meaning_en": "O bow-string, bend about us; make thyself a stone; being hard, put very far away niggards [and] haters."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "वृ॒क्षं यद्गावः॑ परिषस्वजा॒ना अ॑नुस्पु॒रं श॒रं अर्च॑न्त्यृ॒भुम्।\nशरु॑म॒स्मद्या॑वय दि॒द्युमि॑न्द्र ।।",
+          "iast": "vṛ̱kṣaṃ yadgāva̭ḥ pariṣasvajā̱nā a̭nuspu̱raṃ śa̱raṃ arca̭ntyṛ̱bhum|\nśarṷma̱smadyā̭vaya di̱dyumi̭ndra ||",
+          "meaning_hi": "(यत्) जब (वृक्षम्) धनुष से (परि-सस्वजानाः) लिपटी हुयी (गावः) चिल्ले की डोरियाँ (अनुस्फुरम्) फुरती करते हुए (ऋभुम्) विस्तीर्ण ज्योतिवाले अथवा सत्य से प्रकाशमान वा वर्त्तमान, बड़े बुद्धिमान् (शरम्) बाणधारी शूरपुरुष की (अर्चन्ति) स्तुति करें। [तब] (इन्द्र) हे बड़े ऐश्वर्यवाले जगदीश्वर ! [वा हे वायु !] (शरुम्) वाण और (दिद्युम्) वज्र को (अस्मत्) हमसे (यावय) तू अलग रख ॥३॥",
+          "meaning_en": "When the kine, embracing the tree, sing the quivering dexterous (? ṛbhú) reed, keep away from us, O Indra, the shaft, the missile."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "यथा॒ द्यां च॑ पृथि॒वीं चा॒न्तस्तिष्ठ॑ति॒ तेज॑नम्।\nए॒वा रोगं॑ चास्रा॒वं चा॒न्तस्ति॑ष्ठतु॒ मुञ्ज॒ इत् ।।",
+          "iast": "yathā̱ dyāṃ ca̭ pṛthi̱vīṃ cā̱ntastiṣṭha̭ti̱ teja̭nam|\ne̱vā roga̭ṃ cāsrā̱vaṃ cā̱ntasti̭ṣṭhatu̱ muñja̱ it ||",
+          "meaning_hi": "(यथा) जैसे (तेजनम्) प्रकाश (द्यां च) सूर्यलोक (च) और (पृथिवीम्) पृथिवीलोक के (अन्तः) बीच में (तिष्ठति) रहता है, (एव) वैसे ही (मुञ्जः) शोधनेवाला परमेश्वर [वा औषध] (इत्) भी (रोगं च) शरीरभङ्ग (च) और (आस्रावम्) रुधिर के बहाव वा घाव के (अन्तः) बीच में (तिष्ठतु) स्थित होवे ॥४॥",
+          "meaning_en": "As between both heaven and earth stands the bamboo (? téjana), so let the reed-stalk (múñja) stand between both the disease and the flux (āsrāvá)."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-003",
+      "title": "सूक्तम् ३",
+      "number": 3,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "वि॒द्मा श॒रस्य॑ पि॒तरं॑ प॒र्जन्यं॑ श॒तवृ॑ष्ण्यं।\nतेना॑ ते त॒न्वे॑३ शं क॑रं पृथि॒व्यां ते॑ नि॒षेच॑नं ब॒हिष्टे॑ अस्तु॒ बालिति॑ ।।",
+          "iast": "vi̱dmā śa̱rasya̭ pi̱tara̭ṃ pa̱rjanya̭ṃ śa̱tavṛ̭ṣṇyaṃ|\ntenā̭ te ta̱nvḙ3 śaṃ ka̭raṃ pṛthi̱vyāṃ tḙ ni̱ṣeca̭naṃ ba̱hiṣṭḙ astu̱ bāliti̭ ||",
+          "meaning_hi": "(शरस्य) शत्रुनाशक [वा बाणधारी] शूर के (पितरम्) रक्षक, पिता, (पर्जन्यम्) सींचनेवाले मेघरूप (शतवृष्ण्यम्) सैकड़ों सामर्थ्यवाले [परमेश्वर] को (विद्म) हम जानते हैं। (तेन) उस [ज्ञान] से (ते) तेरे (तन्वे) शरीर के लिये (शम्) नीरोगता (करम्) मैं करूँ और (पृथिव्याम्) पृथिवी पर (ते) तेरा (निसेचनम्) बहुत सेचन [वृद्धि] होवे और (ते) तेरा (बाल्) बैरी (बहिः) बाहिर (अस्तु) होवे, (इति) बस यही ॥१॥",
+          "meaning_en": "We know the reed's father, Parjanya of hundredfold virility; with that will I make weal (çám) for thy body; on the earth [be] thine outpouring, out of thee, with a splash!"
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "वि॒द्मा श॒रस्य॑ पि॒तरं॑ मि॒त्रं श॒तवृ॑ष्ण्यं।\nतेना॑ ते त॒न्वे॑३ शं क॑रं पृथि॒व्यां ते॑ नि॒षेच॑नं ब॒हिष्टे॑ अस्तु॒ बालिति॑ ।।",
+          "iast": "vi̱dmā śa̱rasya̭ pi̱tara̭ṃ mi̱traṃ śa̱tavṛ̭ṣṇyaṃ|\ntenā̭ te ta̱nvḙ3 śaṃ ka̭raṃ pṛthi̱vyāṃ tḙ ni̱ṣeca̭naṃ ba̱hiṣṭḙ astu̱ bāliti̭ ||",
+          "meaning_hi": "(शरस्य) शत्रुनाशक शूर [वा बाणधारी] के (पितरम्) रक्षक पिता, (मित्रम्) सबके चलानेवाले [वा स्नेहवान्] वायुरूप (शतवृष्ण्यम्) सैकड़ों सामर्थ्यवाले [परमेश्वर] को (विद्म) हम जानते हैं। (तेन) उस [ज्ञान] से...... ॥२॥",
+          "meaning_en": "We know the reed's father, Mitra of hundredfold virility; with that will etc. etc."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "वि॒द्मा श॒रस्य॑ पि॒तरं॒ वरु॑णं श॒तवृ॑ष्ण्यं।\nतेना॑ ते त॒न्वे॑३ शं क॑रं पृथि॒व्यां ते॑ नि॒षेच॑नं ब॒हिष्टे॑ अस्तु॒ बालिति॑ ।।",
+          "iast": "vi̱dmā śa̱rasya̭ pi̱tara̱ṃ varṷṇaṃ śa̱tavṛ̭ṣṇyaṃ|\ntenā̭ te ta̱nvḙ3 śaṃ ka̭raṃ pṛthi̱vyāṃ tḙ ni̱ṣeca̭naṃ ba̱hiṣṭḙ astu̱ bāliti̭ ||",
+          "meaning_hi": "(शरस्य) शत्रुनाशक [वा बाणधारी] शूर के (पितरम्) रक्षक, पिता, (वरुणम्) लोकों के ढकनेवाले आकाशरूप विस्तीर्ण (शतवृष्ण्यम्) सैकड़ों सामर्थ्यवाले [परमेश्वर] को (विद्म) हम जानते हैं। (तेन) उस [ज्ञान] से.... ॥३॥",
+          "meaning_en": "We know the reed's father, Varuṇa of etc. etc."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "वि॒द्मा श॒रस्य॑ पि॒तरं॑ च॒न्द्रं श॒तवृ॑ष्ण्यं।\nतेना॑ ते त॒न्वे॑३ शं क॑रं पृथि॒व्यां ते॑ नि॒षेच॑नं ब॒हिष्टे॑ अस्तु॒ बालिति॑ ।।",
+          "iast": "vi̱dmā śa̱rasya̭ pi̱tara̭ṃ ca̱ndraṃ śa̱tavṛ̭ṣṇyaṃ|\ntenā̭ te ta̱nvḙ3 śaṃ ka̭raṃ pṛthi̱vyāṃ tḙ ni̱ṣeca̭naṃ ba̱hiṣṭḙ astu̱ bāliti̭ ||",
+          "meaning_hi": "(शरस्य) शत्रुनाशक (वा बाणधारी) शूर के (पितरम्) रक्षक, पिता (चन्द्रम्) आनन्द देनेवाले, चन्द्रमारूप उपकारी (शतवृष्ण्यम्) सैकड़ों सामर्थ्यवाले [परमेश्वर को] (विद्म) हम जानते हैं। (तेन) उस [ज्ञान] से.... ॥४॥",
+          "meaning_en": "We know the reed's father, the moon of etc. etc."
+        },
+        {
+          "kind": "verse",
+          "number": "५",
+          "printed_number": 5,
+          "text": "वि॒द्मा श॒रस्य॑ पि॒तरं॒ सूर्यं॑ श॒तवृ॑ष्ण्यं।\nतेना॑ ते त॒न्वे॑३ शं क॑रं पृथि॒व्यां ते॑ नि॒षेच॑नं ब॒हिष्टे॑ अस्तु॒ बालिति॑ ।।",
+          "iast": "vi̱dmā śa̱rasya̭ pi̱tara̱ṃ sūrya̭ṃ śa̱tavṛ̭ṣṇyaṃ|\ntenā̭ te ta̱nvḙ3 śaṃ ka̭raṃ pṛthi̱vyāṃ tḙ ni̱ṣeca̭naṃ ba̱hiṣṭḙ astu̱ bāliti̭ ||",
+          "meaning_hi": "(शरस्य) शत्रुनाशक [वा बाणधारी] शूर के (पितरम्) रक्षक, पिता (सूर्यम्) चलनेवाले वा चलानेवाले सूर्य समान [उपकारी] (शतवृष्ण्यम्) सैकड़ों सामर्थ्यवाले [परमेश्वर] को (विद्म) हम जानते हैं। (तेन) उस [ज्ञान] से (ते) तेरे (तन्वे) शरीर के लिये (शम्) नीरोगता (करम्) मैं करूँ और (पृथिव्याम्) पृथिवी पर (ते) तेरा (निसेचनम्) बहुत सेचन [वृद्धि] होवे और (ते) तेरा (बाल्) वैरी (बहिः) बाहिर (अस्तु) होवे, (इति) बस यही ॥५॥",
+          "meaning_en": "We know the reed's father, the sun of etc. etc."
+        },
+        {
+          "kind": "verse",
+          "number": "६",
+          "printed_number": 6,
+          "text": "यदा॒न्त्रेषु॑ गवी॒न्योर्यद्व॒स्तावधि॒ संश्रि॑तम्।\nए॒वा ते॒ मूत्रं॑ मुच्यतां ब॒हिर्बालिति॑ सर्व॒कम् ।।",
+          "iast": "yadā̱ntreṣṷ gavī̱nyoryadva̱stāvadhi̱ saṃśri̭tam|\ne̱vā te̱ mūtra̭ṃ mucyatāṃ ba̱hirbāliti̭ sarva̱kam ||",
+          "meaning_hi": "(यत्) जैसे (यत्) कि (आन्त्रेषु) आँतों में और (गवीन्योः) दोनों पार्श्वस्थ नाड़ियों में और (वस्तौ अधि) मूत्राशय के भीतर (संश्रुतम्) एकत्र हुआ [मूत्र छूटता है]। (एव) वैसे ही (ते मूत्रम्) तेरा मूत्र रूप (बाल्) वैरी (बहिः) बाहिर (मुच्यताम्) निकाल दिया जावे (इति सर्वकम्) यही बस है ॥६॥",
+          "meaning_en": "What in thine entrails, thy (two) groins (? gavīnī́), what in thy bladder has flowed together—so be thy urine released, out of thee, with a splash! all of it."
+        },
+        {
+          "kind": "verse",
+          "number": "७",
+          "printed_number": 7,
+          "text": "प्र ते॑ भिनद्मि॒ मेह॑नं॒ वर्त्रं॑ वेश॒न्त्या इ॑व।\nए॒वा ते॒ मूत्रं॑ मुच्यतां ब॒हिर्बालिति॑ सर्व॒कम् ।।",
+          "iast": "pra tḙ bhinadmi̱ meha̭na̱ṃ vartra̭ṃ veśa̱ntyā i̭va|\ne̱vā te̱ mūtra̭ṃ mucyatāṃ ba̱hirbāliti̭ sarva̱kam ||",
+          "meaning_hi": "(ते) तेरे (मेहनम्) मूत्रद्वार को (प्रभिनद्मि) मैं खोले देता हूँ, (इव) जैसे (वेशन्त्याः) झील का पानी (वर्त्रम्) बन्ध को [खोल देता है]। (एव), वैसे ही.... म. ६ ॥७॥",
+          "meaning_en": "I split up thy urinator, like the weir of a tank—so be thy etc. etc."
+        },
+        {
+          "kind": "verse",
+          "number": "८",
+          "printed_number": 8,
+          "text": "विषि॑तं ते वस्तिबि॒लं स॑मु॒द्रस्यो॑द॒धेरि॑व।\nए॒वा ते॒ मूत्रं॑ मुच्यतां ब॒हिर्बालिति॑ सर्व॒कम् ।।",
+          "iast": "viṣi̭taṃ te vastibi̱laṃ sa̭mu̱drasyo̭da̱dheri̭va|\ne̱vā te̱ mūtra̭ṃ mucyatāṃ ba̱hirbāliti̭ sarva̱kam ||",
+          "meaning_hi": "(ते) तेरा (वस्तिविलम्) मूत्रमार्ग (विषितम्) खोल दिया गया है, (इव) जैसे (उदधेः) जल से भरे (समुद्रस्य) समुद्र का [मार्ग]। (एव) वैसे ही...। म.६ ॥८॥",
+          "meaning_en": "Unfastened [be] thy bladder-orifice, like [that] of a water-holding sea—so be thy etc. etc."
+        },
+        {
+          "kind": "verse",
+          "number": "९",
+          "printed_number": 9,
+          "text": "यथे॑षु॒का प॒राप॑त॒दव॑सृ॒ष्टाधि॒ धन्व॑नः।\nए॒वा ते॒ मूत्रं॑ मुच्यतां बहि॒र्बालिति॑ सर्व॒कम् ।।",
+          "iast": "yathḙṣu̱kā pa̱rāpa̭ta̱dava̭sṛ̱ṣṭādhi̱ dhanva̭naḥ|\ne̱vā te̱ mūtra̭ṃ mucyatāṃ bahi̱rbāliti̭ sarva̱kam ||",
+          "meaning_hi": "(यथा) जैसे (धन्वनः अधि) धनुष् से (अवसृष्टा) छुटा हुआ (इषुका) बाण (परा-अपतत्) शीघ्र चला गया हो। (एव) वैसे ही (ते) तेरा (मूत्रम्) मूत्ररूप (बाल्) वैरी (बहिः) बाहिर (मुच्यताम्) निकाल दिया जावे (इति सर्वकम्) यह बस है ॥९॥",
+          "meaning_en": "As the arrow flew forth, let loose from the bow—so be thy etc. etc."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-004",
+      "title": "सूक्तम् ४",
+      "number": 4,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "अ॒म्बयो॑ य॒न्त्यध्व॑भिर्जा॒मयो॑ अध्वरीय॒ताम्।\nपृ॑ञ्च॒तीर्मधु॑ना॒ पयः॑ ।।",
+          "iast": "a̱mbayo̭ ya̱ntyadhva̭bhirjā̱mayo̭ adhvarīya̱tām|\npṛ̭ñca̱tīrmadhṷnā̱ paya̭ḥ ||",
+          "meaning_hi": "(अम्बयः) पाने योग्य माताएँ और (जामयः) मिलकर भोजन करने हारी, बहिनें [वा कुलस्त्रियाँ] (मधुना) मधु के साथ (पयः) दूध को (पृञ्चतीः) मिलाती हुई (अध्वरीयताम्) हिंसा न करने हारे यजमानों के (अध्वभिः) सन्मार्गों से (यन्ति) चलती हैं ॥१॥",
+          "meaning_en": "The mothers go on their ways, sisters of them that make sacrifice, mixing milk with honey."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "अ॒मूर्या उप॒ सूर्ये॒ याभि॑र्वा॒ सूर्यः॑ स॒ह।\nता नो॑ हिन्वन्त्वध्व॒रम् ।।",
+          "iast": "a̱mūryā upa̱ sūrye̱ yābhi̭rvā̱ sūrya̭ḥ sa̱ha|\ntā no̭ hinvantvadhva̱ram ||",
+          "meaning_hi": "(अमूः) वह (याः) जो [माता और बहिनें] (उप=उपेत्य) समीप होकर (सूर्ये) सूर्य के प्रकाश में रहती हैं, (वा) और (याभिः सह) जिन [माता और बहिनों] के साथ (सूर्यः) सूर्य का प्रकाश है। (ताः) वह (नः) हमारे (अध्वरम्) उत्तम मार्ग देनेहारे वा हिंसारहित कर्म को (हिन्वन्तु) सिद्ध करें वा बढ़ावें ॥२॥",
+          "meaning_en": "They who are yonder at the sun, or together with whom is the sun—let them further our sacrifice."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "अ॒पो दे॒वीरुप॑ ह्वये॒ यत्र॒ गावः॒ पिब॑न्ति नः।\nसिन्धु॑भ्यः॒ कर्त्वं॑ ह॒विः ।।",
+          "iast": "a̱po de̱vīrupa̭ hvaye̱ yatra̱ gāva̱ḥ piba̭nti naḥ|\nsindhṷbhya̱ḥ kartva̭ṃ ha̱viḥ ||",
+          "meaning_hi": "(यत्र) जिस जल में से (गावः) सूर्य की किरणों [वा गौएँ आदि जीव वा भूमि प्रदेश] (नः) हमारे लिये (हविः) देने वा लेने योग्य अन्न वा जल (कर्त्वम्) उत्पन्न करने को (सिन्धुभ्यः) बहनेवाले समुद्रों से (पिबन्ति) पान करती हैं। (देवीः) उस उत्तम गुणवाले (अपः) जल को (उप) आदर से (ह्वये) मैं बुलाता हूँ ॥३॥",
+          "meaning_en": "The heavenly waters I call on, where our kine drink; to the rivers (síndhu) is to be made oblation."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "अ॒प्स्व॑१न्तर॒मृत॑म॒प्सु भे॑ष॒जम्।\nअ॒पामु॒त प्रश॑स्तिभि॒रश्वा॒ भव॑थ वा॒जिनो॒ गावो॑ भवथ वा॒जिनीः॑ ।।",
+          "iast": "a̱psva̭1ntara̱mṛta̭ma̱psu bhḙṣa̱jam|\na̱pāmu̱ta praśa̭stibhi̱raśvā̱ bhava̭tha vā̱jino̱ gāvo̭ bhavatha vā̱jinī̭ḥ ||",
+          "meaning_hi": "(अप्सु अन्तः) जल के बीच में (अमृतम्) रोगनिवारक अमृत रस है और (अप्सु) जल में (भेषजम्) भय जीतनेवाला औषध है। (उत) और (अपाम्) जल के (प्रशस्तिभिः) उत्तम गुणों से (अश्वाः) हे घोड़ो तुम, (वाजिनः) वेगवाले (भवथ) होते हो, (गावः) हे गौओ, तुम (वाजिनीः=न्यः) वेगवाली (भवथ) होती हो ॥४॥",
+          "meaning_en": "Within the waters is ambrosia (amṛ́ta), in the waters is remedy; and by the praises (práçasti) of the waters ye become vigorous (vājín) horses, ye become vigorous kine."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-005",
+      "title": "सूक्तम् ५",
+      "number": 5,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "आपो॒ हि ष्ठा म॑यो॒भुव॒स्ता न॑ ऊ॒र्जे द॑धातन।\nम॒हे रणा॑य॒ चक्ष॑से ।।",
+          "iast": "āpo̱ hi ṣṭhā ma̭yo̱bhuva̱stā na̭ ū̱rje da̭dhātana|\nma̱he raṇā̭ya̱ cakṣa̭se ||",
+          "meaning_hi": "(आपः) हे जलो ! [जल के समान उपकारी पुरुषों] (हि) निश्चय करके (मयोभुवः) सुखकारक (स्थ) होते हो, (ताः) सो तुम (नः) हमको (ऊर्जे) पराक्रम वा अन्न के लिये, (महे) बड़े-बड़े (रणाय) संग्राम वा रमण के लिये और (चक्षसे) [ईश्वर के] दर्शन के लिये (दधातन) पुष्ट करो ॥१॥",
+          "meaning_en": "Since ye are kindly waters, do ye set us unto refreshment (ū́rj), unto sight of great joy."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "यो वः॑ शि॒वत॑मो॒ रस॒स्तस्य॑ भाजयते॒ह नः॑।\nउ॑श॒तीरि॑व मा॒तरः॑ ।।",
+          "iast": "yo va̭ḥ śi̱vata̭mo̱ rasa̱stasya̭ bhājayate̱ha na̭ḥ|\nṷśa̱tīri̭va mā̱tara̭ḥ ||",
+          "meaning_hi": "[हे मनुष्यो !] (यः) जो (वः) तुम्हारा (शिवतमः) अत्यन्त सुखकारी (रसः) रस है, (इह) यहाँ [संसार में] (नः) हमको (तस्य) उसका (भाजयत) भागी करो, (इव) जैसे (उशतीः) प्रीति करती हुई (मातरः) माताएँ ॥२॥",
+          "meaning_en": "What is your most propitious savor (rása), of that make us share here, like zealous mothers."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "तस्मा॒ अरं॑ गमाम वो॒ यस्य॒ क्षया॑य॒ जिन्व॑थ।\nआपो॑ ज॒नय॑था च नः ।।",
+          "iast": "tasmā̱ ara̭ṃ gamāma vo̱ yasya̱ kṣayā̭ya̱ jinva̭tha|\nāpo̭ ja̱naya̭thā ca naḥ ||",
+          "meaning_hi": "[हे पुरुषार्थी मनुष्यो !] (तस्मै) उस पुरुष के लिये (वः) तुम को (अरम्) शीघ्र वा पूर्ण रीति से (गमाम) हम पहुचावें, (यस्य) जिस पुरुष के (क्षयाय) ऐश्वर्य के लिये (जिन्वथ) तुम अनुग्रह करते हो। (आपः) हे जलो [जल समान उपकारी लोगो] (नः) हमको (च) अवश्य (जनयथ) तुम उत्पन्न करते हो ॥३॥",
+          "meaning_en": "We would satisfy you in order to that to the possession of which ye quicken, O waters, and generate us."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "ईशा॑ना॒ वार्या॑णां॒ क्षय॑न्तीश्चर्षणी॒नाम्।\nअ॒पो या॑चामि भेष॒जम् ।।",
+          "iast": "īśā̭nā̱ vāryā̭ṇā̱ṃ kṣaya̭ntīścarṣaṇī̱nām|\na̱po yā̭cāmi bheṣa̱jam ||",
+          "meaning_hi": "(वार्याणाम्) चाहने योग्य धनों की (ईशानाः) ईश्वरी और (चर्षणीनाम्) मनुष्यों की (क्षयन्तीः) स्वामिनी (अपः) जलधाराओं [जल के समान उपकारी प्रजाओं] से मैं, (भेषजम्) भय जीतनेवाले ओषध को (याचामि) माँगता हूँ ॥४॥",
+          "meaning_en": "Of the waters, having mastery of desirable things, ruling over human beings (carṣaṇí), I ask a remedy."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-006",
+      "title": "सूक्तम् ६",
+      "number": 6,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "शं नो॑ दे॒वीर॒भिष्ट॑य॒ आपो॑ भवन्तु पी॒तये॑।\nशं योर॒भि स्र॑वन्तु नः ।।",
+          "iast": "śaṃ no̭ de̱vīra̱bhiṣṭa̭ya̱ āpo̭ bhavantu pī̱tayḙ|\nśaṃ yora̱bhi sra̭vantu naḥ ||",
+          "meaning_hi": "(देवीः) दिव्य गुणवाले (आपः) जल [जल के समान उपकारी पुरुष] (नः) हमारे (अभिष्टये) अभीष्ट सिद्धि के लिये और (पीतये) पान वा रक्षा के लिये (शम्) सुखदायक (भवन्तु) होवें। और (नः) हमारे (शम्) रोग की शान्ति के लिये और (योः) भय दूर करने के लिये (अभि) सब ओर से (स्रवन्तु) वर्षा करें ॥१॥",
+          "meaning_en": "Be the divine waters weal for us in order to assistance, to drink; weal [and] health flow they unto us."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "अ॒प्सु मे॒ सोमो॑ अब्रवीद॒न्तर्विश्वा॑नि भेष॒जा।\nअ॒ग्निं च॑ वि॒श्वशं॑भुवम् ।।",
+          "iast": "a̱psu me̱ somo̭ abravīda̱ntarviśvā̭ni bheṣa̱jā|\na̱gniṃ ca̭ vi̱śvaśa̭ṃbhuvam ||",
+          "meaning_hi": "(सोमः) बड़े ऐश्वर्यवाले परमेश्वर ने [चन्द्रमा वा सोमलता ने] (मे) मुझे (अप्सु अन्तः) व्यापनशील जलों में (विश्वानि) सब (भेषजा=०-नि) औषधों को, (च) और (विश्वशम्भुवम्) संसार के सुखदायक (अग्निम्) अग्नि [बिजुली वा पाचनशक्ति] को बताया है ॥२॥",
+          "meaning_en": "Within the waters, Soma told me, are all remedies, and Agni (fire) wealful for all."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "आपः॑ पृणी॒त भे॑ष॒जं वरू॑थं त॒न्वे॑३ मम॑।\nज्योक्च॒ सूर्यं॑ दृ॒शे ।।",
+          "iast": "āpa̭ḥ pṛṇī̱ta bhḙṣa̱jaṃ varṷ̄thaṃ ta̱nvḙ3 mama̭|\njyokca̱ sūrya̭ṃ dṛ̱śe ||",
+          "meaning_hi": "(आपः) हे व्यापनशील जलो ! [जलसमान उपकारी पुरुषो] (मम) मेरे (तन्वे) शरीर के लिये (च) और (ज्योक्) बहुत काल तक (सूर्यम्) चलने वा चलानेवाले सूर्य को (दृशे) देखने के लिये (वरूथम्) कवचरूप (भेषजम्) भयनिवारक औषध को (पृणीत) पूर्ण करो ॥३॥",
+          "meaning_en": "O waters, bestow a remedy, protection (várūtha) for my body, and long to see the sun."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "शं न॒ आपो॑ धन्व॒न्या॑३ः॒ शमु॑ सन्त्वनू॒प्याः॑।\nशं नः॑ खनि॒त्रिमा॒ आपः॒ शमु॒ याः कु॒म्भ आभृ॑ताः।\nशि॒वा नः॑ सन्तु॒ वार्षि॑कीः ।।",
+          "iast": "śaṃ na̱ āpo̭ dhanva̱nyā̭3̱ḥ śamṷ santvanū̱pyā̭ḥ|\nśaṃ na̭ḥ khani̱trimā̱ āpa̱ḥ śamu̱ yāḥ ku̱mbha ābhṛ̭tāḥ|\nśi̱vā na̭ḥ santu̱ vārṣi̭kīḥ ||",
+          "meaning_hi": "(नः) हमारे लिये (धन्वन्याः) निर्जल देश के (आपः) जल (शम्) सुखदायक, (उ) और (अनूप्याः) जलवाले देश के [जल] (शम्) सुखदायक (सन्तु) होवें। (नः) हमारे लिये (खनित्रिमाः) खनती वा फावड़े से निकाले गये (आपः) जल (शम्) सुखदायक होवें, (उ) और (याः) जो (कुम्भे) घड़े में (आभृताः) लाये गये वह भी (शम्) सुखदायी होवें, (वार्षिकीः) वर्षा के जल (नः) हमको (शिवाः) सुखदायी (सन्तु) होवें ॥४॥",
+          "meaning_en": "Weal for us the waters of the plains, and weal be those of the marshes, weal for us the waters won by digging, and weal what are brought in a vessel; propitious to us be those of the rain."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-007",
+      "title": "सूक्तम् ७",
+      "number": 7,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "स्तु॑वा॒नम॑ग्न॒ आ व॑ह यातु॒धानं॑ किमी॒दिन॑म्।\nत्वं हि दे॑व वन्दि॒तो ह॒न्ता दस्यो॑र्ब॒भूवि॑थ ।।",
+          "iast": "stṷvā̱nama̭gna̱ ā va̭ha yātu̱dhāna̭ṃ kimī̱dina̭m|\ntvaṃ hi dḙva vandi̱to ha̱ntā dasyo̭rba̱bhūvi̭tha ||",
+          "meaning_hi": "(अग्ने) हे अग्ने ! [अग्निसमान प्रतापी] (स्तुवानम्) [तेरी] स्तुति करते हुए (यातुधानम्) पीडा देनेहारे (किमीदिनम्) यह क्या, यह क्या हो रहा है, ऐसा कहनेवाले लुतरे को (आवह) ले आ। (हि) क्योंकि (देव) हे राजन् (त्वम्) तू (वन्दितः) स्तुति को प्राप्त करके (दस्योः) चोर वा डाकू का (हन्ता) हनन कर्ता (बभूविथ) हुआ था ॥१॥",
+          "meaning_en": "Bring hither, O Agni, the sorcerer (yātudhā́па), the kimīdín, speaking out (stu); for thou, O god, being revered, hast become slayer of the barbarian (dásyu)."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "आज्य॑स्य परमेष्ठि॒न्जात॑वेद॒स्तनू॑वशिन्।\nअग्ने॑ तौ॒लस्य॒ प्राशा॑न यातु॒धाना॒न्वि ला॑पय ।।",
+          "iast": "ājya̭sya parameṣṭhi̱njāta̭veda̱stanṷ̄vaśin|\nagnḙ tau̱lasya̱ prāśā̭na yātu̱dhānā̱nvi lā̭paya ||",
+          "meaning_hi": "(परमेष्ठिन्) हे बड़े ऊँचे पदवाले ! (जातवेदः) हे ज्ञान वा धन के देनेवाले ! (तनूवशिन्) शरीरों को वश में रखने हारे ! (अग्ने) अग्नि, राजन् ! तू (तौलस्य) तोल से पाये हुए (आज्यस्य) घृत का (प्र-अशान) भोजन कर। और (यातुधानान्) दुःखदायी राक्षसों से (विलापय) विलाप करा ॥२॥",
+          "meaning_en": "O most exalted one (parameṣṭhín), Jātavedas, self-controller, Agni, partake of (prа-аç) the sacrificial butter, of the sesame oil (?); make the sorcerers cry out."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "वि ल॑पन्तु यातु॒धाना॑ अ॒त्त्रिणो॒ ये कि॑मी॒दिनः॑।\nअथे॒दम॑ग्ने नो ह॒विरिन्द्र॑श्च॒ प्रति॑ हर्यतम् ।।",
+          "iast": "vi la̭pantu yātu̱dhānā̭ a̱ttriṇo̱ ye ki̭mī̱dina̭ḥ|\nathe̱dama̭gne no ha̱virindra̭śca̱ prati̭ haryatam ||",
+          "meaning_hi": "(ये) जो (यातुधानाः) पीडा देनेहारे, (अत्त्त्रिणः) पेट भरनेवाले (किमीदिनः) यह क्या यह क्या, ऐसा करनेवाले लुतरे [हैं] [वे] (विलपन्तु) विलाप करें। (अथ) और (अग्ने) हे अग्नि (च) और (इन्द्रः) हे वायु, तुम दोनों (इदम्) इस (हविः) होम सामग्री को (प्रति हर्यतम्) अङ्गीकार करो ॥३॥",
+          "meaning_en": "Let the sorcerers cry out (ví-lap), let the devouring kimīdíns; then do you, O Agni together with Indra, welcome this our oblation."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "अ॒ग्निः पूर्व॒ आ र॑भतां॒ प्रेन्द्रो॑ नुदतु बाहु॒मान्।\nब्रवी॑तु॒ सर्वो॑ यातु॒मान॒यम॒स्मीत्येत्य॑ ।।",
+          "iast": "a̱gniḥ pūrva̱ ā ra̭bhatā̱ṃ prendro̭ nudatu bāhu̱mān|\nbravī̭tu̱ sarvo̭ yātu̱māna̱yama̱smītyetya̭ ||",
+          "meaning_hi": "(पूर्वः) मुखिया (अग्निः) अग्निरूप राजा (आरभताम्) [शत्रुओं] को पकड़ लेवे, (बाहुमान्) प्रबल भुजावाला (इन्द्रः) वायुरूप सेनापति (प्रनुदतु) निकाल देवे। (सर्वः) एक-एक (यातुमान्) दुःखदायी राक्षस (एत्य) आकर (अयम् अस्मि) यह मैं हूँ−(इति) ऐसा (ब्रवीतु) कहे ॥४॥",
+          "meaning_en": "Let Agni first take hold; let Indra, having arms, push forth; let everyone that has a demon, coming, say \"here am I.\""
+        },
+        {
+          "kind": "verse",
+          "number": "५",
+          "printed_number": 5,
+          "text": "पश्या॑म ते वी॒र्यं॑ जातवेदः॒ प्र णो॑ ब्रूहि यातु॒धाना॑न्नृचक्षः।\nत्वया॒ सर्वे॒ परि॑तप्ताः पु॒रस्ता॒त्त आ य॑न्तु प्रब्रुवा॒णा उपे॒दम् ।।",
+          "iast": "paśyā̭ma te vī̱rya̭ṃ jātaveda̱ḥ pra ṇo̭ brūhi yātu̱dhānā̭nnṛcakṣaḥ|\ntvayā̱ sarve̱ pari̭taptāḥ pu̱rastā̱tta ā ya̭ntu prabruvā̱ṇā upe̱dam ||",
+          "meaning_hi": "(जातवेदः) हे ज्ञान देनेहारे वा बहुत धनवाले राजा ! (ते) तेरे (वीर्यम्) पराक्रम को (पश्याम) हम देखें, (नृचक्षः) हे मनुष्यों के देखने हारे ! (नः) हमें (यातुधानान्) दुःखदायी राक्षसों को (प्रब्रूहि) बता दे। (त्वया) तुझसे (परितप्ताः) जलाये हुए (सर्वे) वह सब (प्रब्रुवाणाः) जय बोलते हुए (पुरस्तात्) [तेरे] आगे (इदम्) इस स्थान में (उप आ यन्तु) चले आवें ॥५॥",
+          "meaning_en": "We would fain see thy heroism (vīryà), O Jātavedas; proclaim to us the sorcerers, O men-watcher; let them all, burnt about by thee in front, come to this place, proclaiming themselves."
+        },
+        {
+          "kind": "verse",
+          "number": "६",
+          "printed_number": 6,
+          "text": "आ र॑भस्व जातवेदो॒ ऽस्माकार्था॑य जज्ञिषे।\nदू॒तो नो॑ अग्ने भू॒त्वा या॑तु॒धाना॒न्वि ला॑पय ।।",
+          "iast": "ā ra̭bhasva jātavedo̱ 'smākārthā̭ya jajñiṣe|\ndū̱to no̭ agne bhū̱tvā yā̭tu̱dhānā̱nvi lā̭paya ||",
+          "meaning_hi": "(जातवेदः) हे ज्ञान वा धन देनेवाले राजन् ! (आरभस्व) वैरियों को पकड़ ले, (अस्माक) हमारे (अर्थाय) प्रयोजन के लिये (जज्ञिषे) तू उत्पन्न हुआ है। (अग्ने) हे अग्ने [सेनापते] (नः) हमारा (दूतः) दूत (भूत्वा) होकर (यातुधानान्) दुःखदायियों से (विलापय) विलाप करा ॥६॥",
+          "meaning_en": "Take hold, O Jātavedas; thou wast born for our purpose; becoming our messenger, O Agni, make the sorcerers cry out."
+        },
+        {
+          "kind": "verse",
+          "number": "७",
+          "printed_number": 7,
+          "text": "त्वम॑ग्ने यातु॒धाना॒नुप॑बद्धाँ इ॒हा व॑ह।\nअथै॑षा॒मिन्द्रो॒ वज्रे॒णापि॑ शी॒र्षाणि॑ वृश्चतु ।।",
+          "iast": "tvama̭gne yātu̱dhānā̱nupa̭baddhām̐ i̱hā va̭ha|\nathai̭ṣā̱mindro̱ vajre̱ṇāpi̭ śī̱rṣāṇi̭ vṛścatu ||",
+          "meaning_hi": "(अग्ने) हे अग्नि ! (त्वम्) तू (उप बद्धान्) दृढ़ बाँधे हुए (यातुधानान्) दुःखदायी राक्षसों को (इह) यहाँ पर (आवह) ले आ। (अथ) और (इन्द्रः) वायु (वज्रेण) कुल्हाड़े से (एषाम्) इनके (शीर्षाणि) मस्तकों को (अपि) भी (व्रश्चतु) काट डाले ॥७॥",
+          "meaning_en": "Do thou, O Agni, bring hither the sorcerers bound; then let Indra with his thunderbolt crush in (api-vraçc) their heads."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-008",
+      "title": "सूक्तम् ८",
+      "number": 8,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "इ॒दं ह॒विर्या॑तु॒धाना॑न्ना॒दी पेन॑मिव॒ आ व॑हत्।\nय इ॒दं स्त्री पुमा॒नक॑रि॒ह स स्तु॑वतां॒ जनः॑ ।।",
+          "iast": "i̱daṃ ha̱viryā̭tu̱dhānā̭nnā̱dī pena̭miva̱ ā va̭hat|\nya i̱daṃ strī pumā̱naka̭ri̱ha sa stṷvatā̱ṃ jana̭ḥ ||",
+          "meaning_hi": "(इदम्) यह (हविः) [हमारी] भक्ति (यातुधानान्) राक्षसों को (आवहत्) ले आवे, (इव) जैसे (नदी) नदी (फेनम्) फेन को। (यः) जिस किसी (पुमान्) मनुष्य ने अथवा (स्त्री) स्त्री ने (इदम्) इस [पापकर्म] को (अकः) किया है (सः जनः) वह पुरुष (स्तुवताम्) [तेरी] स्तुति करे ॥१॥",
+          "meaning_en": "This oblation shall bring the sorcerers, as a stream does the foam; whoever, woman [or] man, hath done this, here let that person speak out."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "अ॒यं स्तु॑वा॒न आग॑मदि॒मं स्म॒ प्रति॑ हर्यत।\nबृह॑स्पते॒ वशे॑ ल॒ब्ध्वाग्नी॑षोमा॒ वि वि॑ध्यतम् ।।",
+          "iast": "a̱yaṃ stṷvā̱na āga̭madi̱maṃ sma̱ prati̭ haryata|\nbṛha̭spate̱ vaśḙ la̱bdhvāgnī̭ṣomā̱ vi vi̭dhyatam ||",
+          "meaning_hi": "(अयम्) यह [शत्रु] (स्तुवानः) स्तुति करता हुआ (आ-अगमत्) आया है, (इमम्) इसका (स्म) अवश्य (प्रति हर्यत) तुम सब स्वागत करो। (बृहस्पते) हे बड़े बड़ों के रक्षक राजन् ! [दूसरे वैरी को] (वशे) वश में (लब्ध्वा) लाकर [वर्त्तमान हो], (अग्नीषोमा=०-मौ) हे अग्नि और चन्द्रमा ! तुम दोनों [अन्य वैरियों को] (वि) अनेक भाँति से (विध्यतम्) ताड़ो ॥२॥",
+          "meaning_en": "This man hath come, speaking out; this man do ye welcome; O Brihaspati, taking [him] into thy control—O Agni and Soma, do ye (two) pierce [him] through."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "या॑तु॒धान॑स्य सोमप ज॒हि प्र॒जां नय॑स्व च।\nनि स्तु॑वा॒नस्य॑ पातय॒ पर॒मक्ष्यु॒ताव॑रम् ।।",
+          "iast": "yā̭tu̱dhāna̭sya somapa ja̱hi pra̱jāṃ naya̭sva ca|\nni stṷvā̱nasya̭ pātaya̱ para̱makṣyu̱tāva̭ram ||",
+          "meaning_hi": "(सोमप) हे अमृत पीने हारे [राजन्] ! तू (यातुधानस्य) पीडा देनेहारे पुरुष के (प्रजाम्) मनुष्यों को (जहि) मार, (च) और (नयस्व) ले आ। (निस्तुवानस्य) अपस्तुति [निन्दा] करते हुए [शत्रु की] (परम्) उत्तम [हृदय की] (उत) और (अवरम्) नीची [शिर की] (अक्षि) आँख को (पातय) निकाल दे ॥३॥",
+          "meaning_en": "Of the sorcerer, O soma-drinker, slay the progeny and conduct [him hither]; of him, speaking out, make fall out (nis-pat) the upper eye and the lower."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "यत्रै॑षामग्ने॒ जनि॑मानि॒ वेत्थ॒ गुहा॑ स॒ताम॒त्त्रिणां॑ जातवेदः।\nतांस्त्वं ब्रह्म॑णा वावृधा॒नो ज॒ह्ये॑षां शत॒तर्ह॑मग्ने ।।",
+          "iast": "yatrai̭ṣāmagne̱ jani̭māni̱ vettha̱ guhā̭ sa̱tāma̱ttriṇā̭ṃ jātavedaḥ|\ntāṃstvaṃ brahma̭ṇā vāvṛdhā̱no ja̱hyḙṣāṃ śata̱tarha̭magne ||",
+          "meaning_hi": "(जातवेदः) हे अनेक विद्यावाले वा धनवाले ! (अग्ने) अग्नि [अग्निस्वरूप राजन्] ! (यत्र) जहाँ पर (गुहा) गुफा में (सताम्) वर्त्तमान (एषाम्) इन (अत्रिणाम्) उदरपोषकों के (जनिमानि) जन्मों को (वेत्थ) तू जानता है। (अग्ने) हे अग्निरूप राजन् ! (ब्रह्मणा) वेदज्ञान [वा अन्न वा धन] से (वावृधानः) बढ़ता हुआ (त्वम्) तू (तान्) उनकी और (एषाम्) इनकी (शततर्हम्) सैकड़ों प्रकार की हिंसा को (जहि) नाश कर ॥४॥",
+          "meaning_en": "Wherever, O Agni, thou knowest the births of them, of the devourers that are in secret, O Jātavedas, them do thou, increasing through worship (bráhman)—slay of them, O Agni, with hundredfold transfixion."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-009",
+      "title": "सूक्तम् ९",
+      "number": 9,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "अ॒स्मिन्वसु॒ वस॑वो धारय॒न्त्विन्द्रः॑ पू॒षा वरु॑णो मि॒त्रो अ॒ग्निः।\nइ॒ममा॑दि॒त्या उ॒त विश्वे॑ च दे॒वा उत्त॑रस्मि॒न्ज्योति॑षि धारयन्तु ।।",
+          "iast": "a̱sminvasu̱ vasa̭vo dhāraya̱ntvindra̭ḥ pū̱ṣā varṷṇo mi̱tro a̱gniḥ|\ni̱mamā̭di̱tyā u̱ta viśvḙ ca de̱vā utta̭rasmi̱njyoti̭ṣi dhārayantu ||",
+          "meaning_hi": "(वसवः) प्राणियों के बसानेवाले वा प्रकाशमान, श्रेष्ठ देवता [अर्थात्] (इन्द्रः) परमेश्वर वा सूर्य, (पूषा) पुष्टि करनेवाली पृथिवी, (वरुणः) मेघ, (मित्रः) वायु और (अग्निः) आग, (अस्मिन्) इस पुरुष में [मुझमें] (वसु) धन को (धारयन्तु) धारण करें। (आदित्याः) प्रकाशवाले [बड़े विद्वान् शूरवीर पुरुष] (उत च) और भी (विश्वे) सब (देवाः) व्यवहार जाननेहारे महात्मा (इमम्) इसको [मुझको] (उत्तरस्मिन्) अति उत्तम (ज्योतिषि) ज्योति में (धारयन्तु) स्थापित करें ॥१॥",
+          "meaning_en": "In this man let the Vasus maintain good things (vásu)—Indra, Pūshan, Varuṇa, Mitra, Agni; him let the Ādityas and also the All-gods maintain in superior light."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "अ॒स्य दे॑वाः प्र॒दिशि॒ ज्योति॑रस्तु॒ सूर्यो॑ अ॒ग्निरु॒त वा॒ हिर॑ण्यम्।\nस॒पत्ना॑ अ॒स्मदध॑रे भवन्तूत्त॒मं नाक॒मधि॑ रोहये॒मम् ।।",
+          "iast": "a̱sya dḙvāḥ pra̱diśi̱ jyoti̭rastu̱ sūryo̭ a̱gniru̱ta vā̱ hira̭ṇyam|\nsa̱patnā̭ a̱smadadha̭re bhavantūtta̱maṃ nāka̱madhi̭ rohaye̱mam ||",
+          "meaning_hi": "(देवाः) हे व्यवहार जाननेहारे महात्माओ ! (अस्य) इसके [मेरे] (प्रदिशि) शासन में (ज्योतिः) तेज, [अर्थात्] (सूर्यः) सूर्य, (अग्निः) अग्नि, (उत वा) और भी (हिरण्यम्) सुवर्ण (अस्तु) होवे। (सपत्नाः) सब वैरी (अस्मत्) हमसे (अधरे) नीचे (भवन्तु) रहें। (उत्तमम्) अति ऊँचे (नाकम्) सुख में (एनम्) इसको [मुझको] (अधि) ऊपर (रोहय=०-यत) तुम चढ़ाओ ॥२॥",
+          "meaning_en": ". At his direction (pradiç), O gods, be there light, sun, fire, or also gold; be his rivals (sapátna) inferior to him; to the highest firmament (nā́ka) make this man ascend."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "येनेन्द्रा॑य स॒मभ॑रः॒ पयां॑स्युत्त॒मेन॒ ब्रह्म॑णा जातवेदः।\nतेन॒ त्वम॑ग्न इ॒ह व॑र्धये॒मं स॑जा॒तानां॒ श्रैष्ठ्य॒ आ धे॑ह्येनम् ।।",
+          "iast": "yenendrā̭ya sa̱mabha̭ra̱ḥ payā̭ṃsyutta̱mena̱ brahma̭ṇā jātavedaḥ|\ntena̱ tvama̭gna i̱ha va̭rdhaye̱maṃ sa̭jā̱tānā̱ṃ śraiṣṭhya̱ ā dhḙhyenam ||",
+          "meaning_hi": "(जातवेदः) हे विज्ञानयुक्त, परमेश्वर ! तूने (येन उत्तमेन ब्रह्मणा) जिस उत्तम वेदविज्ञान से (इन्द्राय) पुरुषार्थी जीव के लिये (पयांसि) दुग्धादि रसों को (समभरः) भर रक्खा है। (तेन) उसी से (अग्ने) हे ज्ञानस्वरूप परमेश्वर ! (त्वम्) तू (इह) यहाँ पर (इमम्) इसे (मुझे) (वर्धय) वृद्धियुक्त कर, (सजातानाम्) तुल्य जन्मवाले पुरुषों में (श्रैष्ठ्ये) श्रेष्ठ पद पर (एनम्) इसको [मुझको] (आ) यथाविधि (धेहि) स्थापित कर ॥३॥",
+          "meaning_en": "With what highest worship (bráhman), O Jātavedas, thou didst bring together draughts (páyas) for Indra, therewith, O Agni, do thou increase this man here; set him in supremacy (çrāíṣṭhya) over his fellows (sajātá)."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "अैषां॑ य॒ज्ञमु॒त वर्चो॑ ददे॒ ऽहं रा॒यस्पोष॑मु॒त चि॒त्तान्य॑ग्ने।\nस॒पत्ना॑ अ॒स्मदध॑रे भवन्तूत्त॒मं नाक॒मधि॑ रोहये॒मम् ।।",
+          "iast": "aaiṣā̭ṃ ya̱jñamu̱ta varco̭ dade̱ 'haṃ rā̱yaspoṣa̭mu̱ta ci̱ttānya̭gne|\nsa̱patnā̭ a̱smadadha̭re bhavantūtta̱maṃ nāka̱madhi̭ rohaye̱mam ||",
+          "meaning_hi": "(अग्ने) हे परमेश्वर ! (एषाम्) इनके [अपने लोगों] के दिये (यज्ञम्) सत्कार, (उत) और (वर्चः) तेज, (रायः) धन की (पोषम्) बढ़ती (उत) और (चित्तानि) मानसिक बलों को (अहम्) मैं (आददे) ग्रहण करता हूँ। (सपत्नाः) वैरी लोग (अस्मत्) हमसे (अधरे) नीचे (भवन्तु) होवें, (उत्तमम्) अति ऊँचे (नाकम्) सुख में (एनम्) इसको [मुझे] (अधि) ऊपर (रोहय) चढ़ा ॥४॥",
+          "meaning_en": "I take to myself their sacrifice and splendor (várcas), their abundance of wealth and their intents (cittá), O Agni; be his rivals inferior to him; to the highest firmament make this man ascend."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-010",
+      "title": "सूक्तम् १०",
+      "number": 10,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "अ॒यं दे॒वाना॒मसु॑रो॒ वि रा॑जति॒ वशा॒ हि स॒त्या वरु॑णस्य॒ राज्ञः॑।\nतत॒स्परि॒ ब्रह्म॑णा॒ शाश॑दान उ॒ग्रस्य॑ म॒न्योरुदि॒मं न॑यामि ।।",
+          "iast": "a̱yaṃ de̱vānā̱masṷro̱ vi rā̭jati̱ vaśā̱ hi sa̱tyā varṷṇasya̱ rājña̭ḥ|\ntata̱spari̱ brahma̭ṇā̱ śāśa̭dāna u̱grasya̭ ma̱nyorudi̱maṃ na̭yāmi ||",
+          "meaning_hi": "(अयम्) यह (देवानाम्) विजयी महात्माओं का (असुरः) प्राणदाता [वा प्रज्ञावान् वा प्राणवान्] परमेश्वर (विराजति) बड़ा राजा है, (वरुणस्य) वरुण अर्थात् अति श्रेष्ठ (राज्ञः) राजा परमेश्वर की (वशा) इच्छा (सत्या) सत्य (हि) ही है। (ततः) इस लिये (ब्रह्मणा) वेदज्ञान से (परि) सर्वथा (शाशदानः) तीक्ष्ण होता हुआ मैं (उग्रस्य) प्रचण्ड परमेश्वर के (मन्योः) क्रोध से (इमम्) इस को [अपने को] (उत् नयामि) छुड़ाता हूँ ॥१॥",
+          "meaning_en": "This Asura bears rule over the gods; for the wills (váça) of king Varuṇa [come] true; from him, prevailing by my worship (bráhman), from the fury of the formidable one (ugrá) do I lead up this man."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "नम॑स्ते रजन्वरुणास्तु म॒न्यवे॒ विश्वं॒ ह्यु॑ग्र निचि॒केषि॑ द्रु॒ग्धम्।\nस॒हस्र॑म॒न्यान्प्र सु॑वामि सा॒कं श॒तं जी॑वाति श॒रद॒स्तवा॒यम् ।।",
+          "iast": "nama̭ste rajanvaruṇāstu ma̱nyave̱ viśva̱ṃ hyṷgra nici̱keṣi̭ dru̱gdham|\nsa̱hasra̭ma̱nyānpra sṷvāmi sā̱kaṃ śa̱taṃ jī̭vāti śa̱rada̱stavā̱yam ||",
+          "meaning_hi": "(वरुण) हे अतिश्रेष्ठ (राजन्) बड़े ऐश्वर्यवाले, राजा, (ते) तुझ (मन्यवे) क्रोधरूप को (नमः) नमस्कार (अस्तु) होवे, (उग्र) हे प्रचण्ड ! तू (विश्वम्) सब (हि) ही (द्रुग्धम्) द्रोह को (नि-चिकेषि) सदा जानता है। [मैं] (सहस्रम्) सहस्र (अन्यान्) दूसरे जीवों को (साकम्) एक साथ (प्रसुवामि) आगे बढ़ाता हूँ, (ते) तेरा (अयम्) यह [सेवक] (शतम्) सौ (शरदः) शरद् ऋतुओं तक (जीवाति) जीता रहे ॥२॥",
+          "meaning_en": "Homage be to thy fury, O king Varuṇa; for, O formidable one, thou dost note (ni-ci) every malice (drugdhá). A thousand others I impel (pra-sū) together; a hundred autumns of thee shall this man live."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "यदु॒वक्थानृ॑तम्जि॒ह्वया॑ वृजि॒नं ब॒हु।\nराज्ञ॑स्त्वा स॒त्यध॑र्मणो मु॒ञ्चामि॒ वरु॑णाद॒हम् ।।",
+          "iast": "yadu̱vakthānṛ̭tamji̱hvayā̭ vṛji̱naṃ ba̱hu|\nrājña̭stvā sa̱tyadha̭rmaṇo mu̱ñcāmi̱ varṷṇāda̱ham ||",
+          "meaning_hi": "[हे आत्मा !] (यत्) जो (बहु) बहुत सा (अनृतम्) असत्य और (वृजिनम्) पाप (जिह्वया) जिह्वा से (उवक्थ) तू बोला है। (अहम्) मैं (त्वा) तुझको (सत्यधर्मणः) सच्चे धर्मात्मा वा न्यायी, (वरुणात्) सबमें श्रेष्ठ परमेश्वर (राज्ञः) राजा से (मुञ्चामि) छुड़ाता हूँ ॥३॥",
+          "meaning_en": "In that thou hast spoken with the tongue untruth, much wrong—from the king of true ordinances (-dhárman), from Varuṇa, I release thee."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "मु॒ञ्चामि॑ त्वा वैश्वान॒राद॑र्ण॒वान्म॑ह॒तस्परि॑।\nस॑जा॒तानु॑ग्रे॒हा व॑द॒ ब्रह्म॒ चाप॑ चिकीहि नः ।।",
+          "iast": "mu̱ñcāmi̭ tvā vaiśvāna̱rāda̭rṇa̱vānma̭ha̱taspari̭|\nsa̭jā̱tānṷgre̱hā va̭da̱ brahma̱ cāpa̭ cikīhi naḥ ||",
+          "meaning_hi": "[हे आत्मा !] (महतः) विशाल (अर्णवात्) समुद्र के समान गंभीर (वैश्वानरात्) सब नरों के हितकारक वा सबके नायक परमेश्वर से (त्वा) तुझको (परि मुञ्चामि) मैं छुड़ाता हूँ। (उग्र) हे प्रचण्डस्वभाव [परमेश्वर !] (सजातान्) [मेरे] तुल्य जन्मवालों को (इह) इस विषय में (आवद) उपदेश कर (च) और (नः) हमारे (ब्रह्म) वैदिक ज्ञान को (अप) आनन्द से (चिकीहि) तू जान ॥४॥",
+          "meaning_en": "I release thee out of the universal, the great flood (arṇavá); speak, O formidable one, unto [thy] fellows here, and reverence our incantation (bráhman)."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-011",
+      "title": "सूक्तम् ११",
+      "number": 11,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "वष॑ट्ते पूषन्न॒स्मिन्त्सूता॑वर्य॒मा होता॑ कृणोतु वे॒धाः।\nसिस्र॑तां॒ नार्यृ॒तप्र॑जाता॒ वि पर्वा॑णि जिहतां सूत॒वा उ॑ ।।",
+          "iast": "vaṣa̭ṭte pūṣanna̱smintsūtā̭varya̱mā hotā̭ kṛṇotu ve̱dhāḥ|\nsisra̭tā̱ṃ nāryṛ̱tapra̭jātā̱ vi parvā̭ṇi jihatāṃ sūta̱vā ṷ ||",
+          "meaning_hi": "(पूषन्) हे सर्वपोषक, परमेश्वर ! (ते) तेरे लिये (वषट्) यह आहुति [भक्ति] है। (अस्मिन्) इस समय पर (सूतौ) सन्तान के जन्म को (अर्यमा) न्यायकारी, (होता) दाता, (वेधाः) सबका रचनेवाला ईश्वर (कृणोतु) करे। (ऋतप्रजाता) पूरे गर्भवाली (नारी) नर का हित करनेहारी स्त्री (सिस्रताम्) सावधान रहे, (पर्वाणि) इस के सब अङ्ग (उ) भी (सूतवै) सन्तान उत्पन्न करने के लिये (विजिहताम्) कोमल हो जावें ॥१॥",
+          "meaning_en": "At this birth, O Pūshan, let Aryaman [as] efficient (vedhás) invoker utter váṣaṭ for thee; let the woman, rightly engendered, be relaxed; let her joints go apart in order to birth."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "चत॑स्रो दि॒वः प्र॒दिश॒श्चत॑स्रो॒ भूम्या॑ उ॒त।\nदे॒वा गर्भं॒ समै॑रय॒न्तं व्यू॑र्णुवन्तु॒ सूत॑वे ।।",
+          "iast": "cata̭sro di̱vaḥ pra̱diśa̱ścata̭sro̱ bhūmyā̭ u̱ta|\nde̱vā garbha̱ṃ samai̭raya̱ntaṃ vyṷ̄rṇuvantu̱ sūta̭ve ||",
+          "meaning_hi": "(दिवः) आकाश की (चतस्रः) चारों (उत) और (भूम्याः) भूमि की (चतस्रः) चारों (प्रदिशः) दिशाओं ने और (देवाः) दिव्य गुणवाले [अग्नि वायु आदि] देवताओं ने (गर्भम्) गर्भ को (समैरयन्) संगत किया है, वे सब (तम्) उस गर्भ को (सूतवे) उत्पन्न होने के लिये (व्यूर्णुवन्तु) प्रस्तुत करें ॥२॥",
+          "meaning_en": "Four [are] the directions of the sky, four also of the earth: the gods sent together the fœtus; let them unclose her in order to birth."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "सू॒षा व्यू॑र्णोतु॒ वि योनिं॑ हापयामसि।\nश्र॒थया॑ सूषणे॒ त्वमव॒ त्वं बि॑ष्कले सृज ।।",
+          "iast": "sū̱ṣā vyṷ̄rṇotu̱ vi yoni̭ṃ hāpayāmasi|\nśra̱thayā̭ sūṣaṇe̱ tvamava̱ tvaṃ bi̭ṣkale sṛja ||",
+          "meaning_hi": "(सूषा) सन्तान उत्पन्न करनेवाली माता (व्यूर्णोतु) अङ्गों को कोमल करे (योनिम्) प्रसूतिका गृह को (विहापयामसि) हम प्रस्तुत करते हैं। (सूषणे) हे जन्म देने हारी माता ! (त्वम्) तू (श्रथय) प्रसन्न हो। (विष्कले) हे वीर स्त्री ! (त्वम्) तू (अव सृज) [बालक को] उत्पन्न कर ॥३॥",
+          "meaning_en": "Let Pūshan (?) unclose [her or it]; we make the yóni go apart; do thou, sūṣaṇā, loosen; do thou, biṣkalā, let go."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "नेव॑ मां॒से न पीव॑सि॒ नेव॑ म॒ज्जस्वाह॑तम्।\nअवै॑तु॒ पृश्नि॒ शेव॑लं॒ सुने॑ ज॒राय्वत्त॒वे ऽव॑ ज॒रायु॑ पद्यताम् ।।",
+          "iast": "neva̭ mā̱ṃse na pīva̭si̱ neva̭ ma̱jjasvāha̭tam|\navai̭tu̱ pṛśni̱ śeva̭la̱ṃ sunḙ ja̱rāyvatta̱ve 'va̭ ja̱rāyṷ padyatām ||",
+          "meaning_hi": "[वह जरायु] (नेव) न तो (मांसे) मांस में (न) न (पीवसि) शरीर की मुटाई में (नेव) और न (मज्जसु) हड्डियों की मीग में (आहतम्) बँधी हुयी हैं। (पृश्नि) पतली (शेवलम्) सेवार घास के समान (जरायु) जेली वा झिल्ली (शुने) कुत्ते के लिये (अत्तवे) खाने को (अव) नीचे (एतु) आवे, (जरायु) जरायु (अव) नीचे (पद्यताम्) गिर जावे ॥४॥",
+          "meaning_en": "Not as it were stuck (ā́hata) in the flesh, not in the fat, not as it were in the marrows, let the spotted slimy (?) afterbirth come down, for the dog to eat; let the afterbirth descend."
+        },
+        {
+          "kind": "verse",
+          "number": "५",
+          "printed_number": 5,
+          "text": "वि ते॑ भिनद्मि॒ मेह॑नं॒ वि योनिं॒ वि ग॒वीनि॑के।\nवि मा॒तरं॑ च पु॒त्रं च॒ वि कु॑मा॒रं ज॒रायु॒णाव॑ ज॒रायु॑ पद्यताम् ।।",
+          "iast": "vi tḙ bhinadmi̱ meha̭na̱ṃ vi yoni̱ṃ vi ga̱vīni̭ke|\nvi mā̱tara̭ṃ ca pu̱traṃ ca̱ vi kṷmā̱raṃ ja̱rāyu̱ṇāva̭ ja̱rāyṷ padyatām ||",
+          "meaning_hi": "(ते) तेरे (मेहनम्) गर्भ मार्ग को (वि) विशेष करके और (योनिम्) गर्भाशय को (वि) विशेष करके और (गवीनिके) पार्श्वस्थ दोनों नाड़ियों को (वि) विशेष करके (भिनद्मि) [मल से] अलग करती हूँ (च) और (मातरम्) माता को (च) और (कुमारम्) क्रीड़ा करनेवाले (पुत्रम्) पुत्र को (जरायुणा) जरायु से (वि वि) अलग-अलग [करती हूँ], (जरायु) जरायु (अव) नीचे (पद्यताम्) गिर जावे ॥५॥",
+          "meaning_en": "I split apart thy urinator, apart the yóni, apart the [two] groins, apart both the mother and the child, apart the boy from the afterbirth; let the afterbirth descend."
+        },
+        {
+          "kind": "verse",
+          "number": "६",
+          "printed_number": 6,
+          "text": "यथा॒ वातो॒ यथा॒ मनो॒ यथा॒ पत॑न्ति प॒क्षिणः॑।\nए॒वा त्वं द॑शमास्य सा॒कं ज॒रायु॑णा प॒ताव॑ ज॒रायु॑ पद्यताम् ।।",
+          "iast": "yathā̱ vāto̱ yathā̱ mano̱ yathā̱ pata̭nti pa̱kṣiṇa̭ḥ|\ne̱vā tvaṃ da̭śamāsya sā̱kaṃ ja̱rāyṷṇā pa̱tāva̭ ja̱rāyṷ padyatām ||",
+          "meaning_hi": "(यथा) जैसे (वातः) पवन और (यथा) जैसे (मनः) मन और (यथा) जैसे (पक्षिणः) पक्षी (पतन्ति) चलते हैं। (एव) वैसे ही (दशमास्य) हे दस महीनेवाले [गर्भ के बालक !] (त्वम्) तू (जरायुणा साकम्) जरायु के साथ (पत) नीचे आ, (जरायु) जरायु (अव) नीचे (पद्यताम्) गिर जावे ॥६॥",
+          "meaning_en": "As the wind, as the mind, as fly the birds, so do thou, O ten months' [child], fly along with the afterbirth; let the afterbirth descend."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-012",
+      "title": "सूक्तम् १२",
+      "number": 12,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "ज॑रायु॒जः प्र॑थ॒म उ॒स्रियो॒ वृषा॑ वाताभ्र॒जा स्त॒नय॑न्नेति वृ॒ष्ट्या।\nस नो॑ मृडाति त॒न्व॑ ऋजु॒गो रु॒जन्य एक॒मोज॑स्त्रे॒धा वि॑चक्र॒मे ।।",
+          "iast": "ja̭rāyu̱jaḥ pra̭tha̱ma u̱sriyo̱ vṛṣā̭ vātābhra̱jā sta̱naya̭nneti vṛ̱ṣṭyā|\nsa no̭ mṛḍāti ta̱nva̭ ṛju̱go ru̱janya eka̱moja̭stre̱dhā vi̭cakra̱me ||",
+          "meaning_hi": "(जरायुजः) झिल्ली से [जरायुरूप प्रकृति से] उत्पन्न करनेवाला, (प्रथमः) पहले से वर्तमान, (उस्रियः) प्रकाशवान् [हिरण्यगर्भनाम], (वातभ्रजाः) पवन के साथ पाकशक्ति वा तेज देनेवाला, (वृषा) मेघरूप परमेश्वर (स्तनयन्) गरजता हुआ (वृष्ट्या) बरसा के साथ (एति) चलता रहता है। (सः) वह (ऋजुगः) सरलगामी (रुजन्) [दोषों को] मिटाता हुआ, (नः) हमारे (तन्वे) शरीर के लिये (मृडाति) सुख देवे, (यः) जिस (एकम्) अकेले (ओजः) सामर्थ्य ने (त्रेधा) तीन प्रकार से (विचक्रमे) सब ओर को पद बढ़ाया था ॥१॥",
+          "meaning_en": "First born of the afterbirth, the ruddy (usríya) bull, born of wind and cloud (?), goes thundering with rain; may he be merciful to our body, going straight on, breaking; he who, one force, hath stridden out threefold."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "अङ्गेअ॑ङ्गे शो॒चिषा॑ शिश्रिया॒णं न॑म॒स्यन्त॑स्त्वा ह॒विषा॑ विधेम।\nअ॒ङ्कान्त्स॑म॒ङ्कान्ह॒विषा॑ विधेम॒ यो अग्र॑भी॒त्पर्वा॑स्या॒ ग्रभी॑ता ।।",
+          "iast": "aṅgea̭ṅge śo̱ciṣā̭ śiśriyā̱ṇaṃ na̭ma̱syanta̭stvā ha̱viṣā̭ vidhema|\na̱ṅkāntsa̭ma̱ṅkānha̱viṣā̭ vidhema̱ yo agra̭bhī̱tparvā̭syā̱ grabhī̭tā ||",
+          "meaning_hi": "(शोचिषा) अपने प्रकाश से (अङ्गे अङ्गे) अङ्ग-अङ्ग में (शिश्रियाणम्) ठहरे हुए (त्वा) तुझको (नमस्यन्तः) नमस्कार करते हुए हम (हविषा) भक्ति से (विधेम) सेवा करते रहें। [उसके] (अङ्कान्) पृथक्-पृथक् चिह्नों को और (समङ्कान्) मिले हुए चिह्नों को (हविषा) भक्ति से (विधेम) हम आराधें, (यः) जिस (ग्रभीता) ग्रहण करनेहारे परमेश्वर ने (अस्य) इस [ सेवक वा जगत्] के (पर्व) अवयव-अवयव को (अग्रभीत्) ग्रहण किया है ॥२॥",
+          "meaning_en": "Thee, lurking (çri) in each limb with burning (çocís), we, paying homage, would worship (vidh) with oblation; we would worship with oblation the hooks, the grapples, [him] who, a seizer, hath seized this man's joints."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "मु॒ञ्च शी॑र्ष॒क्त्या उ॒त का॒स ए॑नं॒ परु॑ष्परुरावि॒वेशा॒ यो अ॑स्य।\nयो अ॑भ्र॒जा वा॑त॒जा यश्च॒ शुष्मो॒ वन॒स्पती॑न्त्सचतां॒ पर्व॑तांश्च ।।",
+          "iast": "mu̱ñca śī̭rṣa̱ktyā u̱ta kā̱sa ḙna̱ṃ parṷṣparurāvi̱veśā̱ yo a̭sya|\nyo a̭bhra̱jā vā̭ta̱jā yaśca̱ śuṣmo̱ vana̱spatī̭ntsacatā̱ṃ parva̭tāṃśca ||",
+          "meaning_hi": "(एनम्) इस पुरुष को (शीर्षक्त्याः) शिर की पीड़ा से (उत) और [उस खाँसी से] (मुञ्च) छुड़ा (यः कासः) जिस खाँसी ने (अस्य) इस पुरुष के (परुःपरुः) जोड़-जोड़ में (आविवेश) घर कर लिया है। (यः) जो खाँसी (अभ्रजाः) मेघ से उत्पन्न, (वातजाः) वायु से उत्पन्न (च) और (यः) जो (शुष्मः) सूखी [होवे और जो] (वनस्पतीन्) वृक्षों से (च) और (पर्वतान्) पहाड़ों से (सचताम्) संबन्धवाली होवे ॥३॥",
+          "meaning_en": "Release thou him from headache and from cough—whoever hath entered each joint of him; the blast (? çúṣma) that is cloud-born and that is wind-born, let it attach itself to forest-trees (vánaspáti) and mountains."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "शं मे॒ पर॑स्मै॒ गात्रा॑य॒ शम॒स्त्वव॑राय मे।\nशं मे॑ च॒तुर्भ्यो॒ अङ्गे॑भ्यः॒ शम॑स्तु त॒न्वे॑३ मम॑ ।।",
+          "iast": "śaṃ me̱ para̭smai̱ gātrā̭ya̱ śama̱stvava̭rāya me|\nśaṃ mḙ ca̱turbhyo̱ aṅgḙbhya̱ḥ śama̭stu ta̱nvḙ3 mama̭ ||",
+          "meaning_hi": "(मे) मेरे (परस्मै) ऊपर के (गात्राय) शरीर के लिये (शम्) सुख और (मे) मेरे (अवराय) नीचे के शरीर के लिये (शम्) सुख (अस्तु) होवे। (मे) मेरे (चतुर्भ्यः) चारों (अङ्गेभ्यः) अङ्गों के लिये (शम्) सुख और (मम) मेरे (तन्वे) सब शरीर के लिये (शम्) सुख (अस्तु) होवे ॥४॥",
+          "meaning_en": "Weal [be] to my upper member (gā́tra), weal be to my lower, weal to my four limbs; weal be to my body."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-013",
+      "title": "सूक्तम् १३",
+      "number": 13,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "नम॑स्ते अस्तु वि॒द्युते॒ नम॑स्ते स्तनयि॒त्नवे॑।\nनम॑स्ते अ॒स्त्वश्म॑ने॒ येना॑ दू॒डाशे॒ अस्य॑सि ।।",
+          "iast": "nama̭ste astu vi̱dyute̱ nama̭ste stanayi̱tnavḙ|\nnama̭ste a̱stvaśma̭ne̱ yenā̭ dū̱ḍāśe̱ asya̭si ||",
+          "meaning_hi": "[हे परमेश्वर !] (ते) तुझ (विद्युते) कौंधा लेती हुयी, बिजुली रूप को (नमः) नमस्कार (अस्तु) होवे, (ते) तुझ (स्तनयित्नवे) गड़गड़ाते हुए, बादलरूप को (नमः) नमस्कार होवे। (ते) तुझ (अश्मने) पाषाण रूप को (नमः) नमस्कार (अस्तु) होवे, (येन) जिस [पत्थर] से (दूडाशे) दुःखदायी पुरुष को (अस्यसि) तू ढा देता है ॥१॥",
+          "meaning_en": "Homage be to thy lightning, homage to thy thunder; homage be to thy bolt (áçman), with which thou hurlest at the impious one (dūḍáç)."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "नम॑स्ते प्रवतो नपा॒द्यत॒स्तपः॑ स॒मूह॑सि।\nमृ॒डया॑ नस्त॒नूभ्यो॒ मय॑स्तो॒केभ्य॑स्कृधि ।।",
+          "iast": "nama̭ste pravato napā̱dyata̱stapa̭ḥ sa̱mūha̭si|\nmṛ̱ḍayā̭ nasta̱nūbhyo̱ maya̭sto̱kebhya̭skṛdhi ||",
+          "meaning_hi": "हे (प्रवतः) अपने भक्त, के (नपात्) न गिरानेहारे ! (ते) तुझको (नमः) नमस्कार है, (यतः) क्योंकि तू [दुष्टों पर] (तपः) संताप को (समूहसि) संयुक्त करता है। (नः) हमें (तनूभ्यः) हमारे शरीरों के लिये (मृडय) सुख दे और (तोकेभ्यः) हमारे सन्तानों के लिये (मयः) सुख (कृधि) प्रदान कर ॥२॥",
+          "meaning_en": "Homage to thee, child of the height (pravát), whence thou gatherest (sam-ūh) heat (tápas); be merciful to ourselves; do kindness (máyas) to our offspring (toká)."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "प्रव॑तो नपा॒न्नम॑ ए॒वास्तु॒ तुभ्यं॒ नम॑स्ते हे॒तये॒ तपु॑षे च कृण्मः।\nवि॒द्म ते॒ धाम॑ पर॒मं गुहा॒ यत्स॑मु॒द्रे अ॒न्तर्निहि॑तासि॒ नाभिः॑ ।।",
+          "iast": "prava̭to napā̱nnama̭ e̱vāstu̱ tubhya̱ṃ nama̭ste he̱taye̱ tapṷṣe ca kṛṇmaḥ|\nvi̱dma te̱ dhāma̭ para̱maṃ guhā̱ yatsa̭mu̱dre a̱ntarnihi̭tāsi̱ nābhi̭ḥ ||",
+          "meaning_hi": "हे (प्रवतः) अपने भक्त के (नपात्) न गिरानेवाले ! (तुभ्यम्) तुझको (एव) अवश्य (नमः) नमस्कार (अस्तु) होवे, (ते) तुझ (हेतये) वज्ररूप को (च) और (तपुषे) तपानेवाले तोप आदि अस्त्ररूप को (नमः) नमस्कार (कृण्मः) हम करते हैं। (यत्) क्योंकि (ते) तेरे (परमम्) बड़े ऊँचे (धाम) धाम [निवास] को (गुहा=गुहायाम्) गुफा में [अपने हृदय और प्रत्येक अगम्य स्थान में] (विद्म) हम जानते हैं। (समुद्रे अन्तः) आकाश के बीच में (नाभिः) बन्ध में रखनेवाली नाभि के समान तू (निहिता) ठहरा हुआ (असि) है ॥३॥",
+          "meaning_en": "Child of the height, be homage to thee; homage we pay to thy missile (hetí) and heat (tápus); we know thy highest abode (dhā́man) that is in secret; thou art set as navel within the [cloud-]ocean."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "यां त्वा॑ दे॒वा असृ॑जन्त॒ विश्व॒ इषुं॑ कृण्वा॒ना अस॑नाय धृ॒ष्णुम्।\nसा नो॑ मृड वि॒दथे॑ गृणा॒ना तस्यै॑ ते॒ नमो॑ अस्तु देवि ।।",
+          "iast": "yāṃ tvā̭ de̱vā asṛ̭janta̱ viśva̱ iṣṷṃ kṛṇvā̱nā asa̭nāya dhṛ̱ṣṇum|\nsā no̭ mṛḍa vi̱dathḙ gṛṇā̱nā tasyai̭ te̱ namo̭ astu devi ||",
+          "meaning_hi": "(विश्वे) सब (देवाः) विद्वानों ने (याम् त्वा) जिस तुझ परमेश्वर को (असनाय) नाश के लिये (धृष्णुम्) बहुत दृढ़ (इषुम्) शक्ति अर्थात् बरछी (कृण्वानाः) बनाकर (असृजन्त) माना है। (सा) सो तू (विदथे) यज्ञ में (गृणाना) उपदेश करती हुयी (नः) हमको (मृड) सुख दे, (देवि) हे देवी [बरछी] (तस्यै ते) उस तेरे लिये (नमः) नमस्कार (अस्तु) होवे ॥४॥",
+          "meaning_en": "Thou whom all the gods did create, the bold one, ⌊[the gods]⌋ making an arrow for hurling—do thou, besung in the council (vidátha), be merciful to us; to thee as such be homage, O goddess."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-014",
+      "title": "सूक्तम् १४",
+      "number": 14,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "भग॑मस्या॒ वर्च॒ आदि॒ष्यधि॑ वृ॒क्षादि॑व॒ स्रज॑म्।\nम॒हाबु॑ध्न इव॒ पर्व॑तो॒ ज्योक्पि॒तृष्वा॑स्ताम् ।।",
+          "iast": "bhaga̭masyā̱ varca̱ ādi̱ṣyadhi̭ vṛ̱kṣādi̭va̱ sraja̭m|\nma̱hābṷdhna iva̱ parva̭to̱ jyokpi̱tṛṣvā̭stām ||",
+          "meaning_hi": "(अस्याः) इस [वधू] से (भगम्) [अपने] ऐश्वर्य को और (वर्चः) तेज को (आ अदिषि) मैंने माना है, (इव) जैसे (वृक्षात् अधि) वृक्ष से (स्रजम्) फूलों की माला को। (महाबुध्नः) विशाल जड़वाले (पर्वतः इव) पर्वत के समान [यह वधू] (पितृषु) [मेरे] माता-पिता आदि बान्धवों में (ज्योक्) बहुत काल तक (आस्ताम्) रहे ॥१॥",
+          "meaning_en": "Her portion (bhága), splendor have I taken to myself, as from off a tree a garland; like a mountain with great base, let her sit long with the Fathers."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "ए॒षा ते॑ राजन्क॒न्या॑ व॒धूर्नि धू॑यताम्यम।\nसा मा॒तुर्ब॑ध्यतां गृ॒हे ऽथो॒ भ्रातु॒रथो॑ पि॒तुः ।।",
+          "iast": "e̱ṣā tḙ rājanka̱nyā̭ va̱dhūrni dhṷ̄yatāmyama|\nsā mā̱turba̭dhyatāṃ gṛ̱he 'tho̱ bhrātu̱ratho̭ pi̱tuḥ ||",
+          "meaning_hi": "(यम) हे नियम में चलानेवाले, वर (राजन्) राजा ! (एषा) यह (कन्या) कामनायोग्य कन्या (ते) तेरी (वधूः) वधू (नि) नियम से (धूयताम्) व्यवहार करे। (सा) वह (मातुः) [तेरी] माता के, (अथो) और भी (पितुः) पिता के (अथो) और (भ्रातुः) भ्राता के साथ (गृहे) घर में (बध्यताम्) नियम से बन्धी रहे ॥२॥",
+          "meaning_en": "Let this girl, O king, be shaken down to thee [as] bride, O Yama; be she bound in her mother's house, also in her brother's, also in her father's."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "ए॒षा ते॑ कुल॒पा रा॑ज॒न्तामु॑ ते॒ परि॑ दद्मसि।\nज्योक्पि॒तृष्वा॑साता॒ आ शी॒र्ष्णः श॒मोप्या॑त् ।।",
+          "iast": "e̱ṣā tḙ kula̱pā rā̭ja̱ntāmṷ te̱ pari̭ dadmasi|\njyokpi̱tṛṣvā̭sātā̱ ā śī̱rṣṇaḥ śa̱mopyā̭t ||",
+          "meaning_hi": "(राजन्) हे वर राजा (एषा) यह कन्या (ते) तेरे (कुलपाः) कुल की रक्षा करनेहारी है, (ताम्) उसको (उ) ही (ते) तेरे लिये (परि) आदर से (दद्मसि) हम दान करते हैं। यह (ज्योक्) बहुत काल तक (पितृषु) तेरे माता-पिता आदिकों में (आसातै) निवास करे और (आशीर्ष्णः) अपने मस्तक तक [जीवनपर्यन्त वा बुद्धि की पहुँच तक] (समोप्यात्) ठीक-ठीक बढ़ती का बीज बोवे ॥३॥",
+          "meaning_en": "She is thy housekeeper, O king; we commit her to thee; she shall sit long with the Fathers, until the covering in of her head."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "असि॑तस्य ते॒ ब्रह्म॑णा क॒श्यप॑स्य॒ गय॑स्य च।\nअ॑न्तःको॒शमि॑व जा॒मयो ऽपि॑ नह्यामि ते॒ भग॑म् ।।",
+          "iast": "asi̭tasya te̱ brahma̭ṇā ka̱śyapa̭sya̱ gaya̭sya ca|\na̭ntaḥko̱śami̭va jā̱mayo 'pi̭ nahyāmi te̱ bhaga̭m ||",
+          "meaning_hi": "(असितस्य) जो तू बन्धनरहित, (कश्यपस्य) [सोम] रस पीनेहारा, (च) और (गयस्य) कीर्तन के योग्य है, उस (ते) तेरे (ब्रह्मणा) वेदज्ञान के कारण (ते) तेरे लिये (भगम्) ऐश्वर्य को (अपि) अवश्य (नह्यामि) मैं बाँधता हूँ। (इव) जैसे (जामयः) कुलस्त्रियाँ [वा बहिनें] (अन्तः कोशम्) मञ्जूषा वा पिटारे को [बाँधती] हैं ॥४॥",
+          "meaning_en": "With the incantation (bráman) of Asita, of Kaçyapa, and of Gaya, I shut up (api-nah) thy portion (vulva?), as sisters do what is within a box (-kóça)."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-015",
+      "title": "सूक्तम् १५",
+      "number": 15,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "सं सं स्र॑वन्तु॒ सिन्ध॑वः॒ सं वाताः॒ सं प॑त॒त्रिणः॑।\nइ॒मं य॒ज्ञं प्र॒दिवो॑ मे जुषन्तां संस्रा॒व्ये॑ण ह॒विषा॑ जुहोमि ।।",
+          "iast": "saṃ saṃ sra̭vantu̱ sindha̭va̱ḥ saṃ vātā̱ḥ saṃ pa̭ta̱triṇa̭ḥ|\ni̱maṃ ya̱jñaṃ pra̱divo̭ me juṣantāṃ saṃsrā̱vyḙṇa ha̱viṣā̭ juhomi ||",
+          "meaning_hi": "(सिन्धवः) सब समुद्र (सम् सम्) अत्यन्त अनुकूल (स्रवन्तु) बहें, (वाताः) विविध प्रकार के पवन और (पतत्रिणः) पक्षी (सम् सम्) बहुत अनुकूल बहैं। (प्रदिवः) बड़े तेजस्वी विद्वान् लोग (इमम्) इस (मे) मेरे (यज्ञम्) सत्कार को (जुषन्ताम्) स्वीकार करें, (संस्राव्येण) बहुत आर्द्रभाव [कोमलता] से भरी हुयी (हविषा) भक्ति के साथ [उनको] (जुहोमि) मैं स्वीकार करता हूँ ॥१॥",
+          "meaning_en": "Together, together let the rivers flow, together the winds, together the birds (patatrín); this my sacrifice let them enjoy of old; I offer with a confluent (saṁsrāvyà) oblation."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "इ॒हैव हव॒मा या॑त म इ॒ह सं॑स्रावणा उ॒तेमं व॑र्धयता गिरः।\nइ॒हैतु॒ सर्वो॒ यः प॒शुर॒स्मिन्ति॑ष्ठतु॒ या र॒यिः ।।",
+          "iast": "i̱haiva hava̱mā yā̭ta ma i̱ha sa̭ṃsrāvaṇā u̱temaṃ va̭rdhayatā giraḥ|\ni̱haitu̱ sarvo̱ yaḥ pa̱śura̱sminti̭ṣṭhatu̱ yā ra̱yiḥ ||",
+          "meaning_hi": "(संस्रावणाः) हे बहुत आर्द्रभाववाले [बड़े कोमलस्वभाव] (गिरः) स्तुतियोग्य विद्वानो ! (इह) यहाँ पर (एव) ही (मे) मेरे (हवम्) आवाहन को (आयात) तुम पहुँचो, (उत) और (इमम्) इस पुरुष को (वर्धयत) बढ़ाओ। (यः सर्वः पशुः) जो प्रत्येक जीव है, [वह] (इह) यहाँ (एतु) आवे और (या रयिः) जो लक्ष्मी है, [वह भी सब] (अस्मिन्) इस पुरुष में (तिष्ठतु) ठहरी रहे ॥२॥",
+          "meaning_en": "Come straight hither to my call, hither ye confluents also; increase this man, ye songs; let every beast (paçú) there is come hither; let what wealth (rayí) there is stay (sthā) with him."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "ये न॒दीनां॑ सं॒स्रव॒न्त्युत्सा॑सः॒ सद॒मक्षि॑ताः।\nतेभि॑र्मे॒ सर्वैः॑ संस्रा॒वैर्धनं॒ सं स्रा॑वयामसि ।।",
+          "iast": "ye na̱dīnā̭ṃ sa̱ṃsrava̱ntyutsā̭sa̱ḥ sada̱makṣi̭tāḥ|\ntebhi̭rme̱ sarvai̭ḥ saṃsrā̱vairdhana̱ṃ saṃ srā̭vayāmasi ||",
+          "meaning_hi": "(नदीनाम्) नाद करनेवाली नदियों के (ये) जो (अक्षिताः) अक्षय (उत्सासः) स्रोते (सदम्) सर्वदा (संस्रवन्ति) मिलकर बहते हैं। (तेभिः सर्वैः) उन सब (संस्रावैः) जलप्रवाहों के साथ (मे) अपने (धनम्) धनको (सम्) उत्तम रीति से (स्रावयामसि) हम व्यय करें ॥३॥",
+          "meaning_en": "What fountains of the streams flow together, ever unexhausted, with all those confluences we make riches (dhána) flow together for me."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "ये स॒र्पिषः॑ सं॒स्रव॑न्ति क्षी॒रस्य॑ चोद॒कस्य॑ च।\nतेभि॑र्मे॒ सर्वैः॑ संस्रा॒वैर्धनं॒ सं स्रा॑वयामसि ।।",
+          "iast": "ye sa̱rpiṣa̭ḥ sa̱ṃsrava̭nti kṣī̱rasya̭ coda̱kasya̭ ca|\ntebhi̭rme̱ sarvai̭ḥ saṃsrā̱vairdhana̱ṃ saṃ srā̭vayāmasi ||",
+          "meaning_hi": "(सर्पिषः) घृत की (च) और (क्षीरस्य) दूध की (च) और (उदकस्य) जल की (ये) जो धाराएँ (संस्रवन्ति) मिलकर बह चलती हैं। (तैः सर्वैः) उन सब (संस्रावैः) धाराओं के साथ (मे) अपने (धनम्) धनको (सम्) उत्तम रीति से (स्रावयामसि) हम व्यय करें ॥४॥",
+          "meaning_en": "What [fountains] of butter (sarpís) flow together, and of milk, and of water, with all those confluences we make riches flow together for me."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-016",
+      "title": "सूक्तम् १६",
+      "number": 16,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "ये ऽमा॑वा॒स्या॑३ं॒ रात्रि॑मु॒दस्थु॑र्व्रा॒जम॒त्त्रिणः॑।\nअ॒ग्निस्तु॒रीयो॑ यातु॒हा सो अ॒स्मभ्य॒मधि॑ ब्रवत् ।।",
+          "iast": "ye 'mā̭vā̱syā̭3̱ṃ rātri̭mu̱dasthṷrvrā̱jama̱ttriṇa̭ḥ|\na̱gnistu̱rīyo̭ yātu̱hā so a̱smabhya̱madhi̭ bravat ||",
+          "meaning_hi": "(ये) वे जो (अत्रिणः) उदरपोषक [खाऊ लोग] (अमावास्याम्) अमावसी में (रात्रिम्) विश्राम देनेहारी रात्रि को (व्राजम्) गोशालाओं पर [अथवा समूह के समूह] (उदस्थुः) चढ़ आये हैं। (सः) वह (तुरीयः) वेगवान् (यातुहा) राक्षसों का नाश करनेहारा (अग्निः) अग्नि [अग्निसदृश तेजस्वी राजा] (अस्मभ्यम्) हमारे हित के लिये (अधि) [उन पर] अधिकार जमा कर (ब्रवत्) घोषणा करे ॥१॥",
+          "meaning_en": "What devourers, on the night of new moon, have arisen troop-wise (?)—the fourth Agni is the demon-slayer; he shall bless us."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "सीसा॒याध्या॑ह॒ वरु॑णः॒ सीसा॑या॒ग्निरुपा॑वति।\nसीसं॑ म॒ इन्द्रः॒ प्राय॑छ॒त्तद॒ङ्ग या॑तु॒चात॑नम् ।।",
+          "iast": "sīsā̱yādhyā̭ha̱ varṷṇa̱ḥ sīsā̭yā̱gnirupā̭vati|\nsīsa̭ṃ ma̱ indra̱ḥ prāya̭cha̱ttada̱ṅga yā̭tu̱cāta̭nam ||",
+          "meaning_hi": "(वरुणः) चाहने योग्य, समुद्रादि का जल (सीसाय) बन्धन काटनेवाले सामर्थ्य [ब्रह्मज्ञान की प्राप्ति] के लिये (अधि) अधिकारपूर्वक (आह) कहता है, (अग्निः) व्यापक, सूर्य, बिजुली आदि अग्नि (सीसाय) बन्धन काटनेवाले सामर्थ्य [ब्रह्मज्ञान] के लिये (उप) समीप रह कर (अवति) रक्षा करता है। (इन्द्रः) महाप्रतापी परमेश्वर ने (सीसम्) बन्धन काटनेवाला सामर्थ्य [ब्रह्मज्ञान] (मे) मुझको (प्र-अयच्छत्) दिया है, (अङ्ग) हे भाई (तत्) वह सामर्थ्य (यातुचातनम्) पीडानाशक है ॥२॥",
+          "meaning_en": "The lead Varuṇa blesses; the lead Agni favors; Indra bestowed on me the lead; it, surely, is a dispeller of familiar demons."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "इ॒दं विष्क॑न्धं सहत इ॒दं बा॑धते अ॒त्त्रिणः॑।\nअ॒नेन॒ विश्वा॑ ससहे॒ या जा॒तानि॑ पिशा॒च्याः ।।",
+          "iast": "i̱daṃ viṣka̭ndhaṃ sahata i̱daṃ bā̭dhate a̱ttriṇa̭ḥ|\na̱nena̱ viśvā̭ sasahe̱ yā jā̱tāni̭ piśā̱cyāḥ ||",
+          "meaning_hi": "(इदम्) यह [सामर्थ्य] (विष्कन्धम्) विघ्न को (सहते) जीतता है और (इदम्) यह (अत्त्त्रिणः) उदरपोषक खाउओं को (बाधते) हटाता है। (अनेन) इससे (विश्वा=विश्वानि) उन सब दुःखों को (ससहे) मैं जीतता हूँ (या=यानि) जो (पिशाच्याः) मांस खानेहारी (कुवासना) से (जातानि) उत्पन्न हैं ॥३॥",
+          "meaning_en": "This overpowers the víṣkandha; this drives off (bādh) the devourers; with this I overpower all the races (jātá) that are the piçācī́'s."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "यदि॑ नो॒ गां हंसि॒ यद्यश्वं॒ यदि॒ पूरु॑षम्।\nतं त्वा॒ सीसे॑न विध्यामो॒ यथा॒ नो ऽसो॒ अवी॑रहा ।।",
+          "iast": "yadi̭ no̱ gāṃ haṃsi̱ yadyaśva̱ṃ yadi̱ pūrṷṣam|\ntaṃ tvā̱ sīsḙna vidhyāmo̱ yathā̱ no 'so̱ avī̭rahā ||",
+          "meaning_hi": "(यदि) जो (नः) हमारी (गाम्) गाय को, (यदि) जो (अश्वम्) घोड़े को और (यदि) जो (पुरुषम्) पुरुष को (हंसि) तू मारता है। (तम् त्वा) उस तुझको (सीसेन) बन्धन काटनेहारे सामर्थ्य [ब्रह्मज्ञान] से (विध्यामः) हम वेधते हैं, (यथा) जिससे तू (नः) हमारे (अवीरहा असः) वीरों का नाश करनेहारा न होवे ॥४॥",
+          "meaning_en": "If our cow thou slayest, if [our] horse, if [our] man (púruṣa), we pierce thee there with lead, that thou be no slayer of our heroes."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-017",
+      "title": "सूक्तम् १७",
+      "number": 17,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "अ॒मूर्या यन्ति॑ यो॒षितो॑ हि॒रा लोहि॑तवाससः।\nअ॒भ्रात॑र इव जा॒मय॒स्तिष्ठ॑न्तु ह॒तव॑र्चसः ।।",
+          "iast": "a̱mūryā yanti̭ yo̱ṣito̭ hi̱rā lohi̭tavāsasaḥ|\na̱bhrāta̭ra iva jā̱maya̱stiṣṭha̭ntu ha̱tava̭rcasaḥ ||",
+          "meaning_hi": "(अमूः) वे (याः) जो (योषितः) सेवायोग्य वा सेवा करनेहारी [अथवा स्त्रियों के समान हितकारी] (लोहितवाससः) लोह में ढकी हुयी (हिराः) नाड़ियाँ (यन्ति) चलती हैं, वे (अभ्रातरः) बिना भाइयों की (जामयः इव) बहिनों के समान, (हतवर्चसः) निस्तेज होकर (तिष्ठन्तु) ठहर जाएँ ॥१॥",
+          "meaning_en": "Yon women (yoṣít) that go, veins with red garments, like brotherless sisters (jāmí)—let them stop (sthā), with their splendor smitten."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "तिष्ठा॑वरे॒ तिष्ठ॑ पर उ॒त त्वं ति॑ष्ठ मध्यमे।\nक॑निष्ठि॒का च॒ तिष्ठ॑ति तिष्ठा॒दिद्ध॒मनि॑र्म॒ही ।।",
+          "iast": "tiṣṭhā̭vare̱ tiṣṭha̭ para u̱ta tvaṃ ti̭ṣṭha madhyame|\nka̭niṣṭhi̱kā ca̱ tiṣṭha̭ti tiṣṭhā̱diddha̱mani̭rma̱hī ||",
+          "meaning_hi": "(अवरे) हे नीचे की [नाड़ी] (तिष्ठ) तू ठहर, (परे) हे ऊपरवाली (तिष्ठ) तू ठहर, (उत) और (मध्यमे) हे बीचवाली (त्वम्) तू (तिष्ठ) ठहर, (च) और (कनिष्ठिका) अति छोटी नाड़ी (तिष्ठति) ठहरती है, (मही) बड़ी (धमनिः) नाड़ी (इत्) भी (तिष्ठात्) ठहर जावे ॥२॥",
+          "meaning_en": "Stop, lower one! stop, upper one! do thou too stop, midmost one! if the smallest stops, shall stop forsooth the great tube (dhamáni)."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "श॒तस्य॑ ध॒मनी॑नां स॒हस्र॑स्य हि॒राणा॑म्।\nअस्थु॒रिन्म॑ध्य॒मा इ॒माः सा॒कमन्ता॑ अरंसत ।।",
+          "iast": "śa̱tasya̭ dha̱manī̭nāṃ sa̱hasra̭sya hi̱rāṇā̭m|\nasthu̱rinma̭dhya̱mā i̱māḥ sā̱kamantā̭ araṃsata ||",
+          "meaning_hi": "(शतस्य धमनीनाम्) सौ प्रधान नाड़ियों में से और (सहस्रस्य हिराणाम्) सहस्र शाखा नाड़ियों में से (इमाः) ये सब (मध्यमाः) बीचवाली (इत्) भी (अस्थुः) ठहर गयीं, (अन्ताः) अन्त की [अवशिष्ट नाड़ियाँ] (साकम्) एक साथ (अरंसत) क्रीड़ा करने लगी हैं ॥३॥",
+          "meaning_en": "Of the hundred tubes, of the thousand veins, have stopped forsooth these midmost ones; the ends have rested (ram) together."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "परि॑ वः॒ सिक॑तावती ध॒नूर्बृ॑ह॒त्य॑क्रमीत्।\nतिष्ठ॑ते॒लय॑ता॒ सु क॑म् ।।",
+          "iast": "pari̭ va̱ḥ sika̭tāvatī dha̱nūrbṛ̭ha̱tya̭kramīt|\ntiṣṭha̭te̱laya̭tā̱ su ka̭m ||",
+          "meaning_hi": "(सिकतावती) सेचन स्वभाव [कोमल रखनेवाली] बालू आदि से भरी हुई (बृहती) बड़ी (धनूः) पट्टी ने (वः) तुम [नाड़ियों] को (परि अक्रमीत्) लपेट लिया है। (तिष्ठत) ठहर जाओ, (सु) अच्छे प्रकार (कम्) सुख से (इलयत) चलो ॥४॥",
+          "meaning_en": "About you hath gone (kram) a great gravelly sandbank (dhanū́); stop [and] be quiet, I pray (sú kam)."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-018",
+      "title": "सूक्तम् १८",
+      "number": 18,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "निर्ल॒क्ष्म्यं॑ लला॒म्य॑१ं॒ निररा॑तिं सुवामसि।\nअथ॒ या भ॒द्रा तानि॑ नः प्र॒जाया॒ अरा॑तिं नयामसि ।।",
+          "iast": "nirla̱kṣmya̭ṃ lalā̱mya̭1̱ṃ nirarā̭tiṃ suvāmasi|\natha̱ yā bha̱drā tāni̭ naḥ pra̱jāyā̱ arā̭tiṃ nayāmasi ||",
+          "meaning_hi": "(ललाम्यम्=०-मीम्) [धर्म से] रुचि हटानेवाली (निर्लक्ष्म्यम्=०-क्ष्मीम्) अलक्ष्मी [निर्धनता] और (अरातिम्) शत्रुता को (निः सुवामसि=०-मः) हम निकाल देवें। (अथ) और (या=यानि) जो (भद्रा=भद्राणि) मङ्गल हैं (तानि) उनको (नः) अपनी (प्रजायै) प्रजा के लिये (अरातिम्) सुख न देनेहारे शत्रु से (नयामसि=०-मः) हम लावें ॥१॥",
+          "meaning_en": "Out we drive (nir-sū) the pallid sign, out the niggard; then, whatever things are excellent (bhadrá), those we lead together (?) for our progeny."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "निरर॑णिं सवि॒ता सा॑विषक्प॒दोर्निर्हस्त॑यो॒र्वरु॑णो मि॒त्रो अ॑र्य॒मा।\nनिर॒स्मभ्य॒मनु॑मती॒ ररा॑णा॒ प्रेमां दे॒वा अ॑साविषुः॒ सौभ॑गाय ।।",
+          "iast": "nirara̭ṇiṃ savi̱tā sā̭viṣakpa̱dornirhasta̭yo̱rvarṷṇo mi̱tro a̭rya̱mā|\nnira̱smabhya̱manṷmatī̱ rarā̭ṇā̱ premāṃ de̱vā a̭sāviṣu̱ḥ saubha̭gāya ||",
+          "meaning_hi": "(सविता) [सबका चलानेहारा] सूर्य [सूर्यरूप तेजस्वी], (वरुणः) सबके चाहनेयोग्य जल [जलसमान शान्तस्वभाव], (मित्रः) चेष्टा देनेहारा वायु [वायु समान वेगवान् उपकारी], (अर्यमा) श्रेष्ठों का मान करनेहारा न्यायकारी राजा (अरणिम्) पीडा को (पदोः) दोनों पदों और (हस्तयोः) दोनों हाथों से (निः) निरन्तर (निः साविषत्) निकाल देवे। (रराणा) दानशीला (अनुमतिः) अनुकूल बुद्धि (अस्मभ्यम्) हमारे लिये (निः=निः साविषत्) [पीडा को] निकाल देवे, (देवाः) उदार चित्तवाले महात्माओं ने (इमाम्) इस [अनुकूल बुद्धि] को (सौभगाय) बड़े ऐश्वर्य के लिये (प्र असाविषुः) भेजा है ॥२॥",
+          "meaning_en": "Savitar has driven out the trouble (? draṇi) in her feet; out have Varuṇa, Mitra, Aryaman [driven] [that] in her hands; out hath Anumati, bestowing (rā) upon us; the gods have driven this woman forward unto good fortune."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "यत्त॑ आ॒त्मनि॑ त॒न्वां॑ घो॒रमस्ति॒ यद्वा॒ केशे॑षु प्रति॒चक्ष॑णे वा।\nसर्वं॒ तद्वा॒चाप॑ हन्मो व॒यं दे॒वस्त्वा॑ सवि॒ता सू॑दयतु ।।",
+          "iast": "yatta̭ ā̱tmani̭ ta̱nvā̭ṃ gho̱ramasti̱ yadvā̱ keśḙṣu prati̱cakṣa̭ṇe vā|\nsarva̱ṃ tadvā̱cāpa̭ hanmo va̱yaṃ de̱vastvā̭ savi̱tā sṷ̄dayatu ||",
+          "meaning_hi": "[हे मनुष्य] ! (यत्) जो कुछ (ते) तेरे (आत्मनि) आत्मा में और (तन्वाम्) शरीर में (वा) अथवा (यत्) जो कुछ (केशेषु) केशों में (वा) अथवा (प्रतिचक्षणे) दृष्टि में (घोरम्) भयानक (अस्ति) है। (वयम्) हम (तत् सर्वम्) उस सबको (वाचा) वाणी से [विद्याबल से] (अप) हटाकर (हन्मः) मिटाये देते हैं। (देवः) दिव्यस्वरूप (सविता) सर्वप्रेरक परमेश्वर (त्वा) तुझको (सूदयतु) अङ्गीकार करे ॥३॥",
+          "meaning_en": "Whatever in thy self, in thy body, is frightful, or what in hair or in mien—all that do we smite away with [our] words; let god Savitar advance (sūd) thee."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "रिश्य॑पदीं॒ वृष॑दतीं गोषे॒धां वि॑ध॒मामु॒त।\nवि॑ली॒ढ्यं॑ लला॒म्य॑१ं॒ ता अ॒स्मन्ना॑शयामसि ।।",
+          "iast": "riśya̭padī̱ṃ vṛṣa̭datīṃ goṣe̱dhāṃ vi̭dha̱māmu̱ta|\nvi̭lī̱ḍhya̭ṃ lalā̱mya̭1̱ṃ tā a̱smannā̭śayāmasi ||",
+          "meaning_hi": "(रिश्यपदीम्) हरिण के समान [बिना जमाये शीघ्र] पद की चेष्टा, (वृषदतीम्) बैल के समान दाँत चबाना, (गोषेधाम्) बैल की सी चाल, (उत) और (विधमाम्) बिगड़ी भाथी [धोंकनी] के समान श्वासक्रिया, (ललाम्यम्=०-मीम्) रुचि नाश करनेहारी (विलिढ्यम्=०-ढिम्) चाटने की बुरी प्रकृति, (ताः) इन सब [कुचेष्टाओं] को (अस्मत्) अपने से (नाशयामसि=०-मः) हम नाश करें ॥४॥",
+          "meaning_en": "The antelope-footed, the bull-toothed, the kine-repelling, the out-blowing, the licked-out, the pallid—these we make disappear from us."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-019",
+      "title": "सूक्तम् १९",
+      "number": 19,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "मा नो॑ विदन्विव्या॒धिनो॒ मो अ॑भिव्या॒धिनो॑ विदन्।\nआ॒राच्छ॑र॒व्या॑ अ॒स्मद्विषू॑चीरिन्द्र पातय ।।",
+          "iast": "mā no̭ vidanvivyā̱dhino̱ mo a̭bhivyā̱dhino̭ vidan|\nā̱rāccha̭ra̱vyā̭ a̱smadviṣṷ̄cīrindra pātaya ||",
+          "meaning_hi": "(विव्याधिनः) अत्यन्त वेधनेहारे शत्रु (नः) हम तक (मा विदन्) न पहुँचें और (अभिव्याधिनः) चारों ओर से मारनेहारे (मो विदन्) कभी न पहुँचें। (इन्द्र) हे परम ऐश्वर्यवाले राजन् (विषूचीः) सब ओर फैले हुए (शरव्याः) बाणसमूहों को (अस्मत्) हमसे (आरात्) दूर (पातय) गिरा ॥१॥",
+          "meaning_en": "Let not the piercers find us, nor let the penetraters find [us]; far from us make the volleys (çaravyā̀) fly, dispersing, O Indra."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "विष्व॑ञ्चो अ॒स्मच्छर॑वः पतन्तु॒ ये अ॒स्ता ये चा॒स्याः॑।\nदै॑वीर्मनुष्येसवो॒ ममा॑मित्रा॒न्वि वि॑ध्यत ।।",
+          "iast": "viṣva̭ñco a̱smacchara̭vaḥ patantu̱ ye a̱stā ye cā̱syā̭ḥ|\ndai̭vīrmanuṣyesavo̱ mamā̭mitrā̱nvi vi̭dhyata ||",
+          "meaning_hi": "(ये) जो बाण (अस्ताः) छोड़े गये हैं (च) और (ये) जो (आस्याः) छोड़े जायेंगे (विष्वञ्चः) [वे] सब ओर फैले हुए (शरवः) बाण (अस्मत्) हमसे [दूर] (पतन्तु) गिरें। (दैवीः मनुष्येषवः) हे [हमारे] मनुष्यों के दिव्य बाणो ! [बाण चलानेवाले तुम] (मम) मेरे (अमित्रान्) पीडा देनेहारे शत्रुओं को (विविध्यत) छेद डालो ॥२॥",
+          "meaning_en": "Dispersing from us let the shafts fly, those that are hurled and that are to be hurled; ye divine arrows of men (manuṣyà-), pierce my enemies."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "यो नः॒ स्वो यो अर॑णः सजा॒त उ॒त निष्ट्यो॒ यो अ॒स्माँ अ॑भि॒दास॑ति।\nरु॒द्रः श॑र॒व्य॑यै॒तान्ममा॒मित्रा॒न्वि वि॑ध्यतु ।।",
+          "iast": "yo na̱ḥ svo yo ara̭ṇaḥ sajā̱ta u̱ta niṣṭyo̱ yo a̱smām̐ a̭bhi̱dāsa̭ti|\nru̱draḥ śa̭ra̱vya̭yai̱tānmamā̱mitrā̱nvi vi̭dhyatu ||",
+          "meaning_hi": "(यः) जो (नः) हमारी (स्वः) जातिवाला अथवा (यः) जो (अरणः) न बोलनेयोग्य शत्रु वा विदेशी, अथवा (सजातः) कुटुम्बी (उत) अथवा (यः) जो (निष्ट्यः) वर्णसङ्कर नीच (अस्मान्) हम पर (अभिदासति) चढ़ाई करे (रुद्रः) शत्रुओं को रुलानेवाला महाशूर वीर सेनापति (शरव्यया) वाणों के समूह से (मम) मेरे (एतान्) इन (अमित्रान्) पीडा देनेहारे वैरियों को (विविध्यतु) छेद डाले ॥३॥",
+          "meaning_en": "Whether one of our own or whether a stranger, fellow or outsider, whoso assails (abhi-dās) us—let Rudra with a volley pierce those my enemies."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "यः स॒पत्नो॒ यो ऽस॑पत्नो॒ यश्च॑ द्वि॒षन्छपा॑ति नः।\nदे॒वास्तं सर्वे॑ धूर्वन्तु॒ ब्रह्म॒ वर्म॒ ममान्त॑रम् ।।",
+          "iast": "yaḥ sa̱patno̱ yo 'sa̭patno̱ yaśca̭ dvi̱ṣanchapā̭ti naḥ|\nde̱vāstaṃ sarvḙ dhūrvantu̱ brahma̱ varma̱ mamānta̭ram ||",
+          "meaning_hi": "(यः) जो पुरुष (सपत्नः) प्रतिपक्षी और (यः) जो (असपत्नः) प्रकट प्रतिपक्षी नहीं है (च) और (यः) जो (द्विषन्) द्वेष करता हुआ (नः) हमको (शपाति) कोसे [क्रोशे]। (सर्वे) सब (देवाः) विजयी महात्मा (तम्) उसको (धूर्वन्तु) नाश करें, (ब्रह्म) परमेश्वर, (वर्म) कवचरूप (मम) मेरे (अन्तरम्) भीतर है ॥४॥",
+          "meaning_en": "Whatever rival (sapátna), whatever non-rival, and whatever hater shall curse us, him let all the gods damage (dhūrv); incantation (bráhman) is my inner defense."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-020",
+      "title": "सूक्तम् २०",
+      "number": 20,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "अदा॑रसृद्भवतु देव सोमा॒स्मिन्य॒ज्ञे म॑रुतो मृ॒डता॑ नः।\nमा नो॑ विददभि॒भा मो अश॑स्ति॒र्मा नो॑ विदद्वृजि॒ना द्वेष्या॒ या ।।",
+          "iast": "adā̭rasṛdbhavatu deva somā̱sminya̱jñe ma̭ruto mṛ̱ḍatā̭ naḥ|\nmā no̭ vidadabhi̱bhā mo aśa̭sti̱rmā no̭ vidadvṛji̱nā dveṣyā̱ yā ||",
+          "meaning_hi": "(देव) हे प्रकाशमय, (सोम) उत्पन्न करनेवाले परमेश्वर ! [वह शत्रु] (अदारसृत्) डर का न पहुँचानेवाला अथवा अपने स्त्री आदि के पास न पहुँचनेवाला (भवतु) होवे, (मरुतः) हे [शत्रुओं के] मारनेवाले देवताओं ! (अस्मिन्) इस (यज्ञे) पूजनीय काम में (नः) हम पर (मृडत) अनुग्रह करो। (अभिभाः) सन्मुख चमकती हुई, आपत्ति (नः) हम पर (मा विदत्) न आ पड़े और (मो=माउ) न कभी (अशस्तिः) अपकीर्ति और (या) जो (द्वेष्या) द्वेषयुक्त (वृजिना) पापबुद्धि है [वह भी] (नः) हम पर (मा विदत्) न आ पड़े ॥१॥",
+          "meaning_en": "Let there be the ádārasṛt, O god Soma; at this sacrifice, O Maruts, be gracious to us; let not a portent find us, nor an imprecation; let not the wrong that is hateful find us."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "यो अ॒द्य सेन्यो॑ व॒धो ऽघा॒यूना॑मु॒दीर॑ते।\nयु॒वं तं मि॑त्रावरुणाव॒स्मद्या॑वयतं॒ परि॑ ।।",
+          "iast": "yo a̱dya senyo̭ va̱dho 'ghā̱yūnā̭mu̱dīra̭te|\nyu̱vaṃ taṃ mi̭trāvaruṇāva̱smadyā̭vayata̱ṃ pari̭ ||",
+          "meaning_hi": "(अद्य) आज (अघायूनाम्) बुरा चीतनेवाले शत्रुओं की (सेन्यः) सेना का चलाया हुआ (यः) जो (वधः) शस्त्रप्रहार (उदीरते) उठ रहा है। (मित्रावरुणौ) हे [हमारे] प्राण और अपान (युवम्) तुम दोनों (तम्) उस [शस्त्रप्रहार] को (अस्मत्) हम लोगों से (परि) सर्वथा (यावयतम्) अलग रक्खो ॥२॥",
+          "meaning_en": "What missile (sénya) weapon of the malignant (aghāyú) shall go up today, do ye, Mitra-and-Varuṇa, keep that off from us."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "इ॒तश्च॒ यद॒मुत॑श्च॒ यद्व॒धं व॑रुण यावय।\nवि म॒हच्छर्म॑ यछ॒ वरी॑यो यावया व॒धम् ।।",
+          "iast": "i̱taśca̱ yada̱muta̭śca̱ yadva̱dhaṃ va̭ruṇa yāvaya|\nvi ma̱haccharma̭ yacha̱ varī̭yo yāvayā va̱dham ||",
+          "meaning_hi": "(वरुण) हे सबमें श्रेष्ठ, परमेश्वर ! (इतः च) इस दिशा से (च) और (अमुतः) उस दिशा से (यत् यत्) प्रत्येक (वधम्) शत्रुप्रहार को (यावय) हटा दे। (महत्) [अपनी] बड़ी (शर्म) शरण को (वि) अनेक प्रकार से (यच्छ) [हमें] दान कर और (वधम्) [शत्रुओं के] प्रहार को (वरीयः) बहुत दूर (यावय) फैंक दे ॥३॥",
+          "meaning_en": "Both what [is] from here and what from yonder—keep off, O Varuṇa, the deadly weapon; extend great protection (çárman); keep very far off the deadly weapon."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "शा॒स इ॒त्था म॒हाँ अ॑स्यमित्रसा॒हो अ॑स्तृ॒तः।\nन यस्य॑ ह॒न्यते॒ सखा॒ न जी॒यते॑ क॒दा च॒न ।।",
+          "iast": "śā̱sa i̱tthā ma̱hām̐ a̭syamitrasā̱ho a̭stṛ̱taḥ|\nna yasya̭ ha̱nyate̱ sakhā̱ na jī̱yatḙ ka̱dā ca̱na ||",
+          "meaning_hi": "(इत्था) सत्य-सत्य (महान्) बड़ा (शासः) शासनकर्ता (अमित्रसाः) शत्रुओं को हरानेहारा और (अस्तृतः) कभी न हारनेहारा (असि) तू है। (यस्य) जिसका (सखा) मित्र (कदा चन) कभी भी (न) न (हन्यते) मारा जाता है और (न) न (जीयते) जीता जाता है ॥४॥",
+          "meaning_en": "Verily a great ruler (çāsá) art thou, overpowerer of enemies, unsubdued, whose companion (sákhi) is not slain, is not scathed (jyā) at any time."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-021",
+      "title": "सूक्तम् २१",
+      "number": 21,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "स्व॑स्ति॒दा वि॒शां पति॑र्वृत्र॒हा वि॑मृ॒धो व॒शी।\nवृषेन्द्रः॑ पु॒र ए॑तु॒ नः सो॑म॒पा अ॑भयंक॒रः ।।",
+          "iast": "sva̭sti̱dā vi̱śāṃ pati̭rvṛtra̱hā vi̭mṛ̱dho va̱śī|\nvṛṣendra̭ḥ pu̱ra ḙtu̱ naḥ so̭ma̱pā a̭bhayaṃka̱raḥ ||",
+          "meaning_hi": "(स्वस्तिदाः) मङ्गल का देनहारा, (विशाम्) प्रजाओं का (पतिः) पालनेहारा (वृत्रहा) अन्धकार मिटानेहारा (विमृधः) शत्रुओं को (वशी) वश में करनेहारा (वृषा) महा बलवान् (सोमपाः) अमृत रस का पीनेहारा (अभयंकरः) अभय दान करनेहारा (इन्द्रः) बड़े ऐश्वर्यवाला राजा (नः) हमारे (पुरः) आगे-आगे (एतु) चले ॥१॥",
+          "meaning_en": "Giver of well-being, lord of the people (víç), Vṛtra-slayer, remover of scorners, controlling, let the bull Indra go before us, soma-drinker, producing fearlessness."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "वि न॒ इन्द्र॒ मृधो॑ जहि नी॒चा य॑छ पृतन्य॒तः।\nअ॑ध॒मं ग॑मया॒ तमो॒ यो अ॒स्माँ अ॑भि॒दास॑ति ।।",
+          "iast": "vi na̱ indra̱ mṛdho̭ jahi nī̱cā ya̭cha pṛtanya̱taḥ|\na̭dha̱maṃ ga̭mayā̱ tamo̱ yo a̱smām̐ a̭bhi̱dāsa̭ti ||",
+          "meaning_hi": "(इन्द्र) हे बड़े ऐश्वर्यवाले राजन् ! (नः) हमारे (मृधः) शत्रुओं को (विजहि) मार डाल, (पृतन्यतः) और सेना चढ़ाकर लानेहारों को (नीचा) नीचे करके (यच्छ) रोक दे। (यः) जो (अस्मान्) हमको (अभिदासति) हानि पहुँचावे, उसको (अधमम्) नीचे (तमः) अन्धकार में (गमय) पहुँचा दे ॥२॥",
+          "meaning_en": "Smite away, O Indra, our scorners (mṛ́dh); put (yam) down them that fight (pṛtany) [us]; make go to lowest darkness whoso vexes us."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "वि रक्षो॒ वि मृधो॑ जहि॒ वि वृ॒त्रस्य॒ हनू॑ रुज।\nवि म॒न्युमि॑न्द्र वृत्रहन्न॒मित्र॑स्याभि॒दास॑तः ।।",
+          "iast": "vi rakṣo̱ vi mṛdho̭ jahi̱ vi vṛ̱trasya̱ hanṷ̄ ruja|\nvi ma̱nyumi̭ndra vṛtrahanna̱mitra̭syābhi̱dāsa̭taḥ ||",
+          "meaning_hi": "(रक्षः=रक्षांसि) राक्षसों और (मृधः) हिंसकों को (वि वि) सर्वथा (जहि) तू मार डाल, (वृत्रस्य) शत्रु के (हनू) दोनों जावड़ों को (विरुज) तोड़ दे (वृत्रहन्) हे अन्धकार मिटानेहारे (इन्द्र) बड़े ऐश्वर्यवाले राजन् ! (अभिदासतः) चढ़ाई करनेहारे (अमित्रस्य) पीडाप्रद शत्रु के (मन्युम्) कोप को (वि=विरुज) भङ्ग कर दे ॥३॥",
+          "meaning_en": "Smite away the demon, away the scorners; break apart Vṛtra's (two) jaws; away, O Indra, Vṛtra-slayer, the fury of the vexing enemy."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "अपे॑न्द्र द्विष॒तो मनो॑ ऽप॒ जिज्या॑सतो व॒धम्।\nवि म॒हच्छर्म॑ यछ॒ वरी॑यो यावया व॒धम् ।।",
+          "iast": "apḙndra dviṣa̱to mano̭ 'pa̱ jijyā̭sato va̱dham|\nvi ma̱haccharma̭ yacha̱ varī̭yo yāvayā va̱dham ||",
+          "meaning_hi": "(इन्द्र) हे बड़े ऐश्वर्यवाले राजन् (द्विषतः) वैरी के (मनः) मन को (अप=अपकृत्य) तोड़कर और (जिज्यासतः) [हमारी] आयु की हानि चाहनेहारे शत्रु के (वधम्) प्रहार को (अप=अपकृत्य) छिन्न-भिन्न करके (महत् शर्म) [अपना] विस्तीर्ण शरण (वियच्छ) [हमें] दान कर और (वधम्) [शत्रु के] प्रहार को (वरीयः) बहुत दूर (यावय) फेंक दे ॥४॥",
+          "meaning_en": "Off, O Indra, the mind of the hater, off the deadly weapon of him that would scathe; extend great protection; keep very far off the deadly weapon."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-022",
+      "title": "सूक्तम् २२",
+      "number": 22,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "अनु॒ सूर्य॒मुद॑यतां हृद्द्यो॒तो ह॑रि॒मा च॑ ते।\nगो रोहि॑तस्य॒ वर्णे॑न॒ तेन॑ त्वा॒ परि॑ दध्मसि ।।",
+          "iast": "anu̱ sūrya̱muda̭yatāṃ hṛddyo̱to ha̭ri̱mā ca̭ te|\ngo rohi̭tasya̱ varṇḙna̱ tena̭ tvā̱ pari̭ dadhmasi ||",
+          "meaning_hi": "(ते) तेरे (हृद्-द्योतः) हृद्य की सन्ताप [चमक] (च) और (हरिमा) शरीर का पीलापन (सूर्यम् अनु) सूर्य के साथ-साथ (उद्-अयताम्) उड़ जावे। (रोहितस्य) निकलते हुए लाल रङ्गवाले (गोः) सूर्य के (तेन) प्रसिद्ध (वर्णेन) रङ्ग से (त्वा) तुझको (परि) सब प्रकार से (दध्मसि) हम पुष्ट करते हैं ॥१॥",
+          "meaning_en": "Let them (both) go up toward the sun, thy heart-burn (-dyota) and yellowness; with the color of the red bull, with that we enclose (pari-dhā) thee."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "परि॑ त्वा॒ रोहि॑तै॒र्वर्णै॑र्दीर्घायु॒त्वाय॑ दध्मसि।\nयथा॒यम॑र॒पा अस॒दथो॒ अह॑रितो॒ भुव॑त् ।।",
+          "iast": "pari̭ tvā̱ rohi̭tai̱rvarṇai̭rdīrghāyu̱tvāya̭ dadhmasi|\nyathā̱yama̭ra̱pā asa̱datho̱ aha̭rito̱ bhuva̭t ||",
+          "meaning_hi": "(रोहितैः) लाल (वर्णैः) रङ्गों के साथ (त्वा) तुझको (दीर्घायुत्वाय) चिरकाल जीवन के लिये (परि) सब प्रकार से (दध्मसि) हम पुष्ट करते हैं। (यथा) जिससे (अयम्) यह (अरपाः) नीरोग (असत्) हो जाये, (अथो) और (अहरितः) पीले वर्ण रहित (भुवत्) रहे ॥२॥",
+          "meaning_en": "With red colors we enclose thee, in order to length of life; that this man may be free from complaints (-rápas), also may become not yellow."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "या रोहि॑णीर्देव॒त्या॑३ गावो॒ या उ॒त रोहि॑णीः।\nरू॒पंरू॑पं॒ वयो॑वय॒स्ताभि॑ष्ट्वा॒ परि॑ दध्मसि ।।",
+          "iast": "yā rohi̭ṇīrdeva̱tyā̭3 gāvo̱ yā u̱ta rohi̭ṇīḥ|\nrū̱paṃrṷ̄pa̱ṃ vayo̭vaya̱stābhi̭ṣṭvā̱ pari̭ dadhmasi ||",
+          "meaning_hi": "(याः) जो (देवत्याः) दिव्य गुण युक्त (रोहिणीः) स्वास्थ्य उत्पन्न करनेवाली ओषधें (उत) और (याः) जो (रोहिणीः) लाल वर्णवाली (गावः) दिशाएँ हैं। (ताभिः) उन सबके साथ (त्वा) तुझको (रूपम् रूपम्) सब प्रकार की सुन्दरता और (वयः वयः) सब प्रकार के बल के लिये (परि दध्मसि) हम सर्वथा पुष्ट करते हैं ॥३॥",
+          "meaning_en": "They that have the red one for divinity, and the kine that are red—form after form, vigor (váyas) after vigor, with them we enclose thee."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "शुके॑षु ते हरि॒माणं॑ रोप॒णाका॑सु दध्मसि।\nअथो॒ हारि॑द्रवेषु ते हरि॒माणं॒ नि द॑ध्मसि ।।",
+          "iast": "śukḙṣu te hari̱māṇa̭ṃ ropa̱ṇākā̭su dadhmasi|\natho̱ hāri̭draveṣu te hari̱māṇa̱ṃ ni da̭dhmasi ||",
+          "meaning_hi": "(सुकेषु) उत्तम-उत्तम उपदेशों में और (रोपणाकासु) लेप आदि क्रियाओं में (ते) तेरे (हरिमाणम्) सुख हरनेवाले शरीररोग को (दध्मसि) हम रखते हैं। (अथो) और भी (हारिद्रवेषु) रुचिर रसों में (ते) तेरे (हरिमाणम्) चित्तविकार को (नि) निरन्तर (दध्मसि) हम रखते हैं ॥४॥",
+          "meaning_en": "In the parrots, in the ropaṇā́kās, we put thy yellowness; likewise in the hā́ridravas we deposit thy yellowness."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-023",
+      "title": "सूक्तम् २३",
+      "number": 23,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "न॑क्तंजा॒तासि॑ ओषधे॒ रामे॒ कृष्णे॒ असि॑क्नि च।\nइ॒दं र॑जनि रजय कि॒लासं॑ पलि॒तं च॒ यत् ।।",
+          "iast": "na̭ktaṃjā̱tāsi̭ oṣadhe̱ rāme̱ kṛṣṇe̱ asi̭kni ca|\ni̱daṃ ra̭jani rajaya ki̱lāsa̭ṃ pali̱taṃ ca̱ yat ||",
+          "meaning_hi": "(ओषधे) हे उष्णता रखनेहारी, ओषधि तू (नक्तंजाता) रात्रि में उत्पन्न हुई (असि) है, जो तू (रामे) रमण करानेहारी (कृष्णे) चित्त को खींचनेहारी, (च) और (असिक्नि) निर्बन्ध [पूर्ण सारवाली] है। (रजनि) हे उत्तम रंग करनेहारी ! तू (इदम्) यह (यत्) जो (किलासम्) रूप का बिगाड़नेहारा कुष्ठ आदि (च) और (पलितम्) शरीर का श्वेतपन रोग है [उसको] (रजय) रंग दे ॥१॥",
+          "meaning_en": "Night-born art thou, O herb, O dark, black, [and] dusky one; O colorer (rajanī), do thou color this leprous spot and what is pale (palitá)."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "कि॒लासं॑ च पलि॒तं च॒ निरि॒तो ना॑शया॒ पृष॑त्।\nआ त्वा॒ स्वो वि॑शतां॒ वर्णः॒ परा॑ शु॒क्लानि॑ पातय ।।",
+          "iast": "ki̱lāsa̭ṃ ca pali̱taṃ ca̱ niri̱to nā̭śayā̱ pṛṣa̭t|\nā tvā̱ svo vi̭śatā̱ṃ varṇa̱ḥ parā̭ śu̱klāni̭ pātaya ||",
+          "meaning_hi": "[हे ओषधि !] (इतः) इस पुरुष से (किलासम्) रूप बिगाड़नेवाले कुष्ठ आदि रोग को (च) और (पलितम्) शरीर के श्वेतपन (च) और (पृषत्) विकृत चिह्न को (निर्णाशय) निरन्तर नाश कर दे। (स्वः वर्णः) [रोग का] अपना रंग (त्वाम्) तुझमें [ओषधि में] (आविशताम्) प्रविष्ट हो जाय और (शुक्लानि) [उसके] श्वेत चिह्नों को (परा पातय) दूर गिरा दे ॥२॥",
+          "meaning_en": "The leprous spot, what is pale, do thou cause to disappear from hence, the speckled; let thine own color enter thee; make white things (çuklá) fly away."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "असि॑तं ते प्र॒लय॑नमा॒स्थान॒मसि॑तं॒ तव॑।\nअसि॑क्नी अस्योषधे॒ निरि॒तो ना॑शया॒ पृष॑त् ।।",
+          "iast": "asi̭taṃ te pra̱laya̭namā̱sthāna̱masi̭ta̱ṃ tava̭|\nasi̭knī asyoṣadhe̱ niri̱to nā̭śayā̱ pṛṣa̭t ||",
+          "meaning_hi": "(ओषधे) हे ओषधि ! (ते) तेरा (प्रलयनम्) लाभ (असितम्) निर्बन्ध वा अखण्ड है और (तव) तेरा (आस्थानम्) विश्रामस्थान (असितम्) निर्बन्ध है, (असिक्नी असि) और तू निर्बन्ध [सारवाली] है, (इतः) इस पुरुष से (पृषत्) [विकृत] चिह्न को (निर्णाशय) सर्वथा नाश कर दे ॥३॥",
+          "meaning_en": "Dusky is thy hiding-place, dusky thy station (āsthā́na); dusky art thou, O herb; make the speckled disappear from hence."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "अ॑स्थि॒जस्य॑ कि॒लास॑स्य तनू॒जस्य॑ च॒ यत्त्व॒चि।\nदूस्या॑ कृ॒तस्य॒ ब्रह्म॑णा॒ लक्ष्म॑ श्वे॒तम॑नीनशम् ।।",
+          "iast": "a̭sthi̱jasya̭ ki̱lāsa̭sya tanū̱jasya̭ ca̱ yattva̱ci|\ndūsyā̭ kṛ̱tasya̱ brahma̭ṇā̱ lakṣma̭ śve̱tama̭nīnaśam ||",
+          "meaning_hi": "“दूष्याकृतस्य अस्थिजस्य तनूजस्य च किलासस्य यत् श्वेतं लक्ष्म त्वचि अस्ति तद् ब्रह्मणा (अहम्) अनीनशम्−इत्यन्वयः। (दूष्या) दुष्ट क्रिया से (कृतस्य) उत्पन्न हुए, (अस्थिजस्य) हड्डी से उत्पन्न हुए (च) और (तनूजस्य) शरीर से निकले हुए (किलासस्य) रूप बिगाड़नेहारे, कुष्ठ आदि रोग का (यत्) जो (श्वेतम्) श्वेत (लक्ष्म) चिह्न (त्वचि) त्वचा पर है [उसको] (ब्रह्मणा) वेदविज्ञान से (अनीनशम्) मैंने नाश कर दिया है ॥४॥",
+          "meaning_en": "Of the bone-born leprous spot, and of the body-born that is in the skin, of that made by the spoiler (dū́ṣi)—by incantation have I made the white (çvetá) mark disappear."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-024",
+      "title": "सूक्तम् २४",
+      "number": 24,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "सु॑प॒र्णो जा॒तः प्र॑थ॒मस्तस्य॒ त्वं पि॒त्तमा॑सिथ।\nतदा॑सु॒री यु॒धा जि॒ता रू॒पं च॑क्रे॒ वन॒स्पती॑न् ।।",
+          "iast": "sṷpa̱rṇo jā̱taḥ pra̭tha̱mastasya̱ tvaṃ pi̱ttamā̭sitha|\ntadā̭su̱rī yu̱dhā ji̱tā rū̱paṃ ca̭kre̱ vana̱spatī̭n ||",
+          "meaning_hi": "(सुपर्णः) उत्तम रीति से पालन करनेहारा, वा अति पूर्ण परमेश्वर (प्रथमः) सबका आदि (जातः) प्रसिद्ध है। (तस्य) उस [परमेश्वर] के (पित्तम्) पित्त [बल] को, [हे औषधि !] (त्वम्) तूने (आसिथ) पाया था। (तत्) तब (युधा) संग्राम से (जिता) जीती हुयी (आसुरी) असुर [प्रकाशमय परमेश्वर] की माया [प्रज्ञा वा बुद्धि] ने (वनस्पतीन्) सेवा करनेवालों के रक्षा करनेहारे वृक्षों को (रूपम्) रूप (चक्रे) किया था ॥१॥",
+          "meaning_en": "The eagle (suparṇá) was born first; of it thou wast the gall; then the Asura-woman, conquered by fight (yúdh), took shape as forest-trees."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "आ॑सु॒री च॑क्रे प्रथ॒मेदं कि॑लासभेष॒जमि॒दं कि॑लास॒नाश॑नम्।\nअनी॑नशत्कि॒लासं॒ सरू॑पामकर॒त्त्वच॑म् ।।",
+          "iast": "ā̭su̱rī ca̭kre pratha̱medaṃ ki̭lāsabheṣa̱jami̱daṃ ki̭lāsa̱nāśa̭nam|\nanī̭naśatki̱lāsa̱ṃ sarṷ̄pāmakara̱ttvaca̭m ||",
+          "meaning_hi": "(प्रथमा) प्रथम प्रकट हुई (आसुरी) प्रकाशमय परमेश्वर की माया [बुद्धि वा ज्ञान] ने (इदम्) इस [वस्तु] को (किलासभेषजम्) रूपनाशक महा रोग की ओषधि और (इदम्) इस [वस्तु] को ही (किलासनाशनम्) रूप बिगाड़नेवाले महारोग की नाश करनेहारी (चक्रे) बनाया। [उसने] [ईश्वर माया ने] (किलासम्) रूप बिगाड़नेवाले महारोग को (अनीनशत्) नाश किया और (त्वचम्) त्वचा को (सरूपाम्) सुन्दर रूपवाली (अकरत्) बना दिया ॥२॥",
+          "meaning_en": "The Asura-woman first made this remedy for leprous spot, this effacer of leprous spot; it has made the leprous spot disappear, has made the skin uniform (sárūpa)."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "सरू॑पा॒ नाम॑ ते मा॒ता सरू॑पो॒ नाम॑ ते पि॒ता।\nस॑रूप॒कृत्त्वमो॑षधे॒ सा सरू॑पमि॒दं कृ॑धि ।।",
+          "iast": "sarṷ̄pā̱ nāma̭ te mā̱tā sarṷ̄po̱ nāma̭ te pi̱tā|\nsa̭rūpa̱kṛttvamo̭ṣadhe̱ sā sarṷ̄pami̱daṃ kṛ̭dhi ||",
+          "meaning_hi": "(ओषधे) हे उष्णता रखनेहारे अन्न आदि ओषधि (सरूपा) समान गुण वा स्वभाववाली (नाम) नाम (ते) तेरी (माता) माता है, (सरूपः) समान गुण वा स्वभाववाला (नाम) नाम (ते) तेरा (पिता) पिता है। (त्वम्) तू (सरूपकृत्) सुन्दर वा समान गुण करनेहारी है, (सा=सा त्वम्) सो तू (इदम्) इस [अङ्ग] को (सरूपम्) सुन्दररूपयुक्त (कृधि) कर ॥३॥",
+          "meaning_en": "Uniform by name is thy mother; uniform by name is thy father; uniform-making art thou, O herb; ⌊so⌋ do thou make this uniform."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "श्या॒मा स॑रूपं॒कर॑णी पृथि॒व्या अध्युद्भृ॑ता।\nइ॒दमू॑ षु॒ प्र सा॑धय॒ पुना॑ रू॒पाणि॑ कल्पय ।।",
+          "iast": "śyā̱mā sa̭rūpa̱ṃkara̭ṇī pṛthi̱vyā adhyudbhṛ̭tā|\ni̱damṷ̄ ṣu̱ pra sā̭dhaya̱ punā̭ rū̱pāṇi̭ kalpaya ||",
+          "meaning_hi": "(श्यामा) व्यापनशीला वा सुखप्रदा, (सरूपं करणी) सुन्दरता करनेहारी तू (पृथिव्याः अधि) विख्यात वा विस्तीर्ण पृथिवी में से (उद्भृता) उखाड़ी गई है। (इदम् उ) इस [कर्म्म] को (सु) भली-भाँति से (प्रसाधय) सिद्ध कर, (पुनः) और (रूपाणि) [इस पुरुष] की सुन्दरताओं को (कल्पय) पूर्ण कर ॥४॥",
+          "meaning_en": "The swarthy, uniform-making one [is] brought up off the earth; do thou accomplish this, we pray; make the forms right again."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-025",
+      "title": "सूक्तम् २५",
+      "number": 25,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "यद॒ग्निरापो॒ अद॑हत्प्र॒विश्य॒ यत्राकृ॑ण्वन्धर्म॒धृतो॒ नमां॑सि।\nतत्र॑ त आहुः पर॒मं ज॒नित्रं॒ स नः॑ संवि॒द्वान्परि॑ वृङ्ग्धि तक्मन् ।।",
+          "iast": "yada̱gnirāpo̱ ada̭hatpra̱viśya̱ yatrākṛ̭ṇvandharma̱dhṛto̱ namā̭ṃsi|\ntatra̭ ta āhuḥ para̱maṃ ja̱nitra̱ṃ sa na̭ḥ saṃvi̱dvānpari̭ vṛṅgdhi takman ||",
+          "meaning_hi": "(यत्) जिस सामर्थ्य से (अग्निः) व्यापक अग्नि [ताप] ने (प्रविश्य) प्रवेश करके (अपः) व्यापनशील जल को (आ अदहत्) तपा दिया है और (यत्र) जिस [सामर्थ्य] के आगे (धर्मधृतः) मर्यादा के रखनेवाले पुरुषों ने (नमांसि) अनेक प्रकार से नमस्कार (अकृण्वन्) किया है। (तत्र) उस [सामर्थ्य] में (ते) तेरे (परमम्) सबसे ऊँचे (जनित्रम्) जन्मस्थान को (आहुः) वह [मर्यादापुरुष] बताते हैं, (सः=स त्वम्) सो तू, (तक्मन्) हे जीवन को कष्ट देनेवाले, ज्वर ! [ज्वरसमान पीडा देनेवाले ईश्वर !] (संविद्वान्) [यह बात] जानता हुआ (नः) हमको (परि वृङ्धि) छोड़ दे ॥१॥",
+          "meaning_en": "As Agni, entering, burned the waters, where the maintainers of duty (dhárma-) paid acts of homage, there they declare to be thy highest birth-place; then do thou, O fever (takmán), complaisant, avoid us."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "यद्य॒र्चिर्यदि॒ वासि॑ शो॒चिः श॑कल्ये॒षि यदि॑ वा ते ज॒नित्र॑म्।\nह्रूडु॒र्नामा॑सि हरितस्य देव॒ स नः॑ संवि॒द्वान्परि॑ वृङ्ग्धि तक्मन् ।।",
+          "iast": "yadya̱rciryadi̱ vāsi̭ śo̱ciḥ śa̭kalye̱ṣi yadi̭ vā te ja̱nitra̭m|\nhrūḍu̱rnāmā̭si haritasya deva̱ sa na̭ḥ saṃvi̱dvānpari̭ vṛṅgdhi takman ||",
+          "meaning_hi": "(यदि) चाहे तू (अर्चिः) ज्वालारूप (यदि वा) अथवा (शोचिः) तापरूप (असि) है (यदि वा) अथवा (ते) तेरा (जनित्रम्) जन्मस्थान (शकल्येषि) अङ्ग-अङ्ग की गति में है। (हरितस्य) हे पीले रंग के (देव) देनेवाले (ह्रूडुः) दबाने की कल (नाम असि) तेरा नाम है, (सः) सो तू (तक्मन्) जीवन को कष्ट देनेवाले ज्वर ! [ज्वरसमान पीड़ा देनेवाले ईश्वर] (संविद्वान्) [यह बात] जानता हुआ (नः) हमको (परि वृङ्धि) छोड़ दे ॥२॥",
+          "meaning_en": "If thou art flame (arcís) or if heat (çocís), or if thy birth-place seeks the shavings (?), hrū́ḍu by name art thou, O god of the yellow one; then do thou, O fever, complaisant, avoid us."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "यदि॑ शो॒को यदि॑ वाभिशो॒को यदि॑ वा॒ राज्ञो॒ वरु॑ण॒स्यासि॑ पु॒त्रः।\nह्रूडु॒र्नामा॑सि हरितस्य देव॒ स नः॑ संवि॒द्वान्परि॑ वृङ्ग्धि तक्मन् ।।",
+          "iast": "yadi̭ śo̱ko yadi̭ vābhiśo̱ko yadi̭ vā̱ rājño̱ varṷṇa̱syāsi̭ pu̱traḥ|\nhrūḍu̱rnāmā̭si haritasya deva̱ sa na̭ḥ saṃvi̱dvānpari̭ vṛṅgdhi takman ||",
+          "meaning_hi": "(यदि) चाहे, तू (शोकः) हृदयपीड़क (यदि वा) चाहे (अभिशोकः) सर्वशरीरपीड़क है, (यदि वा) अथवा तू (राज्ञः) तेजवाले (वरुणस्य) सूर्य वा जल का (पुत्रः) पुत्ररूप (असि) है। (हरितस्य) हे पीले रंग के (देव) देनेवाले ! (ह्रूडुः) दबाने की कल (नाम असि) तेरा नाम है (सः) सो तू, (तक्मन्) हे जीवन को कष्ट देनेवाले, ज्वर ! [ज्वरसमान पीडा देनेहारे !] (संविद्वान्) [यह बात] जानता हुआ (नः) हमको (परि−वृङ्ग्धि) छोड़ दे ॥३॥",
+          "meaning_en": "If heating (çoká) or if scorching (abhiçoká), or if thou art son of king Varuṇa, hrúḍu by name etc. etc."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "नमः॑ शी॒ताय॑ त॒क्मने॒ नमो॑ रू॒राय॑ शो॒चिषे॑ कृणोमि।\nयो अ॑न्ये॒द्युरु॑भय॒द्युर॒भ्येति॒ तृती॑यकाय॒ नमो॑ अस्तु त॒क्मने॑ ।।",
+          "iast": "nama̭ḥ śī̱tāya̭ ta̱kmane̱ namo̭ rū̱rāya̭ śo̱ciṣḙ kṛṇomi|\nyo a̭nye̱dyurṷbhaya̱dyura̱bhyeti̱ tṛtī̭yakāya̱ namo̭ astu ta̱kmanḙ ||",
+          "meaning_hi": "(शीताय) शीत (तक्मने) जीवन को कष्ट देनेहारे ज्वर [ज्वररूप परमेश्वर] को (नमः) नमस्कार और (रूराय) क्रूर (शोचिषे) ताप के ज्वर को [ज्वररूप परमेश्वर को] (नमः) नमस्कार (कृणोमि) मैं करता हूँ। (यः) जो (अन्येद्युः) एकान्तरा ज्वर और (उभयद्युः) दो अन्तरा ज्वर (अभि एति) चढ़ता है, [तस्मै] [उस ज्वररूप को और] (तृतीयकाय) तिजारी (तक्मने) ज्वर [ज्वररूप परमेश्वर] को (नमः) नमस्कार (अस्तु) होवे ॥४॥",
+          "meaning_en": "Homage to the cold fever, homage I pay to the fierce (rūrá) heat (çocís); to the one that befalls on every other day, on both days, to the third-day fever be homage."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-026",
+      "title": "सूक्तम् २६",
+      "number": 26,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "आ॒रे॑३ ऽसा॑व॒स्मद॑स्तु हे॒तिर्दे॑वासो असत्।\nआ॒रे अश्मा॒ यमस्य॑थ ।।",
+          "iast": "ā̱rḙ3 'sā̭va̱smada̭stu he̱tirdḙvāso asat|\nā̱re aśmā̱ yamasya̭tha ||",
+          "meaning_hi": "(देवासः) हे विजयी शूरवीरो ! (असौ) वह (हेतिः) साँग वा बरछी (अस्मत्) हमसे (आरे) दूर (अस्तु) रहे और (अश्मा) वह पत्थर (आरे) दूर (असत्) रहे (यम्) जिसे (अस्यथ) तुम फैंकते हो ॥१॥",
+          "meaning_en": "Far be that from us—may [your] missile (hetí) be, O gods; far the bolt (áçman) which ye hurl."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "सखा॒साव॒स्मभ्य॑मस्तु रा॒तिः सखेन्द्रो॒ भगः॑।\nस॑वि॒ता चि॒त्ररा॑धाः ।।",
+          "iast": "sakhā̱sāva̱smabhya̭mastu rā̱tiḥ sakhendro̱ bhaga̭ḥ|\nsa̭vi̱tā ci̱trarā̭dhāḥ ||",
+          "meaning_hi": "(असौ) वह (रातिः) दानशील राजा (अस्मभ्यम्) हमारे लिये (सखा) मित्र (अस्तु) होवे, (भगः) सबका सेवनीय, (सविता) लोकों को चलानेवाले सूर्य के समान प्रतापी, (चित्रराधाः) अद्भुत धनयुक्त (इन्द्रः) बड़े ऐश्वर्यवाला (सखा) मित्र (अस्तु) होवे ॥२॥",
+          "meaning_en": "Be yon Rāti ('liberality') a companion (sákhi) for us; a companion [be] Indra, Bhaga, Savitar of wondrous favors."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "यू॒यम्नः॑ प्रवतो नपा॒न्मरु॑तः॒ सूर्य॑त्वचसः।\nशर्म॑ यछथ स॒प्रथाः॑ ।।",
+          "iast": "yū̱yamna̭ḥ pravato napā̱nmarṷta̱ḥ sūrya̭tvacasaḥ|\nśarma̭ yachatha sa̱prathā̭ḥ ||",
+          "meaning_hi": "(प्रवतः) हे [अपने] भक्त के (नपात्) न गिरानेहारे राजन् ! और (सूर्यत्वचसः) हे सूर्यसमान प्रतापवाले (मरुतः) शत्रुओं के मारनेहारे शूरवीर महात्माओ ! (यूयम्) तुम सब (नः) हमारे लिये (सप्रथः) बहुत विस्तीर्ण (शर्म) सुख वा शरण (यच्छाथ) दान करो ॥३॥",
+          "meaning_en": "May ye, issue (nápāt) of the height, sun-skinned Maruts, yield us breadthful protection."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "सु॑षू॒दत॑ मृ॒डत॑ मृ॒डया॑ नस्त॒नूभ्यो॑।\nमय॑स्तो॒केभ्य॑स्कृ॒धि ।।",
+          "iast": "sṷṣū̱data̭ mṛ̱ḍata̭ mṛ̱ḍayā̭ nasta̱nūbhyo̭|\nmaya̭sto̱kebhya̭skṛ̱dhi ||",
+          "meaning_hi": "(सुषूदत) तुम सब [हमें] अङ्गीकार करो और (मृडत) सुखी करो, [हे राजन् !] तू (नः) हमारे (तनूभ्यः) शरीरों को (मृडय) सुख दे और (तोकेभ्यः) बालकों को (मयः) आनन्द (कृधि) कर ॥४॥",
+          "meaning_en": "Do ye advance [us], be gracious; be thou gracious to our selves (tanū́), show kindness (máyas) to our offspring (toká)."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-027",
+      "title": "सूक्तम् २७",
+      "number": 27,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "अ॒मूः पा॒रे पृ॑दा॒क्व॑स्त्रिष॒प्ता निर्ज॑रायवः।\nतासा॑म्ज॒रायु॑भिर्व॒यम॒क्ष्या॒वपि॑ व्ययामस्यघा॒योः प॑रिप॒न्थिनः॑ ।।",
+          "iast": "a̱mūḥ pā̱re pṛ̭dā̱kva̭striṣa̱ptā nirja̭rāyavaḥ|\ntāsā̭mja̱rāyṷbhirva̱yama̱kṣyā̱vapi̭ vyayāmasyaghā̱yoḥ pa̭ripa̱nthina̭ḥ ||",
+          "meaning_hi": "(अमूः) वह (त्रिषप्ताः) तीन [ऊँचे, मध्यम और नीचे] स्थान में खड़ी हुई, (निर्जरायवः) जरायु [गर्भ की झिल्ली] से निकली हुई (पृदाक्वः) सर्पिणी [वा बाघिनी] रूप शत्रुसेनाएँ (पारे) उस पार [वर्तमान] हैं। (तासाम्) उनकी (जरायुभिः) जरायुरूप गुप्त चेष्टाओं सहित [वर्तमान] (अघायोः) बुरा चीतनेवाले, (परिपन्थिनः) उलटे आचरणवाले शत्रु की (अक्ष्यौ) दोनों आँखों को (वयम्) हम (अपि व्ययामसि) ढके देते हैं ॥१॥",
+          "meaning_en": "Yonder on the further shore are she-adders, thrice seven, out of their sloughs (-jarā́yu); with the sloughs of them do we wrap up (ápi vyā) the (two) eyes of the malignant waylayer."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "विषू॑च्येतु कृन्त॒ती पिना॑कमिव॒ बिभ्र॑ती।\nविष्व॑क्पुन॒र्भुवा॒ मनो ऽस॑मृद्धा अघा॒यवः॑ ।।",
+          "iast": "viṣṷ̄cyetu kṛnta̱tī pinā̭kamiva̱ bibhra̭tī|\nviṣva̭kpuna̱rbhuvā̱ mano 'sa̭mṛddhā aghā̱yava̭ḥ ||",
+          "meaning_hi": "(पिनाकम् इव) त्रिशूल सा (बिभ्रती) उठाये हुए (कृन्तती) काटती हुयी [हमारी सेना] (विषूची) सब ओर फैल कर (एतु) चले। और (पुनर्भुवाः) फिर जुड़ कर आयी हुयी [शत्रुसेना] का (मनः) मन (विष्वक्) इधर-उधर उड़ाऊ [हो जावे] (अघायवः) बुरा चीतनेवाले शत्रु लोग (असमृद्धाः) निर्धन हो जावें ॥२॥",
+          "meaning_en": "Let the cutting one (kṛt) go asunder, she who bears as it were a club (pínăka); asunder [go] the mind of her that returns to life (punarbhú); unsuccessful [are] the malignant ones."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "न ब॒हवः॒ सम॑शक॒न्नार्भ॒का अ॒भि दा॑धृषुः।\nवे॒णोरद्गा॑ इवा॒भितो ऽस॑मृद्धा अघा॒यवः॑ ।।",
+          "iast": "na ba̱hava̱ḥ sama̭śaka̱nnārbha̱kā a̱bhi dā̭dhṛṣuḥ|\nve̱ṇoradgā̭ ivā̱bhito 'sa̭mṛddhā aghā̱yava̭ḥ ||",
+          "meaning_hi": "(न) न तो (बहवः) बहुत से शत्रु (समशकन्) समर्थ हुए (न) और न (अर्भकाः) वह निर्बल हो जाने पर (अभिदाधृषुः) कुछ साहस कर सके, (वेणोः) बाँस के (अद्गाः) मालपुओं के (इव) समान (अघायवः) बुरा चीतनेवाले शत्रु (असमृद्धाः) निर्धन [होवें] ॥३॥",
+          "meaning_en": "The many have not been able together; the few have not ventured on [it]; like the sprouts (? ádga) of a bamboo (veṇú) round about, unsuccessful [are] the malignant ones."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "प्रेतं॑ पादौ॒ प्र स्पु॑रतं॒ वह॑तं पृण॒तो गृ॒हान्।\nइ॑न्द्रा॒न्ये॑तु प्रथ॒माजी॒तामु॑षिता पु॒रः ।।",
+          "iast": "preta̭ṃ pādau̱ pra spṷrata̱ṃ vaha̭taṃ pṛṇa̱to gṛ̱hān|\ni̭ndrā̱nyḙtu pratha̱mājī̱tāmṷṣitā pu̱raḥ ||",
+          "meaning_hi": "(पादौ) हे हमारे दोनों पाँव (प्रेतम्) आगे बढ़ो, (प्रस्फुरतम्) फुरती करे जाओ, (पृणतः) तृप्त करनेवाले (गृहान्) कुटुम्बियों के पास [हमें] (वहतम्) पहुँचाओ। (प्रथमा) अपूर्व वा विख्यात (अजीता=अजिता) बिना जीती और (अमुषिता) विना लूटी हुई (इन्द्राणी) इन्द्र की शक्ति, महा सम्पत्ति (पुरः) [हमारे] आगे-आगे (एतु) चले ॥४॥",
+          "meaning_en": "Go forward, ye (two) feet; kick (sphur) forward; carry to the houses of the bestower (pṛ); let Indrāṇī go first, unscathed, unrobbed, in front."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-028",
+      "title": "सूक्तम् २८",
+      "number": 28,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "उप॒ प्रागा॑द्दे॒वो अ॒ग्नी र॑क्षो॒हामी॑व॒चात॑नः।\nदह॒न्नप॑ द्वया॒विनो॑ यातु॒धाना॑न्किमी॒दिनः॑ ।।",
+          "iast": "upa̱ prāgā̭dde̱vo a̱gnī ra̭kṣo̱hāmī̭va̱cāta̭naḥ|\ndaha̱nnapa̭ dvayā̱vino̭ yātu̱dhānā̭nkimī̱dina̭ḥ ||",
+          "meaning_hi": "(रक्षोहा) राक्षसों का मार डालनेवाला (अमीवचातनः) दुःख मिटानेवाला (देवः) विजयी (अग्निः) अग्निरूप सेनापति (द्वयाविनः) दुमुखे कपटी, (यातुधानान्) पीडा देनेवाले (किमीदिनः) यह क्या है यह क्या है, ऐसा करनेवाले छली सूचकों वा लंपटों को (अप दहन्) मिटाकर भस्म करता हुआ (उप) हमारे समीप (प्र-अगात्) आ पहुँचा है ॥१॥",
+          "meaning_en": "Hither hath come forth god Agni, demon-slayer, disease-expeller, burning away deceivers, sorcerers, kimīdíns."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "प्रति॑ दह यातु॒धाना॒न्प्रति॑ देव किमी॒दिनः॑।\nप्र॒तीचीः॑ कृष्णवर्तने॒ सं द॑ह यातुधा॒न्यः॑ ।।",
+          "iast": "prati̭ daha yātu̱dhānā̱nprati̭ deva kimī̱dina̭ḥ|\npra̱tīcī̭ḥ kṛṣṇavartane̱ saṃ da̭ha yātudhā̱nya̭ḥ ||",
+          "meaning_hi": "(देव) हे विजयी सेनापति (यातुधानान्) दुःखदायी (किमीदिनः) क्या-क्या करनेहारे छली सूचकों को (प्रति) एक-एक करके (प्रतिदह) जला दे। (कृष्णवर्तने) हे धूँआ-धार मार्गवाले अग्निरूप सेनापति (प्रतीचीः) सन्मुख धावा करती हुयी (यातुधान्यः=०-नीः) दुःखदायिनी शत्रुसेनाओं को (सम् दह) चारों ओर से भस्म कर दे ॥२॥",
+          "meaning_en": "Burn against the sorcerers, against the kimīdíns, O god; burn up the sorceresses that meet thee, O black-tracked one."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "या श॒शाप॒ शप॑नेन॒ याघं मूर॑माद॒धे।\nया रस॑स्य॒ हर॑णाय जा॒तमा॑रे॒भे तो॒कम॑त्तु॒ सा ।।",
+          "iast": "yā śa̱śāpa̱ śapa̭nena̱ yāghaṃ mūra̭māda̱dhe|\nyā rasa̭sya̱ hara̭ṇāya jā̱tamā̭re̱bhe to̱kama̭ttu̱ sā ||",
+          "meaning_hi": "(या) जिस [शत्रुसेना] ने (शपनेन) शाप [कुवचन] से (शशाप) कोसा है और (या) जिसने (अघम्) दुःख की (मूरम्) मूल को (आदधे) आकर जमाया है और (या) जिसने (रसस्य) रस के (हरणाय) हरण के लिये (जातम्) [हमारे] समूह को (आरेभे) हाथ लगाया है, (सा) वह [शत्रुसेना] (तोकम्) अपनी बढ़ती वा सन्तान को (अत्तु) खा लेवे ॥३॥",
+          "meaning_en": "She that hath cursed with cursing, that hath taken malignity as her root (? mū́ra), that hath seized on [our] young to take its sap—let her eat [her own] offspring."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "पु॒त्रम॑त्तु यातुधा॒नीः स्वसा॑रमु॒त न॒प्त्य॑म्।\nअधा॑ मि॒थो वि॑के॒श्यो॑३ वि घ्न॑तां यातुधा॒न्यो॑३ वि तृ॑ह्यन्तामरा॒य्यः॑ ।।",
+          "iast": "pu̱trama̭ttu yātudhā̱nīḥ svasā̭ramu̱ta na̱ptya̭m|\nadhā̭ mi̱tho vi̭ke̱śyo̭3 vi ghna̭tāṃ yātudhā̱nyo̭3 vi tṛ̭hyantāmarā̱yya̭ḥ ||",
+          "meaning_hi": "(यातुधानीः=०-नीः) दुःखदायिनी, [शत्रुसेना] (पुत्रम्) [अपने] पुत्र को, (स्वसारम्) भली-भाँति काम पूरा करनेहारी बहिन को (उत) और (नप्त्यम्=नप्त्रीम्) नातिनी वा धेवती को (अत्तु) खा लेवे अर्थात् नष्ट करे। (अध) और (विकेश्यः) केश बिखेरे हुए वह सब [सेनाएँ] (मिथः) आपस में (विघ्नताम्) मर मिटें और (अराय्यः) दान अर्थात् कर न देनेहारी (यातुधान्यः) दुःख पहुँचानेहारी [शत्रुप्रजाएँ] (वितृह्यन्ताम्) विविध प्रकार के दुःख उठावें ॥४॥",
+          "meaning_en": "Let the sorceress eat [her own] son, sister, and daughter (? naptī́); then let the horrid-haired sorceresses mutually destroy (vi-han) one another; let the hags (arāyī́) be shattered asunder."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-029",
+      "title": "सूक्तम् २९",
+      "number": 29,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "अ॑भीव॒र्तेन॑ म॒णिना॒ येनेन्द्रो॑ अभिववृ॒धे।\nतेना॒स्मान्ब्र॑ह्मणस्पते॒ ऽभि रा॒ष्ट्राय॑ वर्धय ।।",
+          "iast": "a̭bhīva̱rtena̭ ma̱ṇinā̱ yenendro̭ abhivavṛ̱dhe|\ntenā̱smānbra̭hmaṇaspate̱ 'bhi rā̱ṣṭrāya̭ vardhaya ||",
+          "meaning_hi": "(येन) जिस (अभिवर्तेन) विजय करनेवाले, (मणिना) मणि से [प्रशंसनीय सामर्थ्य वा धन से] (इन्द्रः) बड़े ऐश्वर्यवाला पुरुष (अभि) सर्वथा (ववृधे) बढ़ा था। (तेन) उसी से, (ब्रह्मणस्पते) हे वेद वा ब्रह्मा [वेदवेत्ता] के रक्षक परमेश्वर ! (अस्मान्) हम लोगों को (राष्ट्राय) राज्य भोगने के लिये (अभि) सब ओर से (वर्धय) तू बढ़ा ॥१॥",
+          "meaning_en": "With an over-rolling amulet (maṇí), wherewith Indra increased—therewith, O Brahmaṇaspati, make us increase unto royalty (rāṣṭrá)."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "अ॑भि॒वृत्य॑ स॒पत्ना॑न॒भि या नो॒ अरा॑तयः।\nअ॒भि पृ॑त॒न्यन्तं॑ तिष्ठा॒भि यो नो॑ दुर॒स्यति॑ ।।",
+          "iast": "a̭bhi̱vṛtya̭ sa̱patnā̭na̱bhi yā no̱ arā̭tayaḥ|\na̱bhi pṛ̭ta̱nyanta̭ṃ tiṣṭhā̱bhi yo no̭ dura̱syati̭ ||",
+          "meaning_hi": "[हे ब्रह्मणस्पते] (सपत्नान्) [हमारे] प्रतिपक्षियों को और (याः) जो (नः) हमारी (अरातयः) कर न देनेहारी प्रजाएँ हैं, [उनको] (अभि) सर्वथा (अभिवृत्य) जीतकर (पृतन्यन्तम्) सेना चढ़ा कर लानेवाले शत्रु को [और उस पुरुष को] (यः) जो (नः) हमसे (दुरस्यति) दुष्ट आचरण करे, (अभि) सर्वथा (अभि तिष्ठ) तू दबा ले ॥२॥",
+          "meaning_en": "Rolling over our rivals, over them that are niggards to us, do thou trample on him who fights—on whoever abuses (durasy-) us."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "अ॒भि त्वा॑ दे॒वः स॑वि॒ताभि षोमो॑ अवीवृधत्।\nअ॒भि त्वा॒ विश्वा॑ भू॒तान्य॑भीव॒र्तो यथास॑सि ।।",
+          "iast": "a̱bhi tvā̭ de̱vaḥ sa̭vi̱tābhi ṣomo̭ avīvṛdhat|\na̱bhi tvā̱ viśvā̭ bhū̱tānya̭bhīva̱rto yathāsa̭si ||",
+          "meaning_hi": "[हे परमेश्वर !] (देवः) प्रकाशमय (सविता) लोकों के चलानेहारे, सूर्य्य और (सोमः) अमृत देनेवाले, चन्द्रमा ने (त्वा) तेरी (अभि अभि) सब प्रकार से (अवीवृधत्) बड़ाई की है। और (विश्वा) सब (भूतानि) सृष्टि के पदार्थों ने (त्वा) तेरी (अभि) सब प्रकार [बड़ाई की है,] (यथा) क्योंकि तू (अभिवर्तः) [शत्रुओं का] दबानेवाला (अससि) है ॥३॥",
+          "meaning_en": "Thee hath god Savitar, hath Soma made to increase, thee have all existences (bhūtá) [made to increase], that thou mayest be over-rolling."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "अ॑भीव॒र्तो अ॑भिभ॒वः स॑पत्न॒क्षय॑णो म॒णिः।\nरा॒ष्ट्राय॒ मह्यं॑ बध्यतां स॒पत्ने॑भ्यः परा॒भुवे॑ ।।",
+          "iast": "a̭bhīva̱rto a̭bhibha̱vaḥ sa̭patna̱kṣaya̭ṇo ma̱ṇiḥ|\nrā̱ṣṭrāya̱ mahya̭ṃ badhyatāṃ sa̱patnḙbhyaḥ parā̱bhuvḙ ||",
+          "meaning_hi": "(अभिवर्तः) शत्रुओं का जीतनेवाला और (अभिभवः) हरानेवाला और (सपत्नक्षयणः) प्रतिपक्षियों का नाश करनेवाला (मणिः) मणि [प्रशंसनीय सामर्थ्य] रत्न आदि राज्य चिह्न (मह्यम्) मुझपर (राष्ट्राय) राज्य की वृद्धि के लिये और (सपत्नेभ्यः) वैरियों को (पराभुवे) दबाने के लिये (बध्यताम्) बाँधा जावे ॥४॥",
+          "meaning_en": "The over-rolling, overcoming, rival-destroying amulet be bound upon me unto royalty, unto the perishing (parābhū́) of rivals."
+        },
+        {
+          "kind": "verse",
+          "number": "५",
+          "printed_number": 5,
+          "text": "उद॒सौ सूर्यो॑ अगा॒दुदि॒दं मा॑म॒कं वचः॑।\nयथा॒हं श॑त्रु॒हो ऽसा॑न्यसप॒त्नः स॑पत्न॒हा ।।",
+          "iast": "uda̱sau sūryo̭ agā̱dudi̱daṃ mā̭ma̱kaṃ vaca̭ḥ|\nyathā̱haṃ śa̭tru̱ho 'sā̭nyasapa̱tnaḥ sa̭patna̱hā ||",
+          "meaning_hi": "(असौ) वह (सूर्यः) लोकों का चलानेहारा सूर्य (उत् अगात्) उदय हुआ है और (इदम्) यह (मामकम्) मेरा (वचः) वचन (उत्=उत् अगात्) उदय हुआ है (यथा) जिससे कि (अहम्) मैं (शत्रुहः) शत्रुओं का मारनेवाला और (सपत्नहा) रिषु दल का नाश करनेवाला होकर (असपत्नः) शत्रुरहित (असानि) रहूँ ॥५॥",
+          "meaning_en": "Up hath gone yon sun, up this spell (vácas) of mine, that I may be slayer of foes, without rivals, rival-slayer."
+        },
+        {
+          "kind": "verse",
+          "number": "६",
+          "printed_number": 6,
+          "text": "स॑पत्न॒क्षय॑णो॒ वृषा॒भिर॑ष्ट्रो विषास॒हिः।\nयथा॒हमे॒षां वी॒राणां॑ वि॒राजा॑नि॒ जन॑स्य च ।।",
+          "iast": "sa̭patna̱kṣaya̭ṇo̱ vṛṣā̱bhira̭ṣṭro viṣāsa̱hiḥ|\nyathā̱hame̱ṣāṃ vī̱rāṇā̭ṃ vi̱rājā̭ni̱ jana̭sya ca ||",
+          "meaning_hi": "(यथा) जिससे कि (सपत्नक्षयणः) शत्रुओं का नाश करनेवाला (वृषा) ऐश्वर्यवाला (विषासहिः) सदा विजयवाला (अहम्) मैं (अभिराष्ट्रः) राज्य पाकर (एषाम्) इन (वीराणाम्) वीर पुरुषों का (च) और (जनस्य) लोकों का (विराजानि) राजा रहूँ ॥६॥",
+          "meaning_en": "A rival-destroying bull, conquering royalty, overpowering—that I may bear rule over these heroes and the people (jána)."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-030",
+      "title": "सूक्तम् ३०",
+      "number": 30,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "विश्वे॑ देवा॒ वस॑वो॒ रक्ष॑ते॒ममु॒तादि॒त्या जा॑गृ॒त यू॒यम॒स्मिन्।\nमेमं सना॑भिरु॒त वान्यना॑भि॒र्मेमं प्राप॒त्पौरु॑षेयो व॒धो यः ।।",
+          "iast": "viśvḙ devā̱ vasa̭vo̱ rakṣa̭te̱mamu̱tādi̱tyā jā̭gṛ̱ta yū̱yama̱smin|\nmemaṃ sanā̭bhiru̱ta vānyanā̭bhi̱rmemaṃ prāpa̱tpaurṷṣeyo va̱dho yaḥ ||",
+          "meaning_hi": "(वसवः) हे श्रेष्ठ (विश्वे) सब (देवाः) प्रकाशमान महात्माओ ! (इमम्) इस पुरुष की (रक्षत) रक्षा करो, (उत) और (आदित्याः) हे सूर्यसमान तेजवाले विद्वानो ! (यूयम्) तुम (अस्मिन्) इस राजा के विषय में (जागृत) जागते रहो। (सनाभिः) अपने बन्धु का, (उत वा) अथवा (अन्यनाभिः) अबन्धु का, अथवा (पौरुषेयः) किसी और पुरुष का किया हुआ, (यः) जो (वधः) वध का यत्न है [वह] (इमम्) इस (इमम्) इस पुरुष को (मा मा) कभी न (प्रापत्) पहुँच सके ॥१॥",
+          "meaning_en": "O all ye gods, ye Vasus, protect this man; likewise ye Ādityas, watch ye over him; him let not one related (sánābhi) nor one unrelated—him let not any deadly weapon of men (pāúruṣeya) reach."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "ये वो॑ देवाः पि॒तरो॒ ये च॑ पु॒त्राः सचे॑तसो मे शृणुते॒दमु॒क्तम्।\nसर्वे॑भ्यो वः॒ परि॑ ददाम्ये॒तं स्व॒स्त्ये॑नं ज॒रसे॑ वहाथ ।।",
+          "iast": "ye vo̭ devāḥ pi̱taro̱ ye ca̭ pu̱trāḥ sacḙtaso me śṛṇute̱damu̱ktam|\nsarvḙbhyo va̱ḥ pari̭ dadāmye̱taṃ sva̱styḙnaṃ ja̱rasḙ vahātha ||",
+          "meaning_hi": "(देवाः) हे विजयी देवताओ ! और (ये) जो (वः) तुम्हारे (पितरः) पितृगण (च) और (ये) जो (पुत्राः) पुत्रगण हैं, वह तुम सब (सचेतसः) सावधान हो कर (मे) मेरे (इदम्) इस (उक्तम्) वचन को (शृणुत) सुनो। (सर्वेभ्यः वः) तुम सबको मैं (एतम्) इसे [अपने को] (परि ददामि) सौंपता हूँ (एनम्) इस पुरुष के लिये [मेरे लिये] (स्वस्ति) कल्याण और मङ्गल (जरसे) स्तुति के अर्थ (वहाथ) तुम पहुँचाओ ॥२॥",
+          "meaning_en": "Whoso of you, O gods, are fathers and who sons, do ye, accordant (sácetas), hear this utterance of mine; to you all I commit this man; happily unto old age shall ye carry him."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "ये दे॑वा दि॒वि ष्ठ ये पृ॑थि॒व्यां ये अ॒न्तरि॑क्ष॒ ओष॑धीषु प॒शुष्व॒प्स्व॑१न्तः।\nते कृ॑णुत ज॒रस॒मायु॑र॒स्मै श॒तम॒न्यान्परि॑ वृणक्तु मृ॒त्यून् ।।",
+          "iast": "ye dḙvā di̱vi ṣṭha ye pṛ̭thi̱vyāṃ ye a̱ntari̭kṣa̱ oṣa̭dhīṣu pa̱śuṣva̱psva̭1ntaḥ|\nte kṛ̭ṇuta ja̱rasa̱māyṷra̱smai śa̱tama̱nyānpari̭ vṛṇaktu mṛ̱tyūn ||",
+          "meaning_hi": "(देवाः) हे विद्वान् महात्माओ ! (ये) जो तुम (दिवि) सूर्यलोक में, (ये) जो (पृथिव्याम्) पृथिवी में, (ये) जो (अन्तरिक्षे) आकाश वा मध्यलोक में, (ओषधिषु) ओषधियों में, (पशुषु) सब जीवों में और (अप्सु) व्यापक सूक्ष्म तन्मात्राओं वा जल में (अन्तः) भीतर (स्थ) वर्तमान हो। (ते) वह तुम (अस्मै) इस पुरुष के लिये (जरसम्) कीर्तियुक्त (आयुः) जीवन (कृणुत) करो, [यह पुरुष] (अन्यान्) दूसरे प्रकार के (शतम्) सौ (मृत्यून्) मृत्युओं को (परि वृणक्तु) हटावे ॥३॥",
+          "meaning_en": "Ye, O gods, that are in the heaven, that are on earth, that are in the atmosphere, in the herbs, in the cattle, within the waters—do ye make old age the length of life for this man; let him avoid the hundred other deaths."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "येषां॑ प्रया॒जा उ॒त वा॑नुया॒जा हु॒तभा॑गा अहु॒ताद॑श्च दे॒वाः।\nयेषां॑ वः॒ पञ्च॑ प्र॒दिशो॒ विभ॑क्ता॒स्तान्वो॑ अ॒स्मै स॑त्र॒सदः॑ कृणोमि ।।",
+          "iast": "yeṣā̭ṃ prayā̱jā u̱ta vā̭nuyā̱jā hu̱tabhā̭gā ahu̱tāda̭śca de̱vāḥ|\nyeṣā̭ṃ va̱ḥ pañca̭ pra̱diśo̱ vibha̭ktā̱stānvo̭ a̱smai sa̭tra̱sada̭ḥ kṛṇomi ||",
+          "meaning_hi": "(येषाम्) जिन [तुम्हारे] (प्रयाजाः) उत्तम पूजनीय कर्म (उत वा) और (अनुयाजाः) अनुकूल पूजनीय कर्म और (हुतभागाः) देने-लेने के विभाग (च) और (अहुतादः) यज्ञ वा दान से बचे पदार्थों के आहार (देवाः) विजय करनेहारे [वा प्रकाशवाले] हैं और (येषाम् वः) जिन तुम्हारे (पञ्च) विस्तीर्ण [वा पाँच] (प्रदिशः) उत्तम दानक्रियाएँ [वा प्रधान दिशाएँ] (विभक्ताः) अनेक प्रकार बटी हुयी हैं (तान् वः) उन तुमको (अस्मै) इस [पुरुष] के हित के लिये [अपने लिये] (सत्रसदः) सभासद् (कृणोमि) बनाता हूँ ॥४॥",
+          "meaning_en": "Whose are the fore-offerings and whose the after-offerings; the gods that share the oblation and that eat what is not made oblation of; you among whom the five directions are shared out—you do I make sitters at the session (sattrá-) of this man."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-031",
+      "title": "सूक्तम् ३१",
+      "number": 31,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "आशा॑नामाशापा॒लेभ्य॑श्च॒तुर्भ्यो॑ अ॒मृते॑भ्यः।\nइ॒दं भू॒तस्याध्य॑क्षेभ्यो वि॒धेम॑ ह॒विषा॑ व॒यम् ।।",
+          "iast": "āśā̭nāmāśāpā̱lebhya̭śca̱turbhyo̭ a̱mṛtḙbhyaḥ|\ni̱daṃ bhū̱tasyādhya̭kṣebhyo vi̱dhema̭ ha̱viṣā̭ va̱yam ||",
+          "meaning_hi": "(इदम्) इस समय (वयम्) हम (आशानाम्) सब दिशाओं के मध्य (आशापालेभ्यः) आशाओं के पालनेहारे, (चतुर्भ्यः) प्रार्थना के योग्य [अथवा, चार धर्म, अर्थ, काम और मोक्ष] (अमृतेभ्यः) अमर रूपवाले, (भूतस्य) संसार के (अध्यक्षेभ्यः) प्रधानों की (हविषा) भक्ति से (विधेम) सेवा करें ॥१॥",
+          "meaning_en": "To the four immortal region-guardians of the regions (áçā), to the overseers of existence (bhūtá), would we now pay worship (vidh) with oblation."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "य आशा॑नामाशापा॒लाश्च॒त्वार॒ स्थन॑ देवाः।\nते नो॒ निरृ॑त्याः॒ पाशे॑भ्यो मु॒ञ्चतांह॑सोअंहसः ।।",
+          "iast": "ya āśā̭nāmāśāpā̱lāśca̱tvāra̱ sthana̭ devāḥ|\nte no̱ nirṛ̭tyā̱ḥ pāśḙbhyo mu̱ñcatāṃha̭soaṃhasaḥ ||",
+          "meaning_hi": "(देवाः) हे प्रकाशमय देवताओ ! (ये) जो तुम (आशानाम्) सब दिशाओं के मध्य (चत्वारः) प्रार्थना के योग्य [अथवा चार] (आशापालाः) आशाओं के रक्षक (स्थन) वर्तमान हो, (ते) वे तुम (नः) हमें (निर्ऋत्याः) अलक्ष्मी वा महामारी के (पाशेभ्यः) फंदों से और (अंहसो−अंहसः) प्रत्येक पाप से (मुञ्चत) छुड़ाओ ॥२॥",
+          "meaning_en": "Ye, O gods, who are the four region-guardians of the regions—do ye release us from the fetters (pā́ça) of perdition (nírṛti), from every distress (áṅhas)."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "अस्रा॑मस्त्वा ह॒विषा॑ यजा॒म्यश्लो॑णस्त्वा घृ॒तेन॑ जुहोमि।\nय आशा॑नामाशापा॒लस्तु॒रीयो॑ दे॒वः स नः॑ सुभू॒तमे॒ह व॑क्षत् ।।",
+          "iast": "asrā̭mastvā ha̱viṣā̭ yajā̱myaślo̭ṇastvā ghṛ̱tena̭ juhomi|\nya āśā̭nāmāśāpā̱lastu̱rīyo̭ de̱vaḥ sa na̭ḥ subhū̱tame̱ha va̭kṣat ||",
+          "meaning_hi": "[हे परमेश्वर !] (अस्रामः) श्रमरहित मैं (त्वा) तुझको (हविषा) भक्ति से (यजामि) पूजता हूँ, (अश्लोणः) लंगड़ा न होता हुआ मैं (त्वा) तुझको (घृतेन) [ज्ञान के] प्रकाश से [अथवा घृत से] (जुहोमि) स्वीकार करता हूँ। (यः) जो (आशानाम्) सब दिशाओं में (आशापालः) आशाओं को पालन करनेवाला, (तुरीयः) बड़ा वेगवान् परमेश्वर [अथवा, चौथा मोक्ष] (देवः) प्रकाशमय है, (सः) वह (नः) हमारे लिये (इह) यहाँ पर (सुभूतम्) उत्तम ऐश्वर्य (आ+वक्षत्) पहुँचावे ॥३॥",
+          "meaning_en": "Unlamed I sacrifice to thee with oblation; unmaimed I make oblation to thee with ghee; the god that is fourth region-guardian of the regions, he shall bring hither to us welfare (subhūtá)."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "स्व॒स्ति मा॒त्र उ॒त पि॒त्रे नो॑ अस्तु स्व॒स्ति गोभ्यो॒ जग॑ते॒ पुरु॑षेभ्यः।\nविश्व॑म्सुभू॒तम्सु॑वि॒दत्रं॑ नो अस्तु॒ ज्योगे॒व दृ॑शेम॒ सूर्य॑म् ।।",
+          "iast": "sva̱sti mā̱tra u̱ta pi̱tre no̭ astu sva̱sti gobhyo̱ jaga̭te̱ purṷṣebhyaḥ|\nviśva̭msubhū̱tamsṷvi̱datra̭ṃ no astu̱ jyoge̱va dṛ̭śema̱ sūrya̭m ||",
+          "meaning_hi": "(नः) हमारी (मात्रे) माता के लिये (उत) और (पित्रे) पिता के लिये (स्वस्ति) आनन्द (अस्तु) होवे और (गोभ्यः) गौओं के लिये (पुरुषेभ्यः) पुरुषों के लिये और (जगते) जगत् के लिये (स्वस्ति) आनन्द होवे। (विश्वम्) संपूर्ण (सुभूतम्) उत्तम ऐश्वर्य और (सुविदत्रम्) उत्तम ज्ञान वा कुल (नः) हमारे लिये (अस्तु) हो, (ज्योक्) बहुत काल तक (सूर्यम्) सूर्य को (एव) ही (दृशेम) हम देखते रहें ॥४॥",
+          "meaning_en": "Well-being (svastí) be to our mother and father, well-being to kine, to creatures (jágat), to men (púruṣa); all welfare [and] beneficence (? suvidátra) be ours; long may we see the sun."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-032",
+      "title": "सूक्तम् ३२",
+      "number": 32,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "इ॒दं ज॒नासो॑ वि॒दथ॑ म॒हद्ब्रह्म॑ वदिष्यति।\nन तत्पृ॑थि॒व्यां नो॑ दि॒वि येन॑ प्रा॒णन्ति॑ वी॒रुधः॑ ।।",
+          "iast": "i̱daṃ ja̱nāso̭ vi̱datha̭ ma̱hadbrahma̭ vadiṣyati|\nna tatpṛ̭thi̱vyāṃ no̭ di̱vi yena̭ prā̱ṇanti̭ vī̱rudha̭ḥ ||",
+          "meaning_hi": "(जनासः) हे मनुष्यो ! (इदम्) इस बात को (विदथ) तुम जानते हो, वह [ब्रह्मज्ञानी] (महत्) पूजनीय (ब्रह्म) परम ब्रह्म का (वदिष्यति) कथन करेगा। (तत्) वह ब्रह्म (न) न तो (पृथिव्याम्) पृथिवी में (नो) और न (दिवि) सूर्य्यलोक में है (येन) जिसके सहारे से (वीरुधः) यह उगती हुयी जड़ी-बूटी [लतारूप सृष्टि के पदार्थ] (प्राणन्ति) श्वास लेती हैं ॥१॥",
+          "meaning_en": "Now, ye people, take knowledge; he will speak a great mystery (? bráhman); that is not on earth nor in the sky whereby the plants breathe."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "अ॒न्तरि॑क्ष आसां॒ स्थाम॑ श्रान्त॒सदा॑मिव।\nआ॒स्थान॑म॒स्य भू॒तस्य॑ वि॒दुष्टद्वे॒धसो॒ न वा॑ ।।",
+          "iast": "a̱ntari̭kṣa āsā̱ṃ sthāma̭ śrānta̱sadā̭miva|\nā̱sthāna̭ma̱sya bhū̱tasya̭ vi̱duṣṭadve̱dhaso̱ na vā̭ ||",
+          "meaning_hi": "(अन्तरिक्षे) सबके भीतर दिखाई देनेहारे आकाशरूप परमेश्वर में (आसाम्) इनका [लतारूप सृष्टियों का] (स्थाम) ठहराव है (श्रान्तसदाम् इव) जैसे थक कर बैठे हुए यात्रियों का पड़ाव। (वेधसः) बुद्धिमान् लोग (तत्) उस ब्रह्म को (अस्य भूतस्य) इस संसार का (आस्थानम्) आश्रय (विदुः) जानते हैं, (वा) अथवा (न) नहीं [जानते हैं] ॥२॥",
+          "meaning_en": "In the atmosphere is the station of them, as of those sitting wearied; the station of this that exists (bhūtá): that the pious know—or they do not."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "यद्रोद॑सी॒ रेज॑माने॒ भूमि॑श्च नि॒रत॑क्षतम्।\nआ॒र्द्रं तद॒द्य स॑र्व॒दा स॑मु॒द्रस्ये॑व श्रो॒त्याः ।।",
+          "iast": "yadroda̭sī̱ reja̭māne̱ bhūmi̭śca ni̱rata̭kṣatam|\nā̱rdraṃ tada̱dya sa̭rva̱dā sa̭mu̱drasyḙva śro̱tyāḥ ||",
+          "meaning_hi": "(रोदसी=सि) हे सूर्य (च) और (भूमिः) भूमि। (रेजमाने) काँपते हुए तुम दोनों ने (यत्) जिस [रस] को (निरतक्षम्) उत्पन्न किया है, (तत्) वह (आर्द्रम्) रस (अद्य) आज (सर्वदा) सदा से (समुद्रस्य) सींचनेवाले समुद्र के (स्रोत्याः) प्रवाहों के (इव) समान वर्तमान है ॥३॥",
+          "meaning_en": "What the (two) quaking firmaments (ródasī)—and the earth—fashioned out, that at present is always wet, like the streams of the ocean."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "विश्व॑म॒न्याम॑भी॒वार॒ तद॒न्यस्या॒मधि॑ श्रि॒तम्।\nदि॒वे च॑ वि॒श्ववे॑दसे पृथि॒व्यै चा॑करं॒ नमः॑ ।।",
+          "iast": "viśva̭ma̱nyāma̭bhī̱vāra̱ tada̱nyasyā̱madhi̭ śri̱tam|\ndi̱ve ca̭ vi̱śvavḙdase pṛthi̱vyai cā̭kara̱ṃ nama̭ḥ ||",
+          "meaning_hi": "(विश्वम्) उस सर्वव्यापक [रस] ने (अन्याम्) एक [सूर्य्य वा भूमि] को (अभि) चारों ओर से [वार=ववार] घेर लिया, (तत्) वही [रस] (अन्यस्याम्) दूसरी में (अधिश्रितम्) आश्रित हुआ। (च) और (दिवे) सूर्यरूप वा आकाशरूप (च) और (पृथिव्यै) पृथिवीरूप (विश्ववेदसे) सबके जाननेवाले [वा सब धनों के रखनेवाले, वा सबमें विद्यमान ब्रह्म] को (नमः) नमस्कार (अकरम्) मैंने किया है ॥४॥",
+          "meaning_en": "The one hath covered all; this rests upon the other; both to the heaven and to the all-possessing earth have I paid homage."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-033",
+      "title": "सूक्तम् ३३",
+      "number": 33,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "हिर॑ण्यवर्णाः॒ शुच॑यः पाव॒का यासु॑ जा॒तः स॑वि॒ता यास्व॒ग्निः।\nया अ॒ग्निं गर्भं॑ दधि॒रे सु॒वर्णा॒स्ता न॒ आपः॒ शं स्यो॒ना भ॑वन्तु ।।",
+          "iast": "hira̭ṇyavarṇā̱ḥ śuca̭yaḥ pāva̱kā yāsṷ jā̱taḥ sa̭vi̱tā yāsva̱gniḥ|\nyā a̱gniṃ garbha̭ṃ dadhi̱re su̱varṇā̱stā na̱ āpa̱ḥ śaṃ syo̱nā bha̭vantu ||",
+          "meaning_hi": "[जो] (हिरण्यवर्णाः) व्यापनशील वा कमनीय रूपवाली (शुचयः) निर्मल स्वभाववाली और (पावकाः) शुद्धि की जतानेवाली हैं, (यासु) जिनमें (सविता) चलाने वा उत्पन्न करनेहारा सूर्य और (यासु) जिनमें (अग्निः) [पार्थिव] अग्नि (जातः) उत्पन्न हुई। (याः) जिन (सुवर्णाः) सुन्दर रूपवाली (आपः) तन्मात्राओं ने (अग्निम्) [बिजुलीरूप] अग्नि को (गर्भम्) गर्भ के समान (दधिरे) धारण किया था, (ताः) वे [तन्मात्राएँ] (नः) हमारे लिये (शम्) शुभ करनेहारी और (स्योनाः) सुख देनेवाली (भवन्तु) होवें ॥१॥",
+          "meaning_en": "Of golden color, clean (çúci), purifying, in whom [was] born Savitar, in whom Agni; who, of beauteous color, assumed Agni as embryo—let those waters be weal, pleasant to us."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "यासां॒ राजा॒ वरु॑णो॒ याति॒ मध्ये॑ सत्यानृ॒ते अ॑व॒पश्य॒न्जना॑नाम्।\nया अ॒ग्निं गर्भं॑ दधि॒रे सु॒वर्णा॒स्ता न॒ आपः॒ शं स्यो॒ना भ॑वन्तु ।।",
+          "iast": "yāsā̱ṃ rājā̱ varṷṇo̱ yāti̱ madhyḙ satyānṛ̱te a̭va̱paśya̱njanā̭nām|\nyā a̱gniṃ garbha̭ṃ dadhi̱re su̱varṇā̱stā na̱ āpa̱ḥ śaṃ syo̱nā bha̭vantu ||",
+          "meaning_hi": "(यासाम्) जिन तन्मात्राओं के (मध्ये) बीच में (वरुणः) सर्वश्रेष्ठ (राजा) राजा परमेश्वर (जनानाम्) सब जन्मवाले जीवों के (सत्यानृते) सत्य और असत्य को (अवपश्यन्) देखता हुआ (याति) चलता है। (याः) जिन (सुवर्णाः) सुन्दर रूपवाली (आपः) तन्मात्राओं ने (अग्निम्) बिजुलीरूप अग्नि को (गर्भम्) गर्भ के समान (दधिरे) धारण किया था, (ताः) वे [तन्मात्राएँ] (नः) हमारे लिये (शम्) शुभ करनेहारी और (स्योनाः) सुख देनेवाली (भवन्तु) होवें ॥२॥",
+          "meaning_en": "In the midst of whom goes king Varuṇa, looking down at the truth-and-falsehood of men; who, of beauteous color, etc. etc."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "यासां॑ दे॒वा दि॒वि कृ॒ण्वन्ति॑ भ॒क्षं या अ॒न्तरि॑क्षे बहु॒धा भ॑वन्ति।\nया अ॒ग्निं गर्भं॑ दधि॒रे सु॒वर्णा॒स्ता न॒ आपः॒ शं स्यो॒ना भ॑वन्तु ।।",
+          "iast": "yāsā̭ṃ de̱vā di̱vi kṛ̱ṇvanti̭ bha̱kṣaṃ yā a̱ntari̭kṣe bahu̱dhā bha̭vanti|\nyā a̱gniṃ garbha̭ṃ dadhi̱re su̱varṇā̱stā na̱ āpa̱ḥ śaṃ syo̱nā bha̭vantu ||",
+          "meaning_hi": "(देवाः) सब प्रकाशमय पदार्थ (दिवि) व्यवहार के योग्य आकाश में (यासाम्) जिनका (भक्षम्) भोजन (कृण्वन्ति) करते हैं और (याः) जो [तन्मात्राएँ] (अन्तरिक्षे) सबके मध्यवर्ती आकर्षण में (बहुधा) अनेक रूपों से (भवन्ति) वर्त्तमान हैं और (याः) जिन (सुवर्णाः) सुन्दर रूपवाली (आपः) तन्मात्राओं ने (अग्निम्) [बिजुली] रूप अग्नि को (गर्भम्) गर्भ के समान (दधिरे) धारण किया था, (ताः) वो [तन्मात्राएँ] (नः) हमारे लिये (शम्) शुभ करनेहारी और (स्योनाः) सुख देनेवाली (भवन्तु) होवें ॥३॥",
+          "meaning_en": "They of whom the gods in heaven make [their] draught (bhakṣá); they that come to be abundantly in the atmosphere; who, of beauteous color, etc. etc."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "शि॒वेन॑ मा॒ चक्षु॑षा पश्यतापः शि॒वया॑ त॒न्वोप॑ स्पृशत॒ त्वचं॑ मे।\nघृ॑त॒श्चुतः॒ शुच॑यो॒ याः पा॑व॒कास्ता न॒ आपः॒ शं स्यो॒ना भ॑वन्तु ।।",
+          "iast": "śi̱vena̭ mā̱ cakṣṷṣā paśyatāpaḥ śi̱vayā̭ ta̱nvopa̭ spṛśata̱ tvaca̭ṃ me|\nghṛ̭ta̱ścuta̱ḥ śuca̭yo̱ yāḥ pā̭va̱kāstā na̱ āpa̱ḥ śaṃ syo̱nā bha̭vantu ||",
+          "meaning_hi": "(आपः) हे तन्मात्राओ ! (शिवेन) सुखप्रद (चक्षुषा) नेत्र से (मा) मुझको (पश्यत) तुम देखो, (शिवया) अपने सुखप्रद (तन्वा) रूप से (मे) मेरे (त्वचम्) शरीर को (उपस्पृशत) तुम स्पर्श करो। (याः) जो (आपः) तन्मात्राएँ (घृतश्चुतः) अमृत बरसानेवाली, (शुचयः) निर्मल स्वभाव और (पावकाः) शुद्धि जतानेवाली हैं, (ताः) वे [तन्मात्राएँ] (नः) हमारे लिये (शम्) शुभ करनेहारी और (स्योनाः) सुख देनेवाली (भवन्तु) होवें ॥४॥",
+          "meaning_en": "With propitious eye behold me, O waters; with propitious body touch my skin; they that are ghee-dripping, clean, purifying—let those waters be weal, pleasant to us."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-034",
+      "title": "सूक्तम् ३४",
+      "number": 34,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "इ॒यं वी॒रुन्मधु॑जाता॒ मधु॑ना त्वा खनामसि।\nमधो॒रधि॒ प्रजा॑तासि॒ सा नो॒ मधु॑मतस्कृधि ।।",
+          "iast": "i̱yaṃ vī̱runmadhṷjātā̱ madhṷnā tvā khanāmasi|\nmadho̱radhi̱ prajā̭tāsi̱ sā no̱ madhṷmataskṛdhi ||",
+          "meaning_hi": "(इयम्) यह तू (वीरुत्) बढ़ती हुई [विद्या] (मधुजाता) ज्ञान से उत्पन्न हुई है, (मधुना) ज्ञान के साथ (त्वा) तुझको (खनामसि) हम खोदते हैं। (मधोः अधि) विद्या से (प्रजाता असि) तू जन्मी है (सा) सो तू (नः) हमको (मधुमतः) उत्तम विद्यावाले (कृधि) कर ॥१॥ दूसरा अर्थ−(इयम् वीरुत्) यह तू फैलती हुई बेल (मधुजाता) मधु (शहद) से उत्पन्न हुई है (मधुना) मधु के साथ (त्वा) तुझको (खनामसि) हम खोदते हैं। (मधोः अधि) वसन्त ऋतु से (प्रजाता असि) तू जन्मी है, (सा) सो तू (नः) हमको (मधुमतः) मधु रसवाले (कृधि) कर ॥१॥",
+          "meaning_en": "This plant is honey-(mádhu-)born; with honey we dig thee; forth from honey art thou engendered; ⌊so⌋ do thou make us possessed of honey."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "जि॒ह्वाया॒ अग्रे॒ मधु॑ मे जिह्वामू॒ले म॒धूल॑कम्।\nममेदह॒ क्रता॒वसो॒ मम॑ चि॒त्तमु॒पाय॑सि ।।",
+          "iast": "ji̱hvāyā̱ agre̱ madhṷ me jihvāmū̱le ma̱dhūla̭kam|\nmamedaha̱ kratā̱vaso̱ mama̭ ci̱ttamu̱pāya̭si ||",
+          "meaning_hi": "(मे) मेरी (जिह्वायाः) रस जीतनेवाली, जिह्वा के (अग्रे) सिरे पर (मधु) ज्ञान [वा मधु का रस] होवे और (जिह्वामूले) जिह्वा के मूल में (मधूलकम्) ज्ञान का लाभ [वा मधु का स्वाद] होवे। (मम) मेरे (क्रतौ) कर्म वा बुद्धि में (इत्) ही (अह) अवश्य (असः) तू रह, (मम चित्तम्) मेरे चित्त में (उपायसि) तू पहुँच करती है ॥२॥",
+          "meaning_en": "At the tip of my tongue honey, at the root of my tongue honeyedness; mayest thou be altogether in my power (krátu), mayest thou come unto my intent (cittá)."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "मधु॑मन्मे नि॒क्रम॑णं॒ मधु॑मन्मे प॒राय॑णम्।\nवा॒चा व॑दामि॒ मधु॑मद्भू॒यासं॒ मधु॑संदृशः ।।",
+          "iast": "madhṷmanme ni̱krama̭ṇa̱ṃ madhṷmanme pa̱rāya̭ṇam|\nvā̱cā va̭dāmi̱ madhṷmadbhū̱yāsa̱ṃ madhṷsaṃdṛśaḥ ||",
+          "meaning_hi": "(मे) मेरा (निक्रमणम्) पास आना (मधुमत्) बहुत ज्ञानवाला वा रस में भरा हुआ और (मे) मेरा (परायणम्) बाहिर जाना (मधुमत्) बहुत ज्ञानवाला वा रस में भरा हुआ होवे। (वाचा) वाणी से मैं (मधुमत्) बहुत ज्ञानवाला वा रसयुक्त (वदामि) बोलूँ और मैं (मधुसन्दृशः) ज्ञान रूपवाला वा मधुर रूपवाला (भूयासम्) रहूँ ॥३॥",
+          "meaning_en": "Honeyed (mádhumant) [is] my in-stepping, honeyed my forth-going; with my voice I speak what is honeyed; may I be of honey-aspect."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "मधो॑रस्मि॒ मधु॑तरो म॒दुघा॒न्मधु॑मत्तरः।\nमामित्किल॒ त्वं वनाः॒ शाखां॒ मधु॑मतीमिव ।।",
+          "iast": "madho̭rasmi̱ madhṷtaro ma̱dughā̱nmadhṷmattaraḥ|\nmāmitkila̱ tvaṃ vanā̱ḥ śākhā̱ṃ madhṷmatīmiva ||",
+          "meaning_hi": "(मधोः) मधुर रस से मैं (मधुतरः) अधिक मधुर (अस्मि) होऊँ, (मदुघात्) लड्डू [वा मुलहटी ओषधि] से भी (मधुमत्तरः) अधिक मधुर रसवाला होऊँ। (त्वम्) तू (माम् इत्) मुझसे ही (किल) निश्चय करके (वनाः) प्रेम कर, (इव) जैसे (मधुमतीम्) मधुर रसवाली (शाखाम्) शाखा से [अनुराग करते हैं] ॥४॥",
+          "meaning_en": "Than honey am I sweeter (mádhu), than the honey-plant more honeyed; of me verily shalt thou be fond (? van), as of a honeyed branch."
+        },
+        {
+          "kind": "verse",
+          "number": "५",
+          "printed_number": 5,
+          "text": "परि॑ त्वा परित॒त्नुने॒क्षुणा॑गा॒मवि॑द्विषे।\nयथा॒ मां क॒मिन्यसो॒ यथा॒ मन्नाप॑गा॒ असः॑ ।।",
+          "iast": "pari̭ tvā parita̱tnune̱kṣuṇā̭gā̱mavi̭dviṣe|\nyathā̱ māṃ ka̱minyaso̱ yathā̱ mannāpa̭gā̱ asa̭ḥ ||",
+          "meaning_hi": "(परितत्नुना) बहुत फैली हुई (इक्षुणा) लालसा के साथ [अथवा, ऊख जैसी मधुरता के साथ] (अविद्विषे) वैर छोड़ने के लिये (त्वा) तुझको (परि) सब ओर से (अगाम्) मैंने पाया है। (यथा) जिससे तू (माम् कामिनी) मेरी कामना करनेवाली (असः) होवे और (यथा) जिससे तू (मत्) मुझसे (अपगाः) बिछुड़नेवाली (न) न (असः) होवे ॥५॥",
+          "meaning_en": "About thee with an encompassing (paritatnú) sugar-cane have I gone, in order to absence of mutual hatred; that thou mayest be one loving me, that thou mayest be one not going away from me."
+        }
+      ]
+    },
+    {
+      "id": "atharvaveda-01-035",
+      "title": "सूक्तम् ३५",
+      "number": 35,
+      "entries": [
+        {
+          "kind": "verse",
+          "number": "१",
+          "printed_number": 1,
+          "text": "यदाब॑ध्नन्दाक्षाय॒णा हिर॑ण्यं श॒तानी॑काय सुमन॒स्यमा॑नाः।\nतत्ते॑ बद्ना॒म्यायु॑षे॒ वर्च॑से॒ बला॑य दीर्घायु॒त्वाय॑ श॒तशा॑रदाय ।।",
+          "iast": "yadāba̭dhnandākṣāya̱ṇā hira̭ṇyaṃ śa̱tānī̭kāya sumana̱syamā̭nāḥ|\ntattḙ badnā̱myāyṷṣe̱ varca̭se̱ balā̭ya dīrghāyu̱tvāya̭ śa̱taśā̭radāya ||",
+          "meaning_hi": "(यत्) जिस (हिरण्यम्) कामनायोग्य विज्ञान वा सुवर्णादि को (दाक्षायणाः) बल की गति रखनेवाले, परम उत्साही (सुमनस्यमानाः) शुभचिन्तकों ने (शतानीकाय) सौ सेनाओं के लिये (अबध्नन्) बाँधा है। (तत्) उसको (आयुषे) लाभ के लिये, (वर्चसे) यश के लिये, (बलाय) बल के लिये और (शतशारदाय) सौ शरद् ऋतुओंवाले (दीर्घायुत्वाय) चिरकाल जीवन के लिये (ते) तेरे (बध्नामि) मैं बाँधता हूँ ॥१॥",
+          "meaning_en": "What gold the descendants of Dakṣa, well-willing, bound on for Çatānīka, that I bind for thee, in order to life (ā́yus), splendor, strength, to length of life for a hundred autumns."
+        },
+        {
+          "kind": "verse",
+          "number": "२",
+          "printed_number": 2,
+          "text": "नैनं॒ रक्षां॑सि॒ न पि॑शा॒चाः स॑हन्ते दे॒वाना॒मोजः॑ प्रथम॒जम्ह्ये॒तत्।\nयो बिभ॑र्ति दाक्षाय॒णं हिर॑ण्यं॒ स जी॒वेषु॑ कृणुते दी॒र्घमायुः॑ ।।",
+          "iast": "naina̱ṃ rakṣā̭ṃsi̱ na pi̭śā̱cāḥ sa̭hante de̱vānā̱moja̭ḥ prathama̱jamhye̱tat|\nyo bibha̭rti dākṣāya̱ṇaṃ hira̭ṇya̱ṃ sa jī̱veṣṷ kṛṇute dī̱rghamāyṷḥ ||",
+          "meaning_hi": "(न) न तो (रक्षांसि) हिंसा करनेहारे राक्षस और (न) न (पिशाचाः) मांसाहारी पिशाच (एनम्) इस पुरुष को (सहन्ते) दबा सकते हैं, (हि) क्योंकि (एतत्) यह [विज्ञान वा सुवर्ण] (देवानाम्) विद्वानों का (प्रथमजम्) प्रथम उत्पन्न (ओजः) सामर्थ्य है। (यः) जो पुरुष (दाक्षायणम्) बल की गति बढ़ानेवाले (हिरण्यम्) कमनीय तेजःस्वरूप विज्ञान वा सुवर्ण को (बिभर्ति) धारण करता है, (सः) वह (जीवेषु) सब जीवों में (आयुः) अपनी आयु को (दीर्घम्) दीर्घ (कृणुते) करता है ॥२॥",
+          "meaning_en": "Not demons, not piçācás overcome him, for this is the first-born force of the gods; whoso bears the gold of the descendants of Dakṣa, he makes for himself long life among the living."
+        },
+        {
+          "kind": "verse",
+          "number": "३",
+          "printed_number": 3,
+          "text": "अ॒पां तेजो॒ ज्योति॒रोजो॒ बलं॑ च॒ वन॒स्पती॑नामु॒त वी॒र्या॑णि।\nइन्द्र॑ इवेन्द्रि॒याण्यधि॑ धारयामो अ॒स्मिन्तद्दक्ष॑माणो बिभर॒द्धिर॑ण्यम् ।।",
+          "iast": "a̱pāṃ tejo̱ jyoti̱rojo̱ bala̭ṃ ca̱ vana̱spatī̭nāmu̱ta vī̱ryā̭ṇi|\nindra̭ ivendri̱yāṇyadhi̭ dhārayāmo a̱smintaddakṣa̭māṇo bibhara̱ddhira̭ṇyam ||",
+          "meaning_hi": "(अपाम्) प्राणों वा प्रजाओं के (तेजः) तेज, (ज्योतिः) कान्ति, (ओजः) पराक्रम (च) और (बलम्) बल को (उत) और भी (वनस्पतीनाम्) सेवनीय गुणों के रक्षक विद्वानों की (वीर्याणि) शक्तियों को (अस्मिन् अधि) इस [पुरुष] में (धारयामः) हम धारण करते हैं, (इव) जैसे (इन्द्रे) बड़े ऐश्वर्यवाले पुरुष में (इन्द्रियाणि) इन्द्र के चिह्न, [बड़े-बड़े ऐश्वर्य] होते हैं। [इसलिये] (दक्षमाणः) वृद्धि करता हुआ यह पुरुष (तत्) उस (हिरण्यम्) कमनीय विज्ञान वा सुवर्ण आदि को (बिभ्रत्) धारण करे ॥३॥",
+          "meaning_en": "The waters' brilliancy, light, force, and strength, also the heroic powers (vīryà) of the forest trees, do we maintain in him, as in Indra Indra's powers (indriyá); this gold shall he, being capable, bear."
+        },
+        {
+          "kind": "verse",
+          "number": "४",
+          "printed_number": 4,
+          "text": "समा॑नां मा॒सामृ॒तुभि॑ष्ट्वा व॒यं सं॑वत्स॒रस्य॒ पय॑सा पिपर्मि।\nइ॑न्द्रा॒ग्नी विश्वे॑ दे॒वास्ते ऽनु॑ मन्यन्ता॒महृ॑णीयमानाः ।।",
+          "iast": "samā̭nāṃ mā̱sāmṛ̱tubhi̭ṣṭvā va̱yaṃ sa̭ṃvatsa̱rasya̱ paya̭sā piparmi|\ni̭ndrā̱gnī viśvḙ de̱vāste 'nṷ manyantā̱mahṛ̭ṇīyamānāḥ ||",
+          "meaning_hi": "(वयम्) हम लोग (त्वा) तुझको [आत्मा को] (समानाम्) अनुकूल (मासाम्) महीनों की (ऋतुभिः) ऋतुओं से और (संवत्सरस्य) वर्ष के (पयसा) दुग्ध वा रस से (पिपर्मि=पिपर्मः) पूर्ण करते हैं। (इन्द्राग्नी) वायु और अग्नि [वायु और अग्नि के समान गुणवाले] (ते) वह (विश्वे देवाः) सब दिव्य गुणयुक्त पुरुष (अहृणीयमानाः) संकोच न करते हुए (अनु मन्यन्ताम्) [हम पर] अनुकूल रहें ॥४॥",
+          "meaning_en": "With seasons of summers (? sámā), of months, we [fill] thee, with the milk of the year I fill [thee]; let Indra-and-Agni, let all the gods, approve thee, not bearing enmity."
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

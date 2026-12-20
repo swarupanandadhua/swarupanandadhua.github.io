@@ -1,0 +1,34 @@
+{
+  "books": [
+    {
+      "id": "ashtavakra_gita",
+      "file": "ashtavakra_gita.json",
+      "label": "अष्टावक्रगीता",
+      "name": "Ashtavakra Gita"
+    },
+    {
+      "id": "avadhuta_gita",
+      "file": "avadhuta_gita.json",
+      "label": "अवधूतगीता",
+      "name": "Avadhuta Gita"
+    },
+    {
+      "id": "shiva_gita",
+      "file": "shiva_gita.json",
+      "label": "शिवगीता",
+      "name": "Shiva Gita"
+    },
+    {
+      "id": "uddhava_gita",
+      "file": "uddhava_gita.json",
+      "label": "उद्धवगीता",
+      "name": "Uddhava Gita"
+    },
+    {
+      "id": "bhagvad_gita",
+      "file": "bhagvad_gita.json",
+      "label": "भगवद्गीता",
+      "name": "Bhagavad Gita"
+    }
+  ]
+}

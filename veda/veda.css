@@ -1,0 +1,280 @@
+/* Veda reader: site chrome is maintained in ../site-*.css and ../reader-ui.css. */
+.veda-page { margin:0; min-height:100vh; font: 1rem/1.55 "Noto Sans Bengali", "Noto Sans Devanagari", var(--site-font); }
+.veda-page :where(.veda-sidebar,.veda-main) :where(p,h1,h2,h3,h4,dl,dd) { margin:0; }
+.veda-page :where(.veda-sidebar,.veda-main) :where(button,input,select) { font:inherit; color:inherit; }
+.veda-page :where(.veda-sidebar,.veda-main) button { background-color:transparent; cursor:pointer; }
+.veda-page :where(.veda-sidebar,.veda-main) :where(button,input,select,article,aside,div,p,section,h3,h4,span,details,th,td) { border:0 solid var(--site-border); }
+.veda-page .veda-sidebar { padding: 0; }
+.veda-sidebar-heading { padding: 18px 16px 14px; }
+.veda-sidebar-heading p:last-child { color:#c7d5e4; }
+.veda-sidebar-search { padding: 0 14px 12px; }
+.veda-sidebar-close { display:none; padding:6px; align-items:center; }
+.veda-sidebar-close:focus-visible { outline-color: #fff; }
+.veda-menu-button { margin-bottom:14px; }
+.veda-nav { overflow:auto; min-height:0; flex:1; padding: 0 10px 15px; scrollbar-color:#8c9db1 var(--site-navy); }
+.veda-sidebar-footer { padding:10px 14px; border-top:1px solid #42546c; }
+.veda-page .sanskrit-text { font-family: "Noto Sans Devanagari", "Noto Sans Bengali", sans-serif; }
+.veda-page .bengali-text { font-family: "Noto Sans Bengali", var(--site-font); }
+.veda-page .vedic-reading-text { white-space:pre-wrap; overflow-wrap:anywhere; }
+.veda-main [id] { scroll-margin-top: calc(var(--site-header-height) + 12px); }
+.veda-main table { width: 100%; }
+.veda-page ::selection { background:#dbe8f5; color:#15283d; }
+
+.veda-page :is(.veda-main,.veda-sidebar) .\[grid-template-columns\:minmax\(0\,2fr\)_minmax\(0\,3fr\)\]{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+.veda-page :is(.veda-main,.veda-sidebar) .absolute{position:absolute}
+.veda-page :is(.veda-main,.veda-sidebar) .align-top{vertical-align:top}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-amber-50{background-color:#fffbeb}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-amber-50\/50{background-color:color-mix(in srgb,#fffbeb 50%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-amber-50\/60{background-color:color-mix(in srgb,#fffbeb 60%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-amber-50\/90{background-color:color-mix(in srgb,#fffbeb 90%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-indigo-50{background-color:#eaf1f8}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-indigo-50\/40{background-color:color-mix(in srgb,#eaf1f8 40%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-indigo-50\/50{background-color:color-mix(in srgb,#eaf1f8 50%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-indigo-50\/60{background-color:color-mix(in srgb,#eaf1f8 60%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-indigoAccent{background-color:var(--site-blue)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-indigoDeep{background-color:var(--site-navy)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-ochre{background-color:#845321}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-red-50{background-color:#fef2f2}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-stone-100{background-color:#e8eff7}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-stone-50{background-color:#f6f8fc}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-stone-50\/40{background-color:color-mix(in srgb,#f6f8fc 40%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-stone-50\/50{background-color:color-mix(in srgb,#f6f8fc 50%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-stone-50\/60{background-color:color-mix(in srgb,#f6f8fc 60%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-stone-50\/70{background-color:color-mix(in srgb,#f6f8fc 70%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-stone-50\/80{background-color:color-mix(in srgb,#f6f8fc 80%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-stone-50\/90{background-color:color-mix(in srgb,#f6f8fc 90%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-white{background-color:#fff}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-white\/15{background-color:color-mix(in srgb,#fff 15%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .bg-white\/20{background-color:color-mix(in srgb,#fff 20%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .block{display:block}
+.veda-page :is(.veda-main,.veda-sidebar) .border{border-width:1px}
+.veda-page :is(.veda-main,.veda-sidebar) .border-amber-200{border-color:#f4dba7}
+.veda-page :is(.veda-main,.veda-sidebar) .border-amber-200\/70{border-color:color-mix(in srgb,#f4dba7 70%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .border-amber-200\/80{border-color:color-mix(in srgb,#f4dba7 80%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .border-amber-200\/90{border-color:color-mix(in srgb,#f4dba7 90%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .border-amber-300{border-color:#d8b679}
+.veda-page :is(.veda-main,.veda-sidebar) .border-amber-300\/80{border-color:color-mix(in srgb,#d8b679 80%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .border-indigo-100{border-color:#dbe8f5}
+.veda-page :is(.veda-main,.veda-sidebar) .border-indigo-200\/70{border-color:color-mix(in srgb,#b6ccdf 70%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .border-indigo-200\/80{border-color:color-mix(in srgb,#b6ccdf 80%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .border-l-2{border-left-width:2px}
+.veda-page :is(.veda-main,.veda-sidebar) .border-red-200{border-color:#fecaca}
+.veda-page :is(.veda-main,.veda-sidebar) .border-stone-100{border-color:#e8eff7}
+.veda-page :is(.veda-main,.veda-sidebar) .border-stone-200{border-color:var(--site-border)}
+.veda-page :is(.veda-main,.veda-sidebar) .border-stone-200\/70{border-color:color-mix(in srgb,var(--site-border) 70%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .border-stone-200\/80{border-color:color-mix(in srgb,var(--site-border) 80%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .border-stone-200\/90{border-color:color-mix(in srgb,var(--site-border) 90%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .border-stone-300{border-color:#c5d1df}
+.veda-page :is(.veda-main,.veda-sidebar) .break-words{overflow-wrap:break-word}
+.veda-page :is(.veda-main,.veda-sidebar) .cursor-pointer{cursor:pointer}
+.veda-page :is(.veda-main,.veda-sidebar) .duration-200{transition-duration:.2s}
+.veda-page :is(.veda-main,.veda-sidebar) .flex{display:flex}
+.veda-page :is(.veda-main,.veda-sidebar) .flex-1{flex:1 1 0%}
+.veda-page :is(.veda-main,.veda-sidebar) .flex-wrap{flex-wrap:wrap}
+.veda-page :is(.veda-main,.veda-sidebar) .font-bold{font-weight:700}
+.veda-page :is(.veda-main,.veda-sidebar) .font-medium{font-weight:500}
+.veda-page :is(.veda-main,.veda-sidebar) .font-mono{font-family:ui-monospace, monospace}
+.veda-page :is(.veda-main,.veda-sidebar) .font-semibold{font-weight:600}
+.veda-page :is(.veda-main,.veda-sidebar) .gap-1\.5{gap:0.375rem}
+.veda-page :is(.veda-main,.veda-sidebar) .gap-2{gap:0.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .gap-2\.5{gap:0.625rem}
+.veda-page :is(.veda-main,.veda-sidebar) .gap-3{gap:0.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .gap-3\.5{gap:0.875rem}
+.veda-page :is(.veda-main,.veda-sidebar) .grid{display:grid}
+.veda-page :is(.veda-main,.veda-sidebar) .h-1\.5{height:0.375rem}
+.veda-page :is(.veda-main,.veda-sidebar) .h-4{height:1rem}
+.veda-page :is(.veda-main,.veda-sidebar) .h-5{height:1.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .h-6{height:1.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .h-7{height:1.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .inline-block{display:inline-block}
+.veda-page :is(.veda-main,.veda-sidebar) .inline-flex{display:inline-flex}
+.veda-page :is(.veda-main,.veda-sidebar) .items-center{align-items:center}
+.veda-page :is(.veda-main,.veda-sidebar) .items-start{align-items:flex-start}
+.veda-page :is(.veda-main,.veda-sidebar) .justify-between{justify-content:space-between}
+.veda-page :is(.veda-main,.veda-sidebar) .justify-center{justify-content:center}
+.veda-page :is(.veda-main,.veda-sidebar) .leading-loose{line-height:2}
+.veda-page :is(.veda-main,.veda-sidebar) .leading-relaxed{line-height:1.625}
+.veda-page :is(.veda-main,.veda-sidebar) .leading-snug{line-height:1.375}
+.veda-page :is(.veda-main,.veda-sidebar) .left-3{left:0.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .max-w-full{max-width:100%}
+.veda-page :is(.veda-main,.veda-sidebar) .min-h-\[40px\]{min-height:40px}
+.veda-page :is(.veda-main,.veda-sidebar) .min-w-0{min-width:0}
+.veda-page :is(.veda-main,.veda-sidebar) .min-w-full{min-width:100%}
+.veda-page :is(.veda-main,.veda-sidebar) .overflow-x-auto{overflow-x:auto}
+.veda-page :is(.veda-main,.veda-sidebar) .p-0\.5{padding:0.125rem}
+.veda-page :is(.veda-main,.veda-sidebar) .p-2{padding:0.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .p-2\.5{padding:0.625rem}
+.veda-page :is(.veda-main,.veda-sidebar) .p-3\.5{padding:0.875rem}
+.veda-page :is(.veda-main,.veda-sidebar) .p-4{padding:1rem}
+.veda-page :is(.veda-main,.veda-sidebar) .p-5{padding:1.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .p-6{padding:1.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .pointer-events-none{pointer-events:none}
+.veda-page :is(.veda-main,.veda-sidebar) .relative{position:relative}
+.veda-page :is(.veda-main,.veda-sidebar) .right-2{right:0.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .rotate-180{transform:rotate(180deg)}
+.veda-page :is(.veda-main,.veda-sidebar) .rounded-2xl{border-radius:16px}
+.veda-page :is(.veda-main,.veda-sidebar) .rounded-full{border-radius:9999px}
+.veda-page :is(.veda-main,.veda-sidebar) .rounded-lg{border-radius:8px}
+.veda-page :is(.veda-main,.veda-sidebar) .rounded-md{border-radius:6px}
+.veda-page :is(.veda-main,.veda-sidebar) .rounded-xl{border-radius:12px}
+.veda-page :is(.veda-main,.veda-sidebar) .shadow-2xs{box-shadow:0 1px 2px rgb(20 38 61 / 7%)}
+.veda-page :is(.veda-main,.veda-sidebar) .shadow-sm{box-shadow:var(--site-shadow)}
+.veda-page :is(.veda-main,.veda-sidebar) .shrink-0{flex-shrink:0}
+.veda-page :is(.veda-main,.veda-sidebar) .space-y-1 > :not([hidden]) ~ :not([hidden]){margin-top:0.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .space-y-1\.5 > :not([hidden]) ~ :not([hidden]){margin-top:0.375rem}
+.veda-page :is(.veda-main,.veda-sidebar) .space-y-2 > :not([hidden]) ~ :not([hidden]){margin-top:0.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .space-y-3 > :not([hidden]) ~ :not([hidden]){margin-top:0.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .space-y-4 > :not([hidden]) ~ :not([hidden]){margin-top:1rem}
+.veda-page :is(.veda-main,.veda-sidebar) .space-y-5 > :not([hidden]) ~ :not([hidden]){margin-top:1.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .space-y-6 > :not([hidden]) ~ :not([hidden]){margin-top:1.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .space-y-7 > :not([hidden]) ~ :not([hidden]){margin-top:1.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.veda-page :is(.veda-main,.veda-sidebar) .text-2xl{font-size:1.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .text-\[11px\]{font-size:11px}
+.veda-page :is(.veda-main,.veda-sidebar) .text-amber-100{color:#fff3d4}
+.veda-page :is(.veda-main,.veda-sidebar) .text-base{font-size:1rem}
+.veda-page :is(.veda-main,.veda-sidebar) .text-center{text-align:center}
+.veda-page :is(.veda-main,.veda-sidebar) .text-indigo-200{color:#b6ccdf}
+.veda-page :is(.veda-main,.veda-sidebar) .text-indigoAccent{color:var(--site-blue)}
+.veda-page :is(.veda-main,.veda-sidebar) .text-indigoDeep{color:var(--site-navy)}
+.veda-page :is(.veda-main,.veda-sidebar) .text-ink{color:var(--site-text)}
+.veda-page :is(.veda-main,.veda-sidebar) .text-left{text-align:left}
+.veda-page :is(.veda-main,.veda-sidebar) .text-lg{font-size:1.125rem}
+.veda-page :is(.veda-main,.veda-sidebar) .text-muted{color:var(--site-muted)}
+.veda-page :is(.veda-main,.veda-sidebar) .text-ochre{color:#845321}
+.veda-page :is(.veda-main,.veda-sidebar) .text-red-700{color:#b91c1c}
+.veda-page :is(.veda-main,.veda-sidebar) .text-red-800{color:#991b1b}
+.veda-page :is(.veda-main,.veda-sidebar) .text-sm{font-size:.875rem}
+.veda-page :is(.veda-main,.veda-sidebar) .text-stone-400{color:#78899e}
+.veda-page :is(.veda-main,.veda-sidebar) .text-stone-500{color:#5d6d82}
+.veda-page :is(.veda-main,.veda-sidebar) .text-stone-600{color:#516377}
+.veda-page :is(.veda-main,.veda-sidebar) .text-stone-700{color:#394b60}
+.veda-page :is(.veda-main,.veda-sidebar) .text-stone-800{color:#2d3b4e}
+.veda-page :is(.veda-main,.veda-sidebar) .text-stone-900{color:var(--site-text)}
+.veda-page :is(.veda-main,.veda-sidebar) .text-white{color:#fff}
+.veda-page :is(.veda-main,.veda-sidebar) .text-xl{font-size:1.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .text-xs{font-size:.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .top-2\.5{top:0.625rem}
+.veda-page :is(.veda-main,.veda-sidebar) .top-3{top:0.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .tracking-tight{letter-spacing:-.025em}
+.veda-page :is(.veda-main,.veda-sidebar) .tracking-wide{letter-spacing:.025em}
+.veda-page :is(.veda-main,.veda-sidebar) .tracking-wider{letter-spacing:.05em}
+.veda-page :is(.veda-main,.veda-sidebar) .transition{transition:background-color .15s, color .15s, border-color .15s}
+.veda-page :is(.veda-main,.veda-sidebar) .transition-transform{transition:transform .2s}
+.veda-page :is(.veda-main,.veda-sidebar) .truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.veda-page :is(.veda-main,.veda-sidebar) .underline{text-decoration:underline}
+.veda-page :is(.veda-main,.veda-sidebar) .uppercase{text-transform:uppercase}
+.veda-page :is(.veda-main,.veda-sidebar) .w-1\.5{width:0.375rem}
+.veda-page :is(.veda-main,.veda-sidebar) .w-16{width:4rem}
+.veda-page :is(.veda-main,.veda-sidebar) .w-2\/5{width:40%}
+.veda-page :is(.veda-main,.veda-sidebar) .w-3\/5{width:60%}
+.veda-page :is(.veda-main,.veda-sidebar) .w-4{width:1rem}
+.veda-page :is(.veda-main,.veda-sidebar) .w-5{width:1.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .w-6{width:1.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .w-7{width:1.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .w-full{width:100%}
+.veda-page :is(.veda-main,.veda-sidebar) .whitespace-nowrap{white-space:nowrap}
+.veda-page :is(.veda-main,.veda-sidebar) .border-b{border-bottom-width:1px}
+.veda-page :is(.veda-main,.veda-sidebar) .border-collapse{border-collapse:collapse}
+.veda-page :is(.veda-main,.veda-sidebar) .border-dashed{border-style:dashed}
+.veda-page :is(.veda-main,.veda-sidebar) .border-t{border-top-width:1px}
+.veda-page :is(.veda-main,.veda-sidebar) .gap-x-3{column-gap:0.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .gap-y-1{row-gap:0.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mb-0\.5{margin-bottom:0.125rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mb-1{margin-bottom:0.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mb-1\.5{margin-bottom:0.375rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mb-2{margin-bottom:0.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mb-3{margin-bottom:0.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mb-3\.5{margin-bottom:0.875rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mb-4{margin-bottom:1rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mb-6{margin-bottom:1.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .ml-3\.5{margin-left:0.875rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mt-0\.5{margin-top:0.125rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mt-1{margin-top:0.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mt-1\.5{margin-top:0.375rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mt-2{margin-top:0.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mt-3{margin-top:0.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .mt-4{margin-top:1rem}
+.veda-page :is(.veda-main,.veda-sidebar) .pb-2{padding-bottom:0.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .pb-2\.5{padding-bottom:0.625rem}
+.veda-page :is(.veda-main,.veda-sidebar) .pb-4{padding-bottom:1rem}
+.veda-page :is(.veda-main,.veda-sidebar) .pl-2\.5{padding-left:0.625rem}
+.veda-page :is(.veda-main,.veda-sidebar) .pl-9{padding-left:2.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .pr-8{padding-right:2rem}
+.veda-page :is(.veda-main,.veda-sidebar) .pt-1{padding-top:0.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .pt-3{padding-top:0.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .px-1{padding-left:0.25rem;padding-right:0.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .px-2\.5{padding-left:0.625rem;padding-right:0.625rem}
+.veda-page :is(.veda-main,.veda-sidebar) .px-3{padding-left:0.75rem;padding-right:0.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .px-3\.5{padding-left:0.875rem;padding-right:0.875rem}
+.veda-page :is(.veda-main,.veda-sidebar) .px-4{padding-left:1rem;padding-right:1rem}
+.veda-page :is(.veda-main,.veda-sidebar) .py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}
+.veda-page :is(.veda-main,.veda-sidebar) .py-1{padding-top:0.25rem;padding-bottom:0.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}
+.veda-page :is(.veda-main,.veda-sidebar) .py-2{padding-top:0.5rem;padding-bottom:0.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}
+.veda-page :is(.veda-main,.veda-sidebar) .py-3{padding-top:0.75rem;padding-bottom:0.75rem}
+.veda-page :is(.veda-main,.veda-sidebar) .hidden{display:none}
+.veda-page :is(.veda-main,.veda-sidebar) .disabled\:cursor-not-allowed:disabled{cursor:not-allowed}
+.veda-page :is(.veda-main,.veda-sidebar) .disabled\:opacity-40:disabled{opacity:.4}
+.veda-page :is(.veda-main,.veda-sidebar) .focus\:border-indigo-600:focus{border-color:var(--site-blue)}
+.veda-page :is(.veda-main,.veda-sidebar) .focus\:outline-none:focus{outline:none}
+.veda-page :is(.veda-main,.veda-sidebar) .focus\:ring-2:focus{box-shadow:0 0 0 2px var(--ring-color,var(--site-blue))}
+.veda-page :is(.veda-main,.veda-sidebar) .focus\:ring-indigo-600\/20:focus{--ring-color:color-mix(in srgb,var(--site-blue) 20%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .group:hover .group-hover\:bg-white{background-color:#fff}
+.veda-page :is(.veda-main,.veda-sidebar) .hover\:bg-amber-50:hover{background-color:#fffbeb}
+.veda-page :is(.veda-main,.veda-sidebar) .hover\:bg-indigo-50\/35:hover{background-color:color-mix(in srgb,#eaf1f8 35%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .hover\:bg-stone-100:hover{background-color:#e8eff7}
+.veda-page :is(.veda-main,.veda-sidebar) .hover\:bg-stone-50:hover{background-color:#f6f8fc}
+.veda-page :is(.veda-main,.veda-sidebar) .hover\:bg-stone-50\/80:hover{background-color:color-mix(in srgb,#f6f8fc 80%,transparent)}
+.veda-page :is(.veda-main,.veda-sidebar) .hover\:border-stone-400:hover{border-color:#78899e}
+.veda-page :is(.veda-main,.veda-sidebar) .hover\:text-ink:hover{color:var(--site-text)}
+.veda-page :is(.veda-main,.veda-sidebar) .hover\:text-ochre:hover{color:#845321}
+.veda-page :is(.veda-main,.veda-sidebar) .hover\:text-stone-700:hover{color:#394b60}
+.veda-page :is(.veda-main,.veda-sidebar) .placeholder\:text-stone-400::placeholder{color:#78899e}
+@media (min-width:640px) {
+.veda-page :is(.veda-main,.veda-sidebar) .sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.veda-page :is(.veda-main,.veda-sidebar) .sm\:p-5{padding:1.25rem}
+.veda-page :is(.veda-main,.veda-sidebar) .sm\:p-6{padding:1.5rem}
+.veda-page :is(.veda-main,.veda-sidebar) .sm\:text-3xl{font-size:1.875rem}
+.veda-page :is(.veda-main,.veda-sidebar) .sm\:text-base{font-size:1rem}
+.veda-page :is(.veda-main,.veda-sidebar) .sm\:text-lg{font-size:1.125rem}
+.veda-page :is(.veda-main,.veda-sidebar) .sm\:text-sm{font-size:.875rem}
+}
+.veda-page .veda-sidebar :is(#searchStatusText,#footerCountsText) { color:#d0dcec; }
+.veda-page .veda-sidebar :is([data-collection-group],#toggleUpanishadsGroupBtn) { background:#233952; border-color:#506983; color:#fff; }
+.veda-page .veda-sidebar [data-collection-group] > summary { color:#fff; }
+.veda-page .veda-sidebar [data-nav-id] { background:transparent; color:#f8fafc; }
+.veda-page .veda-sidebar [data-nav-id] span:is(.text-ink,.text-muted) { color:#d7e4f2; }
+.veda-page .veda-sidebar [data-nav-id]:hover, .veda-page .veda-sidebar [data-nav-id][aria-current] { background:#2b527b; color:#fff; }
+.veda-page .veda-sidebar [data-nav-id]:focus-visible, .veda-page .veda-sidebar summary:focus-visible { outline-color:#fff; outline-offset:-2px; }
+.veda-page .veda-sidebar #upanishadsSubList { border-color:#6b88a7; }
+.veda-page .veda-sidebar #toggleUpanishadsGroupBtn .text-muted { color:#d7e4f2; }
+.veda-page .veda-sidebar #toggleUpanishadsGroupBtn .bg-ochre { background:var(--site-blue); }
+@media (max-width:760px) {
+ .veda-sidebar-close { display:inline-flex; }
+ .veda-page .veda-main .flex-wrap { min-width:0; }
+}
+@media print {
+ .veda-page .site-header, .veda-page .no-print, .veda-page .reader-sidebar-backdrop { display:none!important; }
+ .veda-page .veda-main { width:100%; margin:0; padding:0; }
+}
+
+/* The index, anchors, and full study text are on the same HTML page. */
+.veda-page .sukta-table-card { padding:clamp(.75rem,3vw,1.35rem); border:1px solid var(--site-border); border-radius:var(--site-radius); background:var(--site-surface); box-shadow:var(--site-shadow); }
+.veda-page .sukta-table-card > h2, .veda-page .sukta-explanations-title, .veda-page .sukta-studies > h3 { color:var(--site-navy); margin:0 0 .6rem; font-size:1.3rem; }
+.veda-page .sukta-table-card p + p { margin-top:.35rem; }
+.sukta-table-scroll { overflow:auto; max-width:100%; }
+.sukta-table-scroll table { width:100%; border-collapse:collapse; font-size:.91rem; }
+.veda-page .sukta-table-scroll :is(th,td) { text-align:start; padding:.56rem; border-bottom:1px solid var(--site-border); vertical-align:top; }
+.sukta-table-scroll th { background:var(--site-blue-soft); }
+.sukta-table-scroll a { color:var(--site-blue); font-weight:750; text-decoration:underline; text-underline-offset:.15em; }
+.sukta-study, #sukta-index-top { scroll-margin-top:calc(var(--site-header-height) + 1rem); }
+.veda-page .sukta-study { margin-bottom:.55rem; border:1px solid var(--site-border); border-radius:var(--site-radius); background:var(--site-surface); overflow-wrap:anywhere; }
+.sukta-study summary { cursor:pointer; padding:.65rem .75rem; color:var(--site-navy); font-weight:700; }
+.sukta-study .sukta-ref { font-size:.9rem; color:var(--site-muted); font-weight:500; }
+.sukta-reading { padding:.25rem clamp(.5rem,2vw,1rem) .9rem; }
+.veda-page .sukta-overview { margin:.35rem 0 .75rem; white-space:pre-wrap; }
+.sukta-entry-list { display:grid; gap:.6rem; }
+.veda-page .sukta-earlier-study, .veda-page .sukta-back { margin-top:.9rem; }
+.sukta-back { display:inline-block; }

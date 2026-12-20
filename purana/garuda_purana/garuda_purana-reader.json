@@ -1,0 +1,23 @@
+{
+  "books": [
+    {
+      "id": "garuda-purana-01",
+      "file": "garuda-purana-01.json",
+      "label": "आचारकाण्डम्",
+      "name": "Garuda Purana"
+    },
+    {
+      "id": "garuda-purana-02",
+      "file": "garuda-purana-02.json",
+      "label": "प्रेतकाण्डम्",
+      "name": "Garuda Purana"
+    },
+    {
+      "id": "garuda-purana-03",
+      "file": "garuda-purana-03.json",
+      "label": "ब्रह्मकाण्डम्",
+      "name": "Garuda Purana"
+    }
+  ],
+  "note": "The three uploaded kāṇḍas are available. The missing Ācārakāṇḍa chapter 62 was restored from a separately attributed Sanskrit source."
+}

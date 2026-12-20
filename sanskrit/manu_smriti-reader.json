@@ -1,0 +1,11 @@
+{
+  "books": [
+    {
+      "id": "manu_smriti",
+      "file": "manu_smriti.json",
+      "label": "मनुस्मृतिः",
+      "name": "Manu Smriti"
+    }
+  ],
+  "note": "All twelve chapters in the uploaded text. Matching supplied sandhi splits are shown with their verses; the separate glossary note is retained."
+}

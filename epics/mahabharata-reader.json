@@ -1,0 +1,112 @@
+{
+  "books": [
+    {
+      "id": "mahabharata_parva_01",
+      "file": "mahabharata_parva_01.json",
+      "label": "आदिपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_02",
+      "file": "mahabharata_parva_02.json",
+      "label": "सभापर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_03",
+      "file": "mahabharata_parva_03.json",
+      "label": "आरण्यकपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_04",
+      "file": "mahabharata_parva_04.json",
+      "label": "विराटपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_05",
+      "file": "mahabharata_parva_05.json",
+      "label": "उद्योगपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_06",
+      "file": "mahabharata_parva_06.json",
+      "label": "भीष्मपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_07",
+      "file": "mahabharata_parva_07.json",
+      "label": "द्रोणपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_08",
+      "file": "mahabharata_parva_08.json",
+      "label": "कर्णपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_09",
+      "file": "mahabharata_parva_09.json",
+      "label": "शल्यपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_10",
+      "file": "mahabharata_parva_10.json",
+      "label": "सौप्तिकपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_11",
+      "file": "mahabharata_parva_11.json",
+      "label": "स्त्रीपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_12",
+      "file": "mahabharata_parva_12.json",
+      "label": "शान्तिपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_13",
+      "file": "mahabharata_parva_13.json",
+      "label": "अनुशासनपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_14",
+      "file": "mahabharata_parva_14.json",
+      "label": "अश्वमेधिकपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_15",
+      "file": "mahabharata_parva_15.json",
+      "label": "आश्रमवासिकपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_16",
+      "file": "mahabharata_parva_16.json",
+      "label": "मौसलपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_17",
+      "file": "mahabharata_parva_17.json",
+      "label": "महाप्रस्थानिकपर्वम्",
+      "name": "Mahabharata"
+    },
+    {
+      "id": "mahabharata_parva_18",
+      "file": "mahabharata_parva_18.json",
+      "label": "स्वर्गारोहणपर्वम्",
+      "name": "Mahabharata"
+    }
+  ]
+}

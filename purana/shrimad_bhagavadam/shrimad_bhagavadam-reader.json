@@ -1,0 +1,82 @@
+{
+  "books": [
+    {
+      "id": "00",
+      "file": "00.json",
+      "label": "माहात्म्यम्",
+      "name": "Shrimad Bhagavadam"
+    },
+    {
+      "id": "01",
+      "file": "01.json",
+      "label": "प्रथमस्कन्धः",
+      "name": "Shrimad Bhagavadam"
+    },
+    {
+      "id": "02",
+      "file": "02.json",
+      "label": "द्वितीयस्कन्धः",
+      "name": "Shrimad Bhagavadam"
+    },
+    {
+      "id": "03",
+      "file": "03.json",
+      "label": "तृतीयस्कन्धः",
+      "name": "Shrimad Bhagavadam"
+    },
+    {
+      "id": "04",
+      "file": "04.json",
+      "label": "चतुर्थस्कन्धः",
+      "name": "Shrimad Bhagavadam"
+    },
+    {
+      "id": "05",
+      "file": "05.json",
+      "label": "पञ्चमस्कन्धः",
+      "name": "Shrimad Bhagavadam"
+    },
+    {
+      "id": "06",
+      "file": "06.json",
+      "label": "षष्ठस्कन्धः",
+      "name": "Shrimad Bhagavadam"
+    },
+    {
+      "id": "07",
+      "file": "07.json",
+      "label": "सप्तमस्कन्धः",
+      "name": "Shrimad Bhagavadam"
+    },
+    {
+      "id": "08",
+      "file": "08.json",
+      "label": "अष्टमस्कन्धः",
+      "name": "Shrimad Bhagavadam"
+    },
+    {
+      "id": "09",
+      "file": "09.json",
+      "label": "नवमस्कन्धः",
+      "name": "Shrimad Bhagavadam"
+    },
+    {
+      "id": "10",
+      "file": "10.json",
+      "label": "दशमस्कन्धः",
+      "name": "Shrimad Bhagavadam"
+    },
+    {
+      "id": "11",
+      "file": "11.json",
+      "label": "एकादशस्कन्धः",
+      "name": "Shrimad Bhagavadam"
+    },
+    {
+      "id": "12",
+      "file": "12.json",
+      "label": "द्वादशस्कन्धः",
+      "name": "Shrimad Bhagavadam"
+    }
+  ]
+}

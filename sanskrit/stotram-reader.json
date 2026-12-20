@@ -1,0 +1,9 @@
+{
+  "books": [
+    {
+      "id": "stotram",
+      "file": "stotram.json",
+      "label": "स्तोत्रसंग्रहः"
+    }
+  ]
+}

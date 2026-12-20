@@ -2,7 +2,7 @@ window.SiteReaderUI = (() => {
     async function loadJson(url, validate) {
         const response = await fetch(url);
         if (!response.ok) {
-            throw new Error(`Could not load ${url} (${response.status}).`);
+            throw Object.assign(new Error(`Could not load ${url} (${response.status}).`), {status: response.status});
         }
 
         const data = await response.json();
@@ -48,7 +48,7 @@ window.SiteReaderUI = (() => {
             backdrop.hidden = !shouldOpen;
 
             if (shouldOpen) {
-                sidebar.querySelector("a[href], button:not(:disabled), input:not(:disabled)")?.focus();
+                sidebar.querySelector("a[href], summary, button:not(:disabled), input:not(:disabled)")?.focus();
             } else if (restoreFocus) {
                 button.focus();
             }
@@ -76,7 +76,7 @@ window.SiteReaderUI = (() => {
 
             if (event.key !== "Tab") return;
             const focusable = Array.from(sidebar.querySelectorAll(
-                'a[href], button:not(:disabled), input:not(:disabled), select:not(:disabled), textarea:not(:disabled), [tabindex]:not([tabindex="-1"])'
+                'a[href], summary, button:not(:disabled), input:not(:disabled), select:not(:disabled), textarea:not(:disabled), [tabindex]:not([tabindex="-1"])'
             )).filter((element) =>
                 !element.hidden && element.getClientRects().length > 0 && !element.closest("[inert]"));
             const first = focusable[0];

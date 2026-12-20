@@ -1,0 +1,52 @@
+{
+  "books": [
+    {
+      "id": "shiva_samhita",
+      "file": "shiva_samhita.json",
+      "label": "शिवसंहिता",
+      "name": "Yoga"
+    },
+    {
+      "id": "yoga_vashistha",
+      "file": "yoga_vashistha.json",
+      "label": "योगवासिष्ठम्",
+      "name": "Yoga"
+    },
+    {
+      "id": "ashtanga_yoga_kathanam",
+      "file": "ashtanga_yoga_kathanam.json",
+      "label": "अष्टाङ्गयोगकथनम्",
+      "name": "Yoga"
+    },
+    {
+      "id": "dattatreya_yoga_rahasyam",
+      "file": "dattatreya_yoga_rahasyam.json",
+      "label": "दत्तात्रेययोगरहस्यम्",
+      "name": "Yoga"
+    },
+    {
+      "id": "gheranda_samhita",
+      "file": "gheranda_samhita.json",
+      "label": "घेरण्डसंहिता",
+      "name": "Yoga"
+    },
+    {
+      "id": "hatha_yoga_pradipika",
+      "file": "hatha_yoga_pradipika.json",
+      "label": "हठयोगप्रदीपिका",
+      "name": "Yoga"
+    },
+    {
+      "id": "patanjali_yogasutra",
+      "file": "patanjali_yogasutra.json",
+      "label": "पातञ्जलयोगसूत्रम्",
+      "name": "Yoga"
+    },
+    {
+      "id": "yoga_yajnyavalkya",
+      "file": "yoga_yajnyavalkya.json",
+      "label": "योगयाज्ञवल्क्यम्",
+      "name": "Yoga"
+    }
+  ]
+}

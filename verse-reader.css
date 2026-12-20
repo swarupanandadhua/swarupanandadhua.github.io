@@ -1,0 +1,46 @@
+/* Shared appearance for Sanskrit text, study aids, and chapter navigation. */
+body.verse-reader-page { margin: 0; }
+.sv-reader-main { min-width:0; }
+.sv-reader-title { margin: 0; color:var(--site-navy); font-size:clamp(1.5rem,3.3vw,2.35rem); }
+.sv-kicker { margin:.1rem 0 .4rem; color:var(--site-blue); font-size:.8rem; font-weight:750; letter-spacing:.07em; text-transform:uppercase; }
+.sv-subtitle, .sv-count { color:var(--site-muted); margin:.4rem 0; }
+.sv-subtitle:empty, .sv-count:empty { display:none; }
+.sv-toolbar { display:flex; flex-wrap:wrap; align-items:flex-end; gap:.65rem; margin:1rem 0; }
+.sv-toolbar label { display:grid; gap:.2rem; flex:1 1 16rem; min-width:0; font-size:.85rem; font-weight:650; }
+.sv-toolbar input, .sv-toolbar button { border:1px solid var(--site-border); padding:.55rem .7rem; border-radius:var(--site-radius); font:inherit; color:var(--site-text); background:var(--site-surface); min-height:42px; }
+.sv-toolbar input { width:100%; }
+.sv-toolbar button:disabled { opacity:.5; }
+.sv-toolbar button:not(:disabled) { cursor:pointer; }
+.sv-toolbar button:not(:disabled):hover { background:var(--site-blue-soft); }
+.sv-sidebar-title { font-size:1.25rem; line-height:1.25; color:#fff; margin:0 0 1rem; }
+.sv-books { display:grid; gap:.45rem; }
+.sv-book { border-radius:var(--site-radius); border:1px solid #ffffff32; background:#ffffff07; min-width:0; }
+.sv-book-label { padding:.65rem .75rem; margin:0; font-weight:750; cursor:pointer; }
+.sv-book[open] > .sv-book-label { border-bottom:1px solid #ffffff20; }
+.sv-chapter-list { display:grid; gap:.16rem; padding:.32rem; }
+.sv-chapter-button { text-align:left; border:0; border-radius:.4rem; background:transparent; color:inherit; cursor:pointer; padding:.48rem .55rem; font:inherit; overflow-wrap:anywhere; }
+.sv-chapter-button:hover, .sv-chapter-button[aria-current] { background:#ffffff23; }
+.sv-chapter-button[aria-current] { box-shadow:inset 3px 0 #a4ccf9; font-weight:750; }
+.sv-entries { display:grid; gap:.75rem; }
+.sv-verse { min-width:0; margin:0; padding:clamp(.9rem,2.4vw,1.35rem); background:var(--site-surface); border:1px solid var(--site-border); border-radius:var(--site-radius); box-shadow:var(--site-shadow); }
+.sv-text-entry { box-shadow:none; }
+.sv-entry-heading { margin:.6rem 0 .15rem; border-bottom:1px solid var(--site-border); padding-bottom:.35rem; color:var(--site-navy); }
+.sv-original, .sv-annotation { white-space:pre-wrap; overflow-wrap:anywhere; margin:0; line-height:1.75; }
+.sv-original { font-size:clamp(1.05rem,2.2vw,1.28rem); }
+.sv-original[lang="sa"], .sv-entry-heading[lang="sa"], .sv-annotation[lang="sa"], .sv-meaning[lang="hi"], .sv-word-list dt, .sv-reader-title[lang="sa"] { font-family:"Noto Serif Devanagari","Nirmala UI","Kohinoor Devanagari",serif; }
+.sv-entry-label { display:block; margin:0 0 .26rem; color:var(--site-blue); font-weight:750; font-size:.82rem; line-height:1.35; }
+.sv-study, .sv-meaning { display:block; padding:.7rem .82rem; margin:.6rem 0 0; border:1px solid var(--site-border); border-radius:.48rem; background:var(--site-blue-soft); color:var(--site-text); }
+.sv-study .sv-annotation { display:block; }
+.sv-study .sv-annotation + .sv-entry-label { margin-top:.5rem; }
+.sv-study-link { text-decoration:none; }
+.sv-study-link:hover .sv-entry-label { text-decoration:underline; }
+.sv-meaning { background:var(--site-bg); }
+.sv-gloss { border:1px solid var(--site-border); border-radius:.48rem; margin-top:.65rem; padding:.55rem .8rem; background:var(--site-surface); }
+.sv-gloss summary { cursor:pointer; font-size:.875rem; color:var(--site-navy); font-weight:750; }
+.sv-gloss p { margin-top:.38rem; }
+.sv-word-list { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:.35rem .65rem; margin:.6rem 0 .15rem; overflow-wrap:anywhere; }
+.sv-word-list dd { margin:0; white-space:pre-wrap; }
+.sv-note { color:var(--site-muted); font-size:.92rem; margin:.5rem 0; overflow-wrap:anywhere; }
+.sv-source { display:inline-block; font-size:.82rem; margin:.4rem 0 0; }
+.sv-symbols { margin:.65rem 0 0; padding-inline-start:1.5rem; }
+@media print { .sv-toolbar, .sv-sidebar, [data-site-header], .site-header { display:none!important; } .sv-reader-main { margin:0!important;padding:0!important; } .sv-verse { box-shadow:none; break-inside:avoid; } }

@@ -1,0 +1,28 @@
+{
+  "books": [
+    {
+      "id": "001-100",
+      "file": "001-100.json",
+      "label": "अध्यायाः ००१-१००",
+      "name": "Agni Purana"
+    },
+    {
+      "id": "101-200",
+      "file": "101-200.json",
+      "label": "अध्यायाः १०१-२००",
+      "name": "Agni Purana"
+    },
+    {
+      "id": "201-300",
+      "file": "201-300.json",
+      "label": "अध्यायाः २०१-३००",
+      "name": "Agni Purana"
+    },
+    {
+      "id": "301-383",
+      "file": "301-383.json",
+      "label": "अध्यायाः ३०१-३८३",
+      "name": "Agni Purana"
+    }
+  ]
+}

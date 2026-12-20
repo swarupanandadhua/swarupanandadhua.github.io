@@ -1,0 +1,202 @@
+:root {
+            color-scheme: light;
+            --ink: var(--site-text);
+            --muted: var(--site-muted);
+            --paper: var(--site-bg);
+            --card: var(--site-surface);
+            --line: var(--site-border);
+            --sidebar: var(--site-navy);
+            --sidebar-muted: var(--site-blue-soft);
+            --serif: "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif;
+            --bengali: "Noto Serif Bengali", "Noto Sans Bengali", serif;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: var(--serif);
+        }
+
+        .brand {
+            margin: 0 0 30px 5px;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        .sidebar h2 {
+            margin: 0 0 7px 5px;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .sidebar-intro {
+            margin: 0 5px 20px;
+            color: var(--sidebar-muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+            line-height: 1.5;
+        }
+
+        .chapter-nav {
+            display: grid;
+            align-content: start;
+            gap: 5px;
+        }
+
+        .chapter-button {
+            width: 100%;
+            padding: 9px 12px;
+            border: 1px solid transparent;
+            border-radius: 7px;
+            background: transparent;
+            color: var(--sidebar-muted);
+            cursor: pointer;
+            font: inherit;
+            font-size: 0.94rem;
+            text-align: left;
+            line-height: 1.4;
+        }
+
+        .chapter-button:hover,
+        .chapter-button[aria-current="page"] {
+            border-color: #8da9c9;
+            background: var(--site-navy-deep);
+            color: #fff;
+        }
+
+        .topline {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 32px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.82rem;
+        }
+
+        .topline a {
+            color: var(--site-navy);
+            text-decoration: none;
+        }
+
+        .topline a:hover { text-decoration: underline; }
+
+        .eyebrow {
+            margin: 0 0 10px;
+            color: var(--site-navy);
+            font-family: Arial, sans-serif;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 600;
+            line-height: 1.35;
+        }
+
+        .ornament {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 24px 0 28px;
+            color: var(--site-blue);
+        }
+
+        .ornament::before,
+        .ornament::after {
+            width: 44px;
+            height: 1px;
+            background: var(--line);
+            content: "";
+        }
+
+        .chapter-heading {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .chapter-heading h2 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .para-count {
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            white-space: nowrap;
+        }
+
+        .paragraphs {
+            display: grid;
+            gap: 14px;
+        }
+
+        .para-card {
+            padding: 19px 24px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: var(--card);
+            box-shadow: var(--site-shadow);
+        }
+
+        .para-sanskrit {
+            margin: 0;
+            overflow-wrap: anywhere;
+            font-size: 1.12rem;
+            line-height: 2;
+            white-space: pre-wrap;
+        }
+
+        .para-bengali {
+            margin-top: 14px;
+            padding-top: 12px;
+            border-top: 1px solid var(--line);
+            font-family: var(--bengali);
+            font-size: 1rem;
+            line-height: 1.85;
+            color: var(--muted);
+            white-space: pre-wrap;
+        }
+
+        .para-bengali-label {
+            margin: 0 0 6px;
+            color: var(--site-navy);
+            font-family: Arial, sans-serif;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .status {
+            margin: 0;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .status.error { color: #8d3028; }
+
+        @media (max-width: 760px) {
+            .topline { margin-bottom: 28px; }
+            .para-card { padding: 17px 16px; }
+        }
+
+.para-bengali .para-bengali-text { margin: 0; }

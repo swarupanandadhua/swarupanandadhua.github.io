@@ -4,67 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sanskriti</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            text-align: center;
-            background-color: var(--site-bg);
-            color: var(--site-text);
-        }
-        #hero {
-            padding: 50px;
-            background: var(--site-blue-soft);
-        }
-        #hero h1 {
-            color: var(--site-navy);
-        }
-        .btn {
-            display: inline-block;
-            padding: 10px 20px;
-            background: var(--site-navy);
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-        }
-        section {
-            padding: 20px;
-            background: white;
-            margin: 20px auto;
-            width: 80%;
-            border-radius: 5px;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-        }
-        footer {
-            background: var(--site-navy);
-            color: white;
-            padding: 10px;
-            position: relative;
-            bottom: 0;
-            width: 100%;
-        }
-    </style>
+
     <link rel="stylesheet" href="site-theme.css">
     <link rel="stylesheet" href="site-header.css">
+    <link rel="stylesheet" href="home.css">
     <script src="site-header.js" defer></script>
 </head>
-<body>
+<body class="home-page">
     <div data-site-header></div>
     
-    <main>
+    <main class="home-main">
     <section class="home-section" id="hero">
     <header>
         <h1>Discover the Path of Spirituality</h1>
         <p>Free books, videos, music, and worship essentials for your spiritual journey.</p>
     </header>
-    <a href="#music" class="btn">Explore Now</a>
+    <a href="#read" class="btn">Explore Now</a>
     </section>
 
 
     
 
     
+    <section class="home-section" id="read">
+        <h2>Read and study</h2>
+        <ul class="home-links">
+            <li><a href="veda/veda.html">Vedas and Upanishads</a></li>
+            <li><a href="epics/ramayana.html">Ramayana</a></li>
+            <li><a href="epics/mahabharata.html">Mahabharata</a></li>
+            <li><a href="purana/agni_purana/agni_purana.html">Agni Purana</a></li>
+            <li><a href="purana/brahma_purana/brahma_purana.html">Brahma Purana</a></li>
+            <li><a href="purana/garuda_purana/garuda_purana.html">Garuda Purana</a></li>
+            <li><a href="purana/shrimad_bhagavadam/shrimad_bhagavadam.html">Shrimad Bhagavadam</a></li>
+            <li><a href="gita/gita.html">Gita collection</a></li>
+            <li><a href="yoga/yoga.html">Yoga texts</a></li>
+            <li><a href="sanskrit/shri_parashurama_kalpasutram.html">Shri Parashurama Kalpasutram</a></li>
+            <li><a href="sanskrit/kautilya_artha_shastra.html">Kautilya Artha Shastra</a></li>
+            <li><a href="sanskrit/manu_smriti.html">Manu Smriti</a></li>
+        </ul>
+    </section>
     <section class="home-section" id="music">
         <h2>Devotional Music</h2>
         <p>Explore devotional chants and songs, and play videos without leaving Sanskriti.</p>

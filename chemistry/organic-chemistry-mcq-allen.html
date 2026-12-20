@@ -7,42 +7,7 @@
 <link rel="stylesheet" href="../site-header.css">
 <script src="../site-header.js" defer></script>
 <link rel="stylesheet" href="../reader-ui.css">
-<link rel="stylesheet" href="chemistry.css"><style>
-#chem-nav details{width:100%;min-width:0}
-#chem-nav summary{cursor:pointer;font-weight:600;padding:10px 0;line-height:1.5}
-#chem-nav details button{display:block;width:100%;white-space:normal;text-align:left;cursor:pointer}
-#chem-nav button[aria-current=page]{background:var(--site-blue);color:white}
-#indicator{color:var(--site-muted);font-size:.9rem}
-.oq{margin:16px 0;padding:16px;border:1px solid var(--site-border);border-radius:var(--site-radius);background:var(--site-surface);overflow:auto}
-.oq-stem{font-weight:600;margin-bottom:10px;line-height:1.6}
-.oq small{float:right;font-weight:400;color:var(--site-muted);margin-left:10px}
-.oq button{display:flex;align-items:center;gap:10px;width:100%;font:inherit;color:inherit;text-align:left;padding:9px 12px;background:transparent;border:1px solid var(--site-border);border-radius:7px;margin:6px 0;cursor:pointer}
-.oq button>span+span{min-width:0;flex:1;overflow:auto}
-.oq button:hover{background:var(--site-blue-soft)}
-.oq button.correct{background:#e5f5e9;border-color:#369052;color:#185b2b}
-.oq button.wrong{background:#fce8e8;border-color:#c85a5a;color:#8a2222}
-.oq .chem{vertical-align:middle;font:normal 18px "Liberation Serif","Times New Roman",serif;fill:currentColor;max-width:100%;height:auto}
-.mol{width:118px;height:94px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8}
-.mol text{fill:currentColor;stroke:none;font:13px Arial}
-.mol.wide{width:110px;height:36px}
-.arrow{display:inline-flex;vertical-align:middle;flex-direction:column;align-items:center;min-width:65px;line-height:1.15;font-size:11px;font-weight:500;margin:3px}
-.arrow svg{width:100%;min-width:65px;height:12px;fill:none;stroke:currentColor;stroke-width:1.5}
-.branches{display:inline-block;vertical-align:middle;border-left:1px solid currentColor;padding-left:4px}
-.chem{vertical-align:middle;font:normal 18px "Liberation Serif","Times New Roman",serif;fill:currentColor;max-width:100%;height:auto;margin:2px 0}
-.chem path,.chem circle{fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round}
-.pair{display:grid;grid-template-columns:3fr 2fr;overflow-wrap:anywhere;gap:4px}
-.oq-stem .pair{padding:12px 8px 0 40px}
-.pair{font-size:12px}
-.match{border-collapse:collapse;width:100%;max-width:670px;table-layout:fixed;margin:14px 0;font-weight:400}
-.match th,.match td{border:1px solid #cbd6e4;padding:9px;overflow-wrap:anywhere}
-.match th{background:#edf3fa}
-.match th:first-child{width:58%}
-.match svg{display:block}
-.match td,.match th{font-size:12px;padding:5px}
-
-.match td{overflow:auto}
-.cg{display:inline-grid;grid-template-columns:auto auto auto;vertical-align:middle;text-align:center;line-height:1.05;margin:4px 0}
-.mol{max-width:100%}</style></head>
+<link rel="stylesheet" href="chemistry.css"><link rel="stylesheet" href="organic-quiz.css"></head>
 <body class="reader-page chem-page" data-questions="organic-chemistry-mcq-allen.json">
 <div data-site-header></div>
 <aside class="sidebar reader-sidebar chem-sidebar" id="chapter-sidebar" aria-label="Chemistry navigation"><a class="brand" href="../index.html">Sanskriti</a>
@@ -54,82 +19,5 @@
 </main>
 
 <script src="../reader-ui.js"></script>
-<script>
-(() => {
- const byId=id=>document.getElementById(id);
- const nav=byId('chem-nav'), root=byId('questions-container');
- const ui=window.SiteReaderUI;
- if(!ui){root.textContent='Unable to load ../reader-ui.js. Open this page in the chemistry folder of the site.';return}
- const sidebar=ui.initSidebar(byId('chapter-sidebar'),byId('menu-button'));
- const answers=new Map();
- function make(tag,parent,label){
-   const el=document.createElement(tag);
-   if(label!==undefined)el.textContent=label;
-   parent.append(el);
-   return el;
- }
- function show(set,selected){
-   ui.setCurrent(nav,'button',b=>b===selected);
-   byId('set-title').textContent=set.chapter;
-   byId('indicator').textContent=set.title+' · '+set.questions.length+' questions';
-   root.replaceChildren();
-   for(const q of set.questions){
-     const card=make('article',root);
-     card.className='oq';
-     if(q.code)make('small',card,q.code);
-     if(q.exam)make('strong',card,q.exam);
-     const stem=make('div',card);
-     stem.className='oq-stem';
-     stem.innerHTML=q.number+'. '+q.question;
-     const buttons=q.options.map((o,i)=>{
-       const button=make('button',card);
-       button.type='button';
-       make('span',button,'('+(i+1)+')');
-       make('span',button).innerHTML=o;
-       button.onclick=()=>{answers.set(q,i+1);paint()};
-       return button;
-     });
-     const feedback=make('div',card);
-     feedback.setAttribute('aria-live','polite');
-     function paint(){
-       const choice=answers.get(q);
-       buttons.forEach((button,i)=>{
-         const chosen=choice===i+1;
-         button.setAttribute('aria-pressed',String(chosen));
-         button.classList.toggle('correct',choice!==undefined && q.answer===i+1);
-         button.classList.toggle('wrong',chosen && choice!==q.answer);
-       });
-       feedback.textContent=!choice?'':choice===q.answer?'Correct':'Incorrect — correct option: '+q.answer;
-     }
-     paint();
-   }
-   root.querySelectorAll('svg.chem').forEach(svg=>{
-     const {x,y,width,height}=svg.firstElementChild.getBBox();
-     svg.setAttribute('viewBox',[x-5,y-5,width+10,height+10].join(' '));
-     svg.setAttribute('width',width+10);
-     svg.setAttribute('aria-label',Array.from(svg.querySelectorAll('text'),t=>t.textContent).join(' ')||'Chemical structure');
-   });
- }
- ui.loadJson(document.body.dataset.questions,d=>Array.isArray(d.sets)&&d.sets.length).then(data=>{
-   const topics=new Map();
-   data.sets.forEach((set,i)=>{
-     let topic=topics.get(set.chapter);
-     if(!topic){
-       topic=make('details',nav);
-       topic.open=i===0;
-       make('summary',topic,set.chapter);
-       topics.set(set.chapter,topic);
-     }
-     const button=make('button',topic,set.title+' ('+set.questions.length+')');
-     button.type='button';
-     button.onclick=()=>{
-       show(set,button);
-       sidebar.close();
-       window.scrollTo(0,0);
-     };
-     if(!i)show(set,button);
-   });
- }).catch(err=>ui.renderStatus(root,err.message,{error:true}));
-})();
-</script>
+<script src="organic-quiz.js"></script>
 </body></html>

@@ -22,6 +22,8 @@ headerMount.outerHTML = `
                         <ul class="site-dropdown-menu">
                             <li><a href="${siteUrl("purana/shrimad_bhagavadam/shrimad_bhagavadam.html")}">Shrimad Bhagavadam</a></li>
                             <li><a href="${siteUrl("purana/agni_purana/agni_purana.html")}">Agni Purana</a></li>
+                            <li><a href="${siteUrl("purana/brahma_purana/brahma_purana.html")}">Brahma Purana</a></li>
+                            <li><a href="${siteUrl("purana/garuda_purana/garuda_purana.html")}">Garuda Purana</a></li>
                         </ul>
                     </details>
                 </li>
@@ -40,6 +42,9 @@ headerMount.outerHTML = `
                             <li><a href="${siteUrl("sanskrit/brihat_parashara_hora_shastram.html")}">Brihat Parashara Hora Shastram</a></li>
                             <li><a href="${siteUrl("epics/mahabharata.html")}">Mahabharata</a></li>
                             <li><a href="${siteUrl("sanskrit/stotram.html")}">Stotram</a></li>
+                            <li><a href="${siteUrl("sanskrit/shri_parashurama_kalpasutram.html")}">Shri Parashurama Kalpasutram</a></li>
+                            <li><a href="${siteUrl("sanskrit/kautilya_artha_shastra.html")}">Kautilya Artha Shastra</a></li>
+                            <li><a href="${siteUrl("sanskrit/manu_smriti.html")}">Manu Smriti</a></li>
                         </ul>
                     </details>
                 </li>

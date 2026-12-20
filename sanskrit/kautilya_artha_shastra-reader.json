@@ -1,0 +1,95 @@
+{
+  "books": [
+    {
+      "id": "kautilya_artha_shastra_01",
+      "file": "kautilya_artha_shastra_01.json",
+      "label": "अधिकरणम् १ · विनयाधिकरणम्",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_02",
+      "file": "kautilya_artha_shastra_02.json",
+      "label": "अधिकरणम् २ · अध्यक्षप्रचारः",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_03",
+      "file": "kautilya_artha_shastra_03.json",
+      "label": "अधिकरणम् ३ · धर्मस्थीयम्",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_04",
+      "file": "kautilya_artha_shastra_04.json",
+      "label": "अधिकरणम् ४ · कण्टकशोधनम्",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_05",
+      "file": "kautilya_artha_shastra_05.json",
+      "label": "अधिकरणम् ५ · योगवृत्तम्",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_06",
+      "file": "kautilya_artha_shastra_06.json",
+      "label": "अधिकरणम् ६ · मण्डलयोनिः",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_07",
+      "file": "kautilya_artha_shastra_07.json",
+      "label": "अधिकरणम् ७ · षाड्गुण्यम्",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_08",
+      "file": "kautilya_artha_shastra_08.json",
+      "label": "अधिकरणम् ८ · व्यसनाधिकारिकम्",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_09",
+      "file": "kautilya_artha_shastra_09.json",
+      "label": "अधिकरणम् ९ · अभियास्यत्कर्म",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_10",
+      "file": "kautilya_artha_shastra_10.json",
+      "label": "अधिकरणम् १० · साङ्ग्रामिकम्",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_11",
+      "file": "kautilya_artha_shastra_11.json",
+      "label": "अधिकरणम् ११ · सङ्घवृत्तम्",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_12",
+      "file": "kautilya_artha_shastra_12.json",
+      "label": "अधिकरणम् १२ · आबलीयसम्",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_13",
+      "file": "kautilya_artha_shastra_13.json",
+      "label": "अधिकरणम् १३ · दुर्गलम्भोपायः",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_14",
+      "file": "kautilya_artha_shastra_14.json",
+      "label": "अधिकरणम् १४ · औपनिषदिकम्",
+      "name": "Kautilya Artha Shastra"
+    },
+    {
+      "id": "kautilya_artha_shastra_15",
+      "file": "kautilya_artha_shastra_15.json",
+      "label": "अधिकरणम् १५ · तन्त्रयुक्तिः",
+      "name": "Kautilya Artha Shastra"
+    }
+  ],
+  "note": "All fifteen books of the uploaded text, including prose, metrical half-lines, and its original line references."
+}
