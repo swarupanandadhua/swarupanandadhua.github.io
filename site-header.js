@@ -50,6 +50,16 @@ headerMount.outerHTML = `
                 </li>
                 <li>
                     <details class="site-dropdown">
+                        <summary>Bengali</summary>
+                        <ul class="site-dropdown-menu">
+                            <li><a href="${siteUrl("bengali/rabindranath.html")}">Rabindranath Tagore</a></li>
+                            <li><a href="${siteUrl("bengali/bengali_stories.html")}">Bengali Stories</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li><a href="${siteUrl("music.html")}">Music</a></li>
+                <li>
+                    <details class="site-dropdown">
                         <summary>Biology</summary>
                         <ul class="site-dropdown-menu">
                             <li><a href="${siteUrl("biology/animal-kingdom-mcq.html")}">Animal Kingdom (MCQ)</a></li>
@@ -74,16 +84,7 @@ headerMount.outerHTML = `
                         </ul>
                     </details>
                 </li>
-                <li>
-                    <details class="site-dropdown">
-                        <summary>Bengali</summary>
-                        <ul class="site-dropdown-menu">
-                            <li><a href="${siteUrl("bengali/rabindranath.html")}">Rabindranath Tagore</a></li>
-                            <li><a href="${siteUrl("bengali/bengali_stories.html")}">Bengali Stories</a></li>
-                        </ul>
-                    </details>
-                </li>
-                <li><a href="${siteUrl("music.html")}">Music</a></li>
+                <li><a href="${siteUrl("pw-2024-biology-mcq.html")}">Tests</a></li>
             </ul>
         </nav>
     </header>
