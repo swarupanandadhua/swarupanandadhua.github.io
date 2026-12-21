@@ -78,6 +78,7 @@ headerMount.outerHTML = `
                     <details class="site-dropdown">
                         <summary>Bengali</summary>
                         <ul class="site-dropdown-menu">
+                            <li><a href="${siteUrl("bengali/rabindranath.html")}">Rabindranath Tagore</a></li>
                             <li><a href="${siteUrl("bengali/bengali_stories.html")}">Bengali Stories</a></li>
                         </ul>
                     </details>
