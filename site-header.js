@@ -88,6 +88,8 @@ headerMount.outerHTML = `
                     <details class="site-dropdown">
                         <summary>Tests</summary>
                         <ul class="site-dropdown-menu">
+                            <li><a href="${siteUrl("tests/physics-mcq.html")}">Physics</a></li>
+                            <li><a href="${siteUrl("tests/chemistry-mcq.html")}">Chemistry</a></li>
                             <li><a href="${siteUrl("tests/biology-mcq.html")}">Biology</a></li>
                         </ul>
                     </details>

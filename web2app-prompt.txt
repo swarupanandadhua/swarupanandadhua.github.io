@@ -1,0 +1,32 @@
+Convert the supplied, finalized website folder into installable offline apps for Android and macOS.
+
+SOURCE AND CONTENT
+- Use the attached website folder (its HTML, JSON, image assets and required local CSS/JS) as the single source of truth. Preserve the existing questions, answer keys, IDs, chapter names, chapter groups, set divisions, layout and source tags. Do not re-OCR or rewrite the final question bank unless I explicitly ask.
+- The source may have one HTML page per subject and grouped JSON files in subfolders. Combine the subject access into one app, with the same chapter navigation, chapter-title search, and practice sets. Preserve any Old NCERT sets.
+- Keep all content fully offline. Bundle the JSON, genuine source figures, fonts, CSS and JavaScript locally inside the app. Do not use web pages loaded from the Internet, external CDNs, network APIs, login, advertisements, or mandatory Internet permissions.
+- Render mathematical expressions and chemistry formulas via the same local KaTeX/mhchem or equivalent library used by the website. Render organic molecules as actual scalable SVG structures from the IUPAC-name/SMILES data using the bundled molecule-drawing library. Do not replace diagrams with names alone, save duplicate raster equation images, or include PDFs. Preserve genuine source diagrams where necessary.
+- Keep the app small: do not bundle obsolete or unreferenced assets, duplicate question banks, development files, original PDFs or chemistry notes. Preserve legibility of necessary images.
+
+PRACTICE AND PROGRESS
+- Preserve the website's clean look and chapter-wise navigation; adapt to Android phones/tablets and resizable macOS windows. Include Physics, Chemistry and Biology within the same app.
+- Store progress persistently and automatically. For each chapter, provide Retry and Done sets.
+- A wrong latest answer moves the question to Retry. A correct latest answer moves it to Done and removes it from other practice sets. Answering a Retry question correctly moves it out of Retry and into Done. Keep the question's identity stable across app upgrades.
+- Provide two icon-only buttons on each question to manually assign it to Retry (circular arrow) or Done (check mark); no text labels on the buttons, but include accessible labels/tooltips.
+- Progress must survive closing/reopening the app and installing a compatible update. Automatically save and restore a private local backup in the app's own storage, with no file picker, path selection, backup/restore button, or user prompt. Back up and restore on-device, without requiring cloud service or Internet. Do not claim that progress survives uninstall/clear-app-data unless there is a separately supported backup mechanism. Preserve existing progress when updating; never erase it silently.
+- For an unverified answer, do not invent a correct key; allow manual Retry/Done assignment.
+
+ANDROID DELIVERABLE
+- Give me one installable signed APK, not just source code or an AAB.
+- Use the existing package ID and signing key if this is an update to an earlier installation, and increment the version code. Never include private signing keys or passwords in the delivered APK or source ZIP.
+- Bundle an offline app interface/native WebView with locally served assets. No INTERNET permission is needed unless explicitly requested for some separate feature. Ensure local JSON loading works without Internet, and progress is written automatically.
+
+MACOS DELIVERABLE
+- Give me one mountable .dmg containing an installable .app bundle, preferably a universal app supporting both Apple Silicon (arm64) and Intel (x86_64) on supported macOS versions.
+- Use a native WKWebView or a bundled offline runtime; all assets and dependencies must be included. The app must not require the user to install Node, Python, Java or a web server separately. Any private local asset server must listen only on loopback and require no Internet.
+- Include the standard Applications drag-and-drop installation mechanism where practical. Sign the app appropriately; state clearly if it is only ad-hoc signed and not Apple-notarized. Do not instruct me to disable Gatekeeper.
+- Persist progress automatically in the app's own local application storage with automatic restoration after reopening/upgrading. Do not request backup or restore paths.
+
+VALIDATION AND DELIVERY
+- Before delivering, verify the question count, all JSON references, existing IDs/keys, diagram and formula rendering, no missing assets, Retry/Done behavior and preservation of progress after reopening. Test offline rendering and ensure there are no required external requests.
+- Verify APK signature/package/version, and check the .dmg filesystem and app bundle structure and architectures. Clearly state what was actually tested and whether real Android/macOS device testing was unavailable.
+- Provide only the final requested installable APK and/or DMG (as requested in the current task), plus a brief summary of version, compatibility, file size, and installation steps. Keep the website unchanged unless separately requested.

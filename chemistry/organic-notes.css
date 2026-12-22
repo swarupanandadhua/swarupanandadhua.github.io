@@ -442,7 +442,7 @@
 
     .grid-2 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
       gap: 14px;
     }
 
@@ -458,3 +458,7 @@
       .organic-main { padding: 12px; }
       .organic-main section { padding: 14px; }
     }
+
+/* Keep wide notes tables scrollable without shifting the whole page. */
+.organic-table-scroll { max-width: 100%; min-width: 0; overflow-x: auto; }
+.organic-main section { min-width: 0; overflow-wrap: anywhere; }
