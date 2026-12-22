@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en" class="local-reader">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCERT Biology Question Bank | Sanskriti</title>
+<style>
+/* These defaults also let the practice file open outside the site. */
+@layer fallback {
+body.bio-page{margin:0;background:var(--site-bg,#f8fafc);color:var(--site-text,#1e293b);font:16px/1.6 Arial,sans-serif}.bio-sidebar{background:var(--site-navy,#1e3a5f);color:white}.bio-sidebar .brand{display:block;color:white;text-decoration:none;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;margin:0 0 24px 5px;font-weight:bold}.bio-sidebar h2{color:white;margin:0 5px 12px;font-size:1.25rem}.bio-nav{display:grid;gap:6px}.bio-nav button,.bio-nav a{display:block;width:100%;text-align:left;padding:9px 12px;border:1px solid #ffffff24;border-radius:7px;background:transparent;color:white;font:inherit;font-size:.9rem;text-decoration:none;cursor:pointer;box-sizing:border-box}.bio-nav [aria-current],.bio-nav button:hover,.bio-nav a:hover{background:var(--site-navy-deep,#142b48);border-color:#8da9c9}.bio-main{min-width:0;text-align:left}.bio-main h1{color:var(--site-navy,#1e3a5f);font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.3;margin:0 0 24px}.bio-topline{display:flex;align-items:center;gap:10px;color:var(--site-muted,#64748b);font-size:.85rem;margin-bottom:28px}.bio-topline a{color:var(--site-navy,#1e3a5f)}.bio-progress{color:var(--site-muted,#64748b);margin-bottom:14px}.bio-question{background:var(--site-surface,#fff);border:1px solid var(--site-border,#cbd5e1);border-radius:10px;padding:20px;margin-bottom:14px;box-shadow:var(--site-shadow,0 1px 3px #0001)}.bio-qnum{font-weight:bold;color:var(--site-navy,#1e3a5f);font-size:.85rem}.bio-question p{margin:8px 0 14px}.bio-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.bio-option{font:inherit;text-align:left;padding:10px 13px;border:1px solid var(--site-border,#cbd5e1);border-radius:8px;background:var(--site-surface,#fff);color:inherit;cursor:pointer;overflow-wrap:anywhere}.bio-option:hover:not(:disabled){background:var(--site-blue-soft,#eff6ff)}.bio-option:disabled{cursor:default;opacity:1}.bio-option.correct{background:#f0fdf4;color:#14532d;border-color:#16a34a}.bio-option.wrong{background:#fef2f2;color:#7f1d1d;border-color:#dc2626}.bio-feedback{margin-top:12px;font-size:.92rem}.bio-page [data-site-header] :is([role="search"],form:has(input[type="search"]),input[type="search"],.site-search,.site-header-search,.search-bar,.search-box,.search-form,.search-toggle,[aria-label="Search" i],[aria-label="Search site" i]){display:none!important}@media(max-width:650px){.bio-options{grid-template-columns:1fr}.bio-question{padding:14px}}
+}
+html.local-reader .bio-sidebar{box-sizing:border-box;position:fixed;inset:var(--site-header-height,0px) auto 0 0;width:268px;padding:28px 22px 36px;overflow-y:auto;z-index:30;overscroll-behavior:contain}
+html.local-reader .bio-main{box-sizing:border-box;margin-left:268px;max-width:1100px;padding:calc(var(--site-header-height,0px) + 30px) clamp(24px,4.3vw,64px) 52px}
+html.local-reader .menu-button{display:none}
+.pw-shade{display:none}
+.pw-test{margin:9px 4px 0;color:#e2ebfa;font-size:.78rem;line-height:1.5;font-weight:700;letter-spacing:.035em}
+.bio-nav .pw-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.bio-nav .pw-pair button{padding:7px 3px;text-align:center;line-height:1.55}
+.bio-nav .pw-pair [aria-current]{font-weight:700;border-color:#b8d4f6;box-shadow:inset 0 -2px #b8d4f6}
+.pw-tools{display:flex;gap:10px 16px;align-items:center;justify-content:space-between;margin:0 0 14px;flex-wrap:wrap}
+.pw-tools .bio-progress{margin:0;font-size:.96rem}
+.pw-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pw-controls select,.pw-button,.local-reader .menu-button{font:inherit;font-size:.88rem;color:var(--site-navy,#1e3a5f);border:1px solid var(--site-border,#cbd5e1);border-radius:7px;padding:7px 11px;background:var(--site-surface,#fff);cursor:pointer;line-height:1.4;min-height:36px}
+.pw-button:hover,.pw-controls select:hover,.local-reader .menu-button:hover{background:var(--site-blue-soft,#eff6ff)}
+.pw-button[hidden]{display:none}
+.bio-question{scroll-margin-block-start:calc(var(--site-header-height,0px) + 18px);overflow-wrap:anywhere}
+.bio-question .bio-qnum{display:flex;align-items:baseline;gap:12px;justify-content:space-between}
+.pw-section{font-weight:normal;color:var(--site-muted,#64748b);font-size:.8rem}
+.bio-question .pw-stem{white-space:pre-line}
+.bio-options .bio-option{display:flex;align-items:baseline;gap:9px}
+.bio-options .bio-option>span:first-child{font-weight:600;flex-shrink:0;font-size:.9em}
+.bio-options .bio-option>span:last-child{min-width:0}
+.bio-option.correct>span:first-child::after{content:" ✓"}
+.bio-option.wrong>span:first-child::after{content:" ×"}
+.bio-question .bio-feedback:empty{display:none}
+.bio-feedback[data-right="true"] strong{color:#15803d}
+.bio-feedback[data-right="false"] strong{color:#b91c1c}
+.pw-figure{display:block;max-width:100%;height:auto;margin:0 auto 16px;background:#fff}
+.pw-table-wrap{margin:0 0 16px;max-width:100%;overflow-x:auto}
+.pw-table{width:100%;text-align:left;font-size:.94rem;border-collapse:collapse;line-height:1.45}
+.pw-table td,.pw-table th{padding:9px 12px;vertical-align:middle;border:1px solid var(--site-border,#cbd5e1);overflow-wrap:normal}
+.pw-table th{color:var(--site-navy,#1e3a5f);background:var(--site-blue-soft,#eff6ff)}
+.pw-table:not(.pw-wide){table-layout:fixed}
+.pw-table:not(.pw-wide) td{overflow-wrap:anywhere}
+.pw-table img{margin:4px auto}
+.bio-question .pw-box{border:1px solid var(--site-border,#cbd5e1);padding:10px 12px;border-radius:7px}
+.pw-reaction{display:flex;flex-wrap:wrap;align-items:end;gap:6px 10px;margin:8px 0 16px;font-size:1.05rem;font-family:Georgia,serif}
+.pw-arrow{display:inline-flex;flex-flow:column;align-items:center;line-height:1.3;font-size:1.25em}
+.pw-arrow small{font-size:.68em}
+.pw-end{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:20px}
+.bio-page :focus-visible{outline:3px solid #478ade;outline-offset:3px}
+.bio-sidebar :focus-visible{outline-color:white}
+.pw-close{display:none}
+@media(max-width:850px){
+ html.local-reader .bio-main{margin-left:0;padding:calc(var(--site-header-height,0px) + 18px) 15px 36px}
+ html.local-reader .menu-button{display:block}
+ html.local-reader .bio-sidebar{display:none;max-width:88vw}
+ html.local-reader .bio-sidebar.is-visible{display:block}
+ html.local-reader .pw-close{display:block;float:right;line-height:1;padding:4px 8px;cursor:pointer;color:white;font:inherit;background:transparent;border:1px solid #ffffff66;border-radius:6px;margin:-6px 0 0}
+ html.local-reader .pw-shade.is-visible{display:block;position:fixed;inset:0;z-index:29;background:#0f172a66}
+ .pw-table :is(td,th){padding:7px 8px}
+ .pw-table{font-size:.88rem}
+ .bio-main .bio-topline{margin-bottom:18px}
+ .bio-main h1{margin-bottom:15px}
+}
+@media(max-width:650px){
+ .pw-tools .bio-progress{font-size:.89rem}
+ .pw-reaction{font-size:.93rem;gap:6px}
+ .pw-controls select,.pw-button{min-height:38px}
+}
+.pw-controls input{font:inherit;font-size:.88rem;color:var(--site-navy,#1e3a5f);border:1px solid var(--site-border,#cbd5e1);border-radius:7px;padding:7px 11px;max-width:190px;background:var(--site-surface,#fff)}.pw-test.chapter-class{font-size:.9rem;margin-top:15px}.bio-nav button.chapter-button{font-size:.83rem;line-height:1.3;display:flex;justify-content:space-between;align-items:center;gap:7px}.chapter-count{font-size:.72rem;opacity:.75;white-space:nowrap}.pw-section{text-align:right}.bio-option img{max-height:180px;width:auto;max-width:100%;object-fit:contain}.pw-review{font-size:.8rem;color:#8a5b12;margin:8px 0}.pw-stem{white-space:pre-line}.pw-source-note{font-size:.83rem;color:var(--site-muted,#64748b);margin:5px 0 12px}.bio-topline a{white-space:nowrap}
+.bio-nav .chapter-group{display:grid;gap:4px}.bio-nav .question-sets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:2px 0 8px 11px;padding-left:7px;border-left:1px solid #ffffff45}.bio-nav .question-sets[hidden]{display:none}.bio-nav .set-button{font-size:.78rem;text-align:center;padding:7px 3px}.bio-nav .chapter-button[aria-expanded="true"]{font-weight:bold;background:var(--site-navy-deep,#142b48)}.bio-nav .chapter-arrow{font-size:.75rem;margin-left:3px}.pw-set-label{font-size:.86rem;font-weight:600;color:var(--site-muted,#64748b);margin:-12px 0 16px}
+</style>
+<!-- Shared website assets are optional for the downloaded copy. -->
+<link rel="stylesheet" href="../site-theme.css">
+<link rel="stylesheet" href="../site-header.css">
+<script src="../site-header.js" defer></script>
+<link id="reader-style" rel="stylesheet" href="../reader-ui.css">
+<script src="../reader-ui.js" defer></script>
+</head>
+<body class="reader-page bio-page" data-questions="biology-class-11.json,biology-class-12.json">
+<div data-site-header></div>
+<div class="pw-shade" id="shade"></div>
+<aside class="sidebar reader-sidebar bio-sidebar" id="chapter-sidebar" aria-label="Biology navigation">
+  <button class="pw-close" id="pw-close" type="button" aria-label="Close navigation">×</button>
+  <a class="brand" href="../index.html">Sanskriti</a>
+  <h2>NCERT Biology</h2>
+  <nav class="bio-nav" id="bio-nav" aria-label="NCERT Biology chapters and 10-question sets"></nav>
+</aside>
+<main class="reader-main bio-main" id="practice">
+  <div class="bio-topline">
+    <button class="reader-menu-button menu-button" id="menu-button" type="button" aria-controls="chapter-sidebar" aria-expanded="false">Navigation</button>
+    <a href="../index.html">Sanskriti</a> / Biology
+  </div>
+  <h1>NCERT Biology Question Bank</h1><div class="pw-set-label" id="set-label"></div>
+  <div class="pw-tools">
+    <div class="bio-progress" id="bio-progress" role="status" aria-live="polite"></div>
+    <div class="pw-controls">
+      <select id="source-filter" aria-label="Filter by source"><option value="">All sources</option></select><input id="question-search" type="search" placeholder="Search this set" aria-label="Search this set"><select id="jump" aria-label="Jump to a question" disabled><option>Jump to question</option></select>
+      <button class="pw-button" type="button" id="reset" hidden>Reset set</button>
+    </div>
+  </div>
+  <div id="file-loader" hidden><p>To use this page directly from disk, select both adjacent JSON files, or open the folder through a local web server.</p><input id="local-files" type="file" accept=".json,application/json" multiple></div><div id="bio-questions">Loading questions…</div>
+  <div class="pw-end">
+    <button class="pw-button" type="button" id="top" hidden>Back to top</button>
+    <button class="pw-button" type="button" id="next" hidden>Next set</button>
+  </div>
+</main>
+<script>
+'use strict';
+document.addEventListener('DOMContentLoaded', async () => {
+  const byId = id => document.getElementById(id);
+  const make = (tag, cls, text) => {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  };
+  const sidebar = byId('chapter-sidebar'), toggle = byId('menu-button'), shade = byId('shade');
+  const host = byId('bio-questions'), nav = byId('bio-nav'), progress = byId('bio-progress');
+  const reset = byId('reset'), jump = byId('jump'), next = byId('next');
+  const offline = location.protocol === 'file:';
+  if (offline) {
+    for (const a of document.querySelectorAll('a[href="../index.html"]')) a.href = '#practice';
+  }
+  let sidebarUI;
+  if (byId('reader-style').sheet && window.SiteReaderUI?.initSidebar) {
+    document.documentElement.classList.remove('local-reader');
+    sidebarUI = window.SiteReaderUI.initSidebar(sidebar, toggle);
+  } else {
+    const showMenu = open => {
+      sidebar.classList.toggle('is-visible', open);
+      shade.classList.toggle('is-visible', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      if (open) nav.querySelector('[aria-current]')?.focus();
+      else if (sidebar.contains(document.activeElement)) toggle.focus({preventScroll:true});
+    };
+    sidebarUI = {close: () => showMenu(false)};
+    toggle.addEventListener('click', () => showMenu(true));
+    byId('pw-close').addEventListener('click', sidebarUI.close);
+    shade.addEventListener('click', sidebarUI.close);
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && sidebar.classList.contains('is-visible')) sidebarUI.close();
+    });
+  }
+
+  const sources=byId('source-filter'), search=byId('question-search'), loader=byId('file-loader');
+  const chapterMeta = [{"id": "11-01", "title": "The Living World", "class": 11, "legacy": false}, {"id": "11-02", "title": "Biological Classification", "class": 11, "legacy": false}, {"id": "11-03", "title": "Plant Kingdom", "class": 11, "legacy": false}, {"id": "11-04", "title": "Animal Kingdom", "class": 11, "legacy": false}, {"id": "11-05", "title": "Morphology of Flowering Plants", "class": 11, "legacy": false}, {"id": "11-06", "title": "Anatomy of Flowering Plants", "class": 11, "legacy": false}, {"id": "11-07", "title": "Structural Organisation in Animals", "class": 11, "legacy": false}, {"id": "11-08", "title": "Cell: The Unit of Life", "class": 11, "legacy": false}, {"id": "11-09", "title": "Biomolecules", "class": 11, "legacy": false}, {"id": "11-10", "title": "Cell Cycle and Cell Division", "class": 11, "legacy": false}, {"id": "11-11", "title": "Photosynthesis in Higher Plants", "class": 11, "legacy": false}, {"id": "11-12", "title": "Respiration in Plants", "class": 11, "legacy": false}, {"id": "11-13", "title": "Plant Growth and Development", "class": 11, "legacy": false}, {"id": "11-14", "title": "Breathing and Exchange of Gases", "class": 11, "legacy": false}, {"id": "11-15", "title": "Body Fluids and Circulation", "class": 11, "legacy": false}, {"id": "11-16", "title": "Excretory Products and their Elimination", "class": 11, "legacy": false}, {"id": "11-17", "title": "Locomotion and Movement", "class": 11, "legacy": false}, {"id": "11-18", "title": "Neural Control and Coordination", "class": 11, "legacy": false}, {"id": "11-19", "title": "Chemical Coordination and Integration", "class": 11, "legacy": false}, {"id": "12-01", "title": "Sexual Reproduction in Flowering Plants", "class": 12, "legacy": false}, {"id": "12-02", "title": "Human Reproduction", "class": 12, "legacy": false}, {"id": "12-03", "title": "Reproductive Health", "class": 12, "legacy": false}, {"id": "12-04", "title": "Principles of Inheritance and Variation", "class": 12, "legacy": false}, {"id": "12-05", "title": "Molecular Basis of Inheritance", "class": 12, "legacy": false}, {"id": "12-06", "title": "Evolution", "class": 12, "legacy": false}, {"id": "12-07", "title": "Human Health and Disease", "class": 12, "legacy": false}, {"id": "12-08", "title": "Microbes in Human Welfare", "class": 12, "legacy": false}, {"id": "12-09", "title": "Biotechnology: Principles and Processes", "class": 12, "legacy": false}, {"id": "12-10", "title": "Biotechnology and its Applications", "class": 12, "legacy": false}, {"id": "12-11", "title": "Organisms and Populations", "class": 12, "legacy": false}, {"id": "12-12", "title": "Ecosystem", "class": 12, "legacy": false}, {"id": "12-13", "title": "Biodiversity and Conservation", "class": 12, "legacy": false}, {"id": "11-L1", "title": "Transport in Plants (earlier NCERT edition)", "class": 11, "legacy": true}, {"id": "11-L2", "title": "Mineral Nutrition (earlier NCERT edition)", "class": 11, "legacy": true}, {"id": "11-L3", "title": "Digestion and Absorption (earlier NCERT edition)", "class": 11, "legacy": true}, {"id": "12-L1", "title": "Reproduction in Organisms (earlier NCERT edition)", "class": 12, "legacy": true}, {"id": "12-L2", "title": "Strategies for Enhancement in Food Production (earlier NCERT edition)", "class": 12, "legacy": true}, {"id": "12-L3", "title": "Environmental Issues (earlier NCERT edition)", "class": 12, "legacy": true}];
+  let data=[], groups=new Map(), links=new Map(), setMenus=new Map(), sets=[], active, activeSet=0;
+  const SET_SIZE=10;
+  let selections=new Map();
+  try{selections=new Map(JSON.parse(localStorage.getItem('ncert-biology-2026-v1')||'[]'));}catch{}
+  function save(){try{localStorage.setItem('ncert-biology-2026-v1',JSON.stringify([...selections]));}catch{}}
+  function install(bank) {
+    data=bank.filter(q=>q && !q.unavailable && q.chapterId && Array.isArray(q.opts));
+    if(!data.length) throw Error('No questions found in JSON.');
+    groups=new Map(); links=new Map(); setMenus=new Map(); nav.replaceChildren();
+    for(const q of data){if(!groups.has(q.chapterId))groups.set(q.chapterId,[]);groups.get(q.chapterId).push(q);}
+    sets=chapterMeta.map(c=>c.id).filter(id=>groups.has(id));active=sets[0];activeSet=0;
+    let last='';
+    for(const c of chapterMeta){
+      const qs=groups.get(c.id);if(!qs)continue;
+      const label=c.legacy?'Class '+c.class+' · Earlier NCERT editions':'Class '+c.class;
+      if(label!==last){nav.append(make('div','pw-test chapter-class',label));last=label;}
+      const section=make('div','chapter-group');
+      const b=make('button','chapter-button');b.type='button';b.setAttribute('aria-expanded','false');
+      const caption=make('span','',c.title), counter=make('span','chapter-count',String(qs.length)+' ▸');
+      b.append(caption,counter);
+      const submenu=make('div','question-sets');submenu.hidden=true;
+      const buttons=[];
+      const count=Math.ceil(qs.length/SET_SIZE);
+      for(let i=0;i<count;i++){
+        const setButton=make('button','set-button','Set '+(i+1));setButton.type='button';
+        setButton.title='Questions '+(i*SET_SIZE+1)+'–'+Math.min(qs.length,(i+1)*SET_SIZE);
+        setButton.addEventListener('click',()=>{sources.value='';search.value='';render(c.id,i,true);});
+        submenu.append(setButton);buttons.push(setButton);
+      }
+      b.addEventListener('click',()=>{sources.value='';search.value='';render(c.id,0,false);});
+      section.append(b,submenu);nav.append(section);links.set(c.id,b);setMenus.set(c.id,{submenu,buttons,counter});
+    }
+    sources.replaceChildren(new Option('All sources',''));
+    const tags=[...new Set(data.map(q=>q.tag.startsWith('Re-NEET')?'Re-NEET-2026':q.tag.split('-').slice(0,q.tag.startsWith('ALLEN')?3:2).join('-')))].sort();
+    for(const tag of tags)sources.add(new Option(tag,tag));
+    loader.hidden=true;render(active,0,false);
+  }
+  async function loadQuestions(){
+    const files=document.body.dataset.questions.split(',');
+    if(!offline){
+      const results=await Promise.all(files.map(async f=>{const response=await fetch(f);if(!response.ok)throw Error(response.status);return response.json();}));
+      return results.flat();
+    }
+    throw Error('Local file');
+  }
+  try{install(await loadQuestions());}catch(e){loader.hidden=false;host.textContent='Select the two Biology JSON files to load the question bank.';}
+  byId('local-files').addEventListener('change',async e=>{
+    try{
+      const files=[...e.target.files];if(files.length!==2)throw Error('Select both JSON files together.');
+      const result=await Promise.all(files.map(async f=>JSON.parse(await f.text())));install(result.flat());
+    }catch(e){host.textContent='Unable to load: '+e.message;}
+  });
+  function picture(spec) {
+    const img = make('img', 'pw-figure');
+    img.width = spec.width;
+    img.height = spec.height;
+    img.alt = spec.alt;
+    img.src = spec.src;
+    return img;
+  }
+  function addTable(card, q) {
+    const wrap = make('div','pw-table-wrap');
+    const table = make('table', 'pw-table' + (q.table[0].length > 2 ? ' pw-wide' : ''));
+    table.setAttribute('aria-label', 'Question ' + q.sourceNum + ' data');
+    const head = table.createTHead(), body = table.createTBody();
+    q.table.forEach((row, ri) => {
+      const tr = (ri ? body : head).insertRow();
+      row.forEach((text, ci) => {
+        const cell = make(ri ? 'td' : 'th', '', text);
+        if (!ri) cell.scope = 'col';
+        const img = q.tableImages?.find(f => f.row === ri && f.col === ci);
+        if (img) cell.append(picture(img));
+        tr.append(cell);
+      });
+    });
+    wrap.append(table);
+    card.append(wrap);
+  }
+  function stem(card,q) {
+    const text = q.stem || q.q;
+    if (q.reaction) {
+      text.split('\n').forEach((line, i) => {
+        if (i !== q.reactionIndex) {card.append(make('p', 'pw-stem', line)); return;}
+        const eq = make('div', 'pw-reaction');
+        q.reaction.forEach((part, j) => {
+          if (j) {
+            const arrow = make('span','pw-arrow');
+            arrow.append(make('small','','(A)'),make('span','',q.reaction.length === 2 ? '⟶' : '⇌'));
+            eq.append(arrow);
+          }
+          eq.append(make('span','',part));
+        });
+        card.append(eq);
+      });
+    } else if (q.boxed) {
+      for (const line of text.split('\n')) card.append(make('p',line===q.boxed?'pw-box':'pw-stem',line));
+    } else card.append(make('p','pw-stem',text));
+    if (q.table) addTable(card,q);
+    if (q.image) card.append(picture(q.image));
+    for (const img of q.images || []) card.append(picture(img));
+  }
+
+  function selectedSet(){return (groups.get(active)||[]).slice(activeSet*SET_SIZE,(activeSet+1)*SET_SIZE);}
+  function visible(){
+    const term=search.value.trim().toLowerCase(),filter=sources.value;
+    return selectedSet().filter(q=>(!filter||q.tag.startsWith(filter))&&(!term||[q.q,...q.opts,q.tag].join(' ').toLowerCase().includes(term)));
+  }
+  function update(){
+    const qs=visible(),answered=qs.filter(q=>selections.has(q.id));
+    const correct=answered.filter(q=>selections.get(q.id)===q.a).length;
+    const total=groups.get(active).length,usable=data.length;
+    progress.textContent=answered.length+'/'+qs.length+' answered · '+correct+' correct · '+total+' in chapter · '+usable+' total';
+    reset.hidden=!selectedSet().some(q=>selections.has(q.id));
+  }
+  function question(q,index){
+    const card=make('article','bio-question');card.id='q'+q.num;card.tabIndex=-1;
+    const title=make('div','bio-qnum','Question '+q.chapterNum);
+    title.append(make('span','pw-section',q.tag+' · Q'+q.sourceNum));card.append(title);
+    stem(card,q);
+    if(q.chapterConfidence==='low')card.append(make('p','pw-source-note','Chapter assignment: provisional'));
+    if(q.review)card.append(make('p','pw-review','Source extraction note: '+q.review));
+    const options=make('div','bio-options'),feedback=make('div','bio-feedback');feedback.setAttribute('aria-live','polite');
+    const buttons=q.opts.map((option,i)=>{
+      const b=make('button','bio-option'),val=make('span','',option);b.type='button';
+      if(q.optionImages?.[i])val.append(picture(q.optionImages[i]));
+      b.append(make('span','','('+(i+1)+')'),val);
+      b.addEventListener('click',()=>{if(selections.has(q.id))return;selections.set(q.id,i);save();reveal();update();});
+      options.append(b);return b;
+    });
+    function reveal(){
+      const chosen=selections.get(q.id);if(chosen===undefined)return;
+      const right=chosen===q.a;
+      buttons.forEach((b,i)=>{b.disabled=true;if(i===q.a)b.classList.add('correct');else if(i===chosen)b.classList.add('wrong');});
+      feedback.dataset.right=right;
+      feedback.replaceChildren(make('strong','',right?'Correct. ':'Incorrect. '),'Answer: ('+(q.a+1)+') '+(q.opts[q.a]||'See illustration'));
+      const item=jump.querySelector('[value="'+card.id+'"]');if(item)item.textContent='Question '+q.chapterNum+(right?' ✓':' ×');
+    }
+    card.append(options,feedback);reveal();return card;
+  }
+  function render(chapter,setIndex=0,scroll=true){
+    active=chapter;activeSet=setIndex;const qs=visible();
+    for(const [s,b] of links){
+      const menu=setMenus.get(s),isOpen=s===chapter;
+      b.setAttribute('aria-expanded',String(isOpen));menu.submenu.hidden=!isOpen;
+      menu.counter.textContent=groups.get(s).length+(isOpen?' ▾':' ▸');
+      if(isOpen)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');
+      menu.buttons.forEach((btn,i)=>{if(isOpen&&i===setIndex)btn.setAttribute('aria-current','page');else btn.removeAttribute('aria-current');});
+    }
+    const c=chapterMeta.find(c=>c.id===chapter),total=groups.get(chapter).length;
+    document.querySelector('h1').textContent=c.title;document.title=c.title+' | Sanskriti Biology';
+    byId('set-label').textContent='Set '+(activeSet+1)+' of '+Math.ceil(total/SET_SIZE)+' · Questions '+(activeSet*SET_SIZE+1)+'–'+Math.min(total,(activeSet+1)*SET_SIZE);
+    jump.replaceChildren(new Option('Jump to question',''));jump.disabled=!qs.length;
+    const frag=document.createDocumentFragment();
+    for(const q of qs){jump.add(new Option('Question '+q.chapterNum,'q'+q.num));frag.append(question(q));}
+    host.replaceChildren(frag);if(!qs.length)host.textContent='No matching questions in this set.';
+    update();byId('top').hidden=false;
+    const more=activeSet+1<Math.ceil(total/SET_SIZE),ns=sets[sets.indexOf(chapter)+1];next.hidden=!more&&!ns;
+    if(more)next.textContent='Next · Set '+(activeSet+2)+' →';else if(ns)next.textContent='Next · '+chapterMeta.find(c=>c.id===ns).title+' →';
+    if(scroll){sidebarUI?.close?.();window.scrollTo(0,0);document.querySelector('main').scrollTop=0;}
+  }
+  jump.addEventListener('change',()=>{const card=byId(jump.value);if(card){card.focus({preventScroll:true});card.scrollIntoView({block:'start'});jump.value='';}});
+  sources.addEventListener('change',()=>render(active,activeSet,false));search.addEventListener('input',()=>render(active,activeSet,false));
+  reset.addEventListener('click',()=>{if(!confirm('Clear all answers for this set?'))return;for(const q of selectedSet())selections.delete(q.id);save();render(active,activeSet,false);});
+  next.addEventListener('click',()=>{sources.value='';search.value='';if(activeSet+1<Math.ceil(groups.get(active).length/SET_SIZE))render(active,activeSet+1);else{const ns=sets[sets.indexOf(active)+1];if(ns)render(ns,0);}});
+  byId('top').addEventListener('click',()=>{window.scrollTo(0,0);byId('practice').scrollTop=0;});
+});
+</script>
+</body></html>

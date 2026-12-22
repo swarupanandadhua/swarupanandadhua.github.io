@@ -77,14 +77,21 @@ headerMount.outerHTML = `
                             <li><a href="${siteUrl("chemistry/periodic-table-allen.html")}">Periodic Table Questions (ALLEN)</a></li>
                             <li><a href="${siteUrl("chemistry/chemical-bonding-allen.html")}">Chemical Bonding Questions (ALLEN)</a></li>
                             <li><a href="${siteUrl("chemistry/organic-chemistry-mcq-allen.html")}">Organic Chemistry MCQs (ALLEN)</a></li>
-
                             <li><a href="${siteUrl("chemistry/p-block-notes.html")}">p-Block (Notes)</a></li>
                             <li><a href="${siteUrl("chemistry/d-f-block-notes.html")}">d,f-Block (Notes)</a></li>
                             <li><a href="${siteUrl("chemistry/organic-chemistry-notes.html")}">Organic Chemistry (Notes)</a></li>
                         </ul>
                     </details>
                 </li>
-                <li><a href="${siteUrl("pw-2024-biology-mcq.html")}">Tests</a></li>
+
+                <li>
+                    <details class="site-dropdown">
+                        <summary>Tests</summary>
+                        <ul class="site-dropdown-menu">
+                            <li><a href="${siteUrl("tests/biology-mcq.html")}">Biology</a></li>
+                        </ul>
+                    </details>
+                </li>
             </ul>
         </nav>
     </header>
