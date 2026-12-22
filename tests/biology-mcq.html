@@ -77,34 +77,39 @@ html.local-reader .menu-button{display:none}
 <script src="../site-header.js" defer></script>
 <link id="reader-style" rel="stylesheet" href="../reader-ui.css">
 <script src="../reader-ui.js" defer></script>
+<style>
+.bio-page .bio-main{padding-top:calc(var(--site-header-height,0px) + 14px);padding-bottom:18px}
+html.local-reader .bio-main{padding-top:calc(var(--site-header-height,0px) + 14px);padding-bottom:18px}
+.bio-page .bio-main .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;clip-path:inset(50%);margin:0;padding:0;border:0}
+.bio-sidebar #chapter-search{box-sizing:border-box;width:100%;min-width:0;padding:7px 9px;margin:0 0 7px;color:#fff;background:#ffffff12;border:1px solid #ffffff60;border-radius:6px;font:inherit;font-size:.82rem}
+.bio-sidebar #chapter-search::placeholder{color:#e2ebfa;opacity:1}
+.bio-nav .chapter-group[hidden],.bio-nav .chapter-class[hidden],.bio-sidebar [hidden]{display:none!important}
+.bio-nav .chapter-button span:first-child{min-width:0}
+.bio-nav .chapter-arrow{opacity:.8;flex-shrink:0}
+.bio-nav .set-button.old-ncert{grid-column:1/-1}
+.bio-nav .chapter-class{font-weight:700;letter-spacing:.025em}
+.sidebar-reset{box-sizing:border-box;width:100%;margin:0 0 5px;padding:6px 8px;border:1px solid #ffffff44;border-radius:6px;background:transparent;color:inherit;font:inherit;font-size:.75rem;cursor:pointer}
+.bio-main #menu-button{margin:0 0 10px}
+.bio-question .bio-qnum{flex-wrap:wrap;justify-content:flex-start;column-gap:10px}.bio-qnum .question-code{font-weight:500;color:var(--site-muted,#64748b);font-size:.8rem}.bio-qnum .pw-section{margin-left:auto}
+#chapter-no-results{font-size:.82rem}
+</style>
 </head>
-<body class="reader-page bio-page" data-questions="biology-class-11.json,biology-class-12.json">
+<body class="reader-page bio-page" data-questions="botany.json,human-physiology.json,modern-biology.json">
 <div data-site-header></div>
 <div class="pw-shade" id="shade"></div>
 <aside class="sidebar reader-sidebar bio-sidebar" id="chapter-sidebar" aria-label="Biology navigation">
   <button class="pw-close" id="pw-close" type="button" aria-label="Close navigation">×</button>
   <a class="brand" href="../index.html">Sanskriti</a>
   <h2>NCERT Biology</h2>
-  <nav class="bio-nav" id="bio-nav" aria-label="NCERT Biology chapters and 10-question sets"></nav>
+  <input id="chapter-search" type="search" aria-label="Search chapter titles" placeholder="Search chapters…">
+  <button class="sidebar-reset" id="reset" type="button" hidden>Reset current set</button>
+  <nav class="bio-nav" id="bio-nav" aria-label="Biology subjects, chapters and practice sets"></nav>
+  <p id="chapter-no-results" hidden>No matching chapters.</p>
 </aside>
 <main class="reader-main bio-main" id="practice">
-  <div class="bio-topline">
-    <button class="reader-menu-button menu-button" id="menu-button" type="button" aria-controls="chapter-sidebar" aria-expanded="false">Navigation</button>
-    <a href="../index.html">Sanskriti</a> / Biology
-  </div>
-  <h1>NCERT Biology Question Bank</h1><div class="pw-set-label" id="set-label"></div>
-  <div class="pw-tools">
-    <div class="bio-progress" id="bio-progress" role="status" aria-live="polite"></div>
-    <div class="pw-controls">
-      <select id="source-filter" aria-label="Filter by source"><option value="">All sources</option></select><input id="question-search" type="search" placeholder="Search this set" aria-label="Search this set"><select id="jump" aria-label="Jump to a question" disabled><option>Jump to question</option></select>
-      <button class="pw-button" type="button" id="reset" hidden>Reset set</button>
-    </div>
-  </div>
-  <div id="file-loader" hidden><p>To use this page directly from disk, select both adjacent JSON files, or open the folder through a local web server.</p><input id="local-files" type="file" accept=".json,application/json" multiple></div><div id="bio-questions">Loading questions…</div>
-  <div class="pw-end">
-    <button class="pw-button" type="button" id="top" hidden>Back to top</button>
-    <button class="pw-button" type="button" id="next" hidden>Next set</button>
-  </div>
+  <button class="reader-menu-button menu-button" id="menu-button" type="button" aria-controls="chapter-sidebar" aria-expanded="false">Chapters</button>
+  <h1 class="visually-hidden" id="chapter-heading">NCERT Biology Question Bank</h1>
+  <div id="file-loader" hidden><p>To use this page directly from disk, select all three adjacent JSON files, or open the folder through a local web server.</p><input id="local-files" type="file" accept=".json,application/json" multiple></div><div id="bio-questions">Loading questions…</div>
 </main>
 <script>
 'use strict';
@@ -117,8 +122,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     return node;
   };
   const sidebar = byId('chapter-sidebar'), toggle = byId('menu-button'), shade = byId('shade');
-  const host = byId('bio-questions'), nav = byId('bio-nav'), progress = byId('bio-progress');
-  const reset = byId('reset'), jump = byId('jump'), next = byId('next');
+  const host = byId('bio-questions'), nav = byId('bio-nav');
+  const reset = byId('reset');
   const offline = location.protocol === 'file:';
   if (offline) {
     for (const a of document.querySelectorAll('a[href="../index.html"]')) a.href = '#practice';
@@ -144,44 +149,56 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
   }
 
-  const sources=byId('source-filter'), search=byId('question-search'), loader=byId('file-loader');
-  const chapterMeta = [{"id": "11-01", "title": "The Living World", "class": 11, "legacy": false}, {"id": "11-02", "title": "Biological Classification", "class": 11, "legacy": false}, {"id": "11-03", "title": "Plant Kingdom", "class": 11, "legacy": false}, {"id": "11-04", "title": "Animal Kingdom", "class": 11, "legacy": false}, {"id": "11-05", "title": "Morphology of Flowering Plants", "class": 11, "legacy": false}, {"id": "11-06", "title": "Anatomy of Flowering Plants", "class": 11, "legacy": false}, {"id": "11-07", "title": "Structural Organisation in Animals", "class": 11, "legacy": false}, {"id": "11-08", "title": "Cell: The Unit of Life", "class": 11, "legacy": false}, {"id": "11-09", "title": "Biomolecules", "class": 11, "legacy": false}, {"id": "11-10", "title": "Cell Cycle and Cell Division", "class": 11, "legacy": false}, {"id": "11-11", "title": "Photosynthesis in Higher Plants", "class": 11, "legacy": false}, {"id": "11-12", "title": "Respiration in Plants", "class": 11, "legacy": false}, {"id": "11-13", "title": "Plant Growth and Development", "class": 11, "legacy": false}, {"id": "11-14", "title": "Breathing and Exchange of Gases", "class": 11, "legacy": false}, {"id": "11-15", "title": "Body Fluids and Circulation", "class": 11, "legacy": false}, {"id": "11-16", "title": "Excretory Products and their Elimination", "class": 11, "legacy": false}, {"id": "11-17", "title": "Locomotion and Movement", "class": 11, "legacy": false}, {"id": "11-18", "title": "Neural Control and Coordination", "class": 11, "legacy": false}, {"id": "11-19", "title": "Chemical Coordination and Integration", "class": 11, "legacy": false}, {"id": "12-01", "title": "Sexual Reproduction in Flowering Plants", "class": 12, "legacy": false}, {"id": "12-02", "title": "Human Reproduction", "class": 12, "legacy": false}, {"id": "12-03", "title": "Reproductive Health", "class": 12, "legacy": false}, {"id": "12-04", "title": "Principles of Inheritance and Variation", "class": 12, "legacy": false}, {"id": "12-05", "title": "Molecular Basis of Inheritance", "class": 12, "legacy": false}, {"id": "12-06", "title": "Evolution", "class": 12, "legacy": false}, {"id": "12-07", "title": "Human Health and Disease", "class": 12, "legacy": false}, {"id": "12-08", "title": "Microbes in Human Welfare", "class": 12, "legacy": false}, {"id": "12-09", "title": "Biotechnology: Principles and Processes", "class": 12, "legacy": false}, {"id": "12-10", "title": "Biotechnology and its Applications", "class": 12, "legacy": false}, {"id": "12-11", "title": "Organisms and Populations", "class": 12, "legacy": false}, {"id": "12-12", "title": "Ecosystem", "class": 12, "legacy": false}, {"id": "12-13", "title": "Biodiversity and Conservation", "class": 12, "legacy": false}, {"id": "11-L1", "title": "Transport in Plants (earlier NCERT edition)", "class": 11, "legacy": true}, {"id": "11-L2", "title": "Mineral Nutrition (earlier NCERT edition)", "class": 11, "legacy": true}, {"id": "11-L3", "title": "Digestion and Absorption (earlier NCERT edition)", "class": 11, "legacy": true}, {"id": "12-L1", "title": "Reproduction in Organisms (earlier NCERT edition)", "class": 12, "legacy": true}, {"id": "12-L2", "title": "Strategies for Enhancement in Food Production (earlier NCERT edition)", "class": 12, "legacy": true}, {"id": "12-L3", "title": "Environmental Issues (earlier NCERT edition)", "class": 12, "legacy": true}];
+  const search=byId('chapter-search'), loader=byId('file-loader');
+  const chapterMeta = [{"id": "11-01", "title": "The Living World", "group": "Botany"}, {"id": "11-02", "title": "Biological Classification", "group": "Botany"}, {"id": "11-03", "title": "Plant Kingdom", "group": "Botany"}, {"id": "11-05", "title": "Morphology of Flowering Plants", "group": "Botany"}, {"id": "11-06", "title": "Anatomy of Flowering Plants", "group": "Botany"}, {"id": "11-11", "title": "Photosynthesis in Higher Plants", "group": "Botany"}, {"id": "11-12", "title": "Respiration in Plants", "group": "Botany"}, {"id": "11-13", "title": "Plant Growth and Development", "group": "Botany"}, {"id": "12-01", "title": "Sexual Reproduction in Flowering Plants", "group": "Botany"}, {"id": "12-11", "title": "Organisms and Populations", "group": "Botany"}, {"id": "12-12", "title": "Ecosystem", "group": "Botany"}, {"id": "12-13", "title": "Biodiversity and Conservation", "group": "Botany"}, {"id": "12-L3", "title": "Environmental Issues", "group": "Botany"}, {"id": "11-04", "title": "Animal Kingdom", "group": "Human Physiology"}, {"id": "11-07", "title": "Structural Organisation in Animals", "group": "Human Physiology"}, {"id": "11-14", "title": "Breathing and Exchange of Gases", "group": "Human Physiology"}, {"id": "11-15", "title": "Body Fluids and Circulation", "group": "Human Physiology"}, {"id": "11-16", "title": "Excretory Products and their Elimination", "group": "Human Physiology"}, {"id": "11-17", "title": "Locomotion and Movement", "group": "Human Physiology"}, {"id": "11-18", "title": "Neural Control and Coordination", "group": "Human Physiology"}, {"id": "11-19", "title": "Chemical Coordination and Integration", "group": "Human Physiology"}, {"id": "12-02", "title": "Human Reproduction", "group": "Human Physiology"}, {"id": "12-03", "title": "Reproductive Health", "group": "Human Physiology"}, {"id": "12-07", "title": "Human Health and Disease", "group": "Human Physiology"}, {"id": "11-08", "title": "Cell: The Unit of Life", "group": "Modern Biology"}, {"id": "11-09", "title": "Biomolecules", "group": "Modern Biology"}, {"id": "11-10", "title": "Cell Cycle and Cell Division", "group": "Modern Biology"}, {"id": "12-04", "title": "Principles of Inheritance and Variation", "group": "Modern Biology"}, {"id": "12-05", "title": "Molecular Basis of Inheritance", "group": "Modern Biology"}, {"id": "12-06", "title": "Evolution", "group": "Modern Biology"}, {"id": "12-09", "title": "Biotechnology", "group": "Modern Biology"}, {"id": "12-08", "title": "Microbes in Human Welfare", "group": "Modern Biology"}];
   let data=[], groups=new Map(), links=new Map(), setMenus=new Map(), sets=[], active, activeSet=0;
   const SET_SIZE=10;
   let selections=new Map();
   try{selections=new Map(JSON.parse(localStorage.getItem('ncert-biology-2026-v1')||'[]'));}catch{}
   function save(){try{localStorage.setItem('ncert-biology-2026-v1',JSON.stringify([...selections]));}catch{}}
+  const chapterSets=new Map(), chapterNodes=new Map(), sectionHeadings=new Map();
   function install(bank) {
     data=bank.filter(q=>q && !q.unavailable && q.chapterId && Array.isArray(q.opts));
     if(!data.length) throw Error('No questions found in JSON.');
     groups=new Map(); links=new Map(); setMenus=new Map(); nav.replaceChildren();
+    chapterSets.clear();chapterNodes.clear();sectionHeadings.clear();
     for(const q of data){if(!groups.has(q.chapterId))groups.set(q.chapterId,[]);groups.get(q.chapterId).push(q);}
     sets=chapterMeta.map(c=>c.id).filter(id=>groups.has(id));active=sets[0];activeSet=0;
     let last='';
     for(const c of chapterMeta){
       const qs=groups.get(c.id);if(!qs)continue;
-      const label=c.legacy?'Class '+c.class+' · Earlier NCERT editions':'Class '+c.class;
-      if(label!==last){nav.append(make('div','pw-test chapter-class',label));last=label;}
+      if(c.group!==last){const heading=make('div','pw-test chapter-class',c.group);nav.append(heading);sectionHeadings.set(c.group,heading);last=c.group;}
+      const normal=qs.filter(q=>!q.oldNCERT), old=qs.filter(q=>q.oldNCERT);
+      const practiceSets=[];
+      for(let i=0;i<normal.length;i+=SET_SIZE)practiceSets.push({label:'Set '+(practiceSets.length+1),questions:normal.slice(i,i+SET_SIZE),old:false});
+      if(old.length)practiceSets.push({label:'Old NCERT',questions:old,old:true});
+      chapterSets.set(c.id,practiceSets);
       const section=make('div','chapter-group');
       const b=make('button','chapter-button');b.type='button';b.setAttribute('aria-expanded','false');
-      const caption=make('span','',c.title), counter=make('span','chapter-count',String(qs.length)+' ▸');
-      b.append(caption,counter);
+      const caption=make('span','',c.title), arrow=make('span','chapter-arrow','▸');
+      arrow.setAttribute('aria-hidden','true');b.append(caption,arrow);
       const submenu=make('div','question-sets');submenu.hidden=true;
       const buttons=[];
-      const count=Math.ceil(qs.length/SET_SIZE);
-      for(let i=0;i<count;i++){
-        const setButton=make('button','set-button','Set '+(i+1));setButton.type='button';
-        setButton.title='Questions '+(i*SET_SIZE+1)+'–'+Math.min(qs.length,(i+1)*SET_SIZE);
-        setButton.addEventListener('click',()=>{sources.value='';search.value='';render(c.id,i,true);});
+      practiceSets.forEach((set,i)=>{
+        const setButton=make('button','set-button'+(set.old?' old-ncert':''),set.label);setButton.type='button';
+        setButton.addEventListener('click',()=>render(c.id,i,true));
         submenu.append(setButton);buttons.push(setButton);
-      }
-      b.addEventListener('click',()=>{sources.value='';search.value='';render(c.id,0,false);});
-      section.append(b,submenu);nav.append(section);links.set(c.id,b);setMenus.set(c.id,{submenu,buttons,counter});
+      });
+      b.addEventListener('click',()=>render(c.id,0,false));
+      section.append(b,submenu);nav.append(section);links.set(c.id,b);setMenus.set(c.id,{submenu,buttons,arrow});chapterNodes.set(c.id,section);
     }
-    sources.replaceChildren(new Option('All sources',''));
-    const tags=[...new Set(data.map(q=>q.tag.startsWith('Re-NEET')?'Re-NEET-2026':q.tag.split('-').slice(0,q.tag.startsWith('ALLEN')?3:2).join('-')))].sort();
-    for(const tag of tags)sources.add(new Option(tag,tag));
-    loader.hidden=true;render(active,0,false);
+    search.value='';filterChapters();loader.hidden=true;render(active,0,false);
+  }
+  function filterChapters(){
+    const terms=search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const results=new Set();
+    for(const c of chapterMeta){
+      const node=chapterNodes.get(c.id);if(!node)continue;
+      const match=terms.every(t=>c.title.toLowerCase().includes(t));node.hidden=!match;
+      if(match)results.add(c.group);
+    }
+    for(const [group,heading] of sectionHeadings)heading.hidden=!results.has(group);
+    byId('chapter-no-results').hidden=results.size>0;
   }
   async function loadQuestions(){
     const files=document.body.dataset.questions.split(',');
@@ -191,10 +208,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
     throw Error('Local file');
   }
-  try{install(await loadQuestions());}catch(e){loader.hidden=false;host.textContent='Select the two Biology JSON files to load the question bank.';}
+  try{install(await loadQuestions());}catch(e){loader.hidden=false;host.textContent='Select the three Biology JSON files to load the question bank.';}
   byId('local-files').addEventListener('change',async e=>{
     try{
-      const files=[...e.target.files];if(files.length!==2)throw Error('Select both JSON files together.');
+      const files=[...e.target.files];if(files.length!==3)throw Error('Select all three JSON files together.');
       const result=await Promise.all(files.map(async f=>JSON.parse(await f.text())));install(result.flat());
     }catch(e){host.textContent='Unable to load: '+e.message;}
   });
@@ -248,21 +265,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     for (const img of q.images || []) card.append(picture(img));
   }
 
-  function selectedSet(){return (groups.get(active)||[]).slice(activeSet*SET_SIZE,(activeSet+1)*SET_SIZE);}
-  function visible(){
-    const term=search.value.trim().toLowerCase(),filter=sources.value;
-    return selectedSet().filter(q=>(!filter||q.tag.startsWith(filter))&&(!term||[q.q,...q.opts,q.tag].join(' ').toLowerCase().includes(term)));
-  }
-  function update(){
-    const qs=visible(),answered=qs.filter(q=>selections.has(q.id));
-    const correct=answered.filter(q=>selections.get(q.id)===q.a).length;
-    const total=groups.get(active).length,usable=data.length;
-    progress.textContent=answered.length+'/'+qs.length+' answered · '+correct+' correct · '+total+' in chapter · '+usable+' total';
-    reset.hidden=!selectedSet().some(q=>selections.has(q.id));
-  }
+  function selectedSet(){return chapterSets.get(active)?.[activeSet]?.questions||[];}
+  function update(){reset.hidden=!selectedSet().some(q=>selections.has(q.id));}
   function question(q,index){
     const card=make('article','bio-question');card.id='q'+q.num;card.tabIndex=-1;
     const title=make('div','bio-qnum','Question '+q.chapterNum);
+    if(q.questionCode) title.append(make('span','question-code',q.questionCode));
     title.append(make('span','pw-section',q.tag+' · Q'+q.sourceNum));card.append(title);
     stem(card,q);
     if(q.chapterConfidence==='low')card.append(make('p','pw-source-note','Chapter assignment: provisional'));
@@ -281,36 +289,29 @@ document.addEventListener('DOMContentLoaded', async () => {
       buttons.forEach((b,i)=>{b.disabled=true;if(i===q.a)b.classList.add('correct');else if(i===chosen)b.classList.add('wrong');});
       feedback.dataset.right=right;
       feedback.replaceChildren(make('strong','',right?'Correct. ':'Incorrect. '),'Answer: ('+(q.a+1)+') '+(q.opts[q.a]||'See illustration'));
-      const item=jump.querySelector('[value="'+card.id+'"]');if(item)item.textContent='Question '+q.chapterNum+(right?' ✓':' ×');
     }
     card.append(options,feedback);reveal();return card;
   }
   function render(chapter,setIndex=0,scroll=true){
-    active=chapter;activeSet=setIndex;const qs=visible();
-    for(const [s,b] of links){
-      const menu=setMenus.get(s),isOpen=s===chapter;
+    active=chapter;activeSet=setIndex;const qs=selectedSet();
+    for(const [id,b] of links){
+      const menu=setMenus.get(id),isOpen=id===chapter;
       b.setAttribute('aria-expanded',String(isOpen));menu.submenu.hidden=!isOpen;
-      menu.counter.textContent=groups.get(s).length+(isOpen?' ▾':' ▸');
+      menu.arrow.textContent=isOpen?'▾':'▸';
       if(isOpen)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');
       menu.buttons.forEach((btn,i)=>{if(isOpen&&i===setIndex)btn.setAttribute('aria-current','page');else btn.removeAttribute('aria-current');});
     }
-    const c=chapterMeta.find(c=>c.id===chapter),total=groups.get(chapter).length;
-    document.querySelector('h1').textContent=c.title;document.title=c.title+' | Sanskriti Biology';
-    byId('set-label').textContent='Set '+(activeSet+1)+' of '+Math.ceil(total/SET_SIZE)+' · Questions '+(activeSet*SET_SIZE+1)+'–'+Math.min(total,(activeSet+1)*SET_SIZE);
-    jump.replaceChildren(new Option('Jump to question',''));jump.disabled=!qs.length;
-    const frag=document.createDocumentFragment();
-    for(const q of qs){jump.add(new Option('Question '+q.chapterNum,'q'+q.num));frag.append(question(q));}
-    host.replaceChildren(frag);if(!qs.length)host.textContent='No matching questions in this set.';
-    update();byId('top').hidden=false;
-    const more=activeSet+1<Math.ceil(total/SET_SIZE),ns=sets[sets.indexOf(chapter)+1];next.hidden=!more&&!ns;
-    if(more)next.textContent='Next · Set '+(activeSet+2)+' →';else if(ns)next.textContent='Next · '+chapterMeta.find(c=>c.id===ns).title+' →';
-    if(scroll){sidebarUI?.close?.();window.scrollTo(0,0);document.querySelector('main').scrollTop=0;}
+    const c=chapterMeta.find(c=>c.id===chapter),set=chapterSets.get(chapter)[setIndex];
+    byId('chapter-heading').textContent=c.title+' · '+set.label;
+    document.title=c.title+' | Sanskriti Biology';
+    const frag=document.createDocumentFragment();qs.forEach((q,i)=>frag.append(question(q,i)));
+    host.replaceChildren(frag);update();
+    window.scrollTo(0,0);document.querySelector('main').scrollTop=0;
+    if(scroll)sidebarUI?.close?.();
   }
-  jump.addEventListener('change',()=>{const card=byId(jump.value);if(card){card.focus({preventScroll:true});card.scrollIntoView({block:'start'});jump.value='';}});
-  sources.addEventListener('change',()=>render(active,activeSet,false));search.addEventListener('input',()=>render(active,activeSet,false));
+  search.addEventListener('input',filterChapters);
   reset.addEventListener('click',()=>{if(!confirm('Clear all answers for this set?'))return;for(const q of selectedSet())selections.delete(q.id);save();render(active,activeSet,false);});
-  next.addEventListener('click',()=>{sources.value='';search.value='';if(activeSet+1<Math.ceil(groups.get(active).length/SET_SIZE))render(active,activeSet+1);else{const ns=sets[sets.indexOf(active)+1];if(ns)render(ns,0);}});
-  byId('top').addEventListener('click',()=>{window.scrollTo(0,0);byId('practice').scrollTop=0;});
+
 });
 </script>
 </body></html>
