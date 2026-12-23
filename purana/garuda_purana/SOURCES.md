@@ -1,8 +1,0 @@
-# Garuḍa Purāṇa source notes
-
-- The three supplied files were used in source order. Every nonblank source line was verified against the generated reader data before supplementing the single explicitly missing chapter.
-- `garuda-purana-01.json`: Ācāra Kāṇḍa, 240 chapter groups; 7,104 supplied numbered records plus 19 supplied from the source below.
-- `garuda-purana-02.json`: Dharma / Preta Kāṇḍa, 49 chapter groups, 2,896 supplied numbered records.
-- `garuda-purana-03.json`: Brahma Kāṇḍa, 29 chapter groups, 1,980 supplied numbered records.
-- In the uploaded Ācāra Kāṇḍa, chapter 62 contained a heading and colophon but only “MISSING” for the body. The **19 Sanskrit verses** are supplied from [Sanskrit Wikisource, contributors, revision 51905](https://sa.wikisource.org/w/index.php?title=गरुडपुराणम्/आचारकाण्डः/अध्यायः_६२&oldid=51905) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The Wikisource text was split into verse records for the reader; its verse wording was not modernized. Attribution and license are retained in that chapter’s JSON. The uploaded heading and colophon are retained as supplied.
-- Counts refer to displayed numbered records, not unique verses or a critical edition. The supplied text contains repeated numbers, nonstandard labels and inline alternate numbering (notably Ācāra 239, Dharma 35, and Brahma 10, 13, 20, 28–29); no conjectural renumbering or replacement readings were introduced. Unnumbered invocations, headings, prose and colophons are preserved. No verified verse-level word meanings were present in the Garuḍa uploads, so none were invented.

@@ -1,0 +1,42 @@
+/* Local Purana layout; common site colors and header remain inherited from the website root. */
+:root{--purana-serif:"Kohinoor Devanagari","Noto Serif Devanagari","Nirmala UI",serif}
+body.purana-reader{margin:0;--reader-sidebar-width:290px;--reader-main-max:1440px;--reader-main-padding:25px clamp(20px,4.2vw,60px) 60px;--reader-sidebar-padding:22px 16px 32px;--reader-sidebar-mobile-width:325px;--reader-main-mobile-padding:18px 14px 48px}
+.purana-sidebar{font-family:var(--purana-serif);gap:12px}
+.purana-sidebar h2{font-size:1.52rem;color:#fff;margin:0 5px 8px}
+#purana-navigation{min-height:0}
+.purana-node,.part-node{border:1px solid rgb(255 255 255 / 17%);border-radius:9px;margin:0 0 8px;background:rgb(255 255 255 / 3%)}
+.purana-node>summary,.part-node>summary{cursor:pointer;padding:12px 12px;font-weight:700;line-height:1.4;color:#fff;overflow-wrap:anywhere}
+.purana-node>summary{font-size:1.12rem}
+.purana-node[open]>summary{color:#fff;background:rgb(255 255 255 / 6%);border-radius:8px 8px 0 0}
+.part-node{margin:5px 7px;border-color:rgb(255 255 255 / 12%);background:transparent}
+.part-node>summary{font-size:1rem;padding:9px 10px;color:#eaf0f8}
+.chapter-list{list-style:none;margin:0;padding:4px 6px 9px;display:grid;gap:3px}
+.chapter-link{display:block;color:#e9eff8;text-decoration:none;border:1px solid transparent;border-radius:7px;width:100%;padding:7px 9px;line-height:1.35;outline-offset:1px}
+.chapter-link:focus-visible,.chapter-link:hover{background:#ffffff14;color:#fff;text-decoration:none}
+.chapter-link[aria-current="page"]{background:var(--site-navy-deep);border-color:#85a6ca;color:#fff;font-weight:650}
+.purana-node.current-node,.part-node.current-node{border-color:#6a8bad}
+.purana-main #chapter-title{font-family:var(--purana-serif);font-size:clamp(1.45rem,2.4vw,2.05rem);line-height:1.45;margin:0 0 17px;font-weight:700;color:var(--site-navy)}
+.purana-main .reader-menu-button{margin-bottom:12px}
+.purana-entries{display:grid;gap:13px;min-width:0;font-family:var(--purana-serif)}
+.purana-verse,.purana-text{background:var(--site-surface);border:1px solid var(--site-border);border-radius:var(--site-radius);box-shadow:var(--site-shadow);padding:18px 21px;min-width:0}
+.verse-text,.split-text,.purana-text{white-space:pre-wrap;line-height:1.85;overflow-wrap:anywhere;word-break:normal;margin:0}
+.verse-text{font-size:clamp(1.12rem,1.45vw,1.33rem);color:var(--site-text)}
+.split-text{display:block;margin:13px 0 0;padding:11px 14px;background:var(--site-blue-soft);border-left:3px solid #7294b8;border-radius:5px;font-size:clamp(1.02rem,1.32vw,1.18rem);color:#34506d;text-decoration:none}
+.split-text:hover{background:#dfe9f5;text-decoration:none}
+.purana-text{font-size:1.12rem}
+.purana-section-heading{font-size:1.13rem;color:var(--site-navy);margin:8px 0 1px;padding:0 2px;font-weight:700;white-space:pre-wrap;line-height:1.55}
+.nav-status{color:#d7e0eb;font-family:var(--site-font);font-size:.9rem}
+.status{padding:14px;font:1rem var(--site-font)}
+.status.error{color:#9f2020}
+@media(max-width:760px){.purana-main #chapter-title{font-size:1.5rem;margin-bottom:14px}.purana-verse,.purana-text{padding:13px 14px}.purana-entries{gap:11px}.verse-text{font-size:1.12rem}.split-text{padding:9px 10px;margin-top:10px;font-size:1.04rem}}
+@media print{.purana-sidebar,.site-header,.reader-menu-button{display:none!important}.purana-main{width:100%!important;margin:0!important;padding:0!important}.purana-verse,.purana-text{box-shadow:none;break-inside:avoid}}
+/* Keep every Purana heading in view while scrolling its long chapter list. */
+.purana-node[open] > :is(.chapter-list,.part-list){
+  max-height:max(120px, calc(100dvh - var(--site-header-height) - 330px));
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  scrollbar-width:thin;
+  scrollbar-color:#647c98 transparent;
+}
+.purana-node[open] > :is(.chapter-list,.part-list)::-webkit-scrollbar{width:6px}
+.purana-node[open] > :is(.chapter-list,.part-list)::-webkit-scrollbar-thumb{background:#647c98;border-radius:8px}

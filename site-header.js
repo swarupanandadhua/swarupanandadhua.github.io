@@ -18,19 +18,9 @@ headerMount.outerHTML = `
             <ul>
                 <li>
                     <details class="site-dropdown">
-                        <summary>Purana</summary>
-                        <ul class="site-dropdown-menu">
-                            <li><a href="${siteUrl("purana/shrimad_bhagavadam/shrimad_bhagavadam.html")}">Shrimad Bhagavadam</a></li>
-                            <li><a href="${siteUrl("purana/agni_purana/agni_purana.html")}">Agni Purana</a></li>
-                            <li><a href="${siteUrl("purana/brahma_purana/brahma_purana.html")}">Brahma Purana</a></li>
-                            <li><a href="${siteUrl("purana/garuda_purana/garuda_purana.html")}">Garuda Purana</a></li>
-                        </ul>
-                    </details>
-                </li>
-                <li>
-                    <details class="site-dropdown">
                         <summary>Sanskrit</summary>
                         <ul class="site-dropdown-menu">
+                            <li><a href="${siteUrl("purana/purana.html")}">Purana</a></li>
                             <li><a href="${siteUrl("yoga/yoga.html")}">Yoga</a></li>
                             <li><a href="${siteUrl("gita/gita.html")}">Gita</a></li>
                             <li><a href="${siteUrl("sanskrit/vyakarana/vyakarana.html")}">Vyakarana</a></li>

@@ -1,136 +1,29 @@
-<!DOCTYPE html>
-<html lang="bn">
+<!doctype html>
+<html lang="sa">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ব্যাকরণ ও বৈদিক সূক্ত সংকলন — Sanskriti</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../site-theme.css" />
-  <link rel="stylesheet" href="../site-header.css" />
-  <link rel="stylesheet" href="../reader-ui.css" />
-  <link rel="stylesheet" href="veda.css" />
-  <link rel="stylesheet" href="../verse-reader.css" />
-  <script defer src="../site-header.js"></script>
-  <script defer src="../reader-ui.js"></script>
-  <script defer src="../verse-reader.js"></script>
-  <script defer src="veda.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>वेदाः उपनिषदश्च | Sanskriti</title>
+<link rel="stylesheet" href="../site-theme.css">
+<link rel="stylesheet" href="../site-header.css">
+<link rel="stylesheet" href="../reader-ui.css">
+<link rel="stylesheet" href="veda.css">
+<script src="../site-header.js" defer></script>
+<script src="../reader-ui.js" defer></script>
+<script src="veda.js" defer></script>
 </head>
-<body class="reader-page veda-page">
-  <div data-site-header></div>
-  <aside id="sidebarNav" class="reader-sidebar veda-sidebar no-print" aria-label="সূচিপত্র ও বিভাগসমূহ">
-    <div class="veda-sidebar-heading">
-      <div class="flex items-center justify-between gap-2">
-        <p class="text-lg font-bold">ব্যাকরণ ও বৈদিক সূক্ত সংকলন</p>
-        <button id="closeSidebarBtn" type="button" class="veda-sidebar-close" aria-label="মেনু বন্ধ করুন">
-          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
-      </div>
-      <p class="mt-1 text-xs leading-relaxed">বৈদিক সূক্ত সূচী, চার বেদ ও উপনিষদ্</p>
-    </div>
-
-      <!-- Search / Filter Box -->
-      <div class="veda-sidebar-search">
-        <label for="sectionSearchInput" class="sr-only">বিভাগ বা উপনিষদ্ খুঁজুন</label>
-        <div class="relative">
-          <input
-            id="sectionSearchInput"
-            type="search"
-            placeholder="বিভাগ বা উপনিষদ্ খুঁজুন..."
-            autocomplete="off"
-            class="w-full rounded-xl border border-stone-300 bg-white py-2.5 pl-9 pr-8 text-sm text-ink placeholder:text-stone-400 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
-          />
-          <svg
-            class="pointer-events-none absolute left-3 top-3 h-4 w-4 text-stone-400"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            viewBox="0 0 24 24"
-          >
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 10a7 7 0 11-14 0 7 7 0 0114 0z" />
-          </svg>
-          <button
-            id="clearSearchBtn"
-            type="button"
-            title="অনুসন্ধান মুছুন"
-            aria-label="অনুসন্ধান মুছুন"
-            class="hidden absolute right-2 top-2.5 rounded-md p-0.5 text-stone-400 hover:bg-stone-100 hover:text-stone-700"
-          >
-            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-            </svg>
-          </button>
-        </div>
-        <p id="searchStatusText" class="mt-1.5 px-1 text-[11px] text-stone-500">
-          veda.json থেকে তথ্য লোড হচ্ছে...
-        </p>
-      </div>
-
-      <!-- Navigation Section List -->
-      <nav id="sectionNavList" class="veda-nav space-y-1.5" aria-label="মূল বিভাগসমূহ">
-        <!-- Populated dynamically from veda.json -->
-      </nav>
-
-      <!-- Sidebar Footer -->
-      <div class="veda-sidebar-footer text-[11px]">
-        <div class="flex items-center justify-between">
-          <span>উৎস: veda.json</span>
-          <span id="footerCountsText" class="font-semibold text-stone-700">—</span>
-        </div>
-      </div>
-    </aside>
-
-    <!-- Main Dynamic Content Area -->
-    <main class="reader-main veda-main">
-      <button id="mobileMenuBtn" type="button" class="reader-menu-button veda-menu-button no-print"
-        aria-label="সূচিপত্র খুলুন বা বন্ধ করুন" aria-expanded="false" aria-controls="sidebarNav">☰ সূচিপত্র</button>
-      <!-- Top Breadcrumb & Quick Section Switcher Bar -->
-      <div class="mb-6 flex flex-wrap items-center justify-between gap-3 border-b border-stone-200/80 pb-4">
-        <div class="min-w-0">
-          <div class="flex items-center gap-2 text-xs font-medium text-indigoAccent">
-            <span id="topCategoryBadge" class="rounded-full bg-indigo-50 px-2.5 py-0.5">বিভাগ</span>
-            <span id="topSubBadge" class="text-stone-400">•</span>
-            <span id="topMetaBadge" class="truncate text-muted">সংকলন</span>
-          </div>
-          <h1 id="mainSectionTitle" class="mt-1.5 text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-            লোড হচ্ছে...
-          </h1>
-        </div>
-
-        <!-- Prev / Next Section Controls -->
-        <div class="flex items-center gap-2 no-print">
-          <button
-            id="prevSectionBtn"
-            type="button"
-            class="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border border-stone-300 bg-white px-3.5 py-2 text-xs font-semibold text-stone-700 shadow-2xs transition hover:border-stone-400 hover:bg-stone-50 disabled:cursor-not-allowed disabled:opacity-40"
-          >
-            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
-            </svg>
-            <span>পূর্ববর্তী</span>
-          </button>
-          <button
-            id="nextSectionBtn"
-            type="button"
-            class="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border border-stone-300 bg-white px-3.5 py-2 text-xs font-semibold text-stone-700 shadow-2xs transition hover:border-stone-400 hover:bg-stone-50 disabled:cursor-not-allowed disabled:opacity-40"
-          >
-            <span>পরবর্তী</span>
-            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-            </svg>
-          </button>
-        </div>
-      </div>
-
-      <!-- Dynamic Content Container -->
-      <article id="contentMount" class="space-y-6">
-        <div class="rounded-2xl border border-stone-200 bg-white p-6 text-sm text-stone-600">
-          <span class="font-mono font-semibold text-indigoDeep">veda.json</span> ফাইল থেকে উপাত্ত পড়া হচ্ছে...
-        </div>
-      </article>
-    </main>
+<body class="reader-page veda-reader">
+<div data-site-header></div>
+<aside id="chapter-sidebar" class="reader-sidebar veda-sidebar" aria-labelledby="contents-title">
+<h2 id="contents-title">वेदाः उपनिषदश्च</h2>
+<label class="visually-hidden" for="section-search">পাঠ খুঁজুন</label><input id="section-search" type="search" autocomplete="off" placeholder="পাঠ খুঁজুন…">
+<nav id="veda-navigation" aria-label="अनुक्रमणी"><p class="nav-status">Loading…</p></nav>
+</aside>
+<main class="reader-main veda-main">
+<button class="reader-menu-button" id="menu-button" type="button" aria-controls="chapter-sidebar" aria-expanded="false">☰ अनुक्रमणी</button>
+<h1 id="chapter-title" tabindex="-1">वेदाः उपनिषदश्च</h1>
+<section id="reading-text" class="veda-entries" aria-label="मूलपाठः" aria-busy="true"><p class="status">Loading…</p></section>
+<noscript>Enable JavaScript to read the texts.</noscript>
+</main>
 </body>
 </html>

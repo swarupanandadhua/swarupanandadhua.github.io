@@ -3,94 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="বাংলা হরফে রবীন্দ্রনাথ ঠাকুরের কবিতা, গল্প, উপন্যাস ও অন্যান্য রচনা পড়ুন।">
+  <meta name="description" content="রবীন্দ্রনাথ ঠাকুরের কবিতা, গল্প, উপন্যাস, নাটক, গান ও অন্যান্য রচনা।">
   <title>রবীন্দ্র-পাঠাগার</title>
   <link rel="stylesheet" href="../site-theme.css">
   <link rel="stylesheet" href="../site-header.css">
   <link rel="stylesheet" href="../reader-ui.css">
-  <link rel="stylesheet" href="../verse-reader.css">
   <link rel="stylesheet" href="rabindranath.css">
   <script src="../site-header.js" defer></script>
   <script src="../reader-ui.js" defer></script>
   <script src="rabindranath.js" defer></script>
 </head>
-<body class="reader-page verse-reader-page tagore-page">
+<body class="reader-page tagore-page">
   <div data-site-header></div>
-  <a class="skip" href="#main">মূল অংশে যান</a>
-  <aside class="reader-sidebar sv-sidebar" id="chapter-sidebar" aria-labelledby="contents-title">
-    <h2 class="sv-sidebar-title" id="contents-title">গ্রন্থ ও রচনার সূচি</h2>
-    <label class="book-find" for="book-query">গ্রন্থের নাম খুঁজুন
-      <input id="book-query" type="search" autocomplete="off" placeholder="যেমন: গোরা, নৈবেদ্য">
-    </label>
-    <p class="nav-status" id="books-status" role="status">গ্রন্থের সূচি আসছে…</p>
-    <nav class="sv-books" id="book-list" aria-label="গ্রন্থ ও অধ্যায়"></nav>
+  <aside id="chapter-sidebar" class="reader-sidebar tagore-sidebar" aria-labelledby="contents-title">
+    <header class="sidebar-head">
+      <h2 id="contents-title">রবীন্দ্র-পাঠাগার</h2>
+      <input id="book-query" type="search" autocomplete="off" placeholder="গ্রন্থ বা রচনা খুঁজুন" aria-label="গ্রন্থ বা রচনা খুঁজুন">
+      <p id="books-status" class="nav-status" role="status">সূচি তৈরি হচ্ছে…</p>
+    </header>
+    <nav id="book-list" class="tagore-navigation" aria-label="গ্রন্থ ও রচনার সূচি"></nav>
   </aside>
-  <main class="reader-main sv-reader-main" id="main" tabindex="-1">
-    <div class="reader-topline">
-      <button type="button" class="reader-menu-button" id="menu-button" aria-controls="chapter-sidebar" aria-expanded="false">☰ গ্রন্থ ও অধ্যায়</button>
-      <a href="bengali_stories.html">বাংলা গল্প</a>
-      <span aria-hidden="true">/</span>
-      <a href="rabindranath.html">রবীন্দ্র-পাঠাগার</a>
-    </div>
-    <section id="library" aria-labelledby="library-title">
-      <header class="intro">
-        <p class="sv-kicker">বাংলা সাহিত্য</p>
-        <h1 class="sv-reader-title" id="library-title">রবীন্দ্রনাথ ঠাকুর</h1>
-        <p class="intro-text">কবিতা, গল্প, উপন্যাস, নাটক, গান ও অন্যান্য রচনার বাংলা পাঠ।</p>
-        <nav class="quick-links" aria-label="বিশেষ সূচি">
-          <a class="collection-link" href="?গ্রন্থ=নৈবেদ্য">নৈবেদ্য · ১০০টি কবিতা</a>
-          <a class="collection-link" href="#পাঠ=w-chaitali">চৈতালি · সম্পূর্ণ বই</a>
-          <a class="collection-link" href="#পাঠ=w-gitanjali1913">গীতাঞ্জলি (১৯১৩) · সম্পূর্ণ বই</a>
-          <a class="collection-link" href="?উৎস=উইকিসংকলন">উইকিসংকলন থেকে নতুন পাঠ</a>
-          <a class="collection-link" href="rabindranath.html">সমগ্র পাঠাগার</a>
-        </nav>
-      </header>
-      <div class="filters">
-        <label for="query">রচনা বা গ্রন্থের নাম
-          <input id="query" type="search" placeholder="যেমন: কাবুলিওয়ালা, গীতাঞ্জলি" autocomplete="off">
-        </label>
-        <label for="genre">রচনার ধরন
-          <select id="genre"><option value="">সব রচনা</option></select>
-        </label>
-        <label id="collection-wrap" for="collection">গ্রন্থ
-          <select id="collection"><option value="">সব গ্রন্থ</option></select>
-        </label>
-      </div>
-      <p class="status" id="source-filter" hidden>শুধু উইকিসংকলন থেকে যোগ করা পাঠ দেখানো হচ্ছে।</p>
-      <p class="status" id="results-count" role="status">সূচি তৈরি হচ্ছে…</p>
-      <ul class="works" id="works"></ul>
-      <nav class="paging" id="paging" aria-label="সূচির পৃষ্ঠা" hidden>
-        <button type="button" id="previous">আগের পৃষ্ঠা</button>
-        <span id="page-number"></span>
-        <button type="button" id="next">পরের পৃষ্ঠা</button>
-      </nav>
-      <p id="library-error" class="status" role="alert" hidden></p>
-    </section>
-    <article id="reader" aria-labelledby="work-title" hidden>
-      <a href="#" class="back">← রচনার সূচি</a>
-      <header class="work-header">
-        <p class="sv-kicker" id="work-kind"></p>
-        <h1 class="sv-reader-title" id="work-title" tabindex="-1"></h1>
-        <p class="byline">রবীন্দ্রনাথ ঠাকুর</p>
-      </header>
-      <div class="chapter-control" id="chapter-control" hidden>
-        <button type="button" id="chapter-previous">আগের অংশ</button>
-        <label for="chapters">অংশ নির্বাচন
-          <select id="chapters"></select>
-        </label>
-        <button type="button" id="chapter-next">পরের অংশ</button>
-      </div>
-      <p class="status" id="reading-status" role="status"></p>
-      <section class="sv-verse" id="work-text" aria-label="মূল বাংলা পাঠ"></section>
-      <div class="bottom-nav" id="bottom-nav" hidden>
-        <button type="button" id="chapter-next-bottom">পরের অংশ →</button>
-      </div>
-      <nav id="poem-nav" class="paging" aria-label="নৈবেদ্যের কবিতা" hidden>
-        <a id="poem-previous">← আগের কবিতা</a>
-        <a href="?গ্রন্থ=নৈবেদ্য">নৈবেদ্যের সূচি</a>
-        <a id="poem-next">পরের কবিতা →</a>
-      </nav>
-      <footer id="attribution"></footer>
+  <main id="main" class="reader-main tagore-main">
+    <button type="button" class="reader-menu-button" id="menu-button" aria-controls="chapter-sidebar" aria-expanded="false">☰ রচনার সূচি</button>
+    <article id="reader" aria-labelledby="work-title">
+      <h1 id="work-title" tabindex="-1">রবীন্দ্রনাথ ঠাকুর</h1>
+      <h2 id="part-title" hidden></h2>
+      <p id="reading-status" role="status">বাঁ পাশের সূচি থেকে গ্রন্থ বা রচনা নির্বাচন করুন।</p>
+      <section id="work-text" class="reading-card" aria-label="মূল বাংলা পাঠ" aria-busy="false" hidden></section>
     </article>
     <noscript>রচনা পড়তে জাভাস্ক্রিপ্ট চালু করুন।</noscript>
   </main>

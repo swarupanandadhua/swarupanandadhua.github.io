@@ -1,8 +1,0 @@
-# Yajurveda transcription attribution
-
-This attribution is packaged with the data and is not shown on reader pages.
-
-- কৃষ্ণ যজুর্বেদ · তৈত্তিরীয় সংহিতা ৪.৫.১–১১ · স্বরচিহ্নবিহীন পাঠ: [Sanskrit Wikisource contributors: Taittirīyasaṃhitā (visvara)](https://sa.wikisource.org/wiki/%E0%A4%A4%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A5%80%E0%A4%AF%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE%28%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A4%83%29/%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%AE%E0%A5%8D_%E0%A5%AA/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BE%E0%A4%A0%E0%A4%95%E0%A4%83_%E0%A5%AB); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- কৃষ্ণ যজুর্বেদ · তৈত্তিরীয় সংহিতা ৪.৭.১–১১ · স্বরচিহ্নবিহীন পাঠ: [Sanskrit Wikisource contributors: Taittirīyasaṃhitā (visvara)](https://sa.wikisource.org/wiki/%E0%A4%A4%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A5%80%E0%A4%AF%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE%28%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A4%83%29/%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%AE%E0%A5%8D_%E0%A5%AA/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BE%E0%A4%A0%E0%A4%95%E0%A4%83_%E0%A5%AD); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-
-The cited Sanskrit has been extracted as plain text and formatted into one study block per anuvāka. The Sanskrit transcription adaptations from these two Wikimedia pages remain under CC BY-SA 4.0. Bengali study meanings and glosses are newly written. This notice does not change the license of unrelated content.
