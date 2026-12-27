@@ -40,7 +40,17 @@ window.SiteReaderUI = (() => {
         backdrop.hidden = true;
         sidebar.before(backdrop);
 
+        function setDesktopVisible(visible) {
+            if (mobileQuery.matches) return;
+            document.body.classList.toggle("reader-sidebar-hidden", !visible);
+            button.setAttribute("aria-expanded", String(visible));
+            button.setAttribute("title", visible ? "Hide contents" : "Show contents");
+            sidebar.inert = !visible;
+            if (!visible && sidebar.contains(document.activeElement)) button.focus();
+        }
+
         function setOpen(isOpen, { restoreFocus = false } = {}) {
+            if (!mobileQuery.matches) return;
             const shouldOpen = Boolean(isOpen && mobileQuery.matches);
             document.body.classList.toggle("reader-menu-open", shouldOpen);
             button.setAttribute("aria-expanded", String(shouldOpen));
@@ -55,19 +65,21 @@ window.SiteReaderUI = (() => {
         }
 
         button.addEventListener("click", () => {
-            setOpen(button.getAttribute("aria-expanded") !== "true");
+            const next = button.getAttribute("aria-expanded") !== "true";
+            if (mobileQuery.matches) setOpen(next);
+            else setDesktopVisible(next);
         });
         backdrop.addEventListener("click", () => setOpen(false, { restoreFocus: true }));
 
         document.addEventListener("pointerdown", (event) => {
-            if (button.getAttribute("aria-expanded") === "true"
+            if (mobileQuery.matches && button.getAttribute("aria-expanded") === "true"
                 && !sidebar.contains(event.target) && !button.contains(event.target)) {
                 setOpen(false);
             }
         });
 
         document.addEventListener("keydown", (event) => {
-            if (button.getAttribute("aria-expanded") !== "true") return;
+            if (!mobileQuery.matches || event.defaultPrevented || button.getAttribute("aria-expanded") !== "true") return;
             if (event.key === "Escape") {
                 setOpen(false, { restoreFocus: true });
                 event.preventDefault();
@@ -90,12 +102,22 @@ window.SiteReaderUI = (() => {
             }
         });
 
-        mobileQuery.addEventListener("change", () => setOpen(false));
-        sidebar.inert = mobileQuery.matches;
+        function updateLayout() {
+            document.body.classList.remove("reader-menu-open");
+            backdrop.hidden = true;
+            if (mobileQuery.matches) {
+                button.removeAttribute("title");
+                button.setAttribute("aria-expanded", "false");
+                sidebar.inert = true;
+            } else setDesktopVisible(!document.body.classList.contains("reader-sidebar-hidden"));
+        }
+        if (mobileQuery.addEventListener) mobileQuery.addEventListener("change", updateLayout);
+        else mobileQuery.addListener(updateLayout);
+        updateLayout();
 
         return {
             close: () => setOpen(false, { restoreFocus: mobileQuery.matches }),
-            open: () => setOpen(true)
+            open: () => mobileQuery.matches ? setOpen(true) : setDesktopVisible(true)
         };
     }
 

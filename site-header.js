@@ -1,227 +1,132 @@
-// header.js — Shared navigation header and dropdown initializer for Sanskriti
-
-const siteRoot = new URL(".", document.currentScript.src);
-const siteUrl = (path) => new URL(path, siteRoot).href;
-const headerMount = document.querySelector("[data-site-header]");
-
-if (!headerMount) {
-    throw new Error("Missing [data-site-header] mount point.");
-}
-
-headerMount.outerHTML = `
-    <header class="site-header">
-        <a class="site-brand" href="${siteUrl("index.html")}">Sanskriti</a>
-        <button class="site-menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false">
-            <span class="site-menu-toggle-label">Menu</span>
-        </button>
-        <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
-            <ul>
-                <li>
-                    <details class="site-dropdown">
-                        <summary>Sanskrit</summary>
-                        <ul class="site-dropdown-menu">
-                            <li><a href="${siteUrl("purana/purana.html")}">Purana</a></li>
-                            <li><a href="${siteUrl("yoga/yoga.html")}">Yoga</a></li>
-                            <li><a href="${siteUrl("gita/gita.html")}">Gita</a></li>
-                            <li><a href="${siteUrl("sanskrit/vyakarana/vyakarana.html")}">Vyakarana</a></li>
-                            <li><a href="${siteUrl("veda/veda.html")}">Veda</a></li>
-                            <li><a href="${siteUrl("sanskrit/stories/agastya.html")}">Agastya</a></li>
-                            <li><a href="${siteUrl("epics/mahabharata_stories.html")}">Mahabharata Stories</a></li>
-                            <li><a href="${siteUrl("epics/ramayana_stories.html")}">Ramayana Stories</a></li>
-                            <li><a href="${siteUrl("epics/ramayana.html")}">Ramayana</a></li>
-                            <li><a href="${siteUrl("sanskrit/brihat_parashara_hora_shastram.html")}">Brihat Parashara Hora Shastram</a></li>
-                            <li><a href="${siteUrl("epics/mahabharata.html")}">Mahabharata</a></li>
-                            <li><a href="${siteUrl("sanskrit/stotram.html")}">Stotram</a></li>
-                            <li><a href="${siteUrl("sanskrit/shri_parashurama_kalpasutram.html")}">Shri Parashurama Kalpasutram</a></li>
-                            <li><a href="${siteUrl("sanskrit/kautilya_artha_shastra.html")}">Kautilya Artha Shastra</a></li>
-                            <li><a href="${siteUrl("sanskrit/manu_smriti.html")}">Manu Smriti</a></li>
-                        </ul>
-                    </details>
-                </li>
-                <li>
-                    <details class="site-dropdown">
-                        <summary>Bengali</summary>
-                        <ul class="site-dropdown-menu">
-                            <li><a href="${siteUrl("bengali/rabindranath.html")}">Rabindranath Tagore</a></li>
-                            <li><a href="${siteUrl("bengali/bengali_stories.html")}">Bengali Stories</a></li>
-                        </ul>
-                    </details>
-                </li>
-                <li><a href="${siteUrl("music.html")}">Music</a></li>
-                <li>
-                    <details class="site-dropdown">
-                        <summary>Biology</summary>
-                        <ul class="site-dropdown-menu">
-                            <li><a href="${siteUrl("biology/animal-kingdom-mcq.html")}">Animal Kingdom (MCQ)</a></li>
-                            <li><a href="${siteUrl("biology/excretion-mcq.html")}">Excretion (MCQ)</a></li>
-                            
-                            <li><a href="${siteUrl("biology/biotech-applications.html")}">Biotech Applications (Notes)</a></li>
-                            <li><a href="${siteUrl("biology/biodiversity-conservation.html")}">Biodiversity Conservation (Notes)</a></li>
-                        </ul>
-                    </details>
-                </li>
-                <li>
-                    <details class="site-dropdown">
-                        <summary>Chemistry</summary>
-                        <ul class="site-dropdown-menu">
-                            <li><a href="${siteUrl("chemistry/periodic-table-allen.html")}">Periodic Table Questions (ALLEN)</a></li>
-                            <li><a href="${siteUrl("chemistry/chemical-bonding-allen.html")}">Chemical Bonding Questions (ALLEN)</a></li>
-                            <li><a href="${siteUrl("chemistry/organic-chemistry-mcq-allen.html")}">Organic Chemistry MCQs (ALLEN)</a></li>
-                            <li><a href="${siteUrl("chemistry/p-block-notes.html")}">p-Block (Notes)</a></li>
-                            <li><a href="${siteUrl("chemistry/d-f-block-notes.html")}">d,f-Block (Notes)</a></li>
-                            <li><a href="${siteUrl("chemistry/organic-chemistry-notes.html")}">Organic Chemistry (Notes)</a></li>
-                        </ul>
-                    </details>
-                </li>
-
-                <li>
-                    <details class="site-dropdown">
-                        <summary>Tests</summary>
-                        <ul class="site-dropdown-menu">
-                            <li><a href="${siteUrl("tests/physics-mcq.html")}">Physics</a></li>
-                            <li><a href="${siteUrl("tests/chemistry-mcq.html")}">Chemistry</a></li>
-                            <li><a href="${siteUrl("tests/biology-mcq.html")}">Biology</a></li>
-                        </ul>
-                    </details>
-                </li>
-            </ul>
-        </nav>
-    </header>
-`;
-
-const siteHeader = document.querySelector(".site-header");
-const siteNavigation = document.getElementById("site-navigation");
-const siteMenuToggle = document.querySelector(".site-menu-toggle");
-const siteMobileQuery = window.matchMedia("(max-width: 760px)");
-const siteDropdowns = Array.from(document.querySelectorAll(".site-dropdown"));
-
-function setSiteMenuOpen(isOpen, { restoreFocus = false } = {}) {
-    const shouldOpen = isOpen && siteMobileQuery.matches;
-    siteHeader.classList.toggle("is-menu-open", shouldOpen);
-    siteMenuToggle.setAttribute("aria-expanded", String(shouldOpen));
-    siteNavigation.inert = siteMobileQuery.matches && !shouldOpen;
-
-    if (shouldOpen) {
-        siteNavigation.querySelector("summary, a")?.focus();
-    } else if (restoreFocus) {
-        siteMenuToggle.focus();
+(() => {
+  'use strict';
+  const root = new URL('.', document.currentScript.src);
+  const url = p => new URL(p, root).href;
+  // Package builder sets this array to the selected offline modules. null = complete website.
+  const included = null; // @module-selection
+  window.SanskritiContentModules=included;
+  const groups = [
+    {id:'scriptures',label:'Scriptures',title:'Sacred texts & epics',mark:'ॐ',description:'Original Sanskrit texts, with meanings and stories where available.',items:[
+      ['veda','Vedas & Upanishads','veda/veda.html','Four Vedas and the 108 Muktika Upanishads','वेद उपनिषद्'],
+      ['purana','Puranas','purana/purana.html','The eighteen Mahapuranas, organized by chapter','पुराण'],
+      ['epics','Ramayana','epics/ramayana.html','Original verses, kāṇḍas and chapters','रामायण'],
+      ['epics','Mahabharata','epics/mahabharata.html','Original text, parvas and chapters','महाभारत'],
+      ['epics','Ramayana stories','epics/ramayana_stories.html','100 source-based Sanskrit prose stories with Bengali translations','रामकथा'],
+      ['epics','Mahabharata stories','epics/mahabharata_stories.html','100 source-based Sanskrit prose stories with Bengali translations','भारतकथा'],
+      ['sanskrit','Gita collection','sanskrit/sanskrit.html#book=bhagvad_gita','Gita texts and available meanings','गीता'],
+    ]},
+    {id:'sanskrit',label:'Sanskrit',title:'Sanskrit studies',mark:'अ',description:'Language learning, traditional literature and practice.',items:[
+      ['sanskrit','Classical Sanskrit library','sanskrit/sanskrit.html','Browse yoga, Gita, grammar and other classical texts','संस्कृत वाङ्मय'],
+      ['sanskrit','Vyakarana texts','sanskrit/sanskrit.html#book=ashtadhyayi','Aṣṭādhyāyī, Dhātupāṭha, Laghu Siddhānta Kaumudī and Amarakośa','व्याकरण grammar पाणिनि'],
+      ['sanskrit','Vyakarana lessons','sanskrit/vyakarana/vyakarana.html','Sanskrit grammar and practice','व्याकरण grammar'],
+      ['sanskrit','Yoga','sanskrit/sanskrit.html#book=patanjali_yogasutra','Yoga texts','योग'],
+      ['sanskrit','Stotram','sanskrit/sanskrit.html#book=stotram','Sanskrit hymns and devotional verses','स्तोत्र'],
+      ['sanskrit','Manu Smriti','sanskrit/sanskrit.html#book=manu_smriti','Text and available word meanings','मनुस्मृति'],
+      ['sanskrit','Kautilya Arthashastra','sanskrit/sanskrit.html#book=kautilya_artha_shastra_01','Classical treatise on polity and statecraft','अर्थशास्त्र'],
+      ['sanskrit','Brihat Parashara Hora Shastra','sanskrit/sanskrit.html#book=brihat_parashara_hora_shastram','Traditional Sanskrit text','ज्योतिष'],
+      ['sanskrit','Shri Parashurama Kalpasutram','sanskrit/sanskrit.html#book=shri_parashurama_kalpasutram','Traditional Sanskrit text','कल्पसूत्र'],
+      ['sanskrit','Agastya stories','sanskrit/stories/agastya.html','Stories in Sanskrit','अगस्त्य'],
+    ]},
+    {id:'literature',label:'Bengali',title:'Bengali literature',mark:'অ',description:'A Bengali reading library, with bilingual stories.',items:[
+      ['bengali','Rabindranath Tagore','bengali/rabindranath.html','Poems, songs, stories, novels, plays and essays','রবীন্দ্রনাথ ঠাকুর রবীন্দ্র পাঠাগার'],
+      ['bengali','সমকালীন বাংলা গল্প','bengali/modern.html','Contemporary Bengali fiction and published reading links','আধুনিক দেবারতি অভীক স্মরণজিৎ সায়ক'],
+      ['bengali','Bengali & Sanskrit stories','bengali/bengali_stories.html','Bengali stories with Sanskrit translations','বাংলা গল্প संस्कृत'],
+    ]},
+    {id:'neet',label:'NEET',title:'NEET preparation',mark:'N',description:'NCERT textbook extracts and chapter-wise practice.',items:[
+      ['tests','Biology','tests/biology-mcq.html','NCERT Biology concepts and section-wise MCQ exercises','NCERT biology botany physiology ecology'],
+      ['notes','NCERT-Extract','notes/ncert-extract.html','Original textbook extracts organized by topic','NCERT chemistry biology'],
+      ['tests','QBank','tests/qbank.html','Chemistry, physics and integrated Biology practice','NEET quiz questions test'],
+    ]},
+    {id:'music',label:'Music',title:'Devotional music',mark:'♫',description:'External video links; an internet connection is required.',items:[
+      ['music','Devotional videos','music/music.html','Watch devotional songs and chants on YouTube','online video mantra'],
+    ]}
+  ];
+  const catalog = groups.map(g => ({...g,items:g.items.filter(i => included===null || included.includes(i[0]))})).filter(g=>g.items.length);
+  const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
+  const link=(label,path,cls)=>{const n=el('a',label,cls);n.href=url(path);const dst=new URL(n.href),cur=new URL(location.href);if(dst.pathname===cur.pathname&&(!dst.hash||dst.hash===cur.hash||new URLSearchParams(dst.hash.slice(1)).get('book')&&new URLSearchParams(dst.hash.slice(1)).get('book')===new URLSearchParams(cur.hash.slice(1)).get('book')))n.setAttribute('aria-current','page');return n};
+  const mount=document.querySelector('[data-site-header]');
+  if(mount){
+    const header=el('header',null,'site-header');
+    const brand=link('Sanskriti','index.html','site-brand');
+    const om=el('span','ॐ','site-brand-mark');om.setAttribute('aria-hidden','true');brand.prepend(om);header.append(brand);
+    const toggle=el('button','Menu','site-menu-toggle');toggle.type='button';toggle.setAttribute('aria-controls','site-navigation');toggle.setAttribute('aria-expanded','false');header.append(toggle);
+    const nav=el('nav',null,'site-nav');nav.id='site-navigation';nav.setAttribute('aria-label','Main navigation');
+    const list=el('ul');nav.append(list);
+    const menus=[];
+    for(const g of catalog){
+      const li=el('li');
+      if(g.items.length===1){
+        li.append(link(g.label,g.items[0][2]));
+      }else{
+        const detail=el('details',null,'site-dropdown'),summary=el('summary',g.label),inner=el('ul',null,'site-dropdown-menu');
+        detail.append(summary,inner);
+        for(const [,label,path] of g.items){const item=el('li');item.append(link(label,path));inner.append(item)}
+        if(inner.querySelector('[aria-current=page]')||(g.id==='neet'&&/\/(notes|tests)\//.test(location.pathname)))summary.classList.add('site-current-group');
+        li.append(detail);menus.push(detail);
+      }
+      list.append(li);
     }
-}
-
-function closeSiteDropdowns(except = null) {
-    for (const dropdown of siteDropdowns) {
-        if (dropdown !== except) dropdown.open = false;
+    header.append(nav);mount.replaceWith(header);
+    const mq=matchMedia('(max-width: 760px)');
+    const closeGroups=except=>menus.forEach(m=>{if(m!==except)m.open=false});
+    function position(m){
+      const inner=m.querySelector('ul');inner.style.left='';inner.style.right='';
+      if(mq.matches||!m.open)return;
+      const rect=m.getBoundingClientRect(),width=inner.getBoundingClientRect().width,w=document.documentElement.clientWidth;
+      inner.style.left=Math.max(8,Math.min(rect.left,w-width-8))-rect.left+'px';
+      inner.style.right='auto';
     }
-}
-
-// Keep desktop dropdowns inside the visible viewport.
-function positionSiteDropdown(dropdown) {
-    const menu = dropdown.querySelector('.site-dropdown-menu');
-    menu.style.left = '';
-    menu.style.right = '';
-    if (siteMobileQuery.matches || !dropdown.open) return;
-    const anchor = dropdown.getBoundingClientRect();
-    const width = menu.getBoundingClientRect().width;
-    const viewport = document.documentElement.clientWidth;
-    const gutter = 8;
-    let left = anchor.left;
-    if (left + width > viewport - gutter) left = anchor.right - width;
-    left = Math.max(gutter, Math.min(left, viewport - gutter - width));
-    const parent = menu.offsetParent;
-    if (!parent) return;
-    const origin = parent.getBoundingClientRect().left + parent.clientLeft;
-    menu.style.left = `${left - origin}px`;
-    menu.style.right = 'auto';
-}
-
-window.addEventListener('resize', () => {
-    siteDropdowns.forEach(positionSiteDropdown);
-});
-
-for (const dropdown of siteDropdowns) {
-    const summary = dropdown.querySelector("summary");
-    summary.setAttribute("aria-expanded", String(dropdown.open));
-    const hoverEnabled = (event) =>
-        !siteMobileQuery.matches && event.pointerType === "mouse";
-
-    dropdown.addEventListener("pointerenter", (event) => {
-        if (!hoverEnabled(event)) return;
-        closeSiteDropdowns(dropdown);
-        dropdown.open = true;
-        positionSiteDropdown(dropdown);
+    function setMenu(open,focus=false){
+      open=Boolean(open&&mq.matches);
+      header.classList.toggle('is-menu-open',open);toggle.setAttribute('aria-expanded',String(open));
+      nav.inert=mq.matches&&!open;
+      if(!open)closeGroups();
+      if(open)nav.querySelector('summary,a')?.focus();
+      else if(focus)toggle.focus();
+    }
+    for(const m of menus){
+      const summary=m.querySelector('summary');
+      m.addEventListener('toggle',()=>{if(m.open){closeGroups(m);position(m)}});
+      summary.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();closeGroups(m);m.open=true;position(m);m.querySelector('ul a')?.focus()}});
+    }
+    toggle.addEventListener('click',()=>setMenu(toggle.getAttribute('aria-expanded')!=='true'));
+    document.addEventListener('pointerdown',e=>{if(!header.contains(e.target)){closeGroups();if(header.classList.contains('is-menu-open'))setMenu(false)}});
+    document.addEventListener('keydown',e=>{
+      if(e.key!=='Escape')return;
+      const opened=menus.find(m=>m.open);
+      if(opened){opened.open=false;opened.querySelector('summary').focus();e.preventDefault()}
+      else if(header.classList.contains('is-menu-open')){setMenu(false,true);e.preventDefault()}
     });
-
-    dropdown.addEventListener("pointerleave", (event) => {
-        if (hoverEnabled(event)) dropdown.open = false;
-    });
-
-    summary.addEventListener("click", (event) => {
-        if (!siteMobileQuery.matches && event.detail > 0 &&
-            event.pointerType === "mouse") {
-            event.preventDefault();
-            closeSiteDropdowns(dropdown);
-            dropdown.open = true;
-        positionSiteDropdown(dropdown);
-        }
-    });
-
-    dropdown.addEventListener("toggle", () => {
-        summary.setAttribute("aria-expanded", String(dropdown.open));
-        if (dropdown.open) {
-            closeSiteDropdowns(dropdown);
-            positionSiteDropdown(dropdown);
-        }
-    });
-}
-
-siteMenuToggle.addEventListener("click", () => {
-    setSiteMenuOpen(siteMenuToggle.getAttribute("aria-expanded") !== "true");
-});
-
-document.addEventListener("keydown", (event) => {
-    const openDropdown = siteDropdowns.find((dropdown) => dropdown.open);
-    if (event.key === "Escape" && openDropdown) {
-        openDropdown.open = false;
-        openDropdown.querySelector("summary").focus();
-        event.preventDefault();
-        return;
+    nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+    window.addEventListener('resize',()=>menus.forEach(position));
+    const changed=()=>{closeGroups();setMenu(false)};
+    if(mq.addEventListener)mq.addEventListener('change',changed);else mq.addListener(changed);
+    setMenu(false);
+  }
+  const library=document.querySelector('[data-site-library]');
+  if(!library)return;
+  const search=document.querySelector('#library-search'),status=document.querySelector('#library-status');
+  const sections=[];
+  for(const g of catalog){
+    const section=el('section',null,'library-section');section.id=g.id;section.setAttribute('aria-labelledby',g.id+'-title');
+    const heading=el('header',null,'library-heading');
+    const mark=el('span',g.mark,'library-mark');mark.setAttribute('aria-hidden','true');
+    const h=el('h2',g.title);h.id=g.id+'-title';heading.append(mark,h);section.append(heading,el('p',g.description,'library-description'));
+    const list=el('ul',null,'library-links'),rows=[];
+    for(const [module,label,path,desc,keywords] of g.items){
+      const li=el('li'),a=link(label,path,'library-link');
+      const title=a.firstChild;a.replaceChildren(el('strong',title.textContent),el('span',desc,'library-link-description'),el('span','›','library-arrow'));
+      if(module==='music')a.setAttribute('data-online','true');
+      li.append(a);list.append(li);rows.push({li,text:[g.title,g.label,label,desc,keywords].join(' ').toLocaleLowerCase()});
     }
-
-    if (event.key === "Escape" && siteHeader.classList.contains("is-menu-open")) {
-        setSiteMenuOpen(false, { restoreFocus: true });
-        event.preventDefault();
-        return;
-    }
-
-    if (event.key === "Tab" && siteHeader.classList.contains("is-menu-open")) {
-        const focusable = Array.from(siteNavigation.querySelectorAll("summary, a"))
-            .filter((element) => !element.closest(".site-dropdown-menu")?.closest(".site-dropdown:not([open])"));
-        const first = focusable[0];
-        const last = focusable[focusable.length - 1];
-        if (event.shiftKey && document.activeElement === first) {
-            last?.focus();
-            event.preventDefault();
-        } else if (!event.shiftKey && document.activeElement === last) {
-            first?.focus();
-            event.preventDefault();
-        }
-    }
-});
-
-document.addEventListener("pointerdown", (event) => {
-    if (siteHeader.classList.contains("is-menu-open") && !siteHeader.contains(event.target)) {
-        setSiteMenuOpen(false);
-    }
-});
-
-siteNavigation.addEventListener("click", (event) => {
-    if (event.target.closest("a")) setSiteMenuOpen(false);
-});
-
-siteMobileQuery.addEventListener("change", () => {
-    closeSiteDropdowns();
-    siteDropdowns.forEach(positionSiteDropdown);
-    setSiteMenuOpen(false);
-});
-
-siteNavigation.inert = siteMobileQuery.matches;
+    section.append(list);library.append(section);sections.push({section,rows});
+  }
+  const normalize=v=>v.normalize('NFKC').toLocaleLowerCase().trim();
+  function filter(){
+    const words=normalize(search.value).split(/\s+/).filter(Boolean);let count=0;
+    for(const {section,rows} of sections){let n=0;for(const {li,text} of rows){li.hidden=!words.every(w=>normalize(text).includes(w));if(!li.hidden)n++}section.hidden=n===0;count+=n}
+    status.textContent=count?words.length?count+' matching collection'+(count===1?'':'s'):'':'No matching collections.';
+  }
+  search?.addEventListener('input',filter);
+  filter();
+})();

@@ -48,27 +48,37 @@
   if(!g)throw Error('Missing passage');return g;
  }
  function addMeanings(el,meanings){
-  for(const l of ['bn','hi']){const t=meanings?.[l];if(!t)continue;const box=make('div','meaning');box.lang=l;const title=make('span','meaning-label',label[l]);box.append(title,document.createTextNode(t));el.append(box)}
+  const l=meanings?.bn?'bn':meanings?.hi?'hi':null;
+  if(!l)return;
+  const box=make('div','meaning');box.lang=l;const title=make('span','meaning-label',label[l]);box.append(title,document.createTextNode(meanings[l]));el.append(box);
+ }
+ function addWords(el,items,cls='words',partial=false){
+  if(!items?.length)return;
+  const w=make('p',cls);
+  if(partial){w.classList.add('partial-words');const l=make('span','partial-label','শব্দার্থ');l.lang='bn';w.append(l)}
+  for(const [i,item] of items.entries()){
+   if(i)w.append(document.createTextNode(' '));
+   const word=make('span','word',item.word);word.lang='sa';w.append(word);
+   const l=item.meanings?.bn?'bn':item.meanings?.hi?'hi':null;
+   if(l){const gloss=make('span','word-gloss',item.meanings[l]);gloss.lang=l;w.append(document.createTextNode(' ('),gloss,document.createTextNode(')'))}
+  }
+  el.append(w);
  }
  function card(e){
   if(e.kind==='heading')return make('h2','veda-section-heading',e.text);
   const x=make('article',e.kind==='verse'?'veda-verse':'veda-text');
-  const t=make('p','verse-text',e.text);t.lang=lang(e.text);x.append(t);addMeanings(x,e.meanings);
-  if(e.words?.length){
-   const w=make('p','words');for(const [i,item] of e.words.entries()){
-    if(i)w.append(document.createTextNode(' · '));
-    const word=make('span','word',item.word);word.lang='sa';w.append(word,document.createTextNode(' ('));
-    const a=Object.entries(item.meanings||{}).filter(([l])=>l==='bn'||l==='hi');a.forEach(([l,m],j)=>{if(j)w.append(document.createTextNode(' / '));const sp=make('span','',m);sp.lang=l;w.append(sp)});
-    w.append(document.createTextNode(')'));
-   }
-   x.append(w);
-  }
+  const t=make('p','verse-text',e.text);t.lang=lang(e.text);x.append(t);
+  addWords(x,e.words?.length?e.words:e.padapatha?.map(word=>({word})),'words',e.wordDivision===false);
+  // Preserve additional source-derived glosses that cannot be placed unambiguously
+  // in the source's padapatha. They are not presented as a complete word split.
+  if(e.wordNotes?.length)addWords(x,e.wordNotes,'words partial-words');
+  addMeanings(x,e.meanings);
   return x;
  }
  async function resolve(e){
   if(e.kind!=='reference')return e;
   const g=await group(e.target), base=g.entries[e.entry];if(!base||base.kind==='reference')throw Error('Invalid shared verse');
-  const out={...base,meanings:{...base.meanings,...e.meanings}};
+  const out={...base,...(e.words?.length?{words:e.words}:{}),meanings:{...base.meanings,...e.meanings}};
   if(e.number&&e.number!==base.number){out.number=e.number;out.text=out.text.replace(numEnding,'').replace(/[।॥\s]+$/,'')+' ॥ '+e.number+' ॥'}
   return out;
  }
@@ -81,7 +91,7 @@
   const serial=++sequence; if(active!==id)opened.clear();active=id;
   const path=paths.get(id);for(const p of path.slice(0,-1))opened.add(p.id);
   const labels=path.map(n=>n.title);heading.textContent=labels.join(' · ');heading.lang=lang(labels[labels.length-1]);renderTree();
-  reading.replaceChildren(make('p','status','Loading…'));reading.setAttribute('aria-busy','true');
+  reading.replaceChildren(make('p','status','পাঠ আসছে…'));reading.setAttribute('aria-busy','true');
   try {
    const g=await group(id), entries=await Promise.all(g.entries.map(resolve));
    if(serial!==sequence)return;

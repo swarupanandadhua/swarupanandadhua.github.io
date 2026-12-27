@@ -106,3 +106,14 @@ body.reader-menu-open .reader-sidebar-backdrop {
 .reader-sidebar-backdrop[hidden] {
     display: none !important;
 }
+
+
+/* A single contents toggle works on desktop as well as mobile. */
+@media(min-width:761px){
+  .reader-page .reader-menu-button{display:inline-block}
+  body.reader-page.reader-sidebar-hidden .reader-sidebar{display:none}
+  body.reader-page.reader-sidebar-hidden .reader-main{
+    width:min(100%, var(--reader-main-max, 1100px));
+    margin-left:auto;margin-right:auto;
+  }
+}

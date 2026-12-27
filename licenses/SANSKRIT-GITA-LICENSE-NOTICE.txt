@@ -1,0 +1,56 @@
+SANSKRITI GITA ADDITIONS — SOURCE AND LICENCE NOTICE
+
+Ancient Sanskrit originals, converted into chapter-grouped JSON. No new Sanskrit verses invented. Original verse numbering preserved, minor punctuation and HTML formatting normalized only. Existing user-supplied master Sanskrit excerpts retained verbatim. All added lexical meanings are original study annotations (partial, exact whole-word lookup, not a complete contextual translation). Existing DCS-derived word divisions retain attribution as noted in original master license notices.
+
+devi_gita.json
+Complete Devī-gītā as embedded in Devībhāgavata Purāṇa skandha 7, chapters 31–40. All 508 printed verse numbers checked for continuity; original chapter numbers retained.
+Source: Sanskrit Wikisource contributors. Retrieved from Wikimedia Sanskrit Wikisource pages-articles multistream dump dated 2026-12-01. Text adapted and format reorganized under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Pinned page revisions:
+देवीभागवतपुराणम्/स्कन्धः ०७/अध्यायः ३१ — revision 76320: https://sa.wikisource.org/w/index.php?oldid=76320
+देवीभागवतपुराणम्/स्कन्धः ०७/अध्यायः ३२ — revision 76321: https://sa.wikisource.org/w/index.php?oldid=76321
+देवीभागवतपुराणम्/स्कन्धः ०७/अध्यायः ३३ — revision 76322: https://sa.wikisource.org/w/index.php?oldid=76322
+देवीभागवतपुराणम्/स्कन्धः ०७/अध्यायः ३४ — revision 76323: https://sa.wikisource.org/w/index.php?oldid=76323
+देवीभागवतपुराणम्/स्कन्धः ०७/अध्यायः ३५ — revision 76324: https://sa.wikisource.org/w/index.php?oldid=76324
+देवीभागवतपुराणम्/स्कन्धः ०७/अध्यायः ३६ — revision 76325: https://sa.wikisource.org/w/index.php?oldid=76325
+देवीभागवतपुराणम्/स्कन्धः ०७/अध्यायः ३७ — revision 76326: https://sa.wikisource.org/w/index.php?oldid=76326
+देवीभागवतपुराणम्/स्कन्धः ०७/अध्यायः ३८ — revision 332106: https://sa.wikisource.org/w/index.php?oldid=332106
+देवीभागवतपुराणम्/स्कन्धः ०७/अध्यायः ३९ — revision 76328: https://sa.wikisource.org/w/index.php?oldid=76328
+देवीभागवतपुराणम्/स्कन्धः ०७/अध्यायः ४० — revision 76329: https://sa.wikisource.org/w/index.php?oldid=76329
+
+guru_gita.json
+Complete three-chapter long Guru-gītā recension, 352 verses, continuous numbers 1–352. Sanskrit-only source page; separate Hindi commentary-bearing Witness was not used.
+Source: Sanskrit Wikisource contributors. Retrieved from Wikimedia Sanskrit Wikisource pages-articles multistream dump dated 2026-12-01. Text adapted and format reorganized under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Pinned page revisions:
+गुरु गीता — revision 37858: https://sa.wikisource.org/w/index.php?oldid=37858
+
+ishvara_gita.json
+Extracted verbatim from established master file purana/kurma/part-02.json, Uttara-bhāga chapters 1–11 (all eleven colophons confirm ईश्वरगीतासु), 494 verse records. Original master Sanskrit and existing annotation retained. Source transcription from Sanskrit Wikisource under CC BY-SA 4.0, as detailed in master licenses/PURANA-LICENSE-NOTICE.txt; source-derived DCS word divisions under CC BY 4.0. The original master license notice must accompany this excerpt.
+
+anu_gita.json
+Extracted verbatim from established master file epics/mahabharata/mahabharata_parva_14.json, Āśvamedhika-parva adhyāya 16–50 (35 chapter groups, 1066 verse records; chapter 16 is explicitly titled अनुगीता and chapter 51 begins कृष्णद्वारकाप्रस्थानम्, departure after conclusion of the dialogue). This follows the stored Sanskrit edition’s numbering, not Ganguli’s differing 16–51 section numbering. The original master EPICS-LICENSE-NOTICE.txt, including attribution to DCS (CC BY 4.0), must accompany this excerpt.
+
+rama_gita.json
+Complete Adhyātma Rāmāyaṇa Uttarakāṇḍa sarga 5 (Rāma-gītā), 62 numbered verses and colophon.
+Source: Sanskrit Wikisource contributors. Retrieved from Wikimedia Sanskrit Wikisource pages-articles multistream dump dated 2026-12-01. Text adapted and format reorganized under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Pinned page revisions:
+रामगीता — revision 47013: https://sa.wikisource.org/w/index.php?oldid=47013
+
+ganesha_gita.json
+Complete Gaṇeśa-gītā embedded in Gaṇeśapurāṇa Krīḍākhaṇḍa chapters 138–148, 413 verse records. Source omits printed numbers 3 in chapter 141 and 7 in chapter 146, but their two Sanskrit verse lines occur and are retained as unnumbered verse records. Source chapter and composite numbering retained; cumulative cross-chapter verse totals in parentheses not reproduced. No source numbers invented. Source colophons have original typographic errors and are retained.
+Source: Sanskrit Wikisource contributors. Retrieved from Wikimedia Sanskrit Wikisource pages-articles multistream dump dated 2026-12-01. Text adapted and format reorganized under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Pinned page revisions:
+गणेशपुराणम्/खण्डः २(क्रीडाखण्डम्)/अध्यायाः १३६-१४० — revision 314350: https://sa.wikisource.org/w/index.php?oldid=314350
+गणेशपुराणम्/खण्डः २(क्रीडाखण्डम्)/अध्यायाः १४१-१४५ — revision 314387: https://sa.wikisource.org/w/index.php?oldid=314387
+गणेशपुराणम्/खण्डः २(क्रीडाखण्डम्)/अध्यायाः १४६-१५० — revision 314497: https://sa.wikisource.org/w/index.php?oldid=314497
+
+ribhu_gita.json
+Complete short four-chapter Ribhu-gītā in the Guru-Jñāna-Vāsiṣṭha / Tattvanārāyaṇa recension, 346 numbered verses; edition’s final colophon expressly states text is complete. This is not the longer Śivarahasya Ribhu-gītā (not reproduced).
+Source: Sanskrit Wikisource contributors. Retrieved from Wikimedia Sanskrit Wikisource pages-articles multistream dump dated 2026-12-01. Text adapted and format reorganized under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Pinned page revisions:
+ऋभुगीता १ — revision 46985: https://sa.wikisource.org/w/index.php?oldid=46985
+ऋभुगीता २ — revision 46987: https://sa.wikisource.org/w/index.php?oldid=46987
+ऋभुगीता ३ — revision 46989: https://sa.wikisource.org/w/index.php?oldid=46989
+ऋभुगीता ४ — revision 46991: https://sa.wikisource.org/w/index.php?oldid=46991
+
+Not added: Vibhīṣaṇa-gītā, whose original Tulsidas text is Awadhi, not Sanskrit; not suitable for Sanskrit-only collection. No modern translation used. The five externally sourced texts have exact source verse-number coverage audited; they are contributor transcriptions, not a fresh critical edition, and typographical variants can remain.
+
+STANDALONE BHAGAVAD GITA MEANINGS AND TEXT REPAIRS
+
+Bengali historical translation: Jagadish Chandra Ghosh (1872–1958), Śrīgītā, first edition 1925. Historical Bengali translation sourced from https://vedanta.bd/scriptures/bhagavad-gita/1 through /18; attribution and rights statement https://vedanta.bd/en/sources; first-edition and author evidence at https://bengali-gita.blogspot.com/p/1-2-3-3.html. Only matched Sanskrit verse text and explicitly attributed Bengali verse translations are incorporated; no modern commentary or English translation copied. Exact whole-verse Sanskrit verification, with reversible orthographic normalizations, against master Mahabharata and/or directly against the historical source witness. Combined translations cover complete matched contiguous ranges and are shown once with the historical range label. 564 standalone single entries inherited from the verified Mahabharata Bengali work (including its separately authored study translations), 26 combined range labels covering 60 verses, and another 17 exact historical single-verse matches. 59 further Bengali meanings were independently authored for the actual standalone Sanskrit variants and repaired text. The 59 include the explicit combined study meaning for the original 5.8–9 single display block. All 700 existing display records covered by 666 displayed translation fields.
+
+The text-repair patch restores 12 unequivocally truncated first halves (the original standalone sandhi-vicched was complete for each, independently supported by complete Sanskrit witnesses), removes Latin variant markup in 2.64 and 8.7, preserves legitimate primary readings, and maintains the existing numbered display-record count. Exact old and new texts and source rationale are recorded in GITA-TEXT-REPAIR-QA.json. The standalone recension retains the original combined 5.8–9 display record and its additional Arjuna 13.1 verse; 700 display records contain 701 printed verse labels. No legitimate variant removed or renumbered.

@@ -60,3 +60,7 @@ body.veda-reader{margin:0;--reader-sidebar-width:290px;--reader-main-max:1440px;
 .veda-main #chapter-title{font-size:clamp(1.35rem,2.2vw,1.9rem);overflow-wrap:anywhere}
 
 .veda-main #chapter-title:focus{outline:none}
+
+.veda-entries .words{white-space:normal;word-break:normal}.veda-entries .word-gloss{font-weight:400}.veda-entries .partial-words{background:transparent;padding:0 12px;font-size:.94rem;margin-top:4px}
+
+.veda-entries .words .partial-label{display:block;color:#466482;font-size:.78rem;font-weight:700;margin-bottom:4px}.veda-entries .words.partial-words{background:#eef4f9;padding:8px 12px}

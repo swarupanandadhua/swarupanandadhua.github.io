@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ashtadhyayi",
+    "source": "https://github.com/ambuda-org/vidyut/blob/main/vidyut-prakriya/data/sutrapatha.tsv",
+    "license": "MIT",
+    "notes": "Pāṇini sūtrapāṭha, supplied via ashtadhyayi.com by permission as documented in Vidyut data/README.md. Transliterated to Devanagari; 3983 numbered records, all 32 pādas.",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "permissionEvidence": "https://github.com/ambuda-org/vidyut/blob/main/vidyut-prakriya/data/README.md",
+    "credit": "ashtadhyayi.com and Vidyut data contributors"
+  },
+  {
+    "id": "dhatupatha",
+    "source": "https://github.com/ambuda-org/vidyut/blob/main/vidyut-prakriya/data/dhatupatha.tsv",
+    "license": "MIT",
+    "notes": "Vidyut/ashtadhyayi.com comprehensive traditional root list, a superset from five sources (Siddhāntakaumudī, Bṛhaddhātukusumākara, Mādhavīyadhātuvṛtti, Kṣīrataraṅgiṇī, Dhātupradīpa); source accents partly assigned mechanically. 30 placeholder rows excluded. Source root senses are Sanskrit, not Hindi glosses. Source numbering retained without zero-padding; original source punctuation normalized.",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "permissionEvidence": "https://github.com/ambuda-org/vidyut/blob/main/vidyut-prakriya/data/README.md",
+    "credit": "ashtadhyayi.com and Vidyut data contributors"
+  },
+  {
+    "id": "laghu-siddhanta-kaumudi",
+    "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_varadarAja-laghusiddhAntakaumudI.xml",
+    "license": "CC BY-NC-SA 4.0",
+    "notes": "Varadarāja; e-text contributed by the Sansknet Project, GRETIL version 2020-07-31. Source numbering has gaps and repeats (including 374 skipped and 748 twice); source final numbered sūtra 1279. Converted IAST to Devanagari and headings to groups; includes original explanations.",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "Göttingen Register of Electronic Texts in Indian Languages (GRETIL), SUB Göttingen; original contributor(s) as listed in source notes",
+    "reuse": "Noncommercial use only; adaptations licensed under CC BY-NC-SA 4.0."
+  },
+  {
+    "id": "amarakosha",
+    "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_amarasiMha-nAmaliGgAnuzAsana.xml",
+    "license": "CC BY-NC-SA 4.0",
+    "notes": "Amarasiṃha; source contributors Avinash Sathaye and Pramod SV Ganesan, GRETIL 2020-07-31. Noncommercial personal reading; all three kāṇḍas. Original source number identifies individual half-verses, not complete couplets; English topical headings excluded. Sanskrit transcription converted to Devanagari. Removed exactly repeated source-number/half-line records and two numbered editorial statistics; corrected legacy repha encoding and verified तितउः against Sanskrit Wikisource. Varga grouping follows actual content; source half-line labels retained even if the source used an erroneous varga number.",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "Göttingen Register of Electronic Texts in Indian Languages (GRETIL), SUB Göttingen; original contributor(s) as listed in source notes",
+    "reuse": "Noncommercial use only; adaptations licensed under CC BY-NC-SA 4.0."
+  }
+]

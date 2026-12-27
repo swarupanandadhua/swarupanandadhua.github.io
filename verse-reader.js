@@ -1,263 +1,118 @@
-/* Shared renderer: all text and study fields come from versioned JSON. */
-window.SiteVerseReader = (() => {
-    const node = (tag, className, value) => {
-        const element = document.createElement(tag);
-        if (className) element.className = className;
-        if (value != null) element.textContent = value;
-        return element;
-    };
-    const asText = value => typeof value === 'string' ? value : Array.isArray(value) ? value.join('\n') : '';
-    const labels = {
-        en: {hindi:'Hindi meaning', bengali:'Bengali meaning', english:'English meaning', gloss:'Word meanings (शब्दार्थ)', source:'Glossary source', variant:'Variant reading'},
-        bn: {hindi:'হিন্দি অর্থ', bengali:'বাংলা অর্থ', english:'English meaning', gloss:'শব্দার্থ · Word meanings', source:'শব্দার্থের উৎস', variant:'পাঠান্তর'}
-    };
-    function external(url, label, className) {
-        if (typeof url !== 'string' || !/^https?:\/\//i.test(url)) return null;
-        const a = node('a', className, label);
-        a.href = url;
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
-        return a;
+/* Sanskrit library reader for the legacy and normalized verse JSON formats. */
+(() => {
+  'use strict';
+  const root=document.querySelector('[data-verse-reader]');if(!root)return;
+  const ui=window.SiteReaderUI,sidebar=document.getElementById('chapter-sidebar'),button=document.getElementById('menu-button'),drawer=ui.initSidebar(sidebar,button);
+  const nav=sidebar.querySelector('[data-books]'),body=root.querySelector('[data-entries]'),title=root.querySelector('[data-title]'),subtitle=root.querySelector('[data-subtitle]'),search=document.getElementById('text-query');
+  const configs=new Map(),categories=[],cache=new Map();let ticket=0;
+  const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=String(text);if(cls)n.className=cls;return n};
+  const asText=v=>typeof v==='string'?v:Array.isArray(v)?v.join('\n'):'';
+  const valid=d=>Array.isArray(d?.groups)&&d.groups.length>0&&d.groups.every(g=>typeof g.id==='string'&&typeof g.title==='string'&&Array.isArray(g.entries)&&g.entries.every(e=>typeof e.text==='string'));
+  const devanagari=v=>String(v).replace(/[0-9]/g,x=>'०१२३४५६७८९'[Number(x)]);
+  const language=v=>/[\u0980-\u09FF]/.test(v)?'bn':/[\u0900-\u097F]/.test(v)?'hi':'';
+  function meaning(e){
+    for(const [code,value] of [['bn',e.meanings?.bn||e.meaning_bn],['hi',e.meanings?.hi||e.meaning_hi]]){
+      if(asText(value).trim())return [code,asText(value)];
     }
-    function wordPairs(value) {
-        if (Array.isArray(value)) return value.map(item => {
-            if (Array.isArray(item)) return item;
-            return [item?.word ?? item?.sanskrit ?? item?.term,
-                item?.meaning ?? item?.meaning_bn ?? item?.meaning_hi ?? item?.meaning_en];
-        }).filter(([word]) => typeof word === 'string' && word.trim());
-        if (value && typeof value === 'object') return Object.entries(value);
-        return [];
+    return null;
+  }
+  function pairs(e){
+    if(Array.isArray(e.words)&&e.words.length)return e.words.map(x=>({word:x.word,meaning:x.meanings?.bn||x.meanings?.hi||''})).filter(x=>x.word);
+    if(Array.isArray(e.word_meanings))return e.word_meanings.flatMap(x=>{
+      if(Array.isArray(x)){const [word,meaning]=x;return language(String(meaning||''))?[{word,meaning}]:[]}
+      const word=x?.word||x?.sanskrit,meaning=x?.meaning_bn||x?.meaning_hi||x?.meaning||'';return word&&language(String(meaning))?[{word,meaning}]:[];
+    });
+    return [];
+  }
+  function card(e){
+    if(e.kind==='heading'){const h=el('h2',e.text.trim(),'sv-entry-heading');h.lang='sa';return h}
+    const article=el('article',null,'sv-verse '+(e.kind==='verse'?'sv-verse-entry':'sv-text-entry'));
+    const original=el('p',e.text.trim(),'sv-original');original.lang='sa';
+    // Keep the original text intact and put separate verse metadata at its end only when needed.
+    if(e.kind==='verse'&&e.number!=null&&!/[०-९0-9][०-९0-9.\-]*\s*[॥।]?\s*$/.test(e.text.trim())){
+      original.append(document.createTextNode(' '+(e.verse_marker||'॥ '+devanagari(e.number)+' ॥')));
     }
-    function card(entry, options = {}) {
-        const heading = entry.kind === 'heading';
-        const isVerse = entry.kind === 'verse';
-        const lang = options.locale === 'bn' ? labels.bn : labels.en;
-        if (heading) {
-            const headingNode = node('h4', 'sv-entry-heading', entry.text);
-            headingNode.lang = entry.lang || 'sa';
-            return headingNode;
-        }
-        const article = node('article', `sv-verse verse-card sv-${isVerse ? 'verse-entry' : 'text-entry'}`);
-        const pairs = wordPairs(entry.word_meanings);
-        const meaningKeys = ['meaning_hi', 'meaning_bn', 'meaning_en'];
-        if (meaningKeys.some(k => asText(entry[k]).trim()) || pairs.length || asText(entry.word_meanings).trim() && typeof entry.word_meanings === 'string') {
-            article.setAttribute('data-verse-with-meaning', '');
-        }
-        const label = entry.label || entry.heading || (options.showNumber !== false && entry.number != null ? entry.number : '');
-        if (label !== '') article.append(node('p', 'sv-entry-label', String(label)));
-        const text = node('p', 'sv-original verse-text sanskrit-text', entry.text ?? '');
-        text.lang = entry.lang || 'sa';
-        article.append(text);
-        if (entry.note) article.append(node('p', 'sv-note', entry.note));
-        if (entry.iast && options.showIAST !== false) {
-            const script = node('details', 'sv-gloss');
-            script.append(node('summary', '', 'IAST'), node('p', 'sv-annotation', entry.iast));
-            article.append(script);
-        }
-        const split = asText(entry.sandhi_vicched);
-        const anvaya = asText(entry.anvaya);
-        const ask = options.ask === 'always' && isVerse || options.ask === 'split' && (split.trim() || anvaya.trim());
-        if (split.trim() || anvaya.trim() || ask) {
-            const prompt = [
-                `Give the word-by-word meaning in Bengali of this Sanskrit verse${options.work ? ' from ' + options.work : ''}.`,
-                'For every word in order, give the grammatical form, sandhi split where applicable, and meaning. Then give the literal translation and overall meaning.',
-                'Original Sanskrit verse:\n' + entry.text,
-                split.trim() && 'Supplied sandhi-vicched:\n' + split,
-                anvaya.trim() && 'Supplied anvaya:\n' + anvaya,
-                pairs.length && 'Supplied glosses:\n' + pairs.map(pair => pair.join(': ')).join('\n')
-            ].filter(Boolean).join('\n\n');
-            const block = ask
-                ? external('https://chatgpt.com/?q=' + encodeURIComponent(prompt), '', 'sv-study sv-study-link')
-                : node('div', 'sv-study');
-            if (!split.trim() && !anvaya.trim()) block.append(node('span', 'sv-entry-label', 'Ask ChatGPT for word-by-word meaning'));
-            for (const [name, value] of [['Sandhi-vicched', split], ['Anvaya', anvaya]]) {
-                if (!value.trim()) continue;
-                block.append(node('span', 'sv-entry-label', ask ? name + ' · Ask for word-by-word meaning' : name));
-                if (name === 'Sandhi-vicched' && entry.sandhi_preamble) {
-                    const p = node('span','sv-annotation',entry.sandhi_preamble); p.lang = 'sa'; block.append(p);
-                }
-                const p = node('span','sv-annotation',value); p.lang = 'sa'; block.append(p);
-            }
-            article.append(block);
-        }
-        if (entry.variant || entry.variants?.length || entry.curated_text_variant) {
-            const variation = node('p', 'sv-note sv-annotation', lang.variant + ': ' + asText(entry.variant || entry.variants || entry.curated_text_variant));
-            article.append(variation);
-        }
-        for (const [key, code, title] of [['meaning_hi','hi',lang.hindi],['meaning_bn','bn',entry.bhabarthaLabel || lang.bengali],['meaning_en','en',lang.english]]) {
-            const meaning = asText(entry[key]);
-            if (!meaning.trim()) continue;
-            const section = node('section', 'sv-meaning');
-            section.lang = code;
-            const body = node('p','sv-annotation',meaning);
-            body.setAttribute(`data-${{hi:'hindi',bn:'bengali',en:'english'}[code]}-meaning`,'');
-            section.append(node('p', 'sv-entry-label', title), body);
-            article.append(section);
-        }
-        if (pairs.length || typeof entry.word_meanings === 'string' && entry.word_meanings.trim()) {
-            const details = node('details', 'sv-gloss');
-            details.setAttribute('data-word-meanings','');
-            if (options.openGloss) details.open = true;
-            details.append(node('summary', '', lang.gloss));
-            if (pairs.length) {
-                const list = node('dl', 'sv-word-list');
-                for (const [word, meaning] of pairs) {
-                    const term = node('dt','',word); term.lang = 'sa';
-                    list.append(term, node('dd','',meaning ?? ''));
-                }
-                details.append(list);
-            } else details.append(node('p', 'sv-annotation', entry.word_meanings));
-            const source = !options.hideSources && external(entry.word_meanings_source, lang.source, 'sv-source');
-            if (source) details.append(source);
-            article.append(details);
-        }
-        if (Array.isArray(entry.symbolNotes) && entry.symbolNotes.length) {
-            const list = node('ul','sv-symbols');
-            for (const item of entry.symbolNotes) list.append(node('li','',`${item.symbol} — ${item.meaning}`));
-            article.append(list);
-        }
-        if (entry.philosophical) {
-            const section = node('section','sv-meaning');
-            if (entry.philosophicalTitle) section.append(node('p','sv-entry-label',entry.philosophicalTitle));
-            section.append(node('p','sv-annotation',entry.philosophical));
-            article.append(section);
-        }
-        const source = !options.hideSources && external(entry.source_url || entry.reference_url, options.locale === 'bn' ? 'পাঠের উৎস' : 'Text source', 'sv-source');
-        if (source) article.append(source);
-        return article;
+    article.append(original);
+    const split=asText(e.sandhi_vicched).trim(),anvaya=asText(e.anvaya).trim(),words=pairs(e);
+    if(words.length&&e.wordDivision!==false){
+      const p=el('p',null,'sv-study sv-inline-words');
+      words.forEach(({word,meaning:m},i)=>{
+        if(i)p.append(document.createTextNode(' '));const term=el('span',word,'sv-word');term.lang='sa';p.append(term);
+        if(m){const gloss=el('span',' ('+m+')','sv-word-meaning');gloss.lang=language(m)||'bn';p.append(gloss)}
+      });article.append(p);
+    }else{
+      for(const [value,cls] of [[split,'sv-study'],[anvaya,'sv-study']])if(value){const p=el('p',value,cls);p.lang='sa';article.append(p)}
+      if(words.length){const p=el('p',null,'sv-study sv-inline-words');p.append(el('span','শব্দার্থ','sv-entry-label'));words.forEach(({word,meaning:m},i)=>{if(i)p.append(document.createTextNode(' '));p.append(el('span',word));if(m)p.append(el('span',' ('+m+')','sv-word-meaning'))});article.append(p)}
     }
-    const validGroup = g => g && typeof g.id === 'string' && typeof g.title === 'string' && Array.isArray(g.entries) &&
-        g.entries.every(e => e && typeof e.text === 'string' && typeof e.kind === 'string');
-    const validText = d => d?.version === 1 && Array.isArray(d.groups) && d.groups.length > 0 && d.groups.every(validGroup);
-    const queryText = e => [e.text,e.number,e.note,e.iast,e.meaning_hi,e.meaning_bn,e.meaning_en,e.sandhi_vicched,e.anvaya,
-        ...wordPairs(e.word_meanings).flat()].join(' ').normalize('NFC').toLocaleLowerCase();
-
-    function mount(root) {
-        const sidebar = document.getElementById('chapter-sidebar');
-        const menu = SiteReaderUI.initSidebar(sidebar, document.getElementById('menu-button'));
-        const nav = sidebar.querySelector('[data-books]');
-        const body = root.querySelector('[data-entries]');
-        const title = root.querySelector('[data-title]');
-        const subtitle = root.querySelector('[data-subtitle]');
-        const count = root.querySelector('[data-count]');
-        const search = root.querySelector('[data-search]');
-        const prev = root.querySelector('[data-prev]'), next = root.querySelector('[data-next]');
-        const configs = new Map();
-        const cache = new Map();
-        let active = null, ticket = 0;
-        const setPosition = (book, id) => {
-            const hash = '#' + new URLSearchParams({book, group:id});
-            if (location.hash !== hash) history.pushState(null, '', hash);
-        };
-        const bounds = () => {
-            const bookIds = [...configs.keys()];
-            const i = active ? bookIds.indexOf(active.book.id) : -1;
-            prev.disabled = !active || active.index === 0 && i === 0;
-            next.disabled = !active || active.index === active.data.groups.length - 1 && i === bookIds.length - 1;
-        };
-        function render() {
-            if (!active) return;
-            const {book, group, data} = active;
-            const q = search.value.trim().normalize('NFC').toLocaleLowerCase();
-            const entries = q ? group.entries.filter(e => queryText(e).includes(q)) : group.entries;
-            const fragment = document.createDocumentFragment();
-            if (!q) {
-                const source = external(group.source_url || data.source_url, 'Section source', 'sv-source');
-                if (source) fragment.append(source);
-                if (group.source_note) fragment.append(node('p','sv-note',group.source_note));
-                if (group.source_license) fragment.append(node('p','sv-note',group.source_license));
-                for (const [lang,key,label] of [['hi','overall_meaning_hi','समग्र भावार्थ'],['bn','overall_meaning_bn','সারার্থ'],['en','overall_meaning_en','Section meaning']]) {
-                    if (!group[key]) continue;
-                    const note = node('div','sv-meaning');
-                    note.lang = lang;
-                    note.append(node('p','sv-entry-label',label),node('p','sv-annotation',group[key]));
-                    fragment.append(note);
-                }
-                if (group.note) fragment.append(node('p','sv-note',group.note));
-            }
-            for (const e of entries) fragment.append(card(e,{work:book.name || book.label, ask: book.ask || root.dataset.ask, showNumber: book.number !== false}));
-            body.replaceChildren(fragment);
-            if (!entries.length) SiteReaderUI.renderStatus(body, q ? 'No matching text in this section.' : 'Text not available for this section.');
-            const verses = entries.filter(e => e.kind === 'verse').length;
-            count.textContent = verses ? `${verses.toLocaleString()} ${verses === 1 ? 'verse' : 'verses'}` : '';
+    const m=meaning(e);
+    if(m){const section=el('div',null,'sv-meaning');section.lang=m[0];section.append(el('span',m[0]==='bn'?'বাংলা অর্থ':'हिन्दी अर्थ','sv-entry-label'),el('p',m[1],'sv-annotation'));article.append(section)}
+    return article;
+  }
+  function setHash(book,group){
+    const h='#'+new URLSearchParams({book,group});
+    if(location.hash!==h)history.pushState(null,'',h);
+  }
+  async function open(book,id,{update=false,focus=false}={}){
+    const request=++ticket,config=configs.get(book.id);body.setAttribute('aria-busy','true');title.textContent=book.label;subtitle.textContent='';ui.renderStatus(body,'Loading text…');
+    try{
+      if(!cache.has(book.id))cache.set(book.id,ui.loadJson(book.file,valid).catch(e=>{cache.delete(book.id);throw e}));
+      const data=await cache.get(book.id);if(ticket!==request)return;
+      const group=data.groups.find(g=>g.id===id)||data.groups[0];
+      if(!config.list.firstChild){
+        const n=new Map();
+        for(const g of data.groups){const name=g.title.split(' · ')[0];if(g.title.includes(' · '))n.set(name,(n.get(name)||0)+1)}
+        const parts=new Map();
+        for(const g of data.groups){
+          const [name,...rest]=g.title.split(' · ');let container=config.list;let label=g.title;
+          if(rest.length&&n.get(name)>1){
+            if(!parts.has(name)){const part=el('details',null,'sv-part'),summary=el('summary',name,'sv-part-label'),list=el('div',null,'sv-chapter-list');part.append(summary,list);config.list.append(part);parts.set(name,list)}
+            container=parts.get(name);label=rest.join(' · ');
+          }
+          const b=el('button',label,'sv-chapter-button');b.type='button';b.dataset.group=g.id;b.lang='sa';b.addEventListener('click',()=>open(book,g.id,{update:true,focus:true}));container.append(b)
         }
-        async function open(book, id, {changeURL = false, focus = false, last = false} = {}) {
-            const request = ++ticket;
-            active = null; bounds(); search.disabled = true; search.value = ''; count.textContent = '';
-            title.textContent = book.label; subtitle.textContent = '';
-            SiteReaderUI.renderStatus(body, 'Loading text…');
-            try {
-                if (!cache.has(book.id)) cache.set(book.id, SiteReaderUI.loadJson(book.file,validText).catch(error => {cache.delete(book.id); throw error;}));
-                const data = await cache.get(book.id);
-                if (request !== ticket) return;
-                const index = last ? data.groups.length - 1 : Math.max(0, data.groups.findIndex(g => g.id === id));
-                const group = data.groups[index];
-                active = {book, data, group, index};
-                const config = configs.get(book.id);
-                if (!config.list.firstChild) {
-                    for (const g of data.groups) {
-                        const b = node('button','sv-chapter-button',g.title);
-                        b.type = 'button'; b.lang = 'sa'; b.dataset.group = g.id;
-                        b.addEventListener('click', () => open(book,g.id,{changeURL:true, focus:true}));
-                        config.list.append(b);
-                    }
-                }
-                config.details.open = true;
-                SiteReaderUI.setCurrent(nav,'.sv-chapter-button', b => config.list.contains(b) && b.dataset.group === group.id);
-                title.textContent = group.title;
-                subtitle.textContent = book.label !== group.title ? book.label : '';
-                search.disabled = false;
-                if (changeURL) setPosition(book.id, group.id);
-                render(); bounds();
-                if (focus) {
-                    menu.close(); title.focus({preventScroll:true}); window.scrollTo({top:0,behavior:'instant'});
-                }
-            } catch (error) {
-                if (request !== ticket) return;
-                SiteReaderUI.renderStatus(body, location.protocol === 'file:' ? 'Chrome cannot fetch these JSON files from a file:// page. Open this site through a local HTTP server or GitHub Pages.' : error.message, {error:true});
-            }
-        }
-        function navigate(delta) {
-            if (!active) return;
-            const {book, data, index} = active;
-            const id = data.groups[index + delta]?.id;
-            if (id) { open(book,id,{changeURL:true, focus:true}); return; }
-            const ids = [...configs.keys()];
-            const adjacent = configs.get(ids[ids.indexOf(book.id) + delta])?.book;
-            if (adjacent) open(adjacent,null,{changeURL:true, focus:true,last:delta < 0});
-        }
-        function fromHash() {
-            const params = new URLSearchParams(location.hash.slice(1));
-            const config = configs.get(params.get('book')) || configs.values().next().value;
-            if (config) open(config.book,params.get('group'));
-        }
-        search.addEventListener('input',render);
-        prev.addEventListener('click',()=>navigate(-1));
-        next.addEventListener('click',()=>navigate(1));
-        window.addEventListener('hashchange',fromHash);
-        SiteReaderUI.loadJson(root.dataset.verseReader, d => Array.isArray(d?.books) && d.books.length > 0).then(data => {
-            for (const book of data.books) {
-                const details = node('details','sv-book');
-                const summary = node('summary','sv-book-label',book.label);
-                summary.lang = 'sa';
-                const list = node('div','sv-chapter-list');
-                details.append(summary,list); nav.append(details);
-                configs.set(book.id,{book,details,list});
-                summary.addEventListener('click', event => {
-                    if (details.open || list.firstChild) return;
-                    event.preventDefault();
-                    details.open = true;
-                    open(book,null,{changeURL:true});
-                });
-            }
-            if (data.note) {
-                const intro = root.querySelector('[data-reader-note]');
-                intro.textContent = data.note; intro.hidden = false;
-            }
-            fromHash();
-        }).catch(error => SiteReaderUI.renderStatus(body, location.protocol==='file:' ? 'Open the site through a local HTTP server or GitHub Pages so Chrome can load the JSON.' : error.message, {error:true}));
+      }
+      config.category.open=true;config.details.open=true;
+      ui.setCurrent(nav,'.sv-chapter-button',b=>config.list.contains(b)&&b.dataset.group===group.id);const part=config.list.querySelector('[aria-current=page]')?.closest('.sv-part');if(part)part.open=true;
+      title.textContent=group.title;subtitle.textContent=book.label!==group.title?book.label:'';
+      document.title=book.label+' · '+group.title+' | Sanskriti';
+      const fragment=document.createDocumentFragment();
+      for(const e of group.entries)if(e.text.trim())fragment.append(card(e));
+      body.replaceChildren(fragment);body.dataset.current=book.id+'/'+group.id;body.setAttribute('aria-busy','false');if(!group.entries.length)ui.renderStatus(body,'Text unavailable in this section.');
+      if(update)setHash(book.id,group.id);
+      if(focus){drawer.close();title.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'})}
+    }catch(e){if(ticket===request){body.setAttribute('aria-busy','false');ui.renderStatus(body,'Could not load this text. '+e.message,{error:true})}}
+  }
+  function resolve(){
+    const p=new URLSearchParams(location.hash.slice(1));const exact=configs.get(p.get('book'));
+    const group=categories.find(x=>x.id===p.get('category'));
+    const config=exact||group?.books[0]||configs.values().next().value;
+    if(config)open(config.book,p.get('group'));
+  }
+  function build(data){
+    for(const c of data.categories){
+      const details=el('details',null,'sv-category'),summary=el('summary',c.label,'sv-category-label');summary.lang='sa';details.append(summary);nav.append(details);
+      const list=el('div',null,'sv-category-books');details.append(list);
+      const cat={id:c.id,details,books:[],links:[]};categories.push(cat);
+      for(const b of c.books||[]){
+        if(configs.has(b.id))throw Error('Duplicate text identifier: '+b.id);
+        const book=el('details',null,'sv-book'),s=el('summary',b.label,'sv-book-label');s.lang='sa';const chapters=el('div',null,'sv-chapter-list');book.append(s,chapters);list.append(book);
+        const config={book:b,category:details,details:book,list:chapters};configs.set(b.id,config);cat.books.push(config);
+        s.addEventListener('click',event=>{if(book.open||chapters.firstChild)return;event.preventDefault();book.open=true;open(b,null,{update:true})});
+      }
+      for(const link of c.links||[]){const a=el('a',link.label,'sv-extra-link');a.href=link.file;list.append(a);cat.links.push(a)}
     }
-    return {card, validText, mount};
+    resolve();
+  }
+  function filter(){
+    const q=search.value.trim().normalize('NFKC').toLowerCase();
+    for(const c of categories){
+      let n=0;for(const b of c.books){const data=b.book;b.details.hidden=![data.id.replace(/[_-]/g," "),data.name,data.label,c.details.querySelector('summary').textContent].join(' ').normalize('NFKC').toLowerCase().includes(q);if(!b.details.hidden)n++}
+      for(const a of c.links){a.hidden=!a.textContent.toLowerCase().includes(q);if(!a.hidden)n++}
+      c.details.hidden=n===0;if(q&&n)c.details.open=true;
+    }
+  }
+  search?.addEventListener('input',filter);
+  window.addEventListener('hashchange',resolve);
+  window.addEventListener('popstate',resolve);
+  ui.loadJson(root.dataset.verseReader,d=>Array.isArray(d?.categories)).then(build).catch(e=>ui.renderStatus(body,e.message,{error:true}));
 })();
-const verseReaderMount = document.querySelector('[data-verse-reader]');
-if (verseReaderMount) SiteVerseReader.mount(verseReaderMount);

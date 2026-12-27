@@ -1,0 +1,9 @@
+.modern-page .modern-text .passage + .passage{margin-top:0.85em}
+.modern-page .text-credit{font-size:.83rem;color:var(--site-muted);margin:14px 0}
+.modern-page .publication{padding:18px;border:1px solid var(--site-border);border-radius:10px;background:var(--site-surface)}
+.modern-page .publication a{display:inline-block;padding:8px 12px;border-radius:6px;background:var(--site-navy);color:white;text-decoration:none}
+.modern-page .publication p{margin:0 0 12px}
+.modern-page .modern-group{margin-bottom:12px}
+.modern-page .modern-group h3{font-size:.95rem;margin:8px 5px;color:#dce7f7}
+
+.modern-page .modern-text .passage{white-space:pre-wrap;overflow-wrap:anywhere}

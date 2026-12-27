@@ -1,58 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sanskriti</title>
-
-    <link rel="stylesheet" href="site-theme.css">
-    <link rel="stylesheet" href="site-header.css">
-    <link rel="stylesheet" href="home.css">
-    <script src="site-header.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Sanskriti: Sanskrit scriptures, Bengali literature and NEET study resources.">
+  <title>Sanskriti · Library & Study</title>
+  <link rel="stylesheet" href="site-theme.css">
+  <link rel="stylesheet" href="site-header.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="site-header.js" defer></script>
 </head>
 <body class="home-page">
-    <div data-site-header></div>
-    
-    <main class="home-main">
-    <section class="home-section" id="hero">
-    <header>
-        <h1>Discover the Path of Spirituality</h1>
-        <p>Free books, videos, music, and worship essentials for your spiritual journey.</p>
+  <div data-site-header></div>
+  <main class="home-main">
+    <header class="home-intro">
+      <p class="home-kicker">संस्कृतिः · সংস্কৃতি</p>
+      <h1>Library &amp; study</h1>
+      <p>Explore sacred texts, Sanskrit learning, Bengali literature, and NEET study materials.</p>
+      <div class="library-search">
+        <label for="library-search">Find a collection</label>
+        <input id="library-search" type="search" placeholder="Search collections, e.g. Veda, Tagore or Physics" autocomplete="off">
+        <p id="library-status" role="status" aria-live="polite"></p>
+      </div>
     </header>
-    <a href="#read" class="btn">Explore Now</a>
-    </section>
-
-
-    
-
-    
-    <section class="home-section" id="read">
-        <h2>Read and study</h2>
-        <ul class="home-links">
-            <li><a href="veda/veda.html">Vedas and Upanishads</a></li>
-            <li><a href="epics/ramayana.html">Ramayana</a></li>
-            <li><a href="epics/mahabharata.html">Mahabharata</a></li>
-            <li><a href="purana/agni_purana/agni_purana.html">Agni Purana</a></li>
-            <li><a href="purana/brahma_purana/brahma_purana.html">Brahma Purana</a></li>
-            <li><a href="purana/garuda_purana/garuda_purana.html">Garuda Purana</a></li>
-            <li><a href="purana/shrimad_bhagavadam/shrimad_bhagavadam.html">Shrimad Bhagavadam</a></li>
-            <li><a href="gita/gita.html">Gita collection</a></li>
-            <li><a href="yoga/yoga.html">Yoga texts</a></li>
-            <li><a href="sanskrit/shri_parashurama_kalpasutram.html">Shri Parashurama Kalpasutram</a></li>
-            <li><a href="sanskrit/kautilya_artha_shastra.html">Kautilya Artha Shastra</a></li>
-            <li><a href="sanskrit/manu_smriti.html">Manu Smriti</a></li>
-        </ul>
-    </section>
-    <section class="home-section" id="music">
-        <h2>Devotional Music</h2>
-        <p>Explore devotional chants and songs, and play videos without leaving Sanskriti.</p>
-        <a href="music.html" class="btn">Browse devotional music</a>
-    </section>
-    </main>
-
-    
-    <footer>
-        <p>&copy; 2025 Sanskriti. All rights reserved.</p>
-    </footer>
+    <div class="library-grid" data-site-library></div>
+    <noscript><p>Enable JavaScript to browse the library. The texts are stored locally as JSON.</p></noscript>
+  </main>
 </body>
 </html>

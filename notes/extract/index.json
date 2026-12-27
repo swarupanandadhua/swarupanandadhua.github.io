@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "subjects": [
+    {
+      "id": "biology",
+      "file": "extract/biology.json"
+    },
+    {
+      "id": "chemistry",
+      "file": "extract/chemistry.json"
+    }
+  ]
+}

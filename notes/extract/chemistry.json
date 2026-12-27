@@ -1,0 +1,176 @@
+{
+  "subject": "Chemistry",
+  "chapters": [
+    {
+      "id": "chem-11-01",
+      "class": 11,
+      "number": 1,
+      "title": "Some Basic Concepts of Chemistry",
+      "group": "Physical",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-11-02",
+      "class": 11,
+      "number": 2,
+      "title": "Structure of Atom",
+      "group": "Physical",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-11-03",
+      "class": 11,
+      "number": 3,
+      "title": "Classification of Elements and Periodicity in Properties",
+      "group": "Inorganic",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-11-04",
+      "class": 11,
+      "number": 4,
+      "title": "Chemical Bonding and Molecular Structure",
+      "group": "Inorganic",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-11-05",
+      "class": 11,
+      "number": 5,
+      "title": "Thermodynamics",
+      "group": "Physical",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-11-06",
+      "class": 11,
+      "number": 6,
+      "title": "Equilibrium",
+      "group": "Physical",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-11-07",
+      "class": 11,
+      "number": 7,
+      "title": "Redox Reactions",
+      "group": "Physical",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-11-08",
+      "class": 11,
+      "number": 8,
+      "title": "Organic Chemistry \u2013 Some Basic Principles and Techniques",
+      "group": "Organic",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-11-09",
+      "class": 11,
+      "number": 9,
+      "title": "Hydrocarbons",
+      "group": "Organic",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-12-01",
+      "class": 12,
+      "number": 1,
+      "title": "Solutions",
+      "group": "Physical",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-12-02",
+      "class": 12,
+      "number": 2,
+      "title": "Electrochemistry",
+      "group": "Physical",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-12-03",
+      "class": 12,
+      "number": 3,
+      "title": "Chemical Kinetics",
+      "group": "Physical",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-12-04",
+      "class": 12,
+      "number": 4,
+      "title": "The d- and f-Block Elements",
+      "group": "Inorganic",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-12-05",
+      "class": 12,
+      "number": 5,
+      "title": "Coordination Compounds",
+      "group": "Inorganic",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-12-06",
+      "class": 12,
+      "number": 6,
+      "title": "Haloalkanes and Haloarenes",
+      "group": "Organic",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-12-07",
+      "class": 12,
+      "number": 7,
+      "title": "Alcohols, Phenols and Ethers",
+      "group": "Organic",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-12-08",
+      "class": 12,
+      "number": 8,
+      "title": "Aldehydes, Ketones and Carboxylic Acids",
+      "group": "Organic",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-12-09",
+      "class": 12,
+      "number": 9,
+      "title": "Amines",
+      "group": "Organic",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    },
+    {
+      "id": "chem-12-10",
+      "class": 12,
+      "number": 10,
+      "title": "Biomolecules",
+      "group": "Organic",
+      "status": "awaiting_supplied_pdf",
+      "sections": []
+    }
+  ]
+}

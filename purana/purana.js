@@ -1,11 +1,5 @@
 (() => {
   "use strict";
-  const configs = [
-    {id:"agni",label:"अग्निपुराणम्"},
-    {id:"brahma",label:"ब्रह्मपुराणम्"},
-    {id:"garuda",label:"गरुडपुराणम्"},
-    {id:"bhagavata",label:"श्रीमद्भागवतम्"}
-  ];
   const nav=document.getElementById("purana-navigation");
   const title=document.getElementById("chapter-title");
   const content=document.getElementById("reading-text");
@@ -41,7 +35,13 @@
       }).catch(e=>{dataCache.delete(path);throw e;});
       dataCache.set(path,req);
     }
-    return dataCache.get(path);
+    const value=dataCache.get(path);
+    if(!path.endsWith('index.json')){
+      dataCache.delete(path);dataCache.set(path,value);
+      const files=[...dataCache.keys()].filter(x=>!x.endsWith('index.json'));
+      while(files.length>6)dataCache.delete(files.shift());
+    }
+    return value;
   }
   const key=(p,part,id)=>[p,part,id].join('/');
   const href=(p,part,id)=>'#'+[p,part,id].map(encodeURIComponent).join('/');
@@ -85,12 +85,31 @@
       const group=dom('details',undefined,'purana-node');group.dataset.purana=p.id;group.append(dom('summary',p.title));
       if(p.show_parts){
         const inner=dom('div',undefined,'part-list');
-        for(const part of p.parts){
+        function partDetails(part){
           const details=dom('details',undefined,'part-node');details.dataset.part=part.id;
           details.append(dom('summary',part.label),makeChapterList(p,[part]));
-          inner.append(details);
+          return details;
         }
-        accordion(inner,'part-node');group.append(inner);
+        if(p.parts.some(part=>part.section)){
+          const sections=new Map();
+          for(const part of p.parts){
+            const section=part.section||part.label;
+            if(!sections.has(section))sections.set(section,[]);
+            sections.get(section).push(part);
+          }
+          for(const [section,parts] of sections){
+            if(parts.length===1&&parts[0].label===section){
+              const details=partDetails(parts[0]);details.classList.add('section-node');inner.append(details);
+            }else{
+              const sectionNode=dom('details',undefined,'section-node');
+              const sublist=dom('div',undefined,'subpart-list');
+              for(const part of parts)sublist.append(partDetails(part));
+              accordion(sublist,'part-node');sectionNode.append(dom('summary',section),sublist);inner.append(sectionNode);
+            }
+          }
+          accordion(inner,'section-node');
+        }else for(const part of p.parts)inner.append(partDetails(part));
+        if(!p.parts.some(part=>part.section))accordion(inner,'part-node');group.append(inner);
       }else group.append(makeChapterList(p,p.parts));
       nav.append(group);
     }
@@ -119,6 +138,7 @@
     selected=active;active.setAttribute('aria-current','page');
     const top=active.closest('.purana-node');top.open=true;top.classList.add('current-node');
     const sub=active.closest('.part-node');if(sub){sub.open=true;sub.classList.add('current-node')}
+    const section=active.closest('.section-node');if(section){section.open=true;section.classList.add('current-node')}
     requestAnimationFrame(()=>{
       if(window.matchMedia('(min-width:761px)').matches){
         const scrollArea=active.closest('.part-list')||active.closest('.chapter-list');
@@ -134,24 +154,37 @@
     // Other meaningful chapter titles, invocations, colophons and prose are preserved.
     if(/^[\s॥।>\-]*अध्यायः[\s०-९0-9॥।\-]*$/.test(s))return true;
     if(/^[\s॥।]*[\u0900-\u0963ऽ]+(?:ऽध्यायः|ध्यायः|अध्यायः)[\s\-०-९0-9॥।]*$/.test(s))return true;
+    // The Garuda transcription repeats running book/chapter headings (including mid-chapter).
+    // Suppress them only when their number agrees with this chapter; preserve every colophon.
+    if(/^श्रीगरुडमहापुराणम्\s*-\s*[०-९0-9]+$/.test(s)&&normalizeNum(s)===normalizeNum(g.title))return true;
     return s.replace(/[\s।॥-]/g,'')===g.title.replace(/[\s।॥-]/g,'');
   }
-  function padLink(e){
-    const a=dom('a',String(e.sandhi_vicched).trim(),'split-text');
-    // Preserve the site's word-by-word lookup workflow without an additional button.
-    a.href='https://chatgpt.com/?q='+encodeURIComponent('Explain each Sanskrit word in Bengali, with meaning and grammar:\n'+e.text+'\n\n'+e.sandhi_vicched);
-    a.target='_blank';a.rel='noopener noreferrer';
-    a.title='Word-by-word meaning in Bengali';
-    return a;
+  function addWords(card,e){
+    if(e.words?.length){
+      const p=dom('p',undefined,'split-text');
+      if(e.wordDivision===false){p.classList.add('partial-words');const l=dom('span','শব্দার্থ','meaning-label');l.lang='bn';p.append(l)}
+      for(const [i,item] of e.words.entries()){
+        if(i)p.append(document.createTextNode(' '));
+        const w=dom('span',item.word,'word');w.lang='sa';p.append(w);
+        const l=item.meanings?.bn?'bn':item.meanings?.hi?'hi':null;
+        if(l){const gloss=dom('span',item.meanings[l],'word-gloss');gloss.lang=l;p.append(document.createTextNode(' ('),gloss,document.createTextNode(')'))}
+      }
+      card.append(p);
+    }else if(typeof e.sandhi_vicched==='string'&&e.sandhi_vicched.trim()){
+      const p=dom('p',e.sandhi_vicched.trim(),'split-text unsplit-gloss');p.lang='sa';card.append(p);
+    }
+  }
+  function addMeaning(card,e){
+    const l=e.meanings?.bn?'bn':e.meanings?.hi?'hi':null;if(!l)return;
+    const m=dom('div',undefined,'meaning'), label=dom('span',l==='bn'?'বাংলা অর্থ':'हिन्दी अर्थ','meaning-label');
+    m.lang=l;m.append(label,document.createTextNode(e.meanings[l]));card.append(m);
   }
   function entry(e,g){
     if(!e||typeof e.text!=='string'||!e.text.trim()||isSourceCard(e)||isRedundantHeading(e,g))return null;
     if(e.kind==='heading')return dom('h2',e.text.trim(),'purana-section-heading');
-    if(e.kind!=='verse')return dom('div',e.text.trim(),'purana-text');
-    const card=dom('article',undefined,'purana-verse');
-    card.append(dom('p',e.text.trim(),'verse-text')); // No leading verse number.
-    if(typeof e.sandhi_vicched==='string'&&e.sandhi_vicched.trim())card.append(padLink(e));
-    // Source metadata and alternate witness text are retained in JSON, never rendered as duplicate verses.
+    const card=dom('article',undefined,e.kind==='verse'?'purana-verse':'purana-text');
+    const t=dom('p',e.text.trim(),e.kind==='verse'?'verse-text':'original-text');t.lang='sa';card.append(t);
+    addWords(card,e);addMeaning(card,e);
     return card;
   }
   async function selectFromLocation(scroll){
@@ -161,11 +194,11 @@
     const canon=href(p.id,part.id,ch.id);
     if(location.hash!==canon)history.replaceState(null,'',canon);
     markActive(p,part,ch);
-    const heading=p.show_parts?part.label+' · '+ch.title:ch.title;
+    const heading=p.title+' · '+(part.section&&part.section!==part.label?part.section+' · ':'')+(p.show_parts?part.label+' · ':'')+ch.title;
     title.textContent=heading;
     document.title=p.title+' | '+ch.title+' | Sanskriti';
     content.setAttribute('aria-busy','true');
-    content.replaceChildren(dom('p','Loading text…','status'));
+    content.replaceChildren(dom('p','पाठः आगच्छति…','status'));
     if(scroll)window.scrollTo({top:0,behavior:'instant'});
     sidebarUI.close();
     try{
@@ -176,10 +209,10 @@
       const frag=document.createDocumentFragment();
       for(const e of g.entries){const el=entry(e,g);if(el)frag.append(el)}
       if(!frag.childNodes.length)frag.append(dom('p','पाठः उपलब्धः नास्ति।','status'));
-      content.replaceChildren(frag);
+      content.replaceChildren(frag);content.dataset.current=key(p.id,part.id,ch.id);
     }catch(err){
       if(token!==ticket)return;
-      const p=dom('p','Unable to load this chapter. Check that its JSON file is present.','status error');p.lang='en';content.replaceChildren(p);
+      const p=dom('p','पाठः प्राप्तुं न शक्यते।','status error');p.lang='sa';content.replaceChildren(p);
       console.error(err);
     }finally{if(token===ticket)content.setAttribute('aria-busy','false')}
   }
@@ -193,6 +226,7 @@
   async function start(){
     fixHeader();
     try{
+      const {books:configs}=await loadJSON('index.json');
       const datasets=await Promise.all(configs.map(c=>loadJSON(c.id+'/index.json')));
       for(let i=0;i<datasets.length;i++){
         const p=datasets[i];
@@ -203,8 +237,8 @@
       window.addEventListener('hashchange',()=>selectFromLocation(true));
       await selectFromLocation(false);
     }catch(err){
-      nav.replaceChildren(dom('p','Unable to load the Purana indexes.','nav-status'));
-      content.replaceChildren(dom('p','Unable to read the Purana files.','status error'));
+      nav.replaceChildren(dom('p','अनुक्रमणी प्राप्तुं न शक्यते।','nav-status'));
+      content.replaceChildren(dom('p','पाठः प्राप्तुं न शक्यते।','status error'));
       content.setAttribute('aria-busy','false');console.error(err);
     }
   }

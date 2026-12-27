@@ -1,0 +1,17 @@
+Sanskrit original only; no modern translations or IAST.
+
+गोरक्षपद्धतिः: https://sa.wikisource.org/wiki/गोरक्षपद्धतिः (revision 407814: https://sa.wikisource.org/w/index.php?oldid=407814). CC BY-SA 4.0 (Sanskrit Wikisource contributor transcription); ancient Sanskrit original public domain.
+
+दत्तात्रेययोगशास्त्रम्: https://sa.wikisource.org/wiki/दत्तात्रेययोगशास्त्रम् (revision 399540: https://sa.wikisource.org/w/index.php?oldid=399540). CC BY-SA 4.0 (Sanskrit Wikisource contributor transcription); ancient Sanskrit original public domain.
+
+योगबीजम्: https://sa.wikisource.org/wiki/योगबीजम् (revision 409174: https://sa.wikisource.org/w/index.php?oldid=409174). CC BY-SA 4.0 (Sanskrit Wikisource contributor transcription); ancient Sanskrit original public domain.
+
+स्वयंबोध-अमनस्कयोगः: https://sa.wikisource.org/wiki/स्वयंबोध_अमनस्कयोग (revision 414990: https://sa.wikisource.org/w/index.php?oldid=414990). CC BY-SA 4.0 (Sanskrit Wikisource contributor transcription); ancient Sanskrit original public domain.
+
+सिद्धसिद्धान्तपद्धतिः: https://sa.wikisource.org/wiki/सिद्धसिद्धान्तपद्धतिः (revision 404259: https://sa.wikisource.org/w/index.php?oldid=404259). CC BY-SA 4.0 (Sanskrit Wikisource contributor transcription); ancient Sanskrit original public domain.
+
+योगतारावली: Ambuda (Arun Prasad proofed TEI XML), https://ambuda.org/texts/yogataravali/ ; https://ambuda.org/texts/downloads/yogataravali.xml ; Source: The Works of Sri Sankaracharya, Vol. 16 (Miscellaneous Prakaranas Vol. 2), Sri Vani Vilas Press, 1910. CC0 1.0 Universal per XML publication statement, dated 2026-03-07. All 29 numbered verses, invocation and trailer retained.
+
+Attribution: Sanskrit Wikisource contributors; CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ . Ancient root texts reproduced, not contemporary commentary. No independent full print collation; source variants and occasional typographical issues remain as recorded. Dattatreya Yogashastra is the complete 154-verse witness at the source, not the modern 193-verse critical edition. Goraksha Paddhati has 100+101 verses and overlaps certain Goraksha Shataka versions; those are not duplicated here. Amanaska Yoga is the Swayambodha recension, 86+112 verses. Siddha Siddhanta Paddhati contains all six source upadeshas; numbering is irregular in that contributor transcription. Hatha Ratnavali not included because Wikisource explicitly says its last two upadeshas require correction.
+
+Baseline Yoga Vasistha: 18 sargas of Vairagya Prakarana, 653 entries, incomplete; existing user copy was not overwritten.

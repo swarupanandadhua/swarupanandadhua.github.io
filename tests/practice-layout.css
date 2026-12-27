@@ -1,0 +1,30 @@
+
+.bio-page .bio-main{padding-top:calc(var(--site-header-height,0px) + 14px);padding-bottom:18px}
+html.local-reader .bio-main{padding-top:calc(var(--site-header-height,0px) + 14px);padding-bottom:18px}
+.bio-page .bio-main .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;clip-path:inset(50%);margin:0;padding:0;border:0}
+.bio-sidebar #chapter-search{box-sizing:border-box;width:100%;min-width:0;padding:7px 9px;margin:0 0 7px;color:#fff;background:#ffffff12;border:1px solid #ffffff60;border-radius:6px;font:inherit;font-size:.82rem}
+.bio-sidebar #chapter-search::placeholder{color:#e2ebfa;opacity:1}
+.bio-nav .chapter-group[hidden],.bio-nav .chapter-class[hidden],.bio-sidebar [hidden]{display:none!important}
+.bio-nav .chapter-button span:first-child{min-width:0}
+.bio-nav .chapter-arrow{opacity:.8;flex-shrink:0}
+.bio-nav .set-button.old-ncert{grid-column:1/-1}
+.bio-nav .chapter-class{font-weight:700;letter-spacing:.025em}
+.sidebar-reset{box-sizing:border-box;width:100%;margin:0 0 5px;padding:6px 8px;border:1px solid #ffffff44;border-radius:6px;background:transparent;color:inherit;font:inherit;font-size:.75rem;cursor:pointer}
+.bio-main #menu-button{margin:0 0 10px}
+.bio-question .bio-qnum{flex-wrap:wrap;justify-content:flex-start;column-gap:10px}.bio-qnum .question-code{font-weight:500;color:var(--site-muted,#64748b);font-size:.8rem}.bio-qnum .pw-section{margin-left:auto}
+#chapter-no-results{font-size:.82rem}
+
+
+.subject-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:8px 0 12px}
+.subject-switch button{font:inherit;font-size:.74rem;min-width:0;padding:8px 2px;color:#fff;background:#ffffff13;border:1px solid #ffffff45;border-radius:6px;cursor:pointer}
+.subject-switch button[aria-pressed=true]{color:var(--site-navy-deep,#142b48);background:#edf5ff;font-weight:700}
+.bio-question .katex{font-size:1.05em;white-space:normal}.katex-display{overflow-x:auto;overflow-y:hidden;max-width:100%}.pw-stem,.bio-option>span:last-child{overflow-wrap:anywhere}.bio-option>span:last-child{min-width:0}.bio-question .pw-figure{object-fit:contain}
+.bio-question svg.chem,.bio-question svg.mol{display:inline-block;width:auto;max-width:100%;height:76px;vertical-align:middle;overflow:visible;color:inherit}
+.bio-question svg.chem[viewBox]{height:auto;max-height:180px;max-width:100%}.bio-question svg.mol.wide{width:150px;height:auto}.bio-question svg.mol{width:110px;height:auto}
+.bio-question svg.chem path:not([stroke]),.bio-question svg.mol path:not([stroke]),.bio-question svg.chem line:not([stroke]),.bio-question svg.mol line:not([stroke]),.bio-question svg.chem polygon:not([stroke]),.bio-question svg.mol polygon:not([stroke]),.bio-question svg.chem circle:not([stroke]),.bio-question svg.mol circle:not([stroke]){stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+.bio-question svg.chem path:not([fill]),.bio-question svg.mol path:not([fill]),.bio-question svg.chem polygon:not([fill]),.bio-question svg.mol polygon:not([fill]),.bio-question svg.chem circle:not([fill]),.bio-question svg.mol circle:not([fill]){fill:none}
+.bio-question svg text:not([fill]){fill:currentColor;stroke:none}.bio-question svg text:not([font-size]){font-size:13px}
+.bio-question .arrow{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;font-size:.76em;margin:0 5px;max-width:100px}.bio-question .arrow svg{width:70px;height:10px;stroke:currentColor;fill:none}
+.bio-question .cg{display:inline-grid;grid-template-columns:auto auto auto;vertical-align:middle;text-align:center;line-height:1.15}.bio-question .pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.bio-question table.match{border-collapse:collapse;width:100%;font-size:.9em}.bio-question table td,.bio-question table th{border:1px solid #bbb;padding:5px;vertical-align:middle}
+.multi-submit{display:block;padding:8px 12px;border:1px solid #aaa;border-radius:6px;background:#e8f0eb;color:#173d32;margin:12px 0;cursor:pointer}.bio-option[aria-pressed=true]{background:#dbeaff;border-color:#5792ca}.multi-submit:disabled{opacity:.5}
+
