@@ -134,7 +134,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   let selections=new Map(), manual=new Map();
   const memoryProgress=new Map();
   const progress={getItem:key=>window.AppProgress?.getItem?.(key)??memoryProgress.get(key)??null,setItem:(key,val)=>{memoryProgress.set(key,val);if(window.AppProgress?.setItem)window.AppProgress.setItem(key,val);}};
-  let integrated=null, sectionAssignments=new Map(), conceptsByChapter=new Map();
+  let integrated=null, sectionAssignments=new Map(), conceptsByChapter=new Map(), chapterDocuments=new Map(), renderVersion=0;
   try{
     const saved=JSON.parse(progress.getItem('ncert-biology-2026-v2')||'null');
     if(saved&&Array.isArray(saved.answers)&&Array.isArray(saved.manual)){
@@ -186,10 +186,11 @@ document.addEventListener('DOMContentLoaded', async () => {
       const practiceSets=[];
       const concept=conceptsByChapter.get(c.id);
       if(concept){
+        practiceSets.push({label:'Full chapter',sectionId:concept.id+'-full',kind:'full',sections:concept.sections});
         for(const sec of concept.sections){
           if(!['concept','intro'].includes(sec.kind))continue;
           const questions=normal.filter(q=>sectionAssignments.get(q.id)?.section===sec.id);
-          if(!sec.blocks.length&&!questions.length)continue;
+          if(!sec.hasContent&&!questions.length)continue;
           practiceSets.push({label:(sec.number?sec.number+' ':'')+sec.title,sectionId:sec.id,questions,kind:'concept',section:sec,level:sec.level||0});
         }
         const chapterEnd=normal.filter(q=>!sectionAssignments.has(q.id)||sectionAssignments.get(q.id).section==='final');
@@ -244,9 +245,11 @@ document.addEventListener('DOMContentLoaded', async () => {
     if(!offline){
       const results=await Promise.all(files.map(async f=>{const response=await fetch(f);if(!response.ok)throw Error(response.status);return response.json();}));
       try{
-        const paths=['../notes/extract/biology.json','../notes/extract/biology-section-map.json','../notes/topic-groups.json'];
-        const [data,assignments,topics]=await Promise.all(paths.map(async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return r.json()}));
-        if(Array.isArray(data.chapters)&&Array.isArray(assignments.assignments))integrated={data,assignments,topics};
+        if(Array.isArray(window.SanskritiContentModules)&&!window.SanskritiContentModules.includes('notes'))return results.flat();
+        const paths=['../notes/chapters/catalog.json','../notes/extract/biology-section-map.json','../notes/topic-groups.json'];
+        const [catalog,assignments,topics]=await Promise.all(paths.map(async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return r.json()}));
+        const data=catalog.subjects?.find(d=>d.subject==='Biology');
+        if(Array.isArray(data?.chapters)&&Array.isArray(assignments.assignments)){integrated={data,assignments,topics};const link=document.createElement('link');link.rel='stylesheet';link.href='../notes/notes.css';document.head.append(link);}
       }catch(e){console.info('Standalone Biology practice mode');}
       return results.flat();
     }
@@ -469,33 +472,43 @@ document.addEventListener('DOMContentLoaded', async () => {
     card.append(feedback);reveal();wrapRichTables(card);math(card);return card;
   }
 
-  function conceptBody(section){
-    const wrapper=make('section','concept-body');
-    const heading=make('h2','concept-heading',(section.number?section.number+' ':'')+section.title);wrapper.append(heading);
-    for(const b of section.blocks||[]){
-      if(b.type==='figure'){
-        const path=String(b.src||'');
-        if(!/^extract\/images\/[a-z0-9_.\/-]+$/i.test(path)||path.includes('..'))continue;
-        const fig=make('figure','concept-figure'),img=make('img','');
-        img.src='../notes/'+path;img.alt=b.alt||b.caption||'Original textbook figure';img.loading='lazy';fig.append(img);
-        if(b.caption){const cap=make('figcaption','');cap.textContent=b.caption;fig.append(cap);}wrapper.append(fig);
-      }else if(b.type==='verbatim'||b.type==='paragraph'){
-        const el=make('div','concept-text');el.textContent=b.text||'';wrapper.append(el);
-      }else if(b.type==='list'){
-        const ul=make('ul','concept-list');for(const t of b.items||[]){const li=make('li','');li.textContent=t;ul.append(li);}wrapper.append(ul);
-      }else if(b.type==='table'){
-        const table=make('table','pw-table');const thead=table.createTHead(),tr=thead.insertRow();
-        for(const h of b.headers||[]){const th=make('th','');th.textContent=h;tr.append(th);}
-        const tbody=table.createTBody();for(const row of b.rows||[]){const tr=tbody.insertRow();for(const cell of row){const td=tr.insertCell();td.textContent=cell;}}
-        const wrap=make('div','pw-table-wrap');wrap.append(table);wrapper.append(wrap);
-      }else if(b.type==='formula'){
-        const el=make('div','concept-text');el.textContent=b.text||'';wrapper.append(el);math(el);
+  function getChapterDocument(chapter){
+    const c=conceptsByChapter.get(chapter);if(!c||!/^chapters\/bio-\d+-\d+\.html$/.test(c.file))return Promise.reject(Error('Chapter not found'));
+    if(!chapterDocuments.has(chapter)){
+      const url=new URL('../notes/'+c.file,location.href);
+      const req=fetch(url).then(async r=>{if(!r.ok)throw Error(r.status);const doc=new DOMParser().parseFromString(await r.text(),'text/html');const body=doc.querySelector('#notes-text');if(!body)throw Error('Chapter content missing');return {body,url};});
+      chapterDocuments.set(chapter,req);
+      req.catch(()=>chapterDocuments.delete(chapter));
+    }
+    return chapterDocuments.get(chapter);
+  }
+  function bindExerciseLinks(root,chapter){
+    for(const a of root.querySelectorAll('.chapter-practice-link a')){
+      const target=new URL(a.href),section=target.searchParams.get('section');
+      const i=chapterSets.get(chapter)?.findIndex(set=>set.sectionId===section);
+      if(i>=0)a.addEventListener('click',e=>{e.preventDefault();render(chapter,i,true)});
+    }
+  }
+  function conceptBody(section,source,chapter,full){
+    const original=source.body.querySelector('#'+CSS.escape(section.id));
+    if(!original)return null;
+    const wrapper=document.importNode(original,true);
+    wrapper.classList.add('concept-body');
+    for(const el of wrapper.querySelectorAll('[src],[href]')){
+      for(const attr of ['src','href'])if(el.hasAttribute(attr)){
+        const raw=el.getAttribute(attr);if(raw.startsWith('#'))continue;
+        const local=new URL(raw,source.url);
+        if(local.origin!==location.origin){el.removeAttribute(attr);continue;}
+        el.setAttribute(attr,local.href);
       }
     }
-    return wrapper;
+    if(!full)wrapper.querySelectorAll('.chapter-practice-link').forEach(n=>n.remove());
+    else bindExerciseLinks(wrapper,chapter);
+    math(wrapper);return wrapper;
   }
 
-  function render(chapter,setIndex=0,scroll=true){
+  async function render(chapter,setIndex=0,scroll=true){
+    const version=++renderVersion;
     active=chapter;activeSet=setIndex;const qs=selectedSet();
     for(const [id,b] of links){
       const menu=setMenus.get(id),isOpen=id===chapter;
@@ -510,14 +523,26 @@ document.addEventListener('DOMContentLoaded', async () => {
     byId('app-location').textContent=c.subject+' · '+c.title+' · '+set.label;
     try{progress.setItem('biology-last-location',JSON.stringify({chapter,set:setIndex,section:set.sectionId||null}));}catch{}
     const frag=document.createDocumentFragment();
-    if(set.kind==='concept'||set.kind==='final'){
+    if(['concept','final','full'].includes(set.kind)){
       const sections=set.kind==='concept'?[set.section]:(set.sections||[]);
-      for(const sec of sections)if(sec.blocks?.length)frag.append(conceptBody(sec));
-      const ex=make('section','concept-practice');
-      ex.append(make('h2','concept-exercise-heading',set.kind==='final'?'Chapter-end MCQ exercise':'Section MCQ exercise'));
-      qs.forEach((q,i)=>ex.append(question(q,i)));
-      if(!qs.length)ex.append(make('p','concept-empty',(set.questions||[]).length?'All questions in this exercise are done.':'No single-section MCQs assigned here. Use the Final exercise for mixed questions.'));
-      frag.append(ex);
+      const full=set.kind==='full';
+      host.textContent='Loading chapter…';
+      try{
+        const source=await getChapterDocument(chapter);
+        if(version!==renderVersion)return;
+        for(const sec of sections){const section=conceptBody(sec,source,chapter,full);if(section)frag.append(section);}
+        if(full){
+          const final=source.body.querySelector(':scope > .chapter-practice-link');
+          if(final){const link=document.importNode(final,true);for(const a of link.querySelectorAll('a[href]'))a.href=new URL(a.getAttribute('href'),source.url).href;bindExerciseLinks(link,chapter);frag.append(link);}
+        }
+      }catch(e){if(version!==renderVersion)return;frag.append(make('p','concept-empty','Chapter notes could not load. Practice questions are still available.'));console.warn(e);}
+      if(!full){
+        const ex=make('section','concept-practice');
+        ex.append(make('h2','concept-exercise-heading',set.kind==='final'?'Chapter-end MCQ exercise':'Section MCQ exercise'));
+        qs.forEach((q,i)=>ex.append(question(q,i)));
+        if(!qs.length)ex.append(make('p','concept-empty',(set.questions||[]).length?'All questions in this exercise are done.':'No single-section MCQs assigned here. Use the Final exercise for mixed questions.'));
+        frag.append(ex);
+      }
     }else{
       qs.forEach((q,i)=>frag.append(question(q,i)));
       if(!qs.length)frag.append(emptyMessage(set));

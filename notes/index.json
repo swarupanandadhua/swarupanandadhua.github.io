@@ -1,13 +1,1 @@
-{
-  "version": 1,
-  "subjects": [
-    {
-      "id": "biology",
-      "file": "biology/biology-notes.json"
-    },
-    {
-      "id": "chemistry",
-      "file": "chemistry/chemistry-notes.json"
-    }
-  ]
-}
+{"version":2,"catalog":"chapters/catalog.json"}

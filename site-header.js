@@ -34,7 +34,7 @@
     ]},
     {id:'neet',label:'NEET',title:'NEET preparation',mark:'N',description:'NCERT textbook extracts and chapter-wise practice.',items:[
       ['tests','Biology','tests/biology-mcq.html','NCERT Biology concepts and section-wise MCQ exercises','NCERT biology botany physiology ecology'],
-      ['notes','NCERT-Extract','notes/ncert-extract.html','Original textbook extracts organized by topic','NCERT chemistry biology'],
+      ['notes','NCERT-Extract','notes/ncert-extract.html','Full chapter notes organized by topic; diagrams and section exercises','NCERT chemistry biology'],
       ['tests','QBank','tests/qbank.html','Chemistry, physics and integrated Biology practice','NEET quiz questions test'],
     ]},
     {id:'music',label:'Music',title:'Devotional music',mark:'♫',description:'External video links; an internet connection is required.',items:[
