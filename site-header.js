@@ -127,65 +127,20 @@
   if(mount&&app)nativeNavigation(mount);
   else if(mount){
     const header=el('header',null,'site-header');
-    const brand=link(app?.name || 'Sanskriti',app?.entry || 'index.html','site-brand');
-    const om=el('span',app?.mark || 'ॐ','site-brand-mark');om.setAttribute('aria-hidden','true');brand.prepend(om);header.append(brand);
-    const toggle=el('button','Menu','site-menu-toggle');toggle.type='button';toggle.setAttribute('aria-controls','site-navigation');toggle.setAttribute('aria-expanded','false');header.append(toggle);
+    const brand=link(null,'index.html','site-brand');
+    brand.setAttribute('aria-label','Sanskriti library homepage');
+    const om=el('span','ॐ','site-brand-mark');om.setAttribute('aria-hidden','true');
+    brand.append(om,el('span','Sanskriti','site-brand-name'));header.append(brand);
     const nav=el('nav',null,'site-nav');nav.id='site-navigation';nav.setAttribute('aria-label','Main navigation');
     const list=el('ul');nav.append(list);
-    const menus=[];
-    const navGroups = app ? catalog : Object.entries(apps).map(([id,info])=>{
-      const parts=catalog.filter(g=>g.app===id);return {id,label:info.name+(id==='medha'?' · NEET':''),items:parts.flatMap(g=>g.items),entry:info.entry};
-    }).filter(g=>g.items.length);
-    for(const g of navGroups){
-      const li=el('li');
-      if(g.items.length===1){
-        li.append(link(g.label,g.items[0][2]));
-      }else{
-        const detail=el('details',null,'site-dropdown'),summary=el('summary',g.label),inner=el('ul',null,'site-dropdown-menu');
-        detail.append(summary,inner);
-        if(g.entry){const home=el('li');home.append(link('Open '+apps[g.id].name,g.entry));inner.append(home)}
-        for(const [,label,path] of g.items){const item=el('li');item.append(link(label,path));inner.append(item)}
-        if(inner.querySelector('[aria-current=page]')||(['neet','medha'].includes(g.id)&&/\/(notes|tests)\//.test(location.pathname)))summary.classList.add('site-current-group');
-        li.append(detail);menus.push(detail);
-      }
-      list.append(li);
+    for(const [id,info] of Object.entries(apps)){
+      if(!catalog.some(g=>g.app===id))continue;
+      const li=el('li'),a=link(info.name,info.entry);
+      const appRoot=new URL('.',a.href);
+      if(location.pathname.startsWith(appRoot.pathname))a.classList.add('site-current-app');
+      li.append(a);list.append(li);
     }
     header.append(nav);mount.replaceWith(header);
-    const mq=matchMedia('(max-width: 760px)');
-    const closeGroups=except=>menus.forEach(m=>{if(m!==except)m.open=false});
-    function position(m){
-      const inner=m.querySelector('ul');inner.style.left='';inner.style.right='';
-      if(mq.matches||!m.open)return;
-      const rect=m.getBoundingClientRect(),width=inner.getBoundingClientRect().width,w=document.documentElement.clientWidth;
-      inner.style.left=Math.max(8,Math.min(rect.left,w-width-8))-rect.left+'px';
-      inner.style.right='auto';
-    }
-    function setMenu(open,focus=false){
-      open=Boolean(open&&mq.matches);
-      header.classList.toggle('is-menu-open',open);toggle.setAttribute('aria-expanded',String(open));
-      nav.inert=mq.matches&&!open;
-      if(!open)closeGroups();
-      if(open)nav.querySelector('summary,a')?.focus();
-      else if(focus)toggle.focus();
-    }
-    for(const m of menus){
-      const summary=m.querySelector('summary');
-      m.addEventListener('toggle',()=>{if(m.open){closeGroups(m);position(m)}});
-      summary.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();closeGroups(m);m.open=true;position(m);m.querySelector('ul a')?.focus()}});
-    }
-    toggle.addEventListener('click',()=>setMenu(toggle.getAttribute('aria-expanded')!=='true'));
-    document.addEventListener('pointerdown',e=>{if(!header.contains(e.target)){closeGroups();if(header.classList.contains('is-menu-open'))setMenu(false)}});
-    document.addEventListener('keydown',e=>{
-      if(e.key!=='Escape')return;
-      const opened=menus.find(m=>m.open);
-      if(opened){opened.open=false;opened.querySelector('summary').focus();e.preventDefault()}
-      else if(header.classList.contains('is-menu-open')){setMenu(false,true);e.preventDefault()}
-    });
-    nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
-    window.addEventListener('resize',()=>menus.forEach(position));
-    const changed=()=>{closeGroups();setMenu(false)};
-    if(mq.addEventListener)mq.addEventListener('change',changed);else mq.addListener(changed);
-    setMenu(false);
   }
   const launcher=document.querySelector('[data-app-launcher]');
   if(launcher && !selectedHome){

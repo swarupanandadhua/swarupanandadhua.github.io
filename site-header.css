@@ -1,4 +1,4 @@
-/* Material 3 small top app bar with responsive navigation menu. */
+/* Material 3 small top app bar with direct application links. */
 :root {--site-header-height:64px}
 .site-header {
     position:sticky;top:0;z-index:40;display:flex;min-height:var(--site-header-height);
@@ -16,68 +16,26 @@
     border-radius:15px;background:var(--md-primary-container);
     color:var(--md-on-primary-container);font-size:1.65rem;font-weight:600;line-height:1
 }
-.site-header .site-menu-toggle {
-    display:none;align-items:center;justify-content:center;gap:8px;min-height:44px;
-    padding:8px 14px;border:1px solid var(--md-outline);border-radius:var(--md-shape-full);
-    background:transparent;color:var(--md-on-surface);font:600 .9rem var(--site-font);cursor:pointer
-}
-.site-header .site-menu-toggle::before {
-    content:"";width:16px;height:13px;border-block:2px solid currentColor;
-    background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat
-}
-.site-header .site-menu-toggle:hover,.site-header .site-menu-toggle[aria-expanded="true"] {background:var(--md-secondary-container)}
-.site-header .site-nav {margin-left:auto}
+.site-header .site-nav {margin-left:auto;min-width:0}
 .site-header .site-nav > ul {display:flex;align-items:center;gap:2px;margin:0;padding:0;list-style:none}
-.site-header .site-nav li {position:relative;margin:0;padding:0;list-style:none}
-.site-header .site-nav a,.site-header .site-nav summary {
-    display:flex;align-items:center;min-height:44px;padding:10px 14px;
-    color:var(--md-on-surface-variant);font-size:.9rem;font-weight:600;
-    text-decoration:none;border-radius:var(--md-shape-full);cursor:pointer;
-    line-height:1.35
+.site-header .site-nav li {margin:0;padding:0;list-style:none}
+.site-header .site-nav a {
+    display:flex;align-items:center;justify-content:center;min-height:44px;padding:10px 14px;
+    color:var(--md-on-surface-variant);font-size:.9rem;font-weight:600;white-space:nowrap;
+    text-decoration:none;border-radius:var(--md-shape-full);line-height:1.35
 }
-.site-header .site-nav summary {list-style:none;gap:7px}
-.site-header .site-nav summary::-webkit-details-marker {display:none}
-.site-header .site-nav summary::after {
-    content:"";display:inline-block;width:6px;height:6px;border-right:1.5px solid currentColor;
-    border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg)
-}
-.site-header .site-nav a:hover,.site-header .site-nav summary:hover {background:var(--md-surface-container-high)}
-.site-header .site-nav :is(.site-current-group,a[aria-current=page]),.site-header .site-dropdown[open]>summary {
+.site-header .site-nav a:hover {background:var(--md-surface-container-high)}
+.site-header .site-nav :is(.site-current-app,a[aria-current=page]) {
     color:var(--md-on-secondary-container);background:var(--md-secondary-container)
 }
-.site-header .site-dropdown-menu {
-    position:absolute;top:calc(100% + 5px);left:0;z-index:41;display:none;
-    width:min(300px,calc(100vw - 24px));max-width:calc(100vw - 24px);
-    max-height:calc(100dvh - var(--site-header-height) - 8px);
-    margin:0;padding:8px;overflow-y:auto;overscroll-behavior:contain;
-    border:1px solid var(--md-outline-variant);border-radius:var(--md-radius-large);
-    background:var(--md-surface-container-lowest);box-shadow:var(--md-elevation-2);text-align:left
-}
-.site-header .site-dropdown[open]>.site-dropdown-menu {display:block}
-.site-header .site-dropdown-menu a {
-    min-height:44px;white-space:normal;padding:10px 14px;
-    border-radius:var(--md-radius-medium);overflow-wrap:anywhere
-}
-.site-header :is(a,button,summary):focus-visible {outline:2px solid var(--md-primary);outline-offset:2px}
-@media(max-width:760px) {
-    .site-header {padding-inline:14px;gap:8px}
-    .site-header .site-menu-toggle {display:inline-flex;flex:0 0 auto;margin-left:auto}
-    .site-header .site-nav {
-        position:absolute;top:100%;right:8px;left:8px;display:none;
-        max-height:calc(100dvh - var(--site-header-height) - 8px);
-        margin:0;padding:8px;overflow-x:hidden;overflow-y:auto;
-        background:var(--md-surface-container-lowest);box-shadow:var(--md-elevation-2);
-        border:1px solid var(--md-outline-variant);border-radius:0 0 var(--md-radius-extra-large) var(--md-radius-extra-large)
-    }
-    .site-header.is-menu-open .site-nav {display:block}
-    .site-header .site-nav>ul {display:grid;align-items:stretch;gap:3px}
-    .site-header .site-nav a,.site-header .site-nav summary {min-height:48px;padding:10px 14px}
-    .site-header .site-nav summary {justify-content:space-between}
-    .site-header .site-dropdown-menu {
-        position:static;width:100%;margin:2px 0;padding:3px 0 5px 12px;max-height:45dvh;
-        overflow-x:hidden;border:0;border-radius:0;box-shadow:none;background:transparent
-    }
-    .site-header .site-dropdown-menu a {min-height:44px}
+.site-header a:focus-visible {outline:2px solid var(--md-primary);outline-offset:2px}
+@media(max-width:600px) {
+    .site-header {padding-inline:10px;gap:5px}
+    .site-header .site-brand-name {display:none}
+    .site-brand-mark {width:34px;height:34px;flex-basis:34px;border-radius:12px;font-size:1.4rem}
+    .site-header .site-nav {margin-left:auto}
+    .site-header .site-nav > ul {gap:0}
+    .site-header .site-nav a {padding:8px clamp(5px,1.5vw,10px);font-size:clamp(.79rem,3.4vw,.91rem)}
 }
 @media print {.site-header {display:none!important}}
 
