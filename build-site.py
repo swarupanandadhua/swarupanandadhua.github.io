@@ -21,7 +21,7 @@ CONFIG=json.loads((ROOT/'apps.json').read_text())
 APPS={a['id']:a for a in CONFIG['apps']}
 MODULES=CONFIG['modulePaths']
 ALIASES={'music':'swara','bengali':'akshar','epics':'kavya'}
-COMMON=('index.html','apps.json','home.css','site-theme.css','site-header.css','site-header.js',
+COMMON=('index.html','apps.json','favicon.svg','home.css','site-theme.css','site-header.css','site-header.js',
         'reader-ui.css','reader-ui.js','verse-reader.css','verse-reader.js','story-reader.css','story-reader.js')
 MATH=('math-render.css','math-render.js')
 IGNORE={'.DS_Store','__MACOSX','source-material','__pycache__'}
@@ -30,7 +30,7 @@ def exclude(path,names):
 
 def redirect(entry,title):
     js=json.dumps(entry)
-    return f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)}</title><script>location.replace({js}+location.search+location.hash)</script><a href="{html.escape(entry,quote=True)}">Open {html.escape(title)}</a></html>'
+    return f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)}</title><meta name="description" content="Open the offline {html.escape(title,quote=True)} app."><link rel="icon" type="image/svg+xml" href="favicon.svg"><script>location.replace({js}+location.search+location.hash)</script><h1>{html.escape(title)}</h1><a href="{html.escape(entry,quote=True)}">Open {html.escape(title)}</a></html>'
 
 def stage(target, modules, web, app=None):
     target=Path(target).resolve()

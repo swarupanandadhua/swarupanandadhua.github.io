@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t">
+<title id="t">Simplified dorsal cockroach morphology showing legs, thoracic regions and abdominal segments</title>
+<rect width="720" height="420" rx="15" fill="#f6f8fb"/>
+<g stroke="#69472f" stroke-width="3" fill="#bc8558" stroke-linejoin="round">
+<path d="M325 120 Q303 141 303 177 L310 301 Q360 388 410 301 L417 177 Q417 141 395 120Z"/>
+<ellipse cx="360" cy="74" rx="36" ry="29" fill="#845538"/>
+<rect x="309" y="101" width="102" height="43" rx="14" fill="#bf9a65"/>
+<rect x="309" y="144" width="102" height="31" rx="10"/>
+<rect x="309" y="175" width="102" height="31" rx="10"/>
+<g fill="none" stroke-width="5" stroke-linecap="round">
+<path d="M342 53 Q286 18 220 20M378 53 Q434 18 500 20"/>
+<path d="M310 122L264 123L229 163L194 168M410 122L456 123L491 163L526 168"/>
+<path d="M310 156L260 165L225 219L181 227M410 156L460 165L495 219L539 227"/>
+<path d="M310 187L264 218L231 280L187 295M410 187L456 218L489 280L533 295"/>
+<path d="M348 344l-12 26m36-26 12 26"/>
+</g>
+<g stroke-width="1.5" fill="none"><path d="M310 213h100M310 225h100M311 237h98M312 249h96M313 261h94M315 273h90M317 285h86M320 297h80M326 309h68M333 321h54"/></g>
+<path d="M315 147 Q360 157 360 313 Q319 292 315 147Z" fill="#d4ac7b" opacity=".75"/>
+<path d="M405 147 Q360 157 360 313 Q401 292 405 147Z" fill="#d4ac7b" opacity=".75"/>
+<circle cx="338" cy="71" r="8" fill="#252f38"/><circle cx="382" cy="71" r="8" fill="#252f38"/>
+</g>
+<g fill="#26364b" font-family="sans-serif" font-size="16"><text x="25" y="28">Antenna</text><path d="M100 25H220" stroke="#52647a"/><text x="490" y="80">Compound eye</text><path d="M485 76H392" stroke="#52647a"/><text x="24" y="120">Prothorax</text><path d="M111 116H307" stroke="#52647a"/><text x="24" y="151">Mesothorax</text><path d="M128 147H307" stroke="#52647a"/><text x="24" y="184">Metathorax</text><path d="M125 180H307" stroke="#52647a"/><text x="550" y="230">3 pairs of legs</text><path d="M546 225H538" stroke="#52647a"/><text x="485" y="265">Tegmina</text><path d="M480 261H386" stroke="#52647a"/><text x="485" y="320">10 abdominal</text><text x="485" y="339">segments</text><path d="M480 315H390" stroke="#52647a"/><text x="25" y="372">Anal cerci</text><path d="M110 368H334" stroke="#52647a"/><text x="360" y="405" text-anchor="middle" font-size="13">Schematic: wings shown translucent to reveal abdomen; not to scale</text></g>
+</svg>

@@ -1,5 +1,28 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page moved · Sanskriti</title><link rel="stylesheet" href="/site-theme.css"></head>
-<body><main style="max-width:600px;margin:12vh auto;padding:24px"><h1>Page moved or not found</h1><p>The library is now organised into four apps.</p><p><a href="/">Open the master library</a></p></main>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Find the selected collection in Sanskriti's four apps.">
+  <title>Page moved · Sanskriti</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/site-theme.css">
+  <link rel="stylesheet" href="/home.css">
+</head>
+<body class="home-page">
+  <main class="not-found-main">
+    <header class="home-intro">
+      <p class="home-kicker">ॐ · Sanskriti</p>
+      <h1>Page moved or not found</h1>
+      <p>The library is now organised into four apps. Choose a collection below or return to the main library.</p>
+      <p class="app-download-banner"><a href="/">Open the master library</a></p>
+    </header>
+    <nav class="app-launcher" aria-label="Choose an app">
+      <a class="app-launcher-link" href="/medha/index.html">Medha</a>
+      <a class="app-launcher-link" href="/swara/index.html">Swara</a>
+      <a class="app-launcher-link" href="/sanskriti/index.html">Sanskriti</a>
+      <a class="app-launcher-link" href="/akshar/index.html">Akshar</a>
+    </nav>
+  </main>
 <script>
 (() => {
   // Preserve legacy GitHub Pages bookmarks without retaining duplicate folders.
@@ -9,4 +32,6 @@
   if(!next){const m=path.match(/^\/([^/]+)(\/.*)?$/);if(m && Object.hasOwn(prefixes,m[1]))next='/'+prefixes[m[1]]+(m[2]||'/');}
   if(next && next!==path)location.replace(next+location.search+location.hash);
 })();
-</script></body></html>
+</script>
+</body>
+</html>

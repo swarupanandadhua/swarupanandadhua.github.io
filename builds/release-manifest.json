@@ -1,6 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-29",
+  "version": "1.1",
   "apps": [
     {
       "name": "Medha",
@@ -9,20 +10,20 @@
         {
           "platform": "Android",
           "filename": "Medha.apk",
-          "bytes": 25586604,
-          "sha256": "dee0db92dc8180b4bd7182b00c839eba0c8b4ba5f7999957176bdc80775b5a33"
+          "bytes": 26170362,
+          "sha256": "8222d4bda36920f588d9a9d5fa5b7b556848885faefb660b5bb1490211d94988"
         },
         {
           "platform": "macOS",
           "filename": "Medha.dmg",
-          "bytes": 30845605,
-          "sha256": "62b2065a9d7d194779d3af6f329a797acf4072178910aa82c0d1446b965914aa"
+          "bytes": 31327310,
+          "sha256": "43371674e464e6cc757fbcb70dcd4891e39c42ae7707fed1d46c40bc2175b41c"
         },
         {
           "platform": "Windows",
           "filename": "Medha.exe",
-          "bytes": 31964187,
-          "sha256": "7db50c04a3c0b7b314e8c3f08f948169fdf26e8b203315bd1ae0d66ff2ab6abc"
+          "bytes": 32453640,
+          "sha256": "31435424c101c2fb7d910cd4e60a85163d065711a36f8589bcf4ed213bdb7bb5"
         }
       ]
     },
@@ -33,20 +34,20 @@
         {
           "platform": "Android",
           "filename": "Swara.apk",
-          "bytes": 67496,
-          "sha256": "c63c64eddc8de7af8ef8e22422eb0f879067308a7103f3fb8f0af2a1ae9f9c83"
+          "bytes": 116712,
+          "sha256": "67d3046d29310ce0c6de25ed84273cd762024191168a0422b4964face3ca9b01"
         },
         {
           "platform": "macOS",
           "filename": "Swara.dmg",
-          "bytes": 5428824,
-          "sha256": "5932a6a4669d9af19233e18958b74d6a80a6b3f8079ebf2e5f38afbe8be1fadc"
+          "bytes": 5473579,
+          "sha256": "26eaca0c6db03ecd024207dad7190274b52adfa44986b06c0ff1bf148bb64155"
         },
         {
           "platform": "Windows",
           "filename": "Swara.exe",
-          "bytes": 6488793,
-          "sha256": "0be5e49d6413a732f65f2d1f2edca2c83f40772e6c43e25dc1a0c771dc7bd7d5"
+          "bytes": 6534806,
+          "sha256": "2f7e1fb298f31c5f9fb4c281f650ad5a553d3c08ac8ef046d5281fca250a7a4b"
         }
       ]
     },
@@ -57,20 +58,20 @@
         {
           "platform": "Android",
           "filename": "Sanskriti.apk",
-          "bytes": 52135421,
-          "sha256": "521f2ff5343a8fad9002c3e291747dcafab86c54902d1c7150d5fe5b0f468e87"
+          "bytes": 54191677,
+          "sha256": "0e56af885a4e723ee0f55ebba73966a5a5d7d38bd5a45421859ffb8a7c80f8d6"
         },
         {
           "platform": "macOS",
           "filename": "Sanskriti.dmg",
-          "bytes": 60777061,
-          "sha256": "60f43a84991dc97ee70b826c7784a9bc0c4dc0b2b4ba722532855555df9e26a9"
+          "bytes": 60778420,
+          "sha256": "898eb282f4a9a17453562ce3bb6c682df8edbd826d8d5bc0dbb05961a690ce93"
         },
         {
           "platform": "Windows",
           "filename": "Sanskriti.exe",
-          "bytes": 60568971,
-          "sha256": "ded139af916e878799bd754a9505a364b8c223739b4a78e236004a295c3c0975"
+          "bytes": 60570563,
+          "sha256": "cdaca8f5ec91102e877544aa6b092831b5e957b4c09570faa61d32ecc3399a01"
         }
       ]
     },
@@ -81,20 +82,20 @@
         {
           "platform": "Android",
           "filename": "Akshar.apk",
-          "bytes": 13767156,
-          "sha256": "cdbbe47a2601f920296d5c3abdd55cb700f7bbd4a3f1b6cf2adf25ad8d28bdad"
+          "bytes": 14930484,
+          "sha256": "35f0785bd05fdcb12d669699e13608f5c171b5136212b9119a474eef6edbd85b"
         },
         {
           "platform": "macOS",
           "filename": "Akshar.dmg",
-          "bytes": 20215052,
-          "sha256": "5f7a16a10c2b2f25a86e413bad16fef4fc723ad98183fdb6ea4372b261ed4e54"
+          "bytes": 20213180,
+          "sha256": "c4cd1b4a6299e61e489ab5e8acc45b293e365fb75bb37babc218c65c0c0e19ca"
         },
         {
           "platform": "Windows",
           "filename": "Akshar.exe",
-          "bytes": 21102575,
-          "sha256": "63260ab8ae657d653034b197e16fd7971942564bc6cee4d03a68bb8106c2f83a"
+          "bytes": 21102715,
+          "sha256": "04f1c7f3c242b05bf437a26e7044b8e8d96d1874ae57e39872ec8af407805ceb"
         }
       ]
     }

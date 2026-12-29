@@ -2,6 +2,7 @@
   'use strict';
   const root = new URL('.', document.currentScript.src);
   const url = p => new URL(p, root).href;
+  if(!document.querySelector('link[rel~=icon]')){const icon=document.createElement('link');icon.rel='icon';icon.type='image/svg+xml';icon.href=url('favicon.svg');document.head.append(icon)}
   // Package builder sets this array to the selected offline modules. null = complete website.
   const included = null; // @module-selection
   window.SanskritiContentModules=included;
@@ -180,5 +181,11 @@
     status.textContent=count?words.length?count+' matching collection'+(count===1?'':'s'):'':'No matching collections.';
   }
   search?.addEventListener('input',filter);
+  if(search)document.addEventListener('keydown',e=>{
+    if(e.defaultPrevented||e.isComposing||e.ctrlKey||e.metaKey||e.altKey)return;
+    const editing=e.target instanceof Element&&e.target.closest('input,textarea,select,[contenteditable="true"]');
+    if(e.key==='/'&&!editing){e.preventDefault();search.focus()}
+    if(e.key==='Escape'&&document.activeElement===search&&search.value){e.preventDefault();search.value='';filter()}
+  });
   filter();
 })();

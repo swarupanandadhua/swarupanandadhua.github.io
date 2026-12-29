@@ -3112,7 +3112,7 @@
     "sourceFile": "--ALLEN-2026 Unit Tests(1).pdf",
     "sourceNum": 5,
     "page": 377,
-    "q": "Given below are two statements :\nStatement I : In 'Lassaigne's Test, when both nitrogen and sulphur are present in an organic compound, sodium thiocyanate is formed.\nStatement II : If both nitrogen and sulphur are present in an organic compound, then the excess of sodium used in sodium fusion will decompose the sodium thiocyanate formed to give \\(\\ce{NaCN}\\) and \\(\\ce{Na2S}\\).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+    "q": "Given below are two statements :\nStatement I : In Lassaigne's Test, when both nitrogen and sulphur are present in an organic compound, sodium thiocyanate is formed.\nStatement II : If both nitrogen and sulphur are present in an organic compound, then the excess of sodium used in sodium fusion will decompose the sodium thiocyanate formed to give \\(\\ce{NaCN}\\) and \\(\\ce{Na2S}\\).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
     "opts": [
       "Both Statement I and Statement II are correct.",
       "Both Statement I and Statement II are incorrect.",
