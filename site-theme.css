@@ -1,95 +1,110 @@
+/* Sanskriti's local Material 3-inspired design system.
+ * Role-based colours keep reading surfaces calm and preserve diagram contrast.
+ * System fonts, CSS shapes and state layers only; no network or framework. */
 :root {
     color-scheme: light;
-    --site-navy: #14263d;
-    --site-navy-deep: #0e1b2b;
-    --site-blue: #2b527b;
-    --site-blue-soft: #e8eff7;
-    --site-bg: #f3f6fb;
-    --site-surface: #fff;
-    --site-text: #202a38;
-    --site-muted: #65758b;
-    --site-border: #d7e0eb;
-    --site-radius: 10px;
-    --site-shadow: 0 4px 16px rgb(20 38 61 / 8%);
-    --site-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --md-primary: #285e52;
+    --md-on-primary: #fff;
+    --md-primary-container: #bcebdd;
+    --md-on-primary-container: #06382d;
+    --md-secondary: #4e635b;
+    --md-secondary-container: #d1e8df;
+    --md-on-secondary-container: #172e26;
+    --md-tertiary: #80582f;
+    --md-tertiary-container: #ffdcba;
+    --md-on-tertiary-container: #48290b;
+    --md-surface: #f8faf6;
+    --md-surface-container-lowest: #fff;
+    --md-surface-container-low: #f2f6f0;
+    --md-surface-container: #eaf0e9;
+    --md-surface-container-high: #e3ebe3;
+    --md-surface-container-highest: #dbe4dc;
+    --md-on-surface: #18231e;
+    --md-on-surface-variant: #46564d;
+    --md-outline: #75857a;
+    --md-outline-variant: #c6d2c8;
+    --md-error: #a52b30;
+    --md-error-container: #fce7e6;
+    --md-on-error-container: #781d23;
+    --md-success-container: #d9f4dc;
+    --md-on-success-container: #14502b;
+    --md-radius-small: 8px;
+    --md-radius-medium: 12px;
+    --md-radius-large: 18px;
+    --md-radius-extra-large: 28px;
+    --md-shape-full: 999px;
+    --md-elevation-1: 0 1px 2px rgb(15 40 30 / 10%), 0 2px 5px rgb(15 40 30 / 6%);
+    --md-elevation-2: 0 4px 12px rgb(15 40 30 / 13%);
+    --md-scrim: rgb(13 23 17 / 42%);
+    /* Legacy aliases consumed by every content reader. */
+    --site-navy: var(--md-on-surface);
+    --site-navy-deep: var(--md-primary);
+    --site-blue: var(--md-primary);
+    --site-blue-soft: var(--md-secondary-container);
+    --site-bg: var(--md-surface);
+    --site-surface: var(--md-surface-container-lowest);
+    --site-card: var(--site-surface);
+    --site-text: var(--md-on-surface);
+    --site-muted: var(--md-on-surface-variant);
+    --site-border: var(--md-outline-variant);
+    --site-radius: var(--md-radius-large);
+    --site-shadow: none;
+    --site-font: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",sans-serif;
 }
 
-* {
-    box-sizing: border-box;
+* { box-sizing: border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:76px }
+body { margin:0; background:var(--site-bg);color:var(--site-text);font-family:var(--site-font);line-height:1.55 }
+body:lang(sa) {font-family:"Noto Serif Devanagari","Nirmala UI","Kohinoor Devanagari",serif}
+h1,h2,h3 {color:var(--site-navy)}
+a {color:var(--site-blue)}
+button,select,input,summary {font-family:inherit}
+button,select {border-color:var(--site-border);border-radius:var(--md-radius-small)}
+button:not(:disabled),summary {touch-action:manipulation}
+:where(button,input,select,a,summary):focus-visible {outline:2px solid var(--md-primary);outline-offset:3px}
+::selection {background:var(--md-primary-container);color:var(--md-on-primary-container)}
+:where(button,a,summary) {-webkit-tap-highlight-color:transparent}
+:is(.container,.content,.question,.result,.results,.verse-card,.box,.card) {
+    border-color:var(--site-border);border-radius:var(--site-radius);
+    background:var(--site-surface);box-shadow:var(--site-shadow)
 }
+:is(.toolbar,.legend,.status) {border-color:var(--site-border);border-radius:var(--md-radius-medium)}
+.home-section {border:1px solid var(--site-border);border-radius:var(--site-radius);background:var(--site-surface)}
+.home-section h2 a {color:var(--site-navy);text-decoration:none}
+.home-section h2 a:hover {text-decoration:underline}
 
-html {
-    scroll-behavior: smooth;
+/* Shared reading cards. Keep the texts and image/schematic rendering intact. */
+html body :is(.purana-verse,.purana-text,.veda-verse,.veda-text,.epics-verse,.epics-text,.sv-verse,.reading-card,.para-card,.verse-card,.ncert-section,.concept-body,.bio-question,.publication,.chapter-quick-review) {
+    background-color:var(--md-surface-container-lowest);border-color:var(--md-outline-variant);
+    border-radius:var(--md-radius-large);box-shadow:none
 }
-
-body {
-    background-color: var(--site-bg);
-    color: var(--site-text);
-    font-family: var(--site-font);
+html body :is(.purana-entries,.veda-entries,.epics-entries) :is(.words,.split-text,.partial-words) {
+    background:var(--md-surface-container-low);border-color:var(--md-primary);
+    border-radius:var(--md-radius-medium);color:var(--md-on-surface)
 }
+html body :is(.purana-entries,.veda-entries,.epics-entries) :is(.word,.word-gloss,.meaning,.meaning-label,.partial-label) {color:var(--md-on-surface-variant)}
+html body :is(.purana-entries,.veda-entries,.epics-entries) .word {color:var(--md-primary)}
+html body .sv-word-meaning {color:var(--md-on-surface-variant)}
+html body .sv-study {background:var(--md-surface-container-low);border-color:var(--md-outline-variant)}
+html body .sv-meaning {background:var(--md-secondary-container);border-color:transparent}
+html body :is(.sv-study,.sv-meaning) {border-radius:var(--md-radius-medium)}
+html body .chapter-practice-link a {display:inline-block;background:var(--md-primary-container);color:var(--md-on-primary-container);border-radius:var(--md-shape-full);padding:10px 16px;text-decoration:none;font-weight:650}
+html body .chapter-practice-link a:hover {background:var(--md-secondary-container)}
+html body .chapter-quick-review .ncert-section {border-radius:0;background:transparent}
 
-body:lang(sa) {
-    font-family: "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif;
+/* Standalone QBank chooser uses existing list markup. */
+body:not(.home-page):not(.reader-page) main > .library-links {list-style:none;padding:0;display:grid;gap:10px}
+body:not(.home-page):not(.reader-page) main > .library-links a {
+    display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;
+    padding:14px 20px;background:var(--md-surface-container-lowest);border:1px solid var(--md-outline-variant);
+    border-radius:var(--md-radius-large);text-decoration:none;color:var(--md-on-surface);font-weight:600
 }
-
-h1,
-h2,
-h3 {
-    color: var(--site-navy);
-}
-
-a {
-    color: var(--site-blue);
-}
-
-button,
-select {
-    border-color: var(--site-border);
-    border-radius: 8px;
-}
-
-button:focus-visible,
-input:focus-visible,
-select:focus-visible,
-a:focus-visible {
-    outline: 3px solid rgb(43 82 123 / 28%);
-    outline-offset: 2px;
-}
-
-:is(.container, .content, .question, .result, .results, .verse-card, .box, .card) {
-    border-color: var(--site-border);
-    border-radius: var(--site-radius);
-    background-color: var(--site-surface);
-    box-shadow: var(--site-shadow);
-}
-
-:is(.toolbar, .legend, .status) {
-    border-color: var(--site-border);
-    border-radius: var(--site-radius);
-}
-
-.home-section {
-    border: 1px solid var(--site-border);
-    border-radius: var(--site-radius);
-    background: var(--site-surface);
-    box-shadow: var(--site-shadow);
-}
-
-.home-section h2 a {
-    color: var(--site-navy);
-    text-decoration: none;
-}
-
-.home-section h2 a:hover {
-    text-decoration: underline;
-}
-
+body:not(.home-page):not(.reader-page) main > .library-links a::after {content:"›";color:var(--md-primary);font-size:1.5rem}
+body:not(.home-page):not(.reader-page) main > .library-links a:hover {background:var(--md-secondary-container)}
+@media (prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
 @media print {
-    body {
-        background: #fff;
-    }
-
-    :is(.container, .content, .question, .result, .results, .verse-card, .box, .card) {
-        box-shadow: none;
-    }
+    body {background:#fff}
+    :is(.container,.content,.question,.result,.results,.verse-card,.box,.card) {box-shadow:none}
 }
+html body :is(.veda-entries,.epics-entries) .words :is([lang=bn],[lang=hi]) {color:var(--md-on-surface-variant)}
+html body .rule-card {border-radius:var(--md-radius-large);border-color:var(--md-outline-variant);background:var(--md-surface-container-lowest);box-shadow:none}

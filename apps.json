@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "medha",
+      "name": "Medha",
+      "nativeName": "मेधा",
+      "mark": "मे",
+      "entry": "medha/index.html",
+      "modules": [
+        "notes",
+        "tests"
+      ],
+      "bundleId": "in.swarupanandadhua.medha",
+      "artifactBase": "Medha",
+      "folder": "medha"
+    },
+    {
+      "id": "swara",
+      "name": "Swara",
+      "nativeName": "स्वर",
+      "mark": "♫",
+      "entry": "swara/index.html",
+      "modules": [
+        "swara"
+      ],
+      "bundleId": "in.swarupanandadhua.swara",
+      "artifactBase": "Swara",
+      "folder": "swara"
+    },
+    {
+      "id": "sanskriti",
+      "name": "Sanskriti",
+      "nativeName": "संस्कृति",
+      "mark": "ॐ",
+      "entry": "sanskriti/index.html",
+      "modules": [
+        "veda",
+        "purana",
+        "kavya",
+        "sanskrit"
+      ],
+      "bundleId": "in.swarupanandadhua.sanskriti",
+      "artifactBase": "Sanskriti",
+      "folder": "sanskriti"
+    },
+    {
+      "id": "akshar",
+      "name": "Akshar",
+      "nativeName": "অক্ষর",
+      "mark": "অ",
+      "entry": "akshar/index.html",
+      "modules": [
+        "akshar"
+      ],
+      "bundleId": "in.swarupanandadhua.akshar",
+      "artifactBase": "Akshar",
+      "folder": "akshar"
+    }
+  ],
+  "packageIdentityNote": "Bundle IDs are proposed for the independent apps; verify existing installation identity and migration needs before signing a release.",
+  "modulePaths": {
+    "notes": "medha/notes",
+    "tests": "medha/tests",
+    "swara": "swara",
+    "akshar": "akshar",
+    "veda": "sanskriti/veda",
+    "purana": "sanskriti/purana",
+    "kavya": "sanskriti/kavya",
+    "sanskrit": "sanskriti"
+  }
+}

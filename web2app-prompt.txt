@@ -1,27 +1,35 @@
-Convert the supplied, finalized website folder into installable offline apps for Android and macOS.
+Convert the single shared website repository into four separate installable applications for Android and macOS only when a release is requested.
+
+APPLICATION PROFILES
+- Medha: medha/notes/ and medha/tests/ (NEET preparation; preserve all question tags and progress).
+- Swara: swara/ (offline song metadata and optional external listening links; no bundled recordings).
+- Sanskriti: sanskriti/veda/, sanskriti/purana/, sanskriti/kavya/ and other Sanskrit content directly in sanskriti/ (Sanskrit literature).
+- Akshar: akshar/ (Bengali literature).
+- Keep one GitHub website and one shared set of styles and scripts at the master root, with exactly four top-level content folders. The website retains its top navigation; the individually packaged apps must suppress that bar and use a hideable app-specific left drawer containing collection and local chapter navigation. Use apps.json and python build-site.py <new-output-directory> --app <medha|swara|sanskriti|akshar> to stage only an app's content. app-manifest.json in each staged bundle supplies the name and proposed package identity. Each app has a different identity; verify old package IDs and signing keys, and plan migration explicitly before replacing an existing combined app. In particular, do not silently lose Medha progress from earlier combined Sanskriti installations.
+- Artifact names (no version in filename): Medha.apk, Medha.dmg, Medha.exe; Swara.apk, Swara.dmg, Swara.exe; Sanskriti.apk, Sanskriti.dmg, Sanskriti.exe; Akshar.apk, Akshar.dmg, Akshar.exe. Store only finished, verified releases in builds/. No builds, commits or pushes for ordinary content edits unless requested.
 
 SOURCE AND CONTENT
 - Use the attached website folder (its HTML, JSON, image assets and required local CSS/JS) as the single source of truth. Preserve the existing questions, answer keys, IDs, chapter names, chapter groups, set divisions, layout and source tags. Do not re-OCR or rewrite the final question bank unless I explicitly ask.
 - The source may have one HTML page per subject and grouped JSON files in subfolders. Combine the subject access into one app, with the same chapter navigation, chapter-title search, and practice sets. Preserve any Old NCERT sets.
-- Keep all content fully offline. Bundle the JSON, genuine source figures, fonts, CSS and JavaScript locally inside the app. Do not use web pages loaded from the Internet, external CDNs, network APIs, login, advertisements, or mandatory Internet permissions.
+- Keep packaged reading and study content, and Swara catalogue metadata, fully offline. Swara external listening links require internet only when deliberately opened. Route HTTPS listening/search links to the system browser or installed service app; do not stream or download inside the wrapper by default. Bundle the JSON, genuine source figures, fonts, CSS and JavaScript locally inside the app. Do not use web pages loaded from the Internet, external CDNs, network APIs, login, advertisements, or mandatory Internet permissions.
 - Render mathematical expressions and chemistry formulas via the same local KaTeX/mhchem or equivalent library used by the website. Render organic molecules as actual scalable SVG structures from the IUPAC-name/SMILES data using the bundled molecule-drawing library. Do not replace diagrams with names alone, save duplicate raster equation images, or include PDFs. Preserve genuine source diagrams where necessary.
-- Keep the app small: do not bundle obsolete or unreferenced assets, duplicate question banks, development files, original PDFs or chemistry notes. Preserve legibility of necessary images.
+- Keep the app small: do not bundle obsolete or unreferenced assets, duplicate question banks, development files, original PDFs or other non-runtime source files. Preserve legibility of necessary images.
 
 PRACTICE AND PROGRESS
 - Preserve the website's clean look and chapter-wise navigation; adapt to Android phones/tablets and resizable macOS windows. Include Physics, Chemistry and Biology within the same app.
 - Store progress persistently and automatically. For each chapter, provide Retry and Done sets.
 - A wrong latest answer moves the question to Retry. A correct latest answer moves it to Done and removes it from other practice sets. Answering a Retry question correctly moves it out of Retry and into Done. Keep the question's identity stable across app upgrades.
 - Provide two icon-only buttons on each question to manually assign it to Retry (circular arrow) or Done (check mark); no text labels on the buttons, but include accessible labels/tooltips.
-- Progress must survive closing/reopening the app and installing a compatible update. Automatically save and restore a private local backup in the app's own storage, with no file picker, path selection, backup/restore button, or user prompt. Back up and restore on-device, without requiring cloud service or Internet. Do not claim that progress survives uninstall/clear-app-data unless there is a separately supported backup mechanism. Preserve existing progress when updating; never erase it silently.
+- Progress must survive closing/reopening the app and installing a compatible update. Save automatically in the app's private persistent storage, with no file picker, path selection, backup/restore button, or user prompt; no manual or cloud backup is required. Do not claim that progress survives uninstall/clear-app-data unless there is a separately supported backup mechanism. Preserve existing progress when updating; never erase it silently.
 - For an unverified answer, do not invent a correct key; allow manual Retry/Done assignment.
 
 ANDROID DELIVERABLE
-- Give me one installable signed APK, not just source code or an AAB.
+- Give me one installable signed APK per requested application, not just source code or an AAB.
 - Use the existing package ID and signing key if this is an update to an earlier installation, and increment the version code. Never include private signing keys or passwords in the delivered APK or source ZIP.
 - Bundle an offline app interface/native WebView with locally served assets. No INTERNET permission is needed unless explicitly requested for some separate feature. Ensure local JSON loading works without Internet, and progress is written automatically.
 
 MACOS DELIVERABLE
-- Give me one mountable .dmg containing an installable .app bundle, preferably a universal app supporting both Apple Silicon (arm64) and Intel (x86_64) on supported macOS versions.
+- Give me one mountable .dmg per requested application, each containing an installable .app bundle, preferably a universal app supporting both Apple Silicon (arm64) and Intel (x86_64) on supported macOS versions.
 - Use a native WKWebView or a bundled offline runtime; all assets and dependencies must be included. The app must not require the user to install Node, Python, Java or a web server separately. Any private local asset server must listen only on loopback and require no Internet.
 - Include the standard Applications drag-and-drop installation mechanism where practical. Sign the app appropriately; state clearly if it is only ad-hoc signed and not Apple-notarized. Do not instruct me to disable Gatekeeper.
 - Persist progress automatically in the app's own local application storage with automatic restoration after reopening/upgrading. Do not request backup or restore paths.

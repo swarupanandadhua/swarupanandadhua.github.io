@@ -1,0 +1,25 @@
+/* Biology combined reader: conceptual text and existing question cards. */
+.concept-body{padding:clamp(16px,3vw,28px);background:var(--site-card,#fff);border:1px solid var(--site-border,#d1dce7);border-radius:10px;margin:0 0 16px;color:var(--site-text,#17263a);max-width:100%;overflow-wrap:anywhere}
+.concept-heading,.concept-exercise-heading{margin:0 0 14px;color:var(--site-navy,#152840);font-size:clamp(1.25rem,2.7vw,1.7rem);line-height:1.35}
+.concept-text{white-space:pre-wrap;font-size:1rem;line-height:1.65;margin:0 0 .8em;max-width:100%;overflow-wrap:anywhere}
+.concept-figure{margin:14px auto;text-align:center;max-width:100%}
+.concept-figure img{display:inline-block;max-width:100%;height:auto}
+.concept-figure figcaption{font-size:.9rem;color:var(--site-muted,#586b83);margin-top:6px}
+.concept-practice{margin:22px 0 16px}.concept-empty{font-size:.93rem;color:var(--site-muted,#586b83);padding:12px}
+.question-sets .concept-level-2{padding-left:25px}.question-sets .concept-level-3{padding-left:35px}
+.question-sets .set-button{text-align:left;white-space:normal;line-height:1.35}
+
+/* Bengali practice uses the same question cards, identifiers and progress store. */
+@font-face{font-family:Sanskriti Bengali;src:url("fonts/noto-serif-bengali.woff2") format("woff2");font-display:swap}
+.bio-mode-links{display:flex;gap:5px;margin:6px 0 9px;flex-wrap:wrap}
+.bio-mode-links a{flex:1;text-align:center;padding:7px 4px;border:1px solid #75879d;border-radius:6px;color:#f4faff;text-decoration:none;font-size:.85rem}
+.bio-mode-links a[aria-current=page]{background:#0e1b2b;border-color:#a2b6d0;font-weight:650}
+.bio-mode-links a[lang=bn],.pyq-mode .bio-nav,.pyq-mode .bio-sidebar h2,.bio-page [lang=bn]{font-family:Sanskriti Bengali,"Noto Serif Bengali",system-ui,serif}
+.bio-language-toggle{margin-inline-start:auto;padding:7px 13px;border:1px solid var(--site-border,#d4dde5);background:#fff;color:var(--site-navy,#172a40);border-radius:7px;font:600 .9rem system-ui;white-space:nowrap;cursor:pointer}
+.bio-language-toggle[lang=bn]{font-family:Sanskriti Bengali,"Noto Serif Bengali",serif}
+.bio-page .bio-translation-info{font-size:.92rem;margin:0 0 10px;padding:8px 12px;color:var(--site-muted,#5b6c82)}
+.bio-page .bio-translation-pending{font-size:.8rem;color:var(--site-muted,#5b6c82);margin:.35em 0}
+.bio-page .bio-question[lang=bn] .pw-stem,.bio-page .bio-question[lang=bn] .bio-option,.bio-page .bio-question[lang=bn] .pw-box,.bio-page .bio-question[lang=bn] table{font-family:Sanskriti Bengali,"Noto Serif Bengali",serif;line-height:1.65}
+.bio-page .bio-question[lang=bn] .pw-stem{font-size:1.05rem}
+.bio-page .bio-question[lang=bn] .bio-option{overflow-wrap:anywhere}
+.bio-page .bio-translation-info[hidden]{display:none!important}

@@ -1,82 +1,109 @@
 #!/usr/bin/env python3
-"""Stage a self-contained web bundle for an APK/DMG/Windows EXE wrapper.
+"""Stage an app-private offline bundle from the shared master website.
 
-Usage: python build-site.py /path/to/new-folder --modules veda purana epics
-       python build-site.py /path/to/new-folder --modules notes tests
+Usage: python build-site.py /path/to/new-folder --app medha
+       python build-site.py /path/to/new-folder --app swara
+       python build-site.py /path/to/new-folder --app sanskriti
+       python build-site.py /path/to/new-folder --app akshar
        python build-site.py /path/to/new-folder --web
-Offline is the default: online-only music is not included. The wrappers should
-serve this directory from an app-private origin and own persistent study state.
+
+The output retains the same folder depth and URLs as the master. Swara's song
+metadata is local; deliberate external listening links require internet.
 """
 import argparse
 import json
 from pathlib import Path
-import re
 import shutil
+import html
 
-ROOT = Path(__file__).resolve().parent
-MODULES = ('bengali', 'epics', 'notes', 'purana', 'sanskrit', 'tests', 'veda', 'music')
-COMMON = ('index.html','home.css','site-theme.css','site-header.css','site-header.js',
-          'reader-ui.css','reader-ui.js','verse-reader.css','verse-reader.js',
-          'story-reader.css','story-reader.js')
-MATH = ('math-render.css','math-render.js')
-MARKER = 'const included = null; // @module-selection'
-IGNORE = shutil.ignore_patterns('.DS_Store','__MACOSX','._*','source-material')
+ROOT=Path(__file__).resolve().parent
+CONFIG=json.loads((ROOT/'apps.json').read_text())
+APPS={a['id']:a for a in CONFIG['apps']}
+MODULES=CONFIG['modulePaths']
+ALIASES={'music':'swara','bengali':'akshar','epics':'kavya'}
+COMMON=('index.html','apps.json','home.css','site-theme.css','site-header.css','site-header.js',
+        'reader-ui.css','reader-ui.js','verse-reader.css','verse-reader.js','story-reader.css','story-reader.js')
+MATH=('math-render.css','math-render.js')
+IGNORE={'.DS_Store','__MACOSX','source-material','__pycache__'}
+def exclude(path,names):
+    return [n for n in names if n in IGNORE or n.startswith('._')]
 
-def stage(target, modules, web):
-    target = Path(target).resolve()
-    if target.exists() or ROOT == target or ROOT in target.parents:
+def redirect(entry,title):
+    js=json.dumps(entry)
+    return f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)}</title><script>location.replace({js}+location.search+location.hash)</script><a href="{html.escape(entry,quote=True)}">Open {html.escape(title)}</a></html>'
+
+def stage(target, modules, web, app=None):
+    target=Path(target).resolve()
+    if target.exists() or target==ROOT or ROOT in target.parents:
         raise ValueError('Choose a new output folder outside the source repository.')
-    modules = tuple(dict.fromkeys(modules))
-    if not modules or set(modules).difference(MODULES):
-        raise ValueError('Select one or more known content modules.')
-    if not web and 'music' in modules:
-        raise ValueError('The music module is online-only. Use --web to include it.')
-    for k in modules:
-        if not (ROOT/k).is_dir(): raise FileNotFoundError(k)
-        pdfs=[f.relative_to(ROOT) for f in (ROOT/k).rglob('*')
-              if f.is_file() and f.suffix.lower()=='.pdf' and 'source-material' not in f.relative_to(ROOT/k).parts]
-        if pdfs:
-            raise ValueError(f"Convert PDF content to JSON before packaging: {pdfs[0]}")
+    modules=tuple(dict.fromkeys(ALIASES.get(m,m) for m in modules))
+    if not modules or set(modules)-set(MODULES):raise ValueError('Select known content modules.')
+    flags=set(modules)
     target.mkdir(parents=True)
-    for f in COMMON:
-        shutil.copy2(ROOT/f,target/f)
-    if {'notes','tests'}.intersection(modules):
-        for f in MATH: shutil.copy2(ROOT/f,target/f)
-    for k in modules:
-        shutil.copytree(ROOT/k,target/k,ignore=IGNORE)
-    if 'bengali' in modules and not web:
-        path=target/'bengali/modern-data/catalog.json'
-        if path.is_file():
-            catalog=json.loads(path.read_text())
-            catalog['authors']=[a for a in catalog['authors'] if a['kind']=='text']
-            path.write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
-    if 'sanskrit' in modules and 'bengali' not in modules:
-        (target/'sanskrit/bengali_stories.html').unlink(missing_ok=True)
-    if 'music' in modules:
-        shutil.copy2(ROOT/'music.html',target/'music.html')
-    if (ROOT/'licenses').is_dir():
-        for f in (ROOT/'licenses').glob('*'):
-            if f.is_file() and any(f.name.lower().startswith(k) for k in modules):
-                (target/'licenses').mkdir(exist_ok=True)
-                shutil.copy2(f,target/'licenses'/f.name)
-    js=target/'site-header.js'
-    text=js.read_text()
-    if 'bengali' in modules and not web:
+    for f in COMMON:shutil.copy2(ROOT/f,target/f)
+    if flags & {'notes','tests'}:
+        for f in MATH:shutil.copy2(ROOT/f,target/f)
+    for a in APPS.values():
+        selected=flags & set(a['modules'])
+        if not selected:continue
+        folder=a['folder'];source=ROOT/folder;dest=target/folder
+        # All ordinary app packages copy their own complete physical folder.
+        # Legacy --modules supports a narrower selection without duplicating files.
+        def ignore(path,names):
+            omit=set(exclude(path,names))
+            if Path(path)==source:
+                if folder=='medha':
+                    omit |= {n for n in ('notes','tests') if n not in selected}
+                if folder=='sanskriti' and selected!=set(a['modules']):
+                    omit |= {n for n in ('veda','purana','kavya') if n not in selected}
+                    if 'sanskrit' not in selected:
+                        omit |= {n for n in names if n not in {'index.html','licenses','veda','purana','kavya'}}
+            return list(omit)
+        shutil.copytree(source,dest,ignore=ignore)
+        for f in dest.rglob('*'):
+            if f.is_file() and f.suffix.lower()=='.pdf':raise ValueError(f'PDF should not be bundled: {f.relative_to(target)}')
+    if 'akshar' in flags and not web:
+        p=target/'akshar/modern-data/catalog.json'
+        if p.is_file():
+            d=json.loads(p.read_text());d['authors']=[a for a in d['authors'] if a['kind']=='text']
+            p.write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+    if 'akshar' not in flags:
+        (target/'sanskriti/bengali_stories.html').unlink(missing_ok=True)
+    if 'swara' in flags:shutil.copy2(ROOT/'music.html',target/'music.html')
+    if web:
+        shutil.copy2(ROOT/'404.html',target/'404.html')
+        if (ROOT/'.nojekyll').is_file():shutil.copy2(ROOT/'.nojekyll',target/'.nojekyll')
+        if (ROOT/'builds/index.html').is_file():
+            shutil.copytree(ROOT/'builds',target/'builds',ignore=exclude)
+    elif not app:
+        home=target/'index.html'
+        home.write_text(home.read_text().replace('<p class="app-download-banner"><a href="builds/index.html">↓ Download the desktop and Android apps</a></p>',''))
+    if app:
+        profile=APPS[app]
+        (target/'app-manifest.json').write_text(json.dumps(profile,ensure_ascii=False,indent=2)+'\n')
+        (target/'index.html').write_text(redirect(profile['entry'],profile['name']))
+    js=target/'site-header.js';text=js.read_text()
+    if 'akshar' in flags and not web:
         text=text.replace('Contemporary Bengali fiction and published reading links','Openly licensed offline Bengali fiction')
         text=text.replace('আধুনিক দেবারতি অভীক স্মরণজিৎ সায়ক','আধুনিক স্বপ্না ভট্টাচার্য')
-    if text.count(MARKER)!=1:raise ValueError('Missing selection marker in shared navigation.')
-    js.write_text(text.replace(MARKER,'const included = '+json.dumps(modules)+'; // @module-selection'))
+    marker='const included = null; // @module-selection'
+    if text.count(marker)!=1:raise ValueError('Missing module selector.')
+    text=text.replace(marker,'const included = '+json.dumps(modules)+'; // @module-selection')
+    if app:
+        marker='const packagedApp = null; // @app-selection'
+        if text.count(marker)!=1:raise ValueError('Missing app selector.')
+        text=text.replace(marker,'const packagedApp = '+json.dumps(app)+'; // @app-selection')
+    js.write_text(text)
     print('Staged:',', '.join(modules))
-    print('Files:',sum(x.is_file() for x in target.rglob('*')))
+    print('Files:',sum(p.is_file() for p in target.rglob('*')))
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('destination')
-    ap.add_argument('--modules',nargs='+',choices=MODULES)
+    ap.add_argument('--modules',nargs='+',choices=list(MODULES)+list(ALIASES))
     ap.add_argument('--web',action='store_true')
+    ap.add_argument('--app',choices=APPS)
     args=ap.parse_args()
-    modules=args.modules if args.modules else [x for x in MODULES if args.web or x!='music']
-    stage(args.destination,modules,args.web)
-
-if __name__=='__main__':
-    main()
+    if args.app and (args.modules or args.web):ap.error('--app cannot be combined with --modules or --web')
+    stage(args.destination,APPS[args.app]['modules'] if args.app else args.modules or list(MODULES),args.web,args.app)
+if __name__=='__main__':main()

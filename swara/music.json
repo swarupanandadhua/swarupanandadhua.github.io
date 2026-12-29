@@ -1,0 +1,3565 @@
+{
+  "version": 1,
+  "yearConvention": "Original album, soundtrack or single release year where known; named screen release year when soundtrack date is unavailable. No recordings or lyrics are stored. Search links open the service, not a guaranteed track.",
+  "artists": [
+    {
+      "id": "shreya",
+      "name": "Shreya Ghoshal",
+      "nativeName": "শ্রেয়া ঘোষাল",
+      "source": "https://music.apple.com/us/artist/shreya-ghoshal/19715559"
+    },
+    {
+      "id": "subhamita",
+      "name": "Subhamita Banerjee",
+      "nativeName": "শুভমিতা বন্দ্যোপাধ্যায়",
+      "source": "https://music.apple.com/us/artist/subhamita/278822134"
+    },
+    {
+      "id": "anupam",
+      "name": "Anupam Roy",
+      "nativeName": "অনুপম রায়",
+      "source": "https://music.apple.com/us/artist/anupam-roy/390449096"
+    },
+    {
+      "id": "srikanta",
+      "name": "Srikanta Acharya",
+      "nativeName": "শ্রীকান্ত আচার্য",
+      "source": "https://www.arohoacademy.org/"
+    },
+    {
+      "id": "lagnajita",
+      "name": "Lagnajita Chakraborty",
+      "nativeName": "লগ্নজিতা চক্রবর্তী",
+      "source": "https://music.apple.com/us/artist/lagnajita/1116651527"
+    },
+    {
+      "id": "iman",
+      "name": "Iman Chakraborty",
+      "nativeName": "ইমন চক্রবর্তী",
+      "source": "https://www.imanchakraborty.in/about.php"
+    },
+    {
+      "id": "sonu",
+      "name": "Sonu Nigam",
+      "nativeName": "सोनू निगम",
+      "source": "https://music.apple.com/us/artist/sonu-nigam/18056658"
+    },
+    {
+      "id": "shaan",
+      "name": "Shaan",
+      "nativeName": "शान",
+      "source": "https://music.apple.com/us/artist/shaan/260041408"
+    }
+  ],
+  "songs": [
+    {
+      "id": "13540bf52e2bc5d2",
+      "title": "Bairi Piya",
+      "album": "Devdas",
+      "year": 2002,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Bairi%20Piya%20Devdas%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Bairi%20Piya%20Devdas%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "946c9edddb410f52",
+      "title": "Dola Re Dola",
+      "album": "Devdas",
+      "year": 2002,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Dola%20Re%20Dola%20Devdas%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Dola%20Re%20Dola%20Devdas%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "cffce40506bdfd43",
+      "title": "Silsila Ye Chahat Ka",
+      "album": "Devdas",
+      "year": 2002,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Silsila%20Ye%20Chahat%20Ka%20Devdas%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Silsila%20Ye%20Chahat%20Ka%20Devdas%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "194f49853b2356e7",
+      "title": "Jaadu Hai Nasha Hai",
+      "album": "Jism",
+      "year": 2003,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Jaadu%20Hai%20Nasha%20Hai%20Jism%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Jaadu%20Hai%20Nasha%20Hai%20Jism%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "e8e7dd5e31280d9f",
+      "title": "Piyu Bole",
+      "album": "Parineeta",
+      "year": 2005,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya",
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0",
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Piyu%20Bole%20Parineeta%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Piyu%20Bole%20Parineeta%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal",
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "7d1beba609736863",
+      "title": "Yeh Ishq Hai",
+      "album": "Jab We Met",
+      "year": 2007,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Yeh%20Ishq%20Hai%20Jab%20We%20Met%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Yeh%20Ishq%20Hai%20Jab%20We%20Met%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "74dbd41655bf0809",
+      "title": "Teri Ore",
+      "album": "Singh Is Kinng",
+      "year": 2008,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Teri%20Ore%20Singh%20Is%20Kinng%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Teri%20Ore%20Singh%20Is%20Kinng%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "a6919239006c3b14",
+      "title": "Kaise Mujhe",
+      "album": "Ghajini",
+      "year": 2008,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Kaise%20Mujhe%20Ghajini%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Kaise%20Mujhe%20Ghajini%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "1395344f6852eda9",
+      "title": "Zoobi Doobi",
+      "album": "3 Idiots",
+      "year": 2009,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya",
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0",
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Zoobi%20Doobi%203%20Idiots%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Zoobi%20Doobi%203%20Idiots%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal",
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "e472472dc1586fa4",
+      "title": "Teri Meri",
+      "album": "Bodyguard",
+      "year": 2011,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Teri%20Meri%20Bodyguard%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Teri%20Meri%20Bodyguard%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "6791ff91aaa60baa",
+      "title": "Chikni Chameli",
+      "album": "Agneepath",
+      "year": 2011,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Chikni%20Chameli%20Agneepath%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Chikni%20Chameli%20Agneepath%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "bd557d402963fcca",
+      "title": "Sunn Raha Hai (Female)",
+      "album": "Aashiqui 2",
+      "year": 2013,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Sunn%20Raha%20Hai%20%28Female%29%20Aashiqui%202%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Sunn%20Raha%20Hai%20%28Female%29%20Aashiqui%202%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "ae2ef2c16d596abd",
+      "title": "Tere Mere Beech Mein",
+      "album": "Shuddh Desi Romance",
+      "year": 2013,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Tere%20Mere%20Beech%20Mein%20Shuddh%20Desi%20Romance%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Tere%20Mere%20Beech%20Mein%20Shuddh%20Desi%20Romance%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "f48ddce8e1134ed5",
+      "title": "Aashiyan",
+      "album": "Barfi!",
+      "year": 2012,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Aashiyan%20Barfi%21%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Aashiyan%20Barfi%21%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "3a30ac2f61c91566",
+      "title": "Nagada Sang Dhol",
+      "album": "Goliyon Ki Raasleela Ram-Leela",
+      "year": 2013,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Nagada%20Sang%20Dhol%20Goliyon%20Ki%20Raasleela%20Ram-Leela%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Nagada%20Sang%20Dhol%20Goliyon%20Ki%20Raasleela%20Ram-Leela%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "3fbb68fc2cfa71c1",
+      "title": "Samjhawan",
+      "album": "Humpty Sharma Ki Dulhania",
+      "year": 2014,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Samjhawan%20Humpty%20Sharma%20Ki%20Dulhania%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Samjhawan%20Humpty%20Sharma%20Ki%20Dulhania%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "86944d839571a879",
+      "title": "Deewani Mastani",
+      "album": "Bajirao Mastani",
+      "year": 2015,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Deewani%20Mastani%20Bajirao%20Mastani%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Deewani%20Mastani%20Bajirao%20Mastani%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "c7f95084b3f7d807",
+      "title": "Mohe Rang Do Laal",
+      "album": "Bajirao Mastani",
+      "year": 2015,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Mohe%20Rang%20Do%20Laal%20Bajirao%20Mastani%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Mohe%20Rang%20Do%20Laal%20Bajirao%20Mastani%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "34b38b6c55e744e5",
+      "title": "Ghoomar",
+      "album": "Padmaavat",
+      "year": 2018,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ghoomar%20Padmaavat%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Ghoomar%20Padmaavat%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "e8bdb47055fbaf2b",
+      "title": "Dhadak Title Track",
+      "album": "Dhadak",
+      "year": 2018,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Dhadak%20Title%20Track%20Dhadak%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Dhadak%20Title%20Track%20Dhadak%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "848097d23be0f430",
+      "title": "Ghar More Pardesiya",
+      "album": "Kalank",
+      "year": 2019,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ghar%20More%20Pardesiya%20Kalank%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Ghar%20More%20Pardesiya%20Kalank%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "76d0b3901ffbd357",
+      "title": "Tum Kya Mile",
+      "album": "Rocky Aur Rani Kii Prem Kahaani",
+      "year": 2023,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Tum%20Kya%20Mile%20Rocky%20Aur%20Rani%20Kii%20Prem%20Kahaani%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Tum%20Kya%20Mile%20Rocky%20Aur%20Rani%20Kii%20Prem%20Kahaani%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "8a7aba274c3d5cb1",
+      "title": "Ve Kamleya",
+      "album": "Rocky Aur Rani Kii Prem Kahaani",
+      "year": 2023,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ve%20Kamleya%20Rocky%20Aur%20Rani%20Kii%20Prem%20Kahaani%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Ve%20Kamleya%20Rocky%20Aur%20Rani%20Kii%20Prem%20Kahaani%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "4fbcf991d8f52bfd",
+      "title": "Kashmir",
+      "album": "Animal",
+      "year": 2023,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Kashmir%20Animal%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Kashmir%20Animal%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "69a1d83dc6546b59",
+      "title": "Pherari Mon",
+      "album": "Antaheen",
+      "year": 2008,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B07569L1Q5"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Pherari%20Mon%20Antaheen%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Pherari%20Mon%20Antaheen%20Shreya%20Ghoshal",
+        "spotify": "https://open.spotify.com/track/4sW9HXGJE1jFFoJNQWWZGB"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "33d0f1a4d854fe7c",
+      "title": "Jao Pakhi",
+      "album": "Antaheen",
+      "year": 2008,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B07569L1Q5"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Jao%20Pakhi%20Antaheen%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Jao%20Pakhi%20Antaheen%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "8e09c867cfa6f6d8",
+      "title": "Jani Dekha Hobe",
+      "album": "Jani Dekha Hobe",
+      "year": 2011,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://www.telegraphindia.com/my-kolkata/people/six-bengali-songs-by-shreya-ghoshal-on-her-birthday/cid/1855651"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Jani%20Dekha%20Hobe%20Jani%20Dekha%20Hobe%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Jani%20Dekha%20Hobe%20Jani%20Dekha%20Hobe%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "a18d93d6786bc197",
+      "title": "Neel Digante",
+      "album": "Gotro",
+      "year": 2019,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "shreya"
+      ],
+      "sources": [
+        "https://www.femina.in/media/magazines/2021/may/Filmfare_May_2021.pdf#page=49"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Neel%20Digante%20Gotro%20Shreya%20Ghoshal",
+        "spotifySearch": "https://open.spotify.com/search/Neel%20Digante%20Gotro%20Shreya%20Ghoshal"
+      },
+      "artistNames": [
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "d0092d6f55d12243",
+      "title": "Dekhecho Ki Taake",
+      "album": "Brishti Paye Paye",
+      "year": 2005,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B0BTXRMWW9"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Dekhecho%20Ki%20Taake%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Dekhecho%20Ki%20Taake%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee",
+        "appleMusic": "https://music.apple.com/us/album/dekhecho-ki-taake/1669270231?i=1669270233"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "62066ed99846949a",
+      "title": "Megheder Minare Digante",
+      "album": "Brishti Paye Paye",
+      "year": 2005,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B0BTXRMWW9"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Megheder%20Minare%20Digante%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Megheder%20Minare%20Digante%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "147da3cf618e259f",
+      "title": "Bataas Dake Na",
+      "album": "Brishti Paye Paye",
+      "year": 2005,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B0BTXRMWW9"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Bataas%20Dake%20Na%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Bataas%20Dake%20Na%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "fb1894000a6a43e5",
+      "title": "Hoyto Jabe Bhoole",
+      "album": "Brishti Paye Paye",
+      "year": 2005,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B0BTXRMWW9"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Hoyto%20Jabe%20Bhoole%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Hoyto%20Jabe%20Bhoole%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "8de404e2ebf076ac",
+      "title": "Jei Din Geche Dur",
+      "album": "Brishti Paye Paye",
+      "year": 2005,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B0BTXRMWW9"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Jei%20Din%20Geche%20Dur%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Jei%20Din%20Geche%20Dur%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "9222c68f587cadf6",
+      "title": "Ke Moner Ghaare",
+      "album": "Brishti Paye Paye",
+      "year": 2005,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B0BTXRMWW9"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ke%20Moner%20Ghaare%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Ke%20Moner%20Ghaare%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "9d98f82633944280",
+      "title": "Shono Shono Sujan Amar",
+      "album": "Brishti Paye Paye",
+      "year": 2005,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B0BTXRMWW9"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Shono%20Shono%20Sujan%20Amar%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Shono%20Shono%20Sujan%20Amar%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "0618054ce474e465",
+      "title": "Ja Pakhi Ure Ja Na",
+      "album": "Brishti Paye Paye",
+      "year": 2005,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B0BTXRMWW9"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ja%20Pakhi%20Ure%20Ja%20Na%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Ja%20Pakhi%20Ure%20Ja%20Na%20Brishti%20Paye%20Paye%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "bd2e8d1c45fc8bac",
+      "title": "Moner Hodish",
+      "album": "Moner Hodish",
+      "year": 2006,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B0BTXM36GP"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Moner%20Hodish%20Moner%20Hodish%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Moner%20Hodish%20Moner%20Hodish%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "dbec969d6ded3ff1",
+      "title": "Je Bhabei Tumi",
+      "album": "Moner Hodish",
+      "year": 2006,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B0BTXM36GP"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Je%20Bhabei%20Tumi%20Moner%20Hodish%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Je%20Bhabei%20Tumi%20Moner%20Hodish%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "f36276acdf306ea4",
+      "title": "Ja Ja Ferari Mon",
+      "album": "Moner Hodish",
+      "year": 2006,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B0BTXM36GP"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ja%20Ja%20Ferari%20Mon%20Moner%20Hodish%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Ja%20Ja%20Ferari%20Mon%20Moner%20Hodish%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "d28b18af5a41a535",
+      "title": "Nishirate Andharete",
+      "album": "Moner Hodish",
+      "year": 2006,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B0BTXM36GP"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Nishirate%20Andharete%20Moner%20Hodish%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Nishirate%20Andharete%20Moner%20Hodish%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "d93c30bc7d41ae7d",
+      "title": "Ke Jane Kato Na",
+      "album": "Moner Hodish",
+      "year": 2006,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B0BTXM36GP"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ke%20Jane%20Kato%20Na%20Moner%20Hodish%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Ke%20Jane%20Kato%20Na%20Moner%20Hodish%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "b21a1ca2fc9a635f",
+      "title": "Ami Brishti Chaai",
+      "album": "Ichhe Paari",
+      "year": 2004,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/Ichhe-Paari-Subhamita/20419030"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ami%20Brishti%20Chaai%20Ichhe%20Paari%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Ami%20Brishti%20Chaai%20Ichhe%20Paari%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "21fa80fac1c7361f",
+      "title": "Aay Ghum Pore",
+      "album": "Ichhe Paari",
+      "year": 2004,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/Ichhe-Paari-Subhamita/20419030"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Aay%20Ghum%20Pore%20Ichhe%20Paari%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Aay%20Ghum%20Pore%20Ichhe%20Paari%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "e7591a2a80d3ed3d",
+      "title": "Esei Chole Gecho",
+      "album": "Ichhe Paari",
+      "year": 2004,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/Ichhe-Paari-Subhamita/20419030"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Esei%20Chole%20Gecho%20Ichhe%20Paari%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Esei%20Chole%20Gecho%20Ichhe%20Paari%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "8e620140840cbeab",
+      "title": "Fire Ja Hawa",
+      "album": "Ichhe Paari",
+      "year": 2004,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/Ichhe-Paari-Subhamita/20419030"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Fire%20Ja%20Hawa%20Ichhe%20Paari%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Fire%20Ja%20Hawa%20Ichhe%20Paari%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "a36775309a8f2559",
+      "title": "Tomar Ahankaar",
+      "album": "Ichhe Paari",
+      "year": 2004,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/Ichhe-Paari-Subhamita/20419030"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Tomar%20Ahankaar%20Ichhe%20Paari%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Tomar%20Ahankaar%20Ichhe%20Paari%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "6905694a13233f47",
+      "title": "Chaya Chaya Ei Maya Sanjhe",
+      "album": "Bondhu Eso - Bengali Modern Songs",
+      "year": 2009,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/subhamita/278822134"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Chaya%20Chaya%20Ei%20Maya%20Sanjhe%20Bondhu%20Eso%20-%20Bengali%20Modern%20Songs%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Chaya%20Chaya%20Ei%20Maya%20Sanjhe%20Bondhu%20Eso%20-%20Bengali%20Modern%20Songs%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "b9618f7e3dc1a82b",
+      "title": "Bolte Paro",
+      "album": "Ghalibnama",
+      "year": 2017,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/subhamita/278822134"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Bolte%20Paro%20Ghalibnama%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Bolte%20Paro%20Ghalibnama%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "32ebaed1f814ea6b",
+      "title": "Megher Kole Rodh Hesechhe",
+      "album": "Tomar Aakash Tomar Batas",
+      "year": 2017,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/subhamita/278822134"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Megher%20Kole%20Rodh%20Hesechhe%20Tomar%20Aakash%20Tomar%20Batas%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Megher%20Kole%20Rodh%20Hesechhe%20Tomar%20Aakash%20Tomar%20Batas%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "20bb475af92b18b2",
+      "title": "Dariye Achho Tumi",
+      "album": "Dariye Achho Tumi",
+      "year": 2019,
+      "kind": "single",
+      "language": "bn",
+      "artists": [
+        "subhamita"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/subhamita/278822134"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Dariye%20Achho%20Tumi%20Dariye%20Achho%20Tumi%20Subhamita%20Banerjee",
+        "spotifySearch": "https://open.spotify.com/search/Dariye%20Achho%20Tumi%20Dariye%20Achho%20Tumi%20Subhamita%20Banerjee"
+      },
+      "artistNames": [
+        "Subhamita Banerjee"
+      ]
+    },
+    {
+      "id": "3a5ac6e8e142f3d2",
+      "title": "Amake Aamar Moto Thaakte Dao",
+      "album": "Autograph",
+      "year": 2010,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/anupam-roy/390449096"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Amake%20Aamar%20Moto%20Thaakte%20Dao%20Autograph%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Amake%20Aamar%20Moto%20Thaakte%20Dao%20Autograph%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "bda4cb6c15b0746d",
+      "title": "Benche Thakar Gaan",
+      "album": "Durbine Chokh Rakhbo Na",
+      "year": 2012,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/durbine-chokh-rakhbo-na-original/1631503150"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Benche%20Thakar%20Gaan%20Durbine%20Chokh%20Rakhbo%20Na%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Benche%20Thakar%20Gaan%20Durbine%20Chokh%20Rakhbo%20Na%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "3feb200723723fa0",
+      "title": "Bijli Baati",
+      "album": "Durbine Chokh Rakhbo Na",
+      "year": 2012,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/durbine-chokh-rakhbo-na-original/1631503150"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Bijli%20Baati%20Durbine%20Chokh%20Rakhbo%20Na%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Bijli%20Baati%20Durbine%20Chokh%20Rakhbo%20Na%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "01e3a44510e416a4",
+      "title": "Tistaan",
+      "album": "Durbine Chokh Rakhbo Na",
+      "year": 2012,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/durbine-chokh-rakhbo-na-original/1631503150"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Tistaan%20Durbine%20Chokh%20Rakhbo%20Na%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Tistaan%20Durbine%20Chokh%20Rakhbo%20Na%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "b37e09bc13165a64",
+      "title": "Ami Ajkal Bhalo Achhi",
+      "album": "Dwitiyo Purush",
+      "year": 2013,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/dwitiyo-purush-original/1631504730"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ami%20Ajkal%20Bhalo%20Achhi%20Dwitiyo%20Purush%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Ami%20Ajkal%20Bhalo%20Achhi%20Dwitiyo%20Purush%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "3ff4111096bbb1fb",
+      "title": "Phanka Frame",
+      "album": "Dwitiyo Purush",
+      "year": 2013,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/dwitiyo-purush-original/1631504730"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Phanka%20Frame%20Dwitiyo%20Purush%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Phanka%20Frame%20Dwitiyo%20Purush%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "cc22456ef8a53aa1",
+      "title": "Ekbar Bol",
+      "album": "Dwitiyo Purush",
+      "year": 2013,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/dwitiyo-purush-original/1631504730"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ekbar%20Bol%20Dwitiyo%20Purush%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Ekbar%20Bol%20Dwitiyo%20Purush%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "cd88283d35708cc7",
+      "title": "Boba Tunnel",
+      "album": "Chotushkone",
+      "year": 2014,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/anupam-roy/390449096"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Boba%20Tunnel%20Chotushkone%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Boba%20Tunnel%20Chotushkone%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "43e3764705df99d6",
+      "title": "Ekhon Onek Raat",
+      "album": "Hemlock Society",
+      "year": 2012,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/song/1631504521"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ekhon%20Onek%20Raat%20Hemlock%20Society%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Ekhon%20Onek%20Raat%20Hemlock%20Society%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "4825bc8e1c23f15e",
+      "title": "Melechho Chul",
+      "album": "Jani Dekha Hobe",
+      "year": 2011,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://www.saregama.com/blog/enjoy-hit-love-songs-of-anupam-roy-with-saregama/"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Melechho%20Chul%20Jani%20Dekha%20Hobe%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Melechho%20Chul%20Jani%20Dekha%20Hobe%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "5943c9032d5909a5",
+      "title": "Jani Dekha Hobe (Male)",
+      "album": "Jani Dekha Hobe",
+      "year": 2011,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://www.saregama.com/blog/enjoy-hit-love-songs-of-anupam-roy-with-saregama/"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Jani%20Dekha%20Hobe%20%28Male%29%20Jani%20Dekha%20Hobe%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Jani%20Dekha%20Hobe%20%28Male%29%20Jani%20Dekha%20Hobe%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "d9a1529fb059c8f6",
+      "title": "Kolkata",
+      "album": "Praktan",
+      "year": 2016,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/anupam-roy/390449096"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Kolkata%20Praktan%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Kolkata%20Praktan%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "dee2a9d4a4a02ced",
+      "title": "Mon Bhalo Nei",
+      "album": "Shaheb Bibi Golaam",
+      "year": 2016,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/shaheb-bibi-golaam-original-motion-picture-soundtrack-ep/1476585018"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Mon%20Bhalo%20Nei%20Shaheb%20Bibi%20Golaam%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Mon%20Bhalo%20Nei%20Shaheb%20Bibi%20Golaam%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "3c417d1f4d553b4f",
+      "title": "Journey Song",
+      "album": "Piku",
+      "year": 2015,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "anupam",
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/anupam-roy/390449096",
+        "https://music.amazon.in/albums/B07GDLJZ1Z"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Journey%20Song%20Piku%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Journey%20Song%20Piku%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy",
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "1b56bd005d514d1e",
+      "title": "Bezubaan",
+      "album": "Piku",
+      "year": 2015,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/anupam-roy/390449096"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Bezubaan%20Piku%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Bezubaan%20Piku%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "f9ca25951b81d619",
+      "title": "Lamhe Guzar Gaye",
+      "album": "Piku",
+      "year": 2015,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/anupam-roy/390449096"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Lamhe%20Guzar%20Gaye%20Piku%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Lamhe%20Guzar%20Gaye%20Piku%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "e28df33fb8983d19",
+      "title": "Teri Meri Baatein",
+      "album": "Piku",
+      "year": 2015,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/anupam-roy/390449096"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Teri%20Meri%20Baatein%20Piku%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Teri%20Meri%20Baatein%20Piku%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "ec59c4ac5c92ec85",
+      "title": "Main Faraar Sa",
+      "album": "Running Shaadi",
+      "year": 2017,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/anupam-roy/390449096"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Main%20Faraar%20Sa%20Running%20Shaadi%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Main%20Faraar%20Sa%20Running%20Shaadi%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "16d46273f5fde8e9",
+      "title": "Dibaratrir Kabyo",
+      "album": "Alaap",
+      "year": 2024,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "anupam",
+        "lagnajita"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/dibaratrir-kabyo-from-alaap-single/1752829202"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Dibaratrir%20Kabyo%20Alaap%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Dibaratrir%20Kabyo%20Alaap%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy",
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "73dd69b96cffd969",
+      "title": "Gaane Gaane",
+      "album": "Dhumketu",
+      "year": 2025,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "anupam"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/anupam-roy/390449096"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Gaane%20Gaane%20Dhumketu%20Anupam%20Roy",
+        "spotifySearch": "https://open.spotify.com/search/Gaane%20Gaane%20Dhumketu%20Anupam%20Roy"
+      },
+      "artistNames": [
+        "Anupam Roy"
+      ]
+    },
+    {
+      "id": "3bb8376102f6f69b",
+      "title": "Ek Jhank Pakhi",
+      "album": "Ek Jhank Pakhi",
+      "year": 1998,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/ek-jhank-pakhi-srikanto-acharya/20343014"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ek%20Jhank%20Pakhi%20Ek%20Jhank%20Pakhi%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Ek%20Jhank%20Pakhi%20Ek%20Jhank%20Pakhi%20Srikanta%20Acharya",
+        "spotify": "https://open.spotify.com/track/5ZZyeXs9LIAPZN03pnFUvB"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "92eaf3fcac83fbeb",
+      "title": "Ami To Bujhi Na",
+      "album": "Ek Jhank Pakhi",
+      "year": 1998,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/ek-jhank-pakhi-srikanto-acharya/20343014"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ami%20To%20Bujhi%20Na%20Ek%20Jhank%20Pakhi%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Ami%20To%20Bujhi%20Na%20Ek%20Jhank%20Pakhi%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "294422f349ed5666",
+      "title": "Chaitali Belaa Seshe",
+      "album": "Ek Jhank Pakhi",
+      "year": 1998,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/ek-jhank-pakhi-srikanto-acharya/20343014"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Chaitali%20Belaa%20Seshe%20Ek%20Jhank%20Pakhi%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Chaitali%20Belaa%20Seshe%20Ek%20Jhank%20Pakhi%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "0d68e841dafdd860",
+      "title": "Manobeena Jaay",
+      "album": "Ek Jhank Pakhi",
+      "year": 1998,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/ek-jhank-pakhi-srikanto-acharya/20343014"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Manobeena%20Jaay%20Ek%20Jhank%20Pakhi%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Manobeena%20Jaay%20Ek%20Jhank%20Pakhi%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "761604000e8f9b0f",
+      "title": "Raja Mukut Pore",
+      "album": "Ek Jhank Pakhi",
+      "year": 1998,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/ek-jhank-pakhi-srikanto-acharya/20343014"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Raja%20Mukut%20Pore%20Ek%20Jhank%20Pakhi%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Raja%20Mukut%20Pore%20Ek%20Jhank%20Pakhi%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "7ee07af02d93b202",
+      "title": "Sesh Pata Jhore Gelo",
+      "album": "Ek Jhank Pakhi",
+      "year": 1998,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/ek-jhank-pakhi-srikanto-acharya/20343014"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Sesh%20Pata%20Jhore%20Gelo%20Ek%20Jhank%20Pakhi%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Sesh%20Pata%20Jhore%20Gelo%20Ek%20Jhank%20Pakhi%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "122b7c2df0b4a128",
+      "title": "Ami Khola Janala Tumi",
+      "album": "Swapno Dekhao Tumi",
+      "year": 1999,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/Swapno-Dekhao-Tumi-Srikanto-Acharya/20357614"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ami%20Khola%20Janala%20Tumi%20Swapno%20Dekhao%20Tumi%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Ami%20Khola%20Janala%20Tumi%20Swapno%20Dekhao%20Tumi%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "72ddd2b82b4dc671",
+      "title": "Tomar Kache Amar Onek",
+      "album": "Swapno Dekhao Tumi",
+      "year": 1999,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/Swapno-Dekhao-Tumi-Srikanto-Acharya/20357614"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Tomar%20Kache%20Amar%20Onek%20Swapno%20Dekhao%20Tumi%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Tomar%20Kache%20Amar%20Onek%20Swapno%20Dekhao%20Tumi%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "1ad750d138666a29",
+      "title": "Jaani Na",
+      "album": "Swapno Dekhao Tumi",
+      "year": 1999,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/Swapno-Dekhao-Tumi-Srikanto-Acharya/20357614"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Jaani%20Na%20Swapno%20Dekhao%20Tumi%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Jaani%20Na%20Swapno%20Dekhao%20Tumi%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "ae39facc67aaaba6",
+      "title": "Tomake Balar Chilo Jato",
+      "album": "Swapno Dekhao Tumi",
+      "year": 1999,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/Swapno-Dekhao-Tumi-Srikanto-Acharya/20357614"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Tomake%20Balar%20Chilo%20Jato%20Swapno%20Dekhao%20Tumi%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Tomake%20Balar%20Chilo%20Jato%20Swapno%20Dekhao%20Tumi%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "669322533f9a1635",
+      "title": "Ekk Chilte Megh",
+      "album": "Swapno Dekhao Tumi",
+      "year": 1999,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/Swapno-Dekhao-Tumi-Srikanto-Acharya/20357614"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ekk%20Chilte%20Megh%20Swapno%20Dekhao%20Tumi%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Ekk%20Chilte%20Megh%20Swapno%20Dekhao%20Tumi%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "56f2f8ae0c2210e6",
+      "title": "Aay Aay Re Aay Notun",
+      "album": "Swapno Dekhao Tumi",
+      "year": 1999,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.hoopladigital.com/music/Swapno-Dekhao-Tumi-Srikanto-Acharya/20357614"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Aay%20Aay%20Re%20Aay%20Notun%20Swapno%20Dekhao%20Tumi%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Aay%20Aay%20Re%20Aay%20Notun%20Swapno%20Dekhao%20Tumi%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "6c367a9929268cef",
+      "title": "Bristi Tomake Dilam",
+      "album": "Bristi Tomake Dilam",
+      "year": 2000,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.allmusic.com/album/bristi-tomake-dilam-mw0002040080"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Bristi%20Tomake%20Dilam%20Bristi%20Tomake%20Dilam%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Bristi%20Tomake%20Dilam%20Bristi%20Tomake%20Dilam%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "ee50d3d0ab4e3c06",
+      "title": "Jeo Na Dakhindware",
+      "album": "Bristi Tomake Dilam",
+      "year": 2000,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.allmusic.com/album/bristi-tomake-dilam-mw0002040080"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Jeo%20Na%20Dakhindware%20Bristi%20Tomake%20Dilam%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Jeo%20Na%20Dakhindware%20Bristi%20Tomake%20Dilam%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "b36e26dff105386c",
+      "title": "Swapno To Keu Dekhche Na",
+      "album": "Bristi Tomake Dilam",
+      "year": 2000,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.allmusic.com/album/bristi-tomake-dilam-mw0002040080"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Swapno%20To%20Keu%20Dekhche%20Na%20Bristi%20Tomake%20Dilam%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Swapno%20To%20Keu%20Dekhche%20Na%20Bristi%20Tomake%20Dilam%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "f1d761e07baa677f",
+      "title": "Taar Kathai Bolte Chai",
+      "album": "Bristi Tomake Dilam",
+      "year": 2000,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.allmusic.com/album/bristi-tomake-dilam-mw0002040080"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Taar%20Kathai%20Bolte%20Chai%20Bristi%20Tomake%20Dilam%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Taar%20Kathai%20Bolte%20Chai%20Bristi%20Tomake%20Dilam%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "4bcf6269227ccb0a",
+      "title": "Bhalobashi Bhalobashi",
+      "album": "Duets - Songs of Rabindranath",
+      "year": 2001,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/srikanto-acharya/65666875"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Bhalobashi%20Bhalobashi%20Duets%20-%20Songs%20of%20Rabindranath%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Bhalobashi%20Bhalobashi%20Duets%20-%20Songs%20of%20Rabindranath%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "0fb55063abf3aba2",
+      "title": "Mor Bina Othay Kaun Suray Bajay",
+      "album": "Duets - Songs of Rabindranath",
+      "year": 2001,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/srikanto-acharya/65666875"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Mor%20Bina%20Othay%20Kaun%20Suray%20Bajay%20Duets%20-%20Songs%20of%20Rabindranath%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Mor%20Bina%20Othay%20Kaun%20Suray%20Bajay%20Duets%20-%20Songs%20of%20Rabindranath%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "c55627a488a74ed5",
+      "title": "Amaro Parano",
+      "album": "Pather Sathi",
+      "year": 2003,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/srikanto-acharya/65666875"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Amaro%20Parano%20Pather%20Sathi%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Amaro%20Parano%20Pather%20Sathi%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "576a7c14c5a4268b",
+      "title": "Megh Peoner Bager Vitor",
+      "album": "Titli",
+      "year": 2001,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://www.arohoacademy.org/"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Megh%20Peoner%20Bager%20Vitor%20Titli%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Megh%20Peoner%20Bager%20Vitor%20Titli%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "a86a03b42568001b",
+      "title": "Muthor Romal",
+      "album": "Antaheen",
+      "year": 2008,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://music.amazon.in/albums/B07569L1Q5"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Muthor%20Romal%20Antaheen%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Muthor%20Romal%20Antaheen%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "fc0c5f98d232f260",
+      "title": "Chirosokha He",
+      "album": "Chotushkone",
+      "year": 2014,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "srikanta"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/srikanto-acharya/65666875"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Chirosokha%20He%20Chotushkone%20Srikanta%20Acharya",
+        "spotifySearch": "https://open.spotify.com/search/Chirosokha%20He%20Chotushkone%20Srikanta%20Acharya"
+      },
+      "artistNames": [
+        "Srikanta Acharya"
+      ]
+    },
+    {
+      "id": "2b74cdbb9b24014c",
+      "title": "Bawshonto Eshe Geche (Female)",
+      "album": "Chotushkone",
+      "year": 2014,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://timesofindia.indiatimes.com/2018/calcutta-times/most-desirable-women/trina-saha/articleshow/66812280.cms"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Bawshonto%20Eshe%20Geche%20%28Female%29%20Chotushkone%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Bawshonto%20Eshe%20Geche%20%28Female%29%20Chotushkone%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "ca64362cf784b3d5",
+      "title": "Sokhi Rongo Koto Bol",
+      "album": "Rajkahini",
+      "year": 2015,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lagnajita_Chakraborty"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Sokhi%20Rongo%20Koto%20Bol%20Rajkahini%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Sokhi%20Rongo%20Koto%20Bol%20Rajkahini%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "9ec84d4d81f2d30e",
+      "title": "Thake Joto Tarai Dure",
+      "album": "Onyo Bosonto",
+      "year": 2015,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lagnajita_Chakraborty"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Thake%20Joto%20Tarai%20Dure%20Onyo%20Bosonto%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Thake%20Joto%20Tarai%20Dure%20Onyo%20Bosonto%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "200d1f75a32e39e5",
+      "title": "Dhay Jeno Mor",
+      "album": "Praktan",
+      "year": 2016,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lagnajita_Chakraborty"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Dhay%20Jeno%20Mor%20Praktan%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Dhay%20Jeno%20Mor%20Praktan%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "a50dd7944ed630ad",
+      "title": "E Bhabe Golpo Hok",
+      "album": "Bibaho Diaries",
+      "year": 2017,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lagnajita_Chakraborty"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=E%20Bhabe%20Golpo%20Hok%20Bibaho%20Diaries%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/E%20Bhabe%20Golpo%20Hok%20Bibaho%20Diaries%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "21d593994e585d77",
+      "title": "Projapoti Biskut",
+      "album": "Projapoti Biskut",
+      "year": 2017,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/lagnajita/1116651527"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Projapoti%20Biskut%20Projapoti%20Biskut%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Projapoti%20Biskut%20Projapoti%20Biskut%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "da46587186b9b705",
+      "title": "Hridoyer Rong",
+      "album": "Ghare and Baire",
+      "year": 2018,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://timesofindia.indiatimes.com/2018/calcutta-times/most-desirable-women/trina-saha/articleshow/66812280.cms"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Hridoyer%20Rong%20Ghare%20and%20Baire%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Hridoyer%20Rong%20Ghare%20and%20Baire%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "3d5a6382ae0d0bde",
+      "title": "Preme Pora Baron",
+      "album": "Sweater",
+      "year": 2019,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-nzfkY6370k"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Preme%20Pora%20Baron%20Sweater%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Preme%20Pora%20Baron%20Sweater%20Lagnajita%20Chakraborty",
+        "youtube": "https://www.youtube.com/watch?v=-nzfkY6370k"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "3f92a053ede27d61",
+      "title": "Amar Ektarata",
+      "album": "Rawkto Rawhoshyo",
+      "year": 2020,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lagnajita_Chakraborty"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Amar%20Ektarata%20Rawkto%20Rawhoshyo%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Amar%20Ektarata%20Rawkto%20Rawhoshyo%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "954c62de5be1daa6",
+      "title": "Tomar Chokher Shitolpati",
+      "album": "Cheeni",
+      "year": 2020,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lagnajita_Chakraborty"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Tomar%20Chokher%20Shitolpati%20Cheeni%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Tomar%20Chokher%20Shitolpati%20Cheeni%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "b69f3a2e4aec8338",
+      "title": "Icchegulo",
+      "album": "Icchegulo",
+      "year": 2016,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/lagnajita/1116651527"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Icchegulo%20Icchegulo%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Icchegulo%20Icchegulo%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "cf9f9936cc6345f5",
+      "title": "Meghe Name Srabon",
+      "album": "Icchegulo",
+      "year": 2016,
+      "kind": "album",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/lagnajita/1116651527"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Meghe%20Name%20Srabon%20Icchegulo%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Meghe%20Name%20Srabon%20Icchegulo%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "8f8f50075ba85aa0",
+      "title": "Surer Michhil",
+      "album": "Surer Michhil",
+      "year": 2019,
+      "kind": "single",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/lagnajita/1116651527"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Surer%20Michhil%20Surer%20Michhil%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Surer%20Michhil%20Surer%20Michhil%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "1514ce8595cacb3a",
+      "title": "Achena Boishakh",
+      "album": "Achena Boishakh",
+      "year": 2019,
+      "kind": "single",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/lagnajita/1116651527"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Achena%20Boishakh%20Achena%20Boishakh%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Achena%20Boishakh%20Achena%20Boishakh%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "b11a3577ce25bd91",
+      "title": "Masti Takita Dhum",
+      "album": "Shabaash Mithu",
+      "year": 2022,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/lagnajita/1116651527"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Masti%20Takita%20Dhum%20Shabaash%20Mithu%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Masti%20Takita%20Dhum%20Shabaash%20Mithu%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "2c26912ea82d3a94",
+      "title": "Time Machine",
+      "album": "Shohorer Ushnotomo Dine",
+      "year": 2023,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "lagnajita"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/time-machine-from-shohorer-ushnotomo-dine-single/1693178256"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Time%20Machine%20Shohorer%20Ushnotomo%20Dine%20Lagnajita%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Time%20Machine%20Shohorer%20Ushnotomo%20Dine%20Lagnajita%20Chakraborty"
+      },
+      "artistNames": [
+        "Lagnajita Chakraborty"
+      ]
+    },
+    {
+      "id": "4da0c21614c46cbd",
+      "title": "Tumi Jake Bhalobaso (Female)",
+      "album": "Praktan",
+      "year": 2016,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://music.apple.com/us/song/1852451944"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Tumi%20Jake%20Bhalobaso%20%28Female%29%20Praktan%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Tumi%20Jake%20Bhalobaso%20%28Female%29%20Praktan%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "d6e73bd646c78478",
+      "title": "Rangabati",
+      "album": "Gotro",
+      "year": 2019,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://www.imanchakraborty.in/about.php"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Rangabati%20Gotro%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Rangabati%20Gotro%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "0f346983eccc92b1",
+      "title": "Tapa Tini",
+      "album": "Belashuru",
+      "year": 2022,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://www.imanchakraborty.in/about.php"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Tapa%20Tini%20Belashuru%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Tapa%20Tini%20Belashuru%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "0dace4e4a2c57164",
+      "title": "Maati Amar",
+      "album": "Mahananda",
+      "year": 2022,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://www.imanchakraborty.in/about.php"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Maati%20Amar%20Mahananda%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Maati%20Amar%20Mahananda%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "f43c7900f63c4c8b",
+      "title": "Dure",
+      "album": "Habji Gabji",
+      "year": 2022,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://www.imanchakraborty.in/about.php"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Dure%20Habji%20Gabji%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Dure%20Habji%20Gabji%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "73a7d70529925eca",
+      "title": "Alada Alada",
+      "album": "Ardhangini",
+      "year": 2023,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://www.imanchakraborty.in/about.php"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Alada%20Alada%20Ardhangini%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Alada%20Alada%20Ardhangini%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "7a8daa7f78d67930",
+      "title": "Pakhider Smriti",
+      "album": "Indubalar Bhater Hotel",
+      "year": 2023,
+      "kind": "series",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://www.imanchakraborty.in/about.php"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Pakhider%20Smriti%20Indubalar%20Bhater%20Hotel%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Pakhider%20Smriti%20Indubalar%20Bhater%20Hotel%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "c350990cbd79eb95",
+      "title": "Jojo Joya Bijoyagaman",
+      "album": "Raktabeej",
+      "year": 2023,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://www.imanchakraborty.in/about.php"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Jojo%20Joya%20Bijoyagaman%20Raktabeej%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Jojo%20Joya%20Bijoyagaman%20Raktabeej%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "5b335e3e37408e40",
+      "title": "Ki Ekkhan Gaan Banaise",
+      "album": "Mentaal",
+      "year": 2024,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://www.imanchakraborty.in/about.php"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ki%20Ekkhan%20Gaan%20Banaise%20Mentaal%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Ki%20Ekkhan%20Gaan%20Banaise%20Mentaal%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "8a5a350d13245bc3",
+      "title": "Amar Dukkhe Tumi",
+      "album": "Ajogyo",
+      "year": 2024,
+      "kind": "film",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/amar-dukkhe-tumi-from-ajogyo-single/1752828897"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Amar%20Dukkhe%20Tumi%20Ajogyo%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Amar%20Dukkhe%20Tumi%20Ajogyo%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "21093b2a6c441de0",
+      "title": "Ami Shunechi Sedin Tumi",
+      "album": "Ami Shunechi Sedin Tumi",
+      "year": 2024,
+      "kind": "single",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/ami-shunechi-sedin-tumi-single/1739926108"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ami%20Shunechi%20Sedin%20Tumi%20Ami%20Shunechi%20Sedin%20Tumi%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Ami%20Shunechi%20Sedin%20Tumi%20Ami%20Shunechi%20Sedin%20Tumi%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "8ef30b51100801e6",
+      "title": "Bistirno Dupare - Old Man River - Ganga Tumi",
+      "album": "Bistirno Dupare - Old Man River - Ganga Tumi",
+      "year": 2026,
+      "kind": "single",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/bistirno-dupare-old-man-river-ganga-tumi-single/6768973053"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Bistirno%20Dupare%20-%20Old%20Man%20River%20-%20Ganga%20Tumi%20Bistirno%20Dupare%20-%20Old%20Man%20River%20-%20Ganga%20Tumi%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Bistirno%20Dupare%20-%20Old%20Man%20River%20-%20Ganga%20Tumi%20Bistirno%20Dupare%20-%20Old%20Man%20River%20-%20Ganga%20Tumi%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "682af21046213091",
+      "title": "Kalo Jole Kuchla Tole",
+      "album": "Kalo Jole Kuchla Tole",
+      "year": 2021,
+      "kind": "single",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/kalo-jole-kuchla-tole-single/1562626941"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Kalo%20Jole%20Kuchla%20Tole%20Kalo%20Jole%20Kuchla%20Tole%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Kalo%20Jole%20Kuchla%20Tole%20Kalo%20Jole%20Kuchla%20Tole%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "c3f5a5239f5c9863",
+      "title": "Bala Nacho To Dekhi",
+      "album": "Bala Nacho To Dekhi",
+      "year": 2022,
+      "kind": "single",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/bala-nacho-to-dekhi-single/1608019119"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Bala%20Nacho%20To%20Dekhi%20Bala%20Nacho%20To%20Dekhi%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Bala%20Nacho%20To%20Dekhi%20Bala%20Nacho%20To%20Dekhi%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "24cd760db84b7e1e",
+      "title": "Ami Banglay Gaan Gai",
+      "album": "Ami Banglay Gaan Gai",
+      "year": 2022,
+      "kind": "single",
+      "language": "bn",
+      "artists": [
+        "iman"
+      ],
+      "sources": [
+        "https://music.apple.com/us/album/ami-banglay-gaan-gai-single/1649210235"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ami%20Banglay%20Gaan%20Gai%20Ami%20Banglay%20Gaan%20Gai%20Iman%20Chakraborty",
+        "spotifySearch": "https://open.spotify.com/search/Ami%20Banglay%20Gaan%20Gai%20Ami%20Banglay%20Gaan%20Gai%20Iman%20Chakraborty"
+      },
+      "artistNames": [
+        "Iman Chakraborty"
+      ]
+    },
+    {
+      "id": "de962ec3c1e8f50e",
+      "title": "Sandese Aate Hai",
+      "album": "Border",
+      "year": 1997,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Sandese%20Aate%20Hai%20Border%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Sandese%20Aate%20Hai%20Border%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "ae4216a4146afa28",
+      "title": "Ab Mujhe Raat Din",
+      "album": "Deewana",
+      "year": 1999,
+      "kind": "album",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ab%20Mujhe%20Raat%20Din%20Deewana%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Ab%20Mujhe%20Raat%20Din%20Deewana%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "423d5678328b6f39",
+      "title": "Deewana Tera",
+      "album": "Deewana",
+      "year": 1999,
+      "kind": "album",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Deewana%20Tera%20Deewana%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Deewana%20Tera%20Deewana%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "b5489498d7d75396",
+      "title": "Ishq Bina",
+      "album": "Taal",
+      "year": 1999,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Ishq%20Bina%20Taal%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Ishq%20Bina%20Taal%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "f578ab42f039a9aa",
+      "title": "Panchhi Nadiya Pawan Ke Jhonke",
+      "album": "Refugee",
+      "year": 2000,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Panchhi%20Nadiya%20Pawan%20Ke%20Jhonke%20Refugee%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Panchhi%20Nadiya%20Pawan%20Ke%20Jhonke%20Refugee%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "ac842b96ae77907f",
+      "title": "Bole Chudiyan",
+      "album": "Kabhi Khushi Kabhie Gham",
+      "year": 2001,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Bole%20Chudiyan%20Kabhi%20Khushi%20Kabhie%20Gham%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Bole%20Chudiyan%20Kabhi%20Khushi%20Kabhie%20Gham%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "0b4e9c484bb378c0",
+      "title": "You Are My Soniya",
+      "album": "Kabhi Khushi Kabhie Gham",
+      "year": 2001,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=You%20Are%20My%20Soniya%20Kabhi%20Khushi%20Kabhie%20Gham%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/You%20Are%20My%20Soniya%20Kabhi%20Khushi%20Kabhie%20Gham%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "5745e40203bbf28a",
+      "title": "Saathiya",
+      "album": "Saathiya",
+      "year": 2002,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Saathiya%20Saathiya%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Saathiya%20Saathiya%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "7d2c9dd64f945043",
+      "title": "Kal Ho Naa Ho",
+      "album": "Kal Ho Naa Ho",
+      "year": 2003,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Kal%20Ho%20Naa%20Ho%20Kal%20Ho%20Naa%20Ho%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Kal%20Ho%20Naa%20Ho%20Kal%20Ho%20Naa%20Ho%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "d91f956fd05f363b",
+      "title": "Maahi Ve",
+      "album": "Kal Ho Naa Ho",
+      "year": 2003,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Maahi%20Ve%20Kal%20Ho%20Naa%20Ho%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Maahi%20Ve%20Kal%20Ho%20Naa%20Ho%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "5eae9ea6365bf524",
+      "title": "Tumse Milke Dil Ka",
+      "album": "Main Hoon Na",
+      "year": 2004,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Tumse%20Milke%20Dil%20Ka%20Main%20Hoon%20Na%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Tumse%20Milke%20Dil%20Ka%20Main%20Hoon%20Na%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "92b22dd3986ad281",
+      "title": "Main Hoon Na",
+      "album": "Main Hoon Na",
+      "year": 2004,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Main%20Hoon%20Na%20Main%20Hoon%20Na%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Main%20Hoon%20Na%20Main%20Hoon%20Na%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "34d4c6eb5351fbbf",
+      "title": "Do Pal",
+      "album": "Veer-Zaara",
+      "year": 2004,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Do%20Pal%20Veer-Zaara%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Do%20Pal%20Veer-Zaara%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "c20d5148d7b92078",
+      "title": "Mere Haath Mein",
+      "album": "Fanaa",
+      "year": 2006,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu",
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658",
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Mere%20Haath%20Mein%20Fanaa%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Mere%20Haath%20Mein%20Fanaa%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam",
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "6442ccc0017cfb08",
+      "title": "Salaam-E-Ishq",
+      "album": "Salaam-E-Ishq",
+      "year": 2006,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Salaam-E-Ishq%20Salaam-E-Ishq%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Salaam-E-Ishq%20Salaam-E-Ishq%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "57026247bf87e625",
+      "title": "Tainu Leke",
+      "album": "Salaam-E-Ishq",
+      "year": 2006,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Tainu%20Leke%20Salaam-E-Ishq%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Tainu%20Leke%20Salaam-E-Ishq%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "d07666c1cfc18fe3",
+      "title": "Main Agar Kahoon",
+      "album": "Om Shanti Om",
+      "year": 2007,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu",
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658",
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Main%20Agar%20Kahoon%20Om%20Shanti%20Om%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Main%20Agar%20Kahoon%20Om%20Shanti%20Om%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam",
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "1f591c7dc5da42c7",
+      "title": "Guzarish",
+      "album": "Ghajini",
+      "year": 2008,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Guzarish%20Ghajini%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Guzarish%20Ghajini%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "b45529bfaf672901",
+      "title": "All Izz Well",
+      "album": "3 Idiots",
+      "year": 2009,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=All%20Izz%20Well%203%20Idiots%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/All%20Izz%20Well%203%20Idiots%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "a0c2a2334ffa5509",
+      "title": "Abhi Mujh Mein Kahin",
+      "album": "Agneepath",
+      "year": 2011,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Abhi%20Mujh%20Mein%20Kahin%20Agneepath%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Abhi%20Mujh%20Mein%20Kahin%20Agneepath%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "aab754ff892a336f",
+      "title": "Bhagwan Hai Kahan Re Tu",
+      "album": "PK",
+      "year": 2014,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Bhagwan%20Hai%20Kahan%20Re%20Tu%20PK%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Bhagwan%20Hai%20Kahan%20Re%20Tu%20PK%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam"
+      ]
+    },
+    {
+      "id": "52bad6ac438e0131",
+      "title": "Love Is a Waste of Time",
+      "album": "PK",
+      "year": 2014,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "sonu",
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/artist/sonu-nigam/18056658",
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Love%20Is%20a%20Waste%20of%20Time%20PK%20Sonu%20Nigam",
+        "spotifySearch": "https://open.spotify.com/search/Love%20Is%20a%20Waste%20of%20Time%20PK%20Sonu%20Nigam"
+      },
+      "artistNames": [
+        "Sonu Nigam",
+        "Shreya Ghoshal"
+      ]
+    },
+    {
+      "id": "94b7a4dbf57c5fef",
+      "title": "Musu Musu Hasi",
+      "album": "Pyaar Mein Kabhi Kabhi",
+      "year": 1999,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Musu%20Musu%20Hasi%20Pyaar%20Mein%20Kabhi%20Kabhi%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Musu%20Musu%20Hasi%20Pyaar%20Mein%20Kabhi%20Kabhi%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "5d016d8f20605b15",
+      "title": "Woh Pehli Baar",
+      "album": "Pyaar Mein Kabhi Kabhi",
+      "year": 1999,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Woh%20Pehli%20Baar%20Pyaar%20Mein%20Kabhi%20Kabhi%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Woh%20Pehli%20Baar%20Pyaar%20Mein%20Kabhi%20Kabhi%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "f292c0c1c4f72a5e",
+      "title": "Tanha Dil",
+      "album": "Tanha Dil",
+      "year": 2000,
+      "kind": "album",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.amazon.com/albums/B000TERJB0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Tanha%20Dil%20Tanha%20Dil%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Tanha%20Dil%20Tanha%20Dil%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "3f379aa00aa36391",
+      "title": "Tujh Sa Na Koi",
+      "album": "Tanha Dil",
+      "year": 2000,
+      "kind": "album",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.amazon.com/albums/B000TERJB0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Tujh%20Sa%20Na%20Koi%20Tanha%20Dil%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Tujh%20Sa%20Na%20Koi%20Tanha%20Dil%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "a3d1bf8909dda37e",
+      "title": "Gum Sum Ho Kyon?",
+      "album": "Tanha Dil",
+      "year": 2000,
+      "kind": "album",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.amazon.com/albums/B000TERJB0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Gum%20Sum%20Ho%20Kyon%3F%20Tanha%20Dil%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Gum%20Sum%20Ho%20Kyon%3F%20Tanha%20Dil%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "4b76c532bdef9e2c",
+      "title": "Koi Kahe Kehta Rahe",
+      "album": "Dil Chahta Hai",
+      "year": 2001,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Koi%20Kahe%20Kehta%20Rahe%20Dil%20Chahta%20Hai%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Koi%20Kahe%20Kehta%20Rahe%20Dil%20Chahta%20Hai%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "61769aca0982cb66",
+      "title": "O Re Kanchi",
+      "album": "Asoka",
+      "year": 2001,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://qa-www.hindustantimes.com/entertainment/music/on-shaan-s-birthday-we-list-down-his-10-best-tracks-from-musu-musu-hasi-to-tanha-dil-101664500571336.html"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=O%20Re%20Kanchi%20Asoka%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/O%20Re%20Kanchi%20Asoka%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "aa3b117869afe959",
+      "title": "Kuch To Hua Hai",
+      "album": "Kal Ho Naa Ho",
+      "year": 2003,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Kuch%20To%20Hua%20Hai%20Kal%20Ho%20Naa%20Ho%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Kuch%20To%20Hua%20Hai%20Kal%20Ho%20Naa%20Ho%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "9273e9949f567cc7",
+      "title": "It’s the Time to Disco",
+      "album": "Kal Ho Naa Ho",
+      "year": 2003,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=It%E2%80%99s%20the%20Time%20to%20Disco%20Kal%20Ho%20Naa%20Ho%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/It%E2%80%99s%20the%20Time%20to%20Disco%20Kal%20Ho%20Naa%20Ho%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "98638edd5f8e9e2e",
+      "title": "Suno Na",
+      "album": "Jhankaar Beats",
+      "year": 2003,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Suno%20Na%20Jhankaar%20Beats%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Suno%20Na%20Jhankaar%20Beats%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "a77150a296910e53",
+      "title": "Chalte Chalte",
+      "album": "Chalte Chalte",
+      "year": 2003,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Chalte%20Chalte%20Chalte%20Chalte%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Chalte%20Chalte%20Chalte%20Chalte%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "cfe03f0bc20cedcd",
+      "title": "Main Aisa Kyun Hoon",
+      "album": "Lakshya",
+      "year": 2004,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Main%20Aisa%20Kyun%20Hoon%20Lakshya%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Main%20Aisa%20Kyun%20Hoon%20Lakshya%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "5163a448ec7c9dab",
+      "title": "Dus Bahane",
+      "album": "Dus",
+      "year": 2005,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Dus%20Bahane%20Dus%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Dus%20Bahane%20Dus%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "a2028ed99599d9a8",
+      "title": "My Dil Goes Mmmm",
+      "album": "Salaam Namaste",
+      "year": 2005,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=My%20Dil%20Goes%20Mmmm%20Salaam%20Namaste%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/My%20Dil%20Goes%20Mmmm%20Salaam%20Namaste%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "4c6ac1c9bf4af134",
+      "title": "Chand Sifarish",
+      "album": "Fanaa",
+      "year": 2006,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Chand%20Sifarish%20Fanaa%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Chand%20Sifarish%20Fanaa%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "9b7ee3466360ac41",
+      "title": "Where’s the Party Tonight",
+      "album": "Kabhi Alvida Naa Kehna",
+      "year": 2006,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Where%E2%80%99s%20the%20Party%20Tonight%20Kabhi%20Alvida%20Naa%20Kehna%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Where%E2%80%99s%20the%20Party%20Tonight%20Kabhi%20Alvida%20Naa%20Kehna%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "aa8e7ad8b3bc01dd",
+      "title": "Jab Se Tere Naina",
+      "album": "Saawariya",
+      "year": 2007,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Jab%20Se%20Tere%20Naina%20Saawariya%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Jab%20Se%20Tere%20Naina%20Saawariya%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "60c37bc176f679c6",
+      "title": "Aao Milo Chalen",
+      "album": "Jab We Met",
+      "year": 2007,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Aao%20Milo%20Chalen%20Jab%20We%20Met%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Aao%20Milo%20Chalen%20Jab%20We%20Met%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "6515771958aa0396",
+      "title": "Behti Hawa Sa Tha Woh",
+      "album": "3 Idiots",
+      "year": 2009,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Behti%20Hawa%20Sa%20Tha%20Woh%203%20Idiots%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Behti%20Hawa%20Sa%20Tha%20Woh%203%20Idiots%20Shaan"
+      },
+      "artistNames": [
+        "Shaan"
+      ]
+    },
+    {
+      "id": "3f20ce87abfc3f9c",
+      "title": "Chaar Kadam",
+      "album": "PK",
+      "year": 2014,
+      "kind": "film",
+      "language": "hi",
+      "artists": [
+        "shaan",
+        "shreya"
+      ],
+      "sources": [
+        "https://music.apple.com/us/playlist/shaan-bollywood-essentials/pl.e1b0a3485b7d4c878cb4731a793bf196",
+        "https://music.apple.com/us/playlist/shreya-ghoshal-essentials/pl.01c12a8e1ac54199b04e5b696e0e60a0"
+      ],
+      "links": {
+        "youtubeSearch": "https://www.youtube.com/results?search_query=Chaar%20Kadam%20PK%20Shaan",
+        "spotifySearch": "https://open.spotify.com/search/Chaar%20Kadam%20PK%20Shaan"
+      },
+      "artistNames": [
+        "Shaan",
+        "Shreya Ghoshal"
+      ]
+    }
+  ],
+  "devotionalLinks": [
+    {
+      "title": "Shiva Mantras by Adi Shankaracharya",
+      "artist": "Nothing but Shiva",
+      "url": "https://www.youtube.com/watch?v=9rT1y8KwejI"
+    },
+    {
+      "title": "Maha Mrityunjaya Mantra (108 times)",
+      "artist": "Sounds of Isha",
+      "url": "https://www.youtube.com/watch?v=OV9LXGOXjgs"
+    },
+    {
+      "title": "Karpur Gauram",
+      "artist": "Traveling with sahil prajapati",
+      "url": "https://www.youtube.com/watch?v=AzXS-cY_pe4"
+    }
+  ]
+}

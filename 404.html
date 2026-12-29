@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page moved · Sanskriti</title><link rel="stylesheet" href="/site-theme.css"></head>
+<body><main style="max-width:600px;margin:12vh auto;padding:24px"><h1>Page moved or not found</h1><p>The library is now organised into four apps.</p><p><a href="/">Open the master library</a></p></main>
+<script>
+(() => {
+  // Preserve legacy GitHub Pages bookmarks without retaining duplicate folders.
+  const exact={'/apps/medha.html':'/medha/index.html','/apps/akshar.html':'/akshar/index.html','/apps/sanskriti.html':'/sanskriti/index.html','/music/music.html':'/swara/index.html'};
+  const prefixes={tests:'medha/tests',notes:'medha/notes',music:'swara',bengali:'akshar',sanskrit:'sanskriti',veda:'sanskriti/veda',purana:'sanskriti/purana',epics:'sanskriti/kavya'};
+  let path=location.pathname, next=exact[path];
+  if(!next){const m=path.match(/^\/([^/]+)(\/.*)?$/);if(m && Object.hasOwn(prefixes,m[1]))next='/'+prefixes[m[1]]+(m[2]||'/');}
+  if(next && next!==path)location.replace(next+location.search+location.hash);
+})();
+</script></body></html>

@@ -117,3 +117,111 @@ body.reader-menu-open .reader-sidebar-backdrop {
     margin-left:auto;margin-right:auto;
   }
 }
+
+/* One Material 3 tonal navigation drawer for all content modules. */
+html body.reader-page .reader-sidebar {
+    background:var(--md-surface-container-low);color:var(--md-on-surface);
+    border-right:1px solid var(--md-outline-variant);padding:20px 14px 28px;
+    scrollbar-width:thin;scrollbar-color:var(--md-outline) transparent;
+}
+html body.reader-page .reader-sidebar :is(h1,h2,h3,.brand) {color:var(--md-on-surface)}
+html body.reader-page .reader-sidebar .brand {
+    color:var(--md-primary);margin-bottom:14px;letter-spacing:.11em
+}
+html body.reader-page .reader-sidebar :is(label,.sidebar-intro,.nav-status,#nav-status,.chapter-class,.pw-test,.sv-sidebar-title) {
+    color:var(--md-on-surface-variant)
+}
+html body.reader-page .reader-sidebar input:is([type=search],[type=text],:not([type])) {
+    background:var(--md-surface-container-lowest);color:var(--md-on-surface);
+    border:1px solid var(--md-outline-variant);border-radius:var(--md-shape-full);
+    min-height:44px;padding:9px 13px;margin-bottom:10px
+}
+html body.reader-page .reader-sidebar input::placeholder {color:var(--md-on-surface-variant);opacity:1}
+html body.reader-page .reader-sidebar :is(details,.parva-group,.sv-book,.sv-category,.sv-part,.related-box) {
+    background:transparent;border-color:var(--md-outline-variant);border-radius:var(--md-radius-medium)
+}
+html body.reader-page .reader-sidebar :is(details,.parva-group,.sv-category,.sv-book)[open]>summary {
+    background:var(--md-surface-container);color:var(--md-on-surface);border-radius:var(--md-radius-medium)
+}
+html body.reader-page .reader-sidebar :is(summary,.chapter-link,.tagore-link,.sv-chapter-button,.sv-extra-link,.topic-button,.parva-button,.adhyaya-button,.bio-nav button,.bio-nav a,.chem-nav button,.chem-nav a,.ncert-sidebar a) {
+    color:var(--md-on-surface);background:transparent;min-height:42px;align-content:center;
+    border-radius:var(--md-radius-medium);border-color:transparent
+}
+html body.reader-page .reader-sidebar :is(summary,.chapter-link,.tagore-link,.sv-chapter-button,.sv-extra-link,.topic-button,.parva-button,.adhyaya-button,.bio-nav button,.bio-nav a,.chem-nav button,.chem-nav a,.ncert-sidebar a):hover {
+    background:var(--md-surface-container-high);color:var(--md-on-surface)
+}
+html body.reader-page .reader-sidebar :is(button,a,summary)[aria-current],html body.reader-page .reader-sidebar .chapter-button[aria-expanded=true] {
+    color:var(--md-on-secondary-container);background:var(--md-secondary-container);border-color:transparent;
+    box-shadow:none;font-weight:650;border-radius:var(--md-shape-full)
+}
+html body.reader-page .reader-sidebar :is(.current-node,.parva-group.is-expanded) {border-color:var(--md-outline)}
+html body.reader-page .reader-sidebar .ncert-sidebar a {min-height:42px}
+html body.reader-page .reader-sidebar.ncert-sidebar a {color:var(--md-on-surface);min-height:42px;border-radius:var(--md-radius-medium);align-content:center}
+html body.reader-page .reader-sidebar.ncert-sidebar a:hover {background:var(--md-surface-container-high)}
+html body.reader-page .reader-sidebar.ncert-sidebar a[aria-current=page] {color:var(--md-on-secondary-container);background:var(--md-secondary-container);border-radius:var(--md-shape-full)}
+html body.reader-page .reader-sidebar :is(.part-node,.sv-part,.chapter-sections,.question-sets,.subpart-list) {border-color:var(--md-outline-variant)}
+html body.reader-page .reader-sidebar :focus-visible {outline:2px solid var(--md-primary);outline-offset:1px}
+html body.reader-page .reader-sidebar :is(.pw-close,.sidebar-reset) {
+    border:1px solid var(--md-outline-variant);color:var(--md-primary);border-radius:var(--md-shape-full)
+}
+html body.reader-page .reader-sidebar .pw-close {min-width:44px;min-height:44px}
+html body.reader-page .reader-sidebar-backdrop {background:var(--md-scrim)}
+html body.reader-page .reader-menu-button {
+    display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;
+    background:var(--md-secondary-container);color:var(--md-on-secondary-container);
+    border:1px solid transparent;border-radius:var(--md-shape-full);
+    font:600 .88rem var(--site-font);line-height:1.3;white-space:nowrap
+}
+html body.reader-page .reader-menu-button::before {
+    content:"";width:16px;height:13px;border-block:2px solid currentColor;
+    background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat;flex-shrink:0
+}
+html body.reader-page .reader-menu-button:hover {background:var(--md-primary-container)}
+html body.reader-page .reader-menu-button:focus-visible {outline:2px solid var(--md-primary);outline-offset:2px}
+html body.reader-page .reader-main {scroll-padding-top:76px}
+@media(max-width:760px) {
+    html body.reader-page .reader-sidebar {z-index:35;border-radius:0 var(--md-radius-extra-large) var(--md-radius-extra-large) 0}
+    html body.reader-page .reader-sidebar-backdrop {z-index:34}
+    html body.reader-menu-open .reader-sidebar {box-shadow:var(--md-elevation-2)}
+    html body.reader-page .reader-sidebar :is(summary,.chapter-link,.tagore-link,.sv-chapter-button,.sv-extra-link,.topic-button,.parva-button,.adhyaya-button,.bio-nav button,.bio-nav a,.chem-nav button,.chem-nav a) {min-height:46px}
+}
+@media print {
+    html body.reader-page :is(.reader-sidebar,.reader-menu-button,.reader-sidebar-backdrop) {display:none!important}
+}
+html body.reader-page .reader-sidebar :is(#section-search,#chapter-search,#book-query) {
+    background:var(--md-surface-container-lowest);color:var(--md-on-surface);
+    border:1px solid var(--md-outline-variant);border-radius:var(--md-shape-full);
+    min-height:44px;padding:9px 13px
+}
+html body.reader-page .reader-sidebar :is(#section-search,#chapter-search,#book-query)::placeholder {color:var(--md-on-surface-variant);opacity:1}
+html body.reader-page:not(.bio-page) .reader-menu-button::before {content:none}
+html body.reader-page:not(.bio-page) .reader-menu-button:not(:has(svg)) {font-size:.9rem}
+html body.reader-page .reader-sidebar .adhyaya-list {background:var(--md-surface-container);border-radius:0 0 12px 12px}
+
+/* Reopen the shared drawer from deep in a chapter without scrolling to its top. */
+html body.reader-page .reader-floating-menu {
+    position: fixed;
+    inset: auto max(14px, env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) auto;
+    z-index: 8;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: 1px solid var(--md-outline-variant);
+    border-radius: 16px;
+    background: var(--md-secondary-container);
+    color: var(--md-on-secondary-container);
+    box-shadow: var(--md-elevation-2);
+    cursor: pointer;
+}
+html body.reader-page .reader-floating-menu::before {
+    content: "";
+    width: 18px;
+    height: 14px;
+    border-block: 2px solid currentColor;
+    background: linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat;
+}
+html body.reader-page .reader-floating-menu:hover { background: var(--md-primary-container); }
+html body.reader-page .reader-floating-menu[hidden] { display: none!important; }
+@media print { html body.reader-page .reader-floating-menu { display: none!important; } }

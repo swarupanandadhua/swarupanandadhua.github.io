@@ -40,13 +40,43 @@ window.SiteReaderUI = (() => {
         backdrop.hidden = true;
         sidebar.before(backdrop);
 
+        const main = button.closest(".reader-main") || document.querySelector(".reader-main");
+        // Keep navigation available even when the reader has scrolled past its button.
+        // This secondary control only appears when the original is outside the viewport.
+        const floating = document.createElement("button");
+        floating.type = "button";
+        floating.className = "reader-floating-menu";
+        floating.hidden = true;
+        floating.setAttribute("aria-controls", sidebar.id);
+        floating.setAttribute("aria-label", "Show contents");
+        floating.title = "Show contents";
+        main?.append(floating);
+        let originalVisible = true;
+        let lastOpener = button;
+        let pendingContentClose = 0;
+        let pointerStart = null;
+
+        function syncFloating() {
+            const expanded = button.getAttribute("aria-expanded") === "true";
+            floating.hidden = originalVisible || (mobileQuery.matches && expanded);
+            floating.setAttribute("aria-expanded", String(expanded));
+            floating.setAttribute("aria-label", expanded ? "Hide contents" : "Show contents");
+            floating.title = expanded ? "Hide contents" : "Show contents";
+        }
+
+        function restoreOpenerFocus() {
+            const opener = !floating.hidden && lastOpener === floating ? floating : button;
+            opener.focus({ preventScroll: true });
+        }
+
         function setDesktopVisible(visible) {
             if (mobileQuery.matches) return;
             document.body.classList.toggle("reader-sidebar-hidden", !visible);
             button.setAttribute("aria-expanded", String(visible));
             button.setAttribute("title", visible ? "Hide contents" : "Show contents");
             sidebar.inert = !visible;
-            if (!visible && sidebar.contains(document.activeElement)) button.focus();
+            syncFloating();
+            if (!visible && sidebar.contains(document.activeElement)) restoreOpenerFocus();
         }
 
         function setOpen(isOpen, { restoreFocus = false } = {}) {
@@ -56,27 +86,102 @@ window.SiteReaderUI = (() => {
             button.setAttribute("aria-expanded", String(shouldOpen));
             sidebar.inert = mobileQuery.matches && !shouldOpen;
             backdrop.hidden = !shouldOpen;
+            syncFloating();
 
             if (shouldOpen) {
                 sidebar.querySelector("a[href], summary, button:not(:disabled), input:not(:disabled)")?.focus();
             } else if (restoreFocus) {
-                button.focus();
+                restoreOpenerFocus();
             }
         }
 
-        button.addEventListener("click", () => {
+        function toggleNavigation(event) {
+            // A menu tap must never be counted as a content interaction.
+            if (pendingContentClose) cancelAnimationFrame(pendingContentClose);
+            pendingContentClose = 0;
+            pointerStart = null;
+            lastOpener = event.currentTarget;
             const next = button.getAttribute("aria-expanded") !== "true";
             if (mobileQuery.matches) setOpen(next);
             else setDesktopVisible(next);
-        });
+        }
+        button.addEventListener("click", toggleNavigation);
+        floating.addEventListener("click", toggleNavigation);
+
+        if ("IntersectionObserver" in window) {
+            const observer = new IntersectionObserver(entries => {
+                originalVisible = entries[0].isIntersecting;
+                const hadFocus = document.activeElement === floating;
+                syncFloating();
+                if (hadFocus && floating.hidden) button.focus({preventScroll: true});
+            }, {rootMargin: "-"+(parseInt(getComputedStyle(document.documentElement).getPropertyValue("--site-header-height"),10)||0)+"px 0px 0px 0px", threshold: 0});
+            observer.observe(button);
+        }
+
         backdrop.addEventListener("click", () => setOpen(false, { restoreFocus: true }));
 
-        document.addEventListener("pointerdown", (event) => {
-            if (mobileQuery.matches && button.getAttribute("aria-expanded") === "true"
-                && !sidebar.contains(event.target) && !button.contains(event.target)) {
+        function inContent(target) {
+            return target instanceof Node && main?.contains(target) &&
+                !button.contains(target) && !floating.contains(target);
+        }
+
+        function closeAfterInteraction(target) {
+            if (!inContent(target) || button.getAttribute("aria-expanded") !== "true"
+                || pendingContentClose) return;
+
+            // Defer the reflow until the content receives its own click, selection
+            // or keyboard event. Closing on pointerdown can move an MCQ option
+            // before pointerup and cause the answer to be lost.
+            pendingContentClose = requestAnimationFrame(() => {
+                pendingContentClose = 0;
+                if (button.getAttribute("aria-expanded") !== "true") return;
+                if (mobileQuery.matches) {
+                    setOpen(false);
+                } else {
+                    // Keep the interacted passage or option near its previous
+                    // vertical position when the wider reading area reflows.
+                    const anchor = target instanceof Element && target.isConnected ? target : null;
+                    const top = anchor?.getBoundingClientRect().top;
+                    setDesktopVisible(false);
+                    if (anchor && anchor !== main && Number.isFinite(top) &&
+                        top >= 0 && top < window.innerHeight) {
+                        const delta = anchor.getBoundingClientRect().top - top;
+                        if (Math.abs(delta) > 1) window.scrollBy({top: delta, behavior: "instant"});
+                    }
+                }
+            });
+        }
+
+        document.addEventListener("click", event => closeAfterInteraction(event.target), true);
+        document.addEventListener("pointerdown", event => {
+            pointerStart = inContent(event.target) && event.isPrimary
+                ? {id: event.pointerId, x: event.clientX, y: event.clientY, target: event.target}
+                : null;
+            if (mobileQuery.matches && button.getAttribute("aria-expanded") === "true" &&
+                !sidebar.contains(event.target) && event.target !== backdrop &&
+                !button.contains(event.target) && !floating.contains(event.target)) {
                 setOpen(false);
             }
-        });
+        }, true);
+        document.addEventListener("pointerup", event => {
+            if (pointerStart?.id === event.pointerId) {
+                const moved = Math.hypot(event.clientX - pointerStart.x, event.clientY - pointerStart.y) > 5;
+                // A drag/selection does not reliably produce a click.
+                if (moved) closeAfterInteraction(pointerStart.target);
+                pointerStart = null;
+            }
+        }, true);
+        document.addEventListener("pointercancel", event => {
+            if (pointerStart?.id === event.pointerId) {
+                closeAfterInteraction(pointerStart.target);
+                pointerStart = null;
+            }
+        }, true);
+        document.addEventListener("wheel", event => closeAfterInteraction(event.target), {passive: true, capture: true});
+        document.addEventListener("keydown", event => {
+            if (!["Tab", "Escape", "Enter", " "].includes(event.key) &&
+                !event.altKey && !event.ctrlKey && !event.metaKey) closeAfterInteraction(event.target);
+        }, true);
 
         document.addEventListener("keydown", (event) => {
             if (!mobileQuery.matches || event.defaultPrevented || button.getAttribute("aria-expanded") !== "true") return;
@@ -109,6 +214,7 @@ window.SiteReaderUI = (() => {
                 button.removeAttribute("title");
                 button.setAttribute("aria-expanded", "false");
                 sidebar.inert = true;
+                syncFloating();
             } else setDesktopVisible(!document.body.classList.contains("reader-sidebar-hidden"));
         }
         if (mobileQuery.addEventListener) mobileQuery.addEventListener("change", updateLayout);

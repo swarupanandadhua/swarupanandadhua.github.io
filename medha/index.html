@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Sanskriti: four apps for study, music and literature.">
+  <title>Medha · Library</title>
+  <link rel="stylesheet" href="../site-theme.css">
+  <link rel="stylesheet" href="../site-header.css">
+  <link rel="stylesheet" href="../home.css">
+  <script src="../site-header.js" defer></script>
+<link rel="stylesheet" href="../reader-ui.css">
+<script src="../reader-ui.js" defer></script>
+</head>
+<body class="home-page" data-site-app="medha">
+  <div data-site-header></div>
+  <main class="home-main">
+    <header class="home-intro">
+      <p class="home-kicker">मेधा</p>
+      <h1>Medha</h1>
+      <p>NCERT notes and topic-wise practice for NEET.</p>
+      <div class="library-search">
+        <label for="library-search">Find a collection</label>
+        <input id="library-search" type="search" placeholder="Search collections, e.g. Veda, Tagore, Music or Physics" autocomplete="off">
+        <p id="library-status" role="status" aria-live="polite"></p>
+      </div>
+    </header>
+    <div class="library-grid" data-site-library></div>
+    <noscript><p>Enable JavaScript to browse the library. The texts are stored locally as JSON.</p></noscript>
+  </main>
+</body>
+</html>

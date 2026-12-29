@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en" class="local-reader">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEET Practice | Sanskriti</title>
+<link rel="stylesheet" href="practice-base.css">
+<!-- Shared website assets are optional for the downloaded copy. -->
+<link rel="stylesheet" href="../../site-theme.css">
+<link rel="stylesheet" href="../../site-header.css">
+<script src="../../site-header.js" defer></script>
+<link id="reader-style" rel="stylesheet" href="../../reader-ui.css">
+<script src="../../reader-ui.js" defer></script>
+<link rel="stylesheet" href="practice-layout.css">
+<link rel="stylesheet" href="../../math-render.css"><script src="../../math-render.js"></script><!-- See ../math-render.js for distributed library notices. -->
+<link rel="stylesheet" href="practice-polish.css">
+</head>
+<body class="reader-page bio-page" data-questions="electromagnetism-physics.json,mechanics-physics.json,modern-physics.json">
+
+<div data-site-header></div><div class="pw-shade" id="shade"></div>
+<aside class="sidebar reader-sidebar bio-sidebar" id="chapter-sidebar" aria-label="NEET subject navigation">
+  <button class="pw-close" id="pw-close" type="button" aria-label="Close navigation">×</button>
+  
+  <a class="brand" href="../../index.html">Sanskriti</a><h2>NEET Physics</h2>
+  <div class="subject-switch" role="group" aria-label="Choose subject">
+    <button type="button" data-subject="Physics">Physics</button>
+    <button type="button" data-subject="Chemistry">Chemistry</button>
+    <button type="button" data-subject="Biology">Biology</button>
+  </div>
+  <input id="chapter-search" type="search" aria-label="Search chapter titles" placeholder="Search chapters…">
+  <nav class="bio-nav" id="bio-nav" aria-label="NEET groups, chapters and practice sets"></nav>
+  <p id="chapter-no-results" hidden>No matching chapters.</p>
+</aside>
+<main class="reader-main bio-main" id="practice">
+  <header class="app-toolbar">
+    <button id="menu-button" class="reader-menu-button menu-button" type="button" aria-controls="chapter-sidebar" aria-label="Open chapters" aria-expanded="false">Chapters</button>
+    <div class="app-toolbar-text"><div class="app-title">NEET Practice</div><div id="app-location" class="app-location">Choose a chapter</div></div>
+  </header>
+  <h1 class="visually-hidden" id="chapter-heading">NEET Question Bank</h1>
+  <div id="storage-warning" role="alert" hidden></div><div id="move-toast" role="status" aria-live="polite" hidden></div><div id="file-loader" hidden><p>Use the site through GitHub Pages or a local web server. For direct file use, select the JSON files in the tests folder.</p><input id="local-json" type="file" accept=".json,application/json" multiple><p id="local-progress"></p></div><div id="bio-questions">Loading questions…</div>
+</main>
+<script>
+'use strict';
+document.addEventListener('DOMContentLoaded', async () => {
+  const byId = id => document.getElementById(id);
+  const htmlTags=new Set(['sub','sup','br','p','span','div','b','strong','em','i','u','table','thead','tbody','tfoot','tr','td','th','ol','ul','li']);
+  const svgTags=new Set(['svg','g','path','line','polyline','polygon','circle','ellipse','rect','text','tspan','defs','marker']);
+  const svgAttrs=new Set(['viewBox','width','height','x','y','x1','x2','y1','y2','cx','cy','r','rx','ry','d','points','transform','font-size','font-family','text-anchor','fill','stroke','stroke-width','stroke-dasharray','stroke-linecap','stroke-linejoin','role','preserveAspectRatio','aria-label','font-weight','font-style','fill-rule','fill-opacity','stroke-opacity','opacity','markerWidth','markerHeight','refX','refY','orient','markerUnits','stroke-dashoffset']);
+  const classes=new Set(['chem','mol','wide','arrow','cg','pair','match','branches']);
+  let vectorSerial=0;
+  function content(node,value){
+    const raw=String(value??'');
+    if(!/<(?:sub|sup|br|span|svg|table|p|div|b|strong|i|em|u|ol|ul|li)(?=[\s/>])|&(?:nbsp|amp|lt|gt|#\d+);/i.test(raw)){node.textContent=raw;return;}
+    // Protect literal comparison/reaction symbols inside TeX from the HTML parser.
+    // The sanitized DOM still receives the original characters for KaTeX.
+    const safeMath = raw.replace(/\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\]|\$\$[\s\S]*?\$\$/g,part=>part.replace(/&(?!(?:amp|lt|gt|quot|apos|nbsp|#\d+|#x[0-9a-f]+);)/gi,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'));
+    const tpl=document.createElement('template');tpl.innerHTML=safeMath;
+    const markerIds=new WeakMap();
+    for(const root of tpl.content.querySelectorAll('svg')){
+      const ids=new Map(),prefix='exam-v'+(++vectorSerial)+'-';
+      for(const marker of root.querySelectorAll('marker[id]')){
+        const id=marker.getAttribute('id');
+        if(/^[A-Za-z_][\w.:-]*$/.test(id)&&!ids.has(id))ids.set(id,prefix+id);
+      }
+      markerIds.set(root,ids);
+    }
+
+    function copy(n,parent){
+      if(n.nodeType===3){parent.append(document.createTextNode(n.textContent));return;}
+      if(n.nodeType!==1)return;
+      const tag=n.localName;const svg=n.namespaceURI==='http://www.w3.org/2000/svg';
+      if(['script','iframe','object','embed','style','link','img','video','audio','foreignObject'].includes(tag))return;
+      if(svg?!svgTags.has(tag):!htmlTags.has(tag)){for(const ch of n.childNodes)copy(ch,parent);return;}
+      const el=svg?document.createElementNS('http://www.w3.org/2000/svg',tag):document.createElement(tag);
+      for(const attr of n.attributes){
+        const val=attr.value;
+        if(attr.name==='class'){const kept=val.split(/\s+/).filter(c=>classes.has(c));if(kept.length)el.setAttribute('class',kept.join(' '));}
+        else if(svg&&tag==='marker'&&attr.name==='id'){
+          const id=markerIds.get(n.closest('svg'))?.get(val);if(id)el.setAttribute('id',id);
+        }
+        else if(svg&&['marker-start','marker-mid','marker-end'].includes(attr.name)){
+          const match=val.match(/^url\(#([A-Za-z_][\w.:-]*)\)$/);
+          const id=match&&markerIds.get(n.closest('svg'))?.get(match[1]);if(id)el.setAttribute(attr.name,'url(#'+id+')');
+        }
+        else if(svg&&svgAttrs.has(attr.name)&&!/(?:url\s*\(|javascript:|data:|https?:)/i.test(val))el.setAttribute(attr.name,val);
+        else if(!svg&&['colspan','rowspan'].includes(attr.name)&&/^\d+$/.test(val))el.setAttribute(attr.name,val);
+      }
+      for(const ch of n.childNodes)copy(ch,el);
+      parent.append(el);
+    }
+    for(const ch of tpl.content.childNodes)copy(ch,node);
+  }
+  const make=(tag,cls,text)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)content(node,text);return node;};
+  function fitSVG(){
+    for(const svg of host.querySelectorAll('svg.chem:not([viewBox]),svg.mol:not([viewBox])')){
+      try{const b=svg.getBBox();if(b.width>0&&b.height>0){svg.setAttribute('viewBox',[b.x-5,b.y-5,b.width+10,b.height+10].join(' '));svg.setAttribute('width',String(Math.min(510,Math.max(100,b.width+10))));svg.setAttribute('height',String(Math.max(38,b.height+10)));}}catch{}
+    }
+  }
+  const sidebar = byId('chapter-sidebar'), toggle = byId('menu-button'), shade = byId('shade');
+  const host = byId('bio-questions'), nav = byId('bio-nav');
+  const offline = location.protocol === 'file:';
+  if (offline) {
+    for (const a of document.querySelectorAll('a[href="../../index.html"]')) a.href = '#practice';
+  }
+  let sidebarUI;
+  if (byId('reader-style')?.sheet && window.SiteReaderUI?.initSidebar) {
+    document.documentElement.classList.remove('local-reader');
+    sidebarUI = window.SiteReaderUI.initSidebar(sidebar, toggle);
+  } else {
+    const showMenu = open => {
+      sidebar.classList.toggle('is-visible', open);
+      shade.classList.toggle('is-visible', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      document.body.classList.toggle('drawer-open',open);
+      if (open) nav.querySelector('[aria-current]')?.focus();
+      else if (sidebar.contains(document.activeElement)) toggle.focus({preventScroll:true});
+    };
+    sidebarUI = {close: () => showMenu(false)};
+    window.closeBiologyDrawer=()=>{if(sidebar.classList.contains('is-visible')){showMenu(false);return true;}return false;};
+    toggle.addEventListener('click', () => showMenu(true));
+    byId('pw-close').addEventListener('click', sidebarUI.close);
+    shade.addEventListener('click', sidebarUI.close);
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && sidebar.classList.contains('is-visible')) sidebarUI.close();
+    });
+  }
+
+  const search=byId('chapter-search'), loader=byId('file-loader');
+  const chapterMeta = [{"id":"P-11-02","title":"Units and Measurements","group":"Mechanics","subject":"Physics"},{"id":"P-11-03","title":"Motion in a Straight Line","group":"Mechanics","subject":"Physics"},{"id":"P-11-04","title":"Motion in a Plane","group":"Mechanics","subject":"Physics"},{"id":"P-11-05","title":"Laws of Motion","group":"Mechanics","subject":"Physics"},{"id":"P-11-06","title":"Work, Energy and Power","group":"Mechanics","subject":"Physics"},{"id":"P-11-07","title":"System of Particles and Rotational Motion","group":"Mechanics","subject":"Physics"},{"id":"P-11-08","title":"Gravitation","group":"Mechanics","subject":"Physics"},{"id":"P-11-09","title":"Mechanical Properties of Solids","group":"Mechanics","subject":"Physics"},{"id":"P-11-10","title":"Mechanical Properties of Fluids","group":"Mechanics","subject":"Physics"},{"id":"P-11-11","title":"Thermal Properties of Matter","group":"Mechanics","subject":"Physics"},{"id":"P-11-12","title":"Thermodynamics","group":"Mechanics","subject":"Physics"},{"id":"P-11-13","title":"Kinetic Theory","group":"Mechanics","subject":"Physics"},{"id":"P-11-14","title":"Oscillations","group":"Mechanics","subject":"Physics"},{"id":"P-11-15","title":"Waves","group":"Mechanics","subject":"Physics"},{"id":"P-12-01","title":"Electric Charges and Fields","group":"Electromagnetism","subject":"Physics"},{"id":"P-12-02","title":"Electrostatic Potential and Capacitance","group":"Electromagnetism","subject":"Physics"},{"id":"P-12-03","title":"Current Electricity","group":"Electromagnetism","subject":"Physics"},{"id":"P-12-04","title":"Moving Charges and Magnetism","group":"Electromagnetism","subject":"Physics"},{"id":"P-12-05","title":"Magnetism and Matter","group":"Electromagnetism","subject":"Physics"},{"id":"P-12-06","title":"Electromagnetic Induction","group":"Electromagnetism","subject":"Physics"},{"id":"P-12-07","title":"Alternating Current","group":"Electromagnetism","subject":"Physics"},{"id":"P-12-08","title":"Electromagnetic Waves","group":"Electromagnetism","subject":"Physics"},{"id":"P-12-09","title":"Ray Optics and Optical Instruments","group":"Electromagnetism","subject":"Physics"},{"id":"P-12-10","title":"Wave Optics","group":"Electromagnetism","subject":"Physics"},{"id":"P-12-11","title":"Dual Nature of Radiation and Matter","group":"Modern","subject":"Physics"},{"id":"P-12-12","title":"Atoms","group":"Modern","subject":"Physics"},{"id":"P-12-13","title":"Nuclei","group":"Modern","subject":"Physics"},{"id":"P-12-14","title":"Semiconductor Electronics: Materials, Devices and Simple Circuits","group":"Modern","subject":"Physics"}];
+  const aliases = {"ALLEN-2026-Review-test-07-Q35":{"id":"ALLEN-2026-Unit-test-03-Q44","indexMap":[0,1,2,3]},"ALLEN-2026-Review-test-07-Q36":{"id":"ALLEN-2026-Unit-test-03-Q40","indexMap":[0,1,2,3]},"AAKASH-2025-Mock-test-06-Code-B-Q127":{"id":"AAKASH-2025-Mock-test-03-Code-B-Q97","indexMap":[0,1,2,3]},"ALLEN-2026-Review-test-14-Q33":{"id":"ALLEN-2026-Unit-test-13-Q1","indexMap":[0,1,2,3]},"ALLEN-2026-Review-test-14-Q34":{"id":"ALLEN-2026-Unit-test-13-Q7","indexMap":[0,2,1,3]},"ALLEN-2026-Review-test-14-Q36":{"id":"ALLEN-2026-Unit-test-13-Q18","indexMap":[0,1,2,3]},"ALLEN-2026-Review-test-14-Q37":{"id":"ALLEN-2026-Unit-test-13-Q21","indexMap":[0,1,2,3]},"ALLEN-2026-Review-test-11-Q31":{"id":"ALLEN-2026-Unit-test-09-Q28","indexMap":[0,1,2,3]},"PW-2024-Replica-03-Q170":{"id":"PW-2024-AITS-11-Q166","indexMap":[0,1,2,3]},"AAKASH-2024-NCERT-Booster-test-08A-Q115":{"id":"AAKASH-2024-NCERT-Booster-test-07A-Q139","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q121":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q101","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q122":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q102","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q123":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q103","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q124":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q104","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q125":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q105","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q126":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q106","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q127":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q107","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q128":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q108","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q129":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q109","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q130":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q110","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q131":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q111","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q132":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q112","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q133":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q113","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q134":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q114","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q135":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q115","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q136":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q116","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q137":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q117","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q138":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q118","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q139":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q119","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q140":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q120","indexMap":[0,1,2,3]}};
+  let data=[], groups=new Map(), links=new Map(), setMenus=new Map(), sets=[], active, activeSet=0, activeSubject="Physics";
+  const SET_SIZE=10;
+  let selections=new Map(), manual=new Map();
+  try{
+    const saved=JSON.parse(localStorage.getItem('neet-physics-2026-v2')||'null');
+    if(saved&&Array.isArray(saved.answers)&&Array.isArray(saved.manual)){
+      selections=new Map(saved.answers);manual=new Map(saved.manual);
+    }else selections=new Map(JSON.parse(localStorage.getItem('neet-physics-2026-v1')||'[]'));
+  }catch{try{selections=new Map(JSON.parse(localStorage.getItem('neet-physics-2026-v1')||'[]'));}catch{}}
+  function save(){
+    try{localStorage.setItem('neet-physics-2026-v2',JSON.stringify({answers:[...selections],manual:[...manual]}));byId('storage-warning').hidden=true;return true;}
+    catch{const warning=byId('storage-warning');warning.hidden=false;warning.textContent='Unable to save progress. Local storage is unavailable.';return false;}
+  }
+  const keyOptions=q=>Array.isArray(q.correctAnswers)?[...new Set(q.correctAnswers.filter(i=>Number.isInteger(i)&&i>=0&&i<q.opts.length))].sort((a,b)=>a-b):Number.isInteger(q.a)&&q.a>=0&&q.a<q.opts.length?[q.a]:[];
+  const validKey=q=>keyOptions(q).length>0;
+  const isMulti=q=>q.answerMode==='all'&&keyOptions(q).length>1;
+  const validAttempt=(q,v)=>Array.isArray(v)?v.length>0&&v.every(i=>Number.isInteger(i)&&i>=0&&i<q.opts.length):Number.isInteger(v)&&v>=0&&v<q.opts.length;
+  const correct=(q,v)=>{const k=keyOptions(q),a=Array.isArray(v)?[...new Set(v)].sort((a,b)=>a-b):[v];return k.length>0&&(isMulti(q)?a.length===k.length&&a.every((x,i)=>x===k[i]):a.length===1&&k.includes(a[0]));};
+  const status=q=>manual.get(q.id)||(selections.has(q.id)&&validKey(q)?(correct(q,selections.get(q.id))?'done':'retry'):'new');
+  const isDone=q=>status(q)==='done';
+  const isRetry=q=>status(q)==='retry';
+  const chapterSets=new Map(), chapterNodes=new Map(), sectionHeadings=new Map(), questionByID=new Map();
+  function install(bank) {
+    data=bank.filter(q=>q && !q.unavailable && q.chapterId && Array.isArray(q.opts));
+    if(!data.length) throw Error('No questions found in JSON.');
+    groups=new Map(); links=new Map(); setMenus=new Map(); nav.replaceChildren();
+    chapterSets.clear();chapterNodes.clear();sectionHeadings.clear();questionByID.clear();
+    data.forEach(q=>questionByID.set(q.id,q));
+    // Transfer stored attempts from normalized duplicates to the retained question.
+    for(const [id,answer] of [...selections]){const alias=aliases[id];if(alias&&questionByID.has(alias.id)&&!selections.has(alias.id)&&Number.isInteger(alias.indexMap?.[answer]))selections.set(alias.id,alias.indexMap[answer]);}
+    for(const [id,value] of [...manual]){const alias=aliases[id];if(alias&&questionByID.has(alias.id)&&!manual.has(alias.id))manual.set(alias.id,value);}
+    for(const [id,answer] of selections){const q=questionByID.get(id);if(!q||!validAttempt(q,answer))selections.delete(id);}
+    for(const [id,value] of manual){if(!questionByID.has(id)||!['retry','done'].includes(value))manual.delete(id);}
+    for(const q of data){if(!groups.has(q.chapterId))groups.set(q.chapterId,[]);groups.get(q.chapterId).push(q);}
+    sets=chapterMeta.map(c=>c.id).filter(id=>groups.has(id));active=sets[0];activeSet=0;
+    let last='';
+    for(const c of chapterMeta){
+      const qs=groups.get(c.id);if(!qs)continue;
+      const groupKey=c.subject+'|'+c.group;
+      if(groupKey!==last){const heading=make('div','pw-test chapter-class',c.group);nav.append(heading);sectionHeadings.set(groupKey,heading);last=groupKey;}
+      const normal=qs.filter(q=>!q.oldNCERT), old=qs.filter(q=>q.oldNCERT);
+      const practiceSets=[];
+      for(let i=0;i<normal.length;i+=SET_SIZE)practiceSets.push({label:'Set '+(practiceSets.length+1),questions:normal.slice(i,i+SET_SIZE),kind:'practice'});
+      if(old.length)practiceSets.push({label:'Old NCERT',questions:old,kind:'old'});
+      practiceSets.push({label:'Retry',kind:'retry'},{label:'Done',kind:'done'});
+      chapterSets.set(c.id,practiceSets);
+      const section=make('div','chapter-group');
+      const b=make('button','chapter-button');b.type='button';b.setAttribute('aria-expanded','false');
+      const caption=make('span','',c.title), arrow=make('span','chapter-arrow','▸');
+      arrow.setAttribute('aria-hidden','true');b.append(caption,arrow);
+      const submenu=make('div','question-sets');submenu.hidden=true;
+      const buttons=[];
+      practiceSets.forEach((set,i)=>{
+        const setButton=make('button','set-button'+(set.kind==='old'?' old-ncert':set.kind==='retry'?' retry-set':set.kind==='done'?' done-set':''),set.label);setButton.type='button';
+        setButton.addEventListener('click',()=>render(c.id,i,true));
+        submenu.append(setButton);buttons.push(setButton);
+      });
+      b.addEventListener('click',()=>render(c.id,0,false));
+      section.append(b,submenu);nav.append(section);links.set(c.id,b);setMenus.set(c.id,{submenu,buttons,arrow});chapterNodes.set(c.id,section);
+    }
+    search.value='';loader.hidden=true;
+    let restored=null;try{restored=JSON.parse(localStorage.getItem('neet-physics-last-location')||'null');}catch{}
+    const resume=restored&&chapterSets.has(restored.chapter)&&Number.isInteger(restored.set)&&restored.set>=0&&restored.set<chapterSets.get(restored.chapter).length;
+    const params=new URLSearchParams(location.search);
+    const requestedChapter=params.get('chapter'), requestedSubject=params.get('subject');
+    const matchingSubject=chapterMeta.find(c=>c.subject.toLowerCase()===String(requestedSubject||'').toLowerCase()&&chapterSets.has(c.id));
+    const firstBio=chapterMeta.find(c=>c.subject==='Biology'&&chapterSets.has(c.id));
+    const initial=chapterSets.has(requestedChapter)?requestedChapter:matchingSubject?matchingSubject.id:resume?restored.chapter:firstBio?firstBio.id:active;
+    render(initial,resume&&initial===restored.chapter?restored.set:0,false);
+  }
+  function filterChapters(){
+    const terms=search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const results=new Set();
+    for(const c of chapterMeta){
+      const node=chapterNodes.get(c.id);if(!node)continue;
+      const match=c.subject===activeSubject&&terms.every(t=>c.title.toLowerCase().includes(t));node.hidden=!match;
+      if(match)results.add(c.subject+'|'+c.group);
+    }
+    for(const [group,heading] of sectionHeadings)heading.hidden=!results.has(group);
+    byId('chapter-no-results').hidden=results.size>0;
+    for(const b of document.querySelectorAll('.subject-switch button'))b.setAttribute('aria-pressed',String(b.dataset.subject===activeSubject));
+  }
+  async function loadQuestions(){
+    const files=document.body.dataset.questions.split(',');
+    if(!offline){
+      const results=await Promise.all(files.map(async f=>{const response=await fetch(f);if(!response.ok)throw Error(response.status);return response.json();}));
+      return results.flat();
+    }
+    throw Error('Local file');
+  }
+  try{install(await loadQuestions());}catch(e){host.textContent='Unable to load the question bank automatically.';loader.hidden=false;console.error(e);}
+  const fileMap=new Map(), picker=byId('local-json');
+  if(picker)picker.addEventListener('change',async()=>{
+    try{
+      const required=document.body.dataset.questions.split(',').map(f=>f.split('/').pop());
+      for(const f of picker.files)if(required.includes(f.name))fileMap.set(f.name,JSON.parse(await f.text()));
+      byId('local-progress').textContent=fileMap.size+' of '+required.length+' data files selected';
+      if(required.every(n=>fileMap.has(n)))install(required.flatMap(n=>fileMap.get(n)));
+    }catch(e){byId('local-progress').textContent='Invalid JSON file.';}
+  });
+  for(const b of document.querySelectorAll('.subject-switch button'))b.addEventListener('click',()=>{
+    const subject=b.dataset.subject;if(subject.toLowerCase()!=="physics"){location.href=subject.toLowerCase()+'-mcq.html';return;}const c=chapterMeta.find(c=>c.subject===subject&&chapterSets.has(c.id));if(!c)return;
+    search.value='';render(c.id,0,false);
+  });
+  function math(node){try{if(window.renderMathInElement)renderMathInElement(node,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true},{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,trust:false,ignoredClasses:['katex'],strict:'ignore'});}catch(e){console.warn('Math rendering:',e);}}
+  function picture(spec) {
+    const img = make('img', 'pw-figure');
+    if(typeof spec==='string')spec={src:spec};
+    if(spec.width)img.width=spec.width;
+    if(spec.height)img.height=spec.height;
+    img.alt=spec.alt||'Original question figure';
+    if(/^(?:bio|chem|phy)\/[a-z0-9_./-]+$/i.test(spec.src||'')&&!spec.src.includes('..'))img.src=spec.src;
+    return img;
+  }
+  function vectorBlock(parent,specs,kind='stem'){
+    if(!specs)return;
+    if(!Array.isArray(specs))specs=[specs];
+    const flat=specs.flat(Infinity).filter(v=>typeof v==='string'&&v.trim().startsWith('<svg'));
+    if(!flat.length)return;
+    const box=make('div','exam-vectors exam-vectors-'+kind);
+    for(const raw of flat){
+      const item=make('div','exam-vector',raw);
+      for(const v of item.querySelectorAll('svg')){
+        if(!v.hasAttribute('width')||!v.hasAttribute('height')){
+          const b=(v.getAttribute('viewBox')||'').split(/[ ,]+/).map(Number);
+          if(b.length===4&&b.every(Number.isFinite)&&b[2]>0&&b[3]>0){
+            const w=Math.min(kind==='option'?300:510,Math.max(110,b[2]*1.3));
+            v.setAttribute('width',String(w));v.setAttribute('height',String(w*b[3]/b[2]));
+          }
+        }
+      }
+      box.append(item);
+    }
+    parent.append(box);
+  }
+  function addTable(card, q) {
+    const wrap = make('div','pw-table-wrap');
+    const table = make('table', 'pw-table' + (q.table[0].length > 2 ? ' pw-wide' : ''));
+    table.setAttribute('aria-label', 'Question ' + q.sourceNum + ' data');
+    const head = table.createTHead(), body = table.createTBody();
+    q.table.forEach((row, ri) => {
+      const tr = (ri ? body : head).insertRow();
+      row.forEach((text, ci) => {
+        const cell = make(ri ? 'td' : 'th', '', text);
+        if (!ri) cell.scope = 'col';
+        const img = q.tableImages?.find(f => f.row === ri && f.col === ci);
+        if (img) cell.append(picture(img));
+        for(const v of q.tableSvg||[])if(v.row===ri&&v.col===ci)vectorBlock(cell,v.svg,'table');
+        tr.append(cell);
+      });
+    });
+    wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','Scrollable question data');wrap.append(table);
+    card.append(wrap);
+  }
+  function stem(card,q) {
+    const text = q.stem || q.q;
+    if (q.reaction) {
+      text.split('\n').forEach((line, i) => {
+        if (i !== q.reactionIndex) {card.append(make('p', 'pw-stem', line)); return;}
+        const eq = make('div', 'pw-reaction');
+        q.reaction.forEach((part, j) => {
+          if (j) {
+            const arrow = make('span','pw-arrow');
+            arrow.append(make('small','','(A)'),make('span','',q.reaction.length === 2 ? '⟶' : '⇌'));
+            eq.append(arrow);
+          }
+          eq.append(make('span','',part));
+        });
+        card.append(eq);
+      });
+    } else if (q.boxed) {
+      for (const line of text.split('\n')) card.append(make('p',line===q.boxed?'pw-box':'pw-stem',line));
+    } else card.append(make('div','pw-stem',text));
+    if (q.table) addTable(card,q);
+    if (q.image) card.append(picture(q.image));
+    for (const img of q.images || []) card.append(picture(img));
+    vectorBlock(card,q.diagramSvg);
+  }
+
+  function questionsInSet(chapter,set){
+    if(!set)return [];
+    const all=groups.get(chapter)||[];
+    if(set.kind==='retry')return all.filter(isRetry);
+    if(set.kind==='done')return all.filter(isDone);
+    return (set.questions||[]).filter(q=>!isDone(q));
+  }
+  function selectedSet(){return questionsInSet(active,chapterSets.get(active)?.[activeSet]);}
+  function update(){
+    for(const [id,menu] of setMenus){
+      const chapterPractice=chapterSets.get(id);
+      chapterPractice.forEach((set,i)=>{
+        if(set.kind==='retry'||set.kind==='done'){
+          const count=questionsInSet(id,set).length;
+          menu.buttons[i].textContent=set.label+' · '+count;
+          menu.buttons[i].setAttribute('aria-label',set.label+' ('+count+' questions)');
+        }
+      });
+    }
+  }
+  let toastTimer;
+  function toast(message){
+    const el=byId('move-toast');el.textContent=message;el.hidden=false;
+    clearTimeout(toastTimer);toastTimer=setTimeout(()=>{el.hidden=true;},1600);
+  }
+  function emptyMessage(set){
+    return make('div','empty-set',set.kind==='retry'?'No questions to retry yet. Incorrect answers will appear here automatically.':set.kind==='done'?'No completed questions yet. Correct answers will appear here automatically.':'All questions in this set are done. Choose another set or review Done.');
+  }
+  function iconButton(kind, callback){
+    const btn=make('button','move-icon move-'+kind);btn.type='button';
+    const label=kind==='retry'?'Move to Retry':'Move to Done';btn.setAttribute('aria-label',label);btn.title=label;
+    const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','2');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');
+    const path=document.createElementNS(ns,'path');path.setAttribute('d',kind==='retry'?'M3 12a9 9 0 1 1 2.6 6.4M3 4v8h8':'M5 12l4 4L19 6');svg.append(path);btn.append(svg);btn.addEventListener('click',callback);return btn;
+  }
+
+  function copyCodeButton(code){
+    const button=make('button','copy-question-code');button.type='button';
+    button.title='Copy question tag';button.setAttribute('aria-label','Copy question tag '+code);
+    const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
+    svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');
+    const path=document.createElementNS(ns,'path');const copyPath='M8 8h12v12H8z M16 8V4H4v12h4';path.setAttribute('d',copyPath);svg.append(path);button.append(svg);
+    let timeout;
+    button.addEventListener('click',async()=>{
+      let copied=false;
+      try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(code);copied=true;}}catch{}
+      if(!copied){const input=document.createElement('textarea');input.value=code;input.readOnly=true;input.style.cssText='position:fixed;left:0;top:0;opacity:0;width:1px;height:1px';document.body.append(input);input.select();input.setSelectionRange(0,code.length);try{copied=document.execCommand('copy');}catch{}input.remove();button.focus({preventScroll:true});}
+      clearTimeout(timeout);
+      if(copied){button.dataset.copied='true';button.title='Copied';button.setAttribute('aria-label','Copied '+code);path.setAttribute('d','M5 12l4 4L19 6');}
+      else{button.title='Select and copy the question tag';button.setAttribute('aria-label','Copy unavailable; select tag '+code);}
+      timeout=setTimeout(()=>{button.removeAttribute('data-copied');button.title='Copy question tag';button.setAttribute('aria-label','Copy question tag '+code);path.setAttribute('d',copyPath);},1600);
+    });
+    return button;
+  }
+  function wrapRichTables(root){
+    for(const table of root.querySelectorAll('table')){
+      table.classList.add('pw-table');
+      if(table.closest('.pw-table-wrap,.option-table-wrapper'))continue;
+      const wrap=make('div','pw-table-wrap');wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','Scrollable question table');
+      table.before(wrap);wrap.append(table);
+    }
+  }
+
+  function question(q,index){
+    const card=make('article','bio-question');card.id='q'+q.num;card.tabIndex=-1;
+    const title=make('div','bio-qnum','Question '+q.chapterNum);
+    if(q.questionCode){const tag=make('span','question-tag-wrap');tag.append(make('span','question-code',q.questionCode),copyCodeButton(q.questionCode));title.append(tag);}
+    const tools=make('span','question-actions');
+    function move(kind){
+      manual.set(q.id,kind);const saved=save();update();
+      const stillThere=selectedSet().some(item=>item.id===q.id);
+      if(!stillThere){
+        card.remove();
+        if(!host.querySelector('.bio-question'))host.replaceChildren(emptyMessage(chapterSets.get(active)[activeSet]));
+      }else{
+        card.replaceWith(question(q,index));requestAnimationFrame(fitSVG);
+      }
+      toast((kind==='retry'?'Moved to Retry':'Moved to Done')+(saved?'':' — not saved'));
+    }
+    const retryButton=iconButton('retry',()=>move('retry')),doneButton=iconButton('done',()=>move('done'));
+    function showState(){
+      retryButton.setAttribute('aria-pressed',String(isRetry(q)));
+      doneButton.setAttribute('aria-pressed',String(isDone(q)));
+    }
+    tools.append(retryButton,doneButton);title.append(tools);showState();
+    title.append(make('span','pw-section',(q.tag||'Source')+' · Q'+(q.sourceNum??q.chapterNum)+(q.sourceAdapted?' · Adapted':'')));card.append(title);
+    stem(card,q);
+    const options=make('div','bio-options'),feedback=make('div','bio-feedback');feedback.setAttribute('aria-live','polite');
+    const viewDone=chapterSets.get(active)[activeSet].kind==='done';
+    let attempt=viewDone?selections.get(q.id):undefined;
+    let pendingMulti=new Set();const multi=isMulti(q);const submitMulti=make('button','multi-submit','Check selected answers');submitMulti.type='button';submitMulti.disabled=true;
+    const tabular=q.optionTable&&Array.isArray(q.optionTable.headers)&&Array.isArray(q.optionTable.rows)&&q.optionTable.rows.length===q.opts.length;
+    let optionBody=null;
+    if(tabular){
+      options.classList.add('option-table-wrapper');options.tabIndex=0;options.setAttribute('role','region');options.setAttribute('aria-label','Scrollable answer choices');
+      const table=make('table','pw-table option-table'),head=table.createTHead().insertRow();const number=make('th','','No.');number.scope='col';head.append(number);
+      for(const h of q.optionTable.headers){const th=make('th','',h);th.scope='col';head.append(th);}
+      optionBody=table.createTBody();options.append(table);
+    }
+    const buttons=q.opts.map((option,i)=>{
+      const rawImg=q.optionImages?.[i];const specs=Array.isArray(rawImg)?rawImg.filter(Boolean):rawImg?[rawImg]:[];const replacement=specs.length&&(q.optionImageMode==='replace'||specs.some(s=>s.replaceText)||!option);const b=make('button','bio-option'),val=make('span','',replacement?'':option);b.type='button';
+      for(const spec of specs)val.append(picture(spec));
+      if(q.optionSvg?.[i]){if(/^Option \d+ \(see original options above\)$/i.test(option))val.replaceChildren();vectorBlock(val,q.optionSvg[i],'option');}
+      b.append(make('span','','('+(i+1)+')'));if(!tabular)b.append(val);
+      b.addEventListener('click',()=>{if(attempt!==undefined||viewDone)return;
+        if(multi){if(pendingMulti.has(i))pendingMulti.delete(i);else pendingMulti.add(i);b.setAttribute('aria-pressed',String(pendingMulti.has(i)));b.closest('tr')?.classList.toggle('pending',pendingMulti.has(i));submitMulti.disabled=!pendingMulti.size;return;}
+        attempt=i;selections.set(q.id,i);manual.delete(q.id);save();reveal();showState();update();});
+      if(tabular){const tr=optionBody.insertRow();const n=tr.insertCell();n.append(b);
+        for(const value of q.optionTable.rows[i]){const td=tr.insertCell();content(td,value);}
+        b.setAttribute('aria-label','Option '+(i+1)+': '+q.optionTable.rows[i].map((v,j)=>q.optionTable.headers[j]+': '+v).join('; '));
+        tr.addEventListener('click',e=>{if(!b.contains(e.target)&&!b.disabled)b.click();});}
+      else options.append(b);return b;
+    });
+    function reveal(){
+      const chosen=attempt;
+      if(chosen===undefined){if(viewDone)buttons.forEach(b=>b.disabled=true);return;}
+      if(!validKey(q)){buttons.forEach(b=>b.disabled=true);for(const i of (Array.isArray(chosen)?chosen:[chosen])){buttons[i]?.setAttribute('aria-label','Selected; answer key unavailable');}return;}
+      const key=keyOptions(q),picked=Array.isArray(chosen)?chosen:[chosen];
+      buttons.forEach((b,i)=>{b.disabled=true;b.closest('tr')?.classList.remove('pending');
+        const state=key.includes(i)?'correct':picked.includes(i)?'wrong':'';
+        if(state){b.classList.add(state);b.closest('tr')?.classList.add(state);b.setAttribute('aria-label',(b.getAttribute('aria-label')||b.innerText)+(state==='correct'?' (Correct option)':' (Incorrect choice)'));}
+      });
+    }
+    card.append(options);
+    if(multi&&!viewDone){card.append(make('p','pw-source-note','Multiple correct options: select all that apply.'),submitMulti);
+      submitMulti.addEventListener('click',()=>{if(attempt!==undefined||pendingMulti.size===0)return;attempt=[...pendingMulti].sort((a,b)=>a-b);selections.set(q.id,attempt);manual.delete(q.id);save();submitMulti.disabled=true;reveal();showState();update();});}
+    card.append(feedback);reveal();wrapRichTables(card);math(card);return card;
+  }
+  function render(chapter,setIndex=0,scroll=true){
+    active=chapter;activeSet=setIndex;const qs=selectedSet();
+    for(const [id,b] of links){
+      const menu=setMenus.get(id),isOpen=id===chapter;
+      b.setAttribute('aria-expanded',String(isOpen));menu.submenu.hidden=!isOpen;
+      menu.arrow.textContent=isOpen?'▾':'▸';
+      if(isOpen)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');
+      menu.buttons.forEach((btn,i)=>{if(isOpen&&i===setIndex)btn.setAttribute('aria-current','page');else btn.removeAttribute('aria-current');});
+    }
+    const c=chapterMeta.find(c=>c.id===chapter),set=chapterSets.get(chapter)[setIndex];activeSubject=c.subject;filterChapters();try{history.replaceState(null,'',location.pathname+'?subject='+c.subject.toLowerCase()+'&chapter='+encodeURIComponent(chapter));}catch{}
+    byId('chapter-heading').textContent=c.title+' · '+set.label;
+    document.title=c.title+' | NEET Practice';
+    byId('app-location').textContent=c.subject+' · '+c.title+' · '+set.label;
+    try{localStorage.setItem('neet-physics-last-location',JSON.stringify({chapter,set:setIndex}));}catch{}
+    const frag=document.createDocumentFragment();qs.forEach((q,i)=>frag.append(question(q,i)));
+    if(!qs.length)frag.append(emptyMessage(set));
+    host.replaceChildren(frag);update();requestAnimationFrame(fitSVG);
+    window.scrollTo(0,0);document.querySelector('main').scrollTop=0;
+    if(scroll)sidebarUI?.close?.();
+  }
+  search.addEventListener('input',filterChapters);
+
+});
+</script>
+</body></html>
