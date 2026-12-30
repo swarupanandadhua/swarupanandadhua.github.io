@@ -1,19 +1,19 @@
 {
-  "version": 1,
+  "version": 2,
   "apps": [
     {
       "id": "medha",
-      "name": "Medha",
-      "nativeName": "मेधा",
-      "mark": "मे",
-      "entry": "medha/index.html",
+      "name": "Prajna",
+      "nativeName": "प्रज्ञा",
+      "mark": "प्र",
+      "entry": "prajna/index.html",
       "modules": [
         "notes",
         "tests"
       ],
       "bundleId": "in.swarupanandadhua.medha",
-      "artifactBase": "Medha",
-      "folder": "medha"
+      "artifactBase": "Prajna",
+      "folder": "prajna"
     },
     {
       "id": "swara",
@@ -30,43 +30,83 @@
     },
     {
       "id": "sanskriti",
-      "name": "Sanskriti",
-      "nativeName": "संस्कृति",
+      "name": "Akshara",
+      "nativeName": "अक्षरा",
       "mark": "ॐ",
-      "entry": "sanskriti/index.html",
+      "entry": "akshara/index.html",
       "modules": [
         "veda",
         "purana",
         "kavya",
-        "sanskrit"
-      ],
-      "bundleId": "in.swarupanandadhua.sanskriti",
-      "artifactBase": "Sanskriti",
-      "folder": "sanskriti"
-    },
-    {
-      "id": "akshar",
-      "name": "Akshara",
-      "nativeName": "অক্ষর",
-      "mark": "অ",
-      "entry": "akshar/index.html",
-      "modules": [
+        "sanskrit",
         "akshar"
       ],
-      "bundleId": "in.swarupanandadhua.akshar",
+      "bundleId": "in.swarupanandadhua.sanskriti",
       "artifactBase": "Akshara",
-      "folder": "akshar"
+      "folder": "akshara"
     }
   ],
-  "packageIdentityNote": "Bundle IDs are proposed for the independent apps; verify existing installation identity and migration needs before signing a release.",
+  "packageIdentityNote": "Prajna (NEET) retains medha; Swara (music) retains swara; Akshara (merged Bengali and Sanskrit literature) retains sanskriti. First upgrade from v1.3 requires manual installation of the matching package without uninstalling. The old standalone Bengali package (akshar) cannot automatically transfer local reading data; retain it if needed.",
   "modulePaths": {
-    "notes": "medha/notes",
-    "tests": "medha/tests",
+    "notes": "prajna/notes",
+    "tests": "prajna/tests",
     "swara": "swara",
-    "akshar": "akshar",
-    "veda": "sanskriti/veda",
-    "purana": "sanskriti/purana",
-    "kavya": "sanskriti/kavya",
-    "sanskrit": "sanskriti"
-  }
+    "akshar": "akshara/bengali",
+    "veda": "akshara/veda",
+    "purana": "akshara/purana",
+    "kavya": "akshara/kavya",
+    "sanskrit": "akshara",
+    "smriti-school": "smriti",
+    "medha-school": "medha",
+    "jigyasa-college": "jigyasa"
+  },
+  "webModules": [
+    {
+      "id": "smriti",
+      "name": "Smriti",
+      "nativeName": "स्मृति",
+      "mark": "स्मृ",
+      "entry": "smriti/index.html",
+      "modules": [
+        "smriti-school"
+      ],
+      "folder": "smriti",
+      "audience": "Classes 1–4",
+      "status": "starter"
+    },
+    {
+      "id": "medha-school",
+      "name": "Medha",
+      "nativeName": "मेधा",
+      "mark": "मे",
+      "entry": "medha/index.html",
+      "modules": [
+        "medha-school"
+      ],
+      "folder": "medha",
+      "audience": "Classes 5–10",
+      "status": "starter"
+    },
+    {
+      "id": "jigyasa",
+      "name": "Jigyasa",
+      "nativeName": "जिज्ञासा",
+      "mark": "जि",
+      "entry": "jigyasa/index.html",
+      "modules": [
+        "jigyasa-college"
+      ],
+      "folder": "jigyasa",
+      "audience": "Bachelor’s degree",
+      "status": "starter"
+    }
+  ],
+  "navigationOrder": [
+    "smriti",
+    "medha-school",
+    "medha",
+    "jigyasa",
+    "swara",
+    "sanskriti"
+  ]
 }

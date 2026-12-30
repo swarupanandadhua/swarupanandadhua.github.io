@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "id": "medha-school",
+  "source": "Independently authored starter learning and practice, not copied from a textbook.",
+  "resources": [
+    {
+      "id": "decimal-place-value",
+      "stage": "class-5",
+      "subject": "mathematics",
+      "title": "Decimal place value",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 10,
+      "concept": "Each place to the right of a decimal point is one tenth of its preceding place. Compare decimals place by place, using trailing zeros when needed.",
+      "example": "3.40 is equal to 3.4, and 3.45 is greater than both.",
+      "activity": "Arrange 2.06, 2.6, 2.16 and 2.60 from least to greatest.",
+      "questions": [
+        {
+          "prompt": "Which number is greatest?",
+          "options": [
+            "2.08",
+            "2.8",
+            "2.18",
+            "2.28"
+          ],
+          "answerIndex": 1,
+          "explanation": "2.8 = 2.80, which exceeds 2.28."
+        },
+        {
+          "prompt": "0.35 represents which fraction?",
+          "options": [
+            "35/10",
+            "35/100",
+            "3/5",
+            "35/1000"
+          ],
+          "answerIndex": 1,
+          "explanation": "Two places after the decimal point represent hundredths."
+        }
+      ]
+    },
+    {
+      "id": "food-chains",
+      "stage": "class-6",
+      "subject": "science",
+      "title": "Food chains in a habitat",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 9,
+      "concept": "Producers make organic food from inorganic materials using energy. Consumers obtain energy by eating other organisms. Decomposers break down dead organic matter.",
+      "example": "A simple chain is grass → grasshopper → frog. The arrows show transfer of energy from food to consumer.",
+      "activity": "Draw a simple food chain from a garden; identify the producer and consumers.",
+      "questions": [
+        {
+          "prompt": "In grass → grasshopper → frog, the producer is:",
+          "options": [
+            "Grasshopper",
+            "Grass",
+            "Frog",
+            "All three"
+          ],
+          "answerIndex": 1,
+          "explanation": "Grass is a green plant producing organic food."
+        },
+        {
+          "prompt": "What do the arrows show?",
+          "options": [
+            "The direction of energy transfer",
+            "The direction of sunrise",
+            "The age of organisms",
+            "The length of a body"
+          ],
+          "answerIndex": 0,
+          "explanation": "Energy passes from the organism eaten to the organism eating."
+        }
+      ]
+    },
+    {
+      "id": "integer-changes",
+      "stage": "class-7",
+      "subject": "mathematics",
+      "title": "Integers and changes",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 10,
+      "concept": "Positive and negative integers represent changes in opposite directions. Adding a negative integer is equivalent to subtracting its absolute value.",
+      "example": "A temperature of 3°C falls by 8°C. Its new value is 3 − 8 = −5°C.",
+      "activity": "Represent −3, 0, and 4 on a number line and compute 4 + (−7).",
+      "questions": [
+        {
+          "prompt": "Calculate −4 + 9.",
+          "options": [
+            "−13",
+            "−5",
+            "5",
+            "13"
+          ],
+          "answerIndex": 2,
+          "explanation": "Moving nine positions right from −4 reaches 5."
+        },
+        {
+          "prompt": "Calculate 6 − (−2).",
+          "options": [
+            "4",
+            "8",
+            "−4",
+            "−8"
+          ],
+          "answerIndex": 1,
+          "explanation": "Subtracting −2 is the same as adding 2."
+        }
+      ]
+    },
+    {
+      "id": "simple-linear-equations",
+      "stage": "class-8",
+      "subject": "mathematics",
+      "title": "Solve a one-variable equation",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 10,
+      "concept": "An equation says two expressions are equal. To isolate the unknown, apply the same valid operation to both sides.",
+      "example": "In 3x + 5 = 20, subtract 5 from both sides to get 3x = 15, then divide both sides by 3 to obtain x = 5.",
+      "activity": "Solve 4x − 7 = 13 and verify by substitution.",
+      "questions": [
+        {
+          "prompt": "Solve 2x + 4 = 14.",
+          "options": [
+            "4",
+            "5",
+            "7",
+            "9"
+          ],
+          "answerIndex": 1,
+          "explanation": "2x = 10, so x = 5."
+        },
+        {
+          "prompt": "Which operation preserves equality?",
+          "options": [
+            "Adding different numbers to the sides",
+            "Changing only the left sign",
+            "Multiplying both sides by a non-zero constant",
+            "Removing the equal sign"
+          ],
+          "answerIndex": 2,
+          "explanation": "A common non-zero scaling preserves the equation’s solutions."
+        }
+      ]
+    },
+    {
+      "id": "speed-and-velocity",
+      "stage": "class-9",
+      "subject": "science",
+      "title": "Speed and velocity",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 12,
+      "concept": "Average speed is total distance divided by elapsed time. Average velocity is displacement divided by elapsed time; displacement includes direction.",
+      "example": "A runner moves 100 m east and 100 m west in 50 s. Distance is 200 m, speed is 4 m/s, displacement is zero and average velocity is zero.",
+      "activity": "Sketch two different paths returning to the same starting point. Compare the total distances and displacements.",
+      "questions": [
+        {
+          "prompt": "A student travels 120 m in 30 s. Average speed is:",
+          "options": [
+            "2 m/s",
+            "3 m/s",
+            "4 m/s",
+            "6 m/s"
+          ],
+          "answerIndex": 2,
+          "explanation": "120 / 30 = 4 m/s."
+        },
+        {
+          "prompt": "A trip ends exactly where it starts. Its displacement is:",
+          "options": [
+            "Equal to total distance",
+            "Always 1 m",
+            "Zero",
+            "Not defined"
+          ],
+          "answerIndex": 2,
+          "explanation": "Displacement connects final and initial positions."
+        }
+      ]
+    },
+    {
+      "id": "ohms-law",
+      "stage": "class-10",
+      "subject": "science",
+      "title": "Ohm’s law and resistance",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 12,
+      "concept": "For an ohmic resistor at constant temperature, potential difference V equals current I times resistance R: V = IR.",
+      "example": "A 6 Ω resistor carrying 0.5 A has a potential difference of 3 V.",
+      "activity": "Solve three numerical problems with V = IR in a notebook; do not experiment with household mains electricity.",
+      "questions": [
+        {
+          "prompt": "A 4 Ω resistor carries 2 A. Find V.",
+          "options": [
+            "2 V",
+            "4 V",
+            "6 V",
+            "8 V"
+          ],
+          "answerIndex": 3,
+          "explanation": "V = 2 × 4 = 8 V."
+        },
+        {
+          "prompt": "A 12 V supply produces 3 A through an ideal resistor. Find R.",
+          "options": [
+            "4 Ω",
+            "9 Ω",
+            "15 Ω",
+            "36 Ω"
+          ],
+          "answerIndex": 0,
+          "explanation": "R = V/I = 12/3 = 4 Ω."
+        }
+      ]
+    }
+  ]
+}

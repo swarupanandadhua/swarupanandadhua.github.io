@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """Stage an app-private offline bundle from the shared master website.
 
-Usage: python build-site.py /path/to/new-folder --app medha
+Usage: python build-site.py /path/to/new-folder --app prajna
        python build-site.py /path/to/new-folder --app swara
-       python build-site.py /path/to/new-folder --app sanskriti
-       python build-site.py /path/to/new-folder --app akshar
+       python build-site.py /path/to/new-folder --app akshara
        python build-site.py /path/to/new-folder --web
 
 The output retains the same folder depth and URLs as the master. Swara's song
@@ -19,11 +18,15 @@ import html
 ROOT=Path(__file__).resolve().parent
 CONFIG=json.loads((ROOT/'apps.json').read_text())
 APPS={a['id']:a for a in CONFIG['apps']}
+WEB_MODULES={a['id']:a for a in CONFIG.get('webModules',[])}
+# External CLI name, with the old internal ID retained for migration-safe packaging.
+APP_ALIASES={'prajna':'medha','akshara':'sanskriti'}
 MODULES=CONFIG['modulePaths']
 ALIASES={'music':'swara','bengali':'akshar','epics':'kavya'}
 COMMON=('index.html','apps.json','favicon.svg','home.css','site-theme.css','site-header.css','site-header.js',
         'reader-ui.css','reader-ui.js','verse-reader.css','verse-reader.js','story-reader.css','story-reader.js')
 MATH=('math-render.css','math-render.js')
+EDUCATION=('education.css','education.js')
 IGNORE={'.DS_Store','__MACOSX','source-material','__pycache__'}
 def exclude(path,names):
     return [n for n in names if n in IGNORE or n.startswith('._')]
@@ -43,7 +46,9 @@ def stage(target, modules, web, app=None):
     for f in COMMON:shutil.copy2(ROOT/f,target/f)
     if flags & {'notes','tests'}:
         for f in MATH:shutil.copy2(ROOT/f,target/f)
-    for a in APPS.values():
+    if flags & {'smriti-school','medha-school','jigyasa-college'}:
+        for f in EDUCATION:shutil.copy2(ROOT/f,target/f)
+    for a in [*APPS.values(),*WEB_MODULES.values()]:
         selected=flags & set(a['modules'])
         if not selected:continue
         folder=a['folder'];source=ROOT/folder;dest=target/folder
@@ -52,23 +57,24 @@ def stage(target, modules, web, app=None):
         def ignore(path,names):
             omit=set(exclude(path,names))
             if Path(path)==source:
-                if folder=='medha':
+                if a['id']=='medha':
                     omit |= {n for n in ('notes','tests') if n not in selected}
-                if folder=='sanskriti' and selected!=set(a['modules']):
+                if a['id']=='sanskriti' and selected!=set(a['modules']):
                     omit |= {n for n in ('veda','purana','kavya') if n not in selected}
+                    if 'akshar' not in selected:omit.add('bengali')
                     if 'sanskrit' not in selected:
-                        omit |= {n for n in names if n not in {'index.html','licenses','veda','purana','kavya'}}
+                        omit |= {n for n in names if n not in {'index.html','licenses','veda','purana','kavya','bengali'}}
             return list(omit)
         shutil.copytree(source,dest,ignore=ignore)
         for f in dest.rglob('*'):
             if f.is_file() and f.suffix.lower()=='.pdf':raise ValueError(f'PDF should not be bundled: {f.relative_to(target)}')
     if 'akshar' in flags and not web:
-        p=target/'akshar/modern-data/catalog.json'
+        p=target/'akshara/bengali/modern-data/catalog.json'
         if p.is_file():
             d=json.loads(p.read_text());d['authors']=[a for a in d['authors'] if a['kind']=='text']
             p.write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
     if 'akshar' not in flags:
-        (target/'sanskriti/bengali_stories.html').unlink(missing_ok=True)
+        (target/'akshara/bengali_stories.html').unlink(missing_ok=True)
     if 'swara' in flags:shutil.copy2(ROOT/'music.html',target/'music.html')
     if web:
         shutil.copy2(ROOT/'404.html',target/'404.html')
@@ -102,8 +108,9 @@ def main():
     ap.add_argument('destination')
     ap.add_argument('--modules',nargs='+',choices=list(MODULES)+list(ALIASES))
     ap.add_argument('--web',action='store_true')
-    ap.add_argument('--app',choices=APPS)
+    ap.add_argument('--app',choices=list(APPS)+list(APP_ALIASES))
     args=ap.parse_args()
     if args.app and (args.modules or args.web):ap.error('--app cannot be combined with --modules or --web')
+    if args.app: args.app=APP_ALIASES.get(args.app,args.app)
     stage(args.destination,APPS[args.app]['modules'] if args.app else args.modules or list(MODULES),args.web,args.app)
 if __name__=='__main__':main()

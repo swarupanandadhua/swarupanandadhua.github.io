@@ -1,0 +1,1331 @@
+{
+  "Sycon": {
+    "page": "Sycon",
+    "file": "File:Eponge petit œuf (Sycon ciliatum) (Ifremer 00560-67179).jpg",
+    "license": "CC BY 4.0",
+    "artist": "Olivier Dugornay",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eponge_petit_%C5%93uf_(Sycon_ciliatum)_(Ifremer_00560-67179).jpg",
+    "file_local": "sycon-2.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Spongilla": {
+    "page": "Spongilla",
+    "file": "File:Spongilla lacustris.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Kirt L. Onthank",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spongilla_lacustris.jpg",
+    "file_local": "spongilla.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Euspongia": {
+    "page": "Spongia officinalis",
+    "file": "File:Spongia officinalis.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Guido Picchetti -  http://www.guidopicchetti.it",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Spongia_officinalis.jpg",
+    "file_local": "euspongia.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Hydra": {
+    "page": "Hydra (genus)",
+    "file": "File:Hydra-Foto.jpg",
+    "license": "Public domain",
+    "artist": "Flatters & Co. (photograph)",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Hydra-Foto.jpg",
+    "file_local": "hydra.webp",
+    "dimensions": [
+      172,
+      220
+    ]
+  },
+  "Adamsia": {
+    "page": "Adamsia",
+    "file": "File:Actinologia britannica - a history of the British sea-anemones and corals (Plate III) (6996520299) (cleanup).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Philip Henry Gosse; cleanup by Pbrks",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Actinologia_britannica_-_a_history_of_the_British_sea-anemones_and_corals_(Plate_III)_(6996520299)_(cleanup).jpg",
+    "file_local": "adamsia.webp",
+    "dimensions": [
+      280,
+      195
+    ],
+    "modification": "Adamsia palliata, figure 8; cropped from the historical plate, resized and converted to WebP."
+  },
+  "Aurelia": {
+    "page": "Aurelia (cnidarian)",
+    "file": "File:Moon jellyfish at Gota Sagher.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Alexander Vasenin",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Moon_jellyfish_at_Gota_Sagher.JPG",
+    "file_local": "aurelia.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Obelia": {
+    "page": "Obelia",
+    "file": "File:Obelia geniculata upscaled.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ernst Haeckel",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Obelia_geniculata_upscaled.jpg",
+    "file_local": "obelia.webp",
+    "dimensions": [
+      156,
+      220
+    ]
+  },
+  "Physalia": {
+    "page": "Physalia",
+    "file": "File:Physalia physalis.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "ThomasLöber",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Physalia_physalis.jpg",
+    "file_local": "physalia.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Pennatula": {
+    "page": "Pennatula",
+    "file": "File:Pennatula phosphorea Scotland 2.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Tony Gilbert",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pennatula_phosphorea_Scotland_2.jpg",
+    "file_local": "pennatula.webp",
+    "dimensions": [
+      146,
+      220
+    ]
+  },
+  "Gorgonia": {
+    "page": "Gorgonia",
+    "file": "File:Gorgonia flabellum, Molasses Reef.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Greg Grimes",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gorgonia_flabellum,_Molasses_Reef.jpg",
+    "file_local": "gorgonia-1.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Meandrina": {
+    "page": "Meandrina",
+    "file": "File:Meandrina meandrites (Maze Coral).jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nhobgood  Nick Hobgood",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Meandrina_meandrites_(Maze_Coral).jpg",
+    "file_local": "meandrina.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Pleurobrachia": {
+    "page": "Pleurobrachia",
+    "file": "File:Pleurobrachia bachei.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Cory Baker",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pleurobrachia_bachei.jpg",
+    "file_local": "pleurobrachia.webp",
+    "dimensions": [
+      202,
+      220
+    ]
+  },
+  "Ctenoplana": {
+    "page": "Ctenoplana",
+    "file": "File:167763 ctenoplana-kowalevskii-original-figure.jpg",
+    "license": "Public domain",
+    "artist": "Korotneff, A.",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:167763_ctenoplana-kowalevskii-original-figure.jpg",
+    "file_local": "ctenoplana.webp",
+    "dimensions": [
+      280,
+      201
+    ]
+  },
+  "Planaria": {
+    "page": "Planaria",
+    "file": "File:Planaria torva.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Holger Brandl, HongKee Moon, Miquel Vila-Farré, Shang-Yun Liu, Ian Henry, and Jochen C. Rink",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Planaria_torva.jpg",
+    "file_local": "planaria.webp",
+    "dimensions": [
+      280,
+      112
+    ]
+  },
+  "Taenia": {
+    "page": "Taenia (flatworm)",
+    "file": "File:Taenia saginata adult 5260 lores.jpg",
+    "license": "Public domain",
+    "artist": "",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Taenia_saginata_adult_5260_lores.jpg",
+    "file_local": "taenia.webp",
+    "dimensions": [
+      280,
+      213
+    ]
+  },
+  "Fasciola": {
+    "page": "Fasciola",
+    "file": "File:Fasciola hepatica.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Flukeman",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Fasciola_hepatica.JPG",
+    "file_local": "fasciola.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Ascaris": {
+    "page": "Ascaris",
+    "file": "File:Ascaris lumbricoides.jpeg",
+    "license": "Public domain",
+    "artist": "",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Ascaris_lumbricoides.jpeg",
+    "file_local": "ascaris.webp",
+    "dimensions": [
+      220,
+      220
+    ]
+  },
+  "Wuchereria": {
+    "page": "Wuchereria",
+    "file": "File:Wuchereria bancrofti 1 DPDX.JPG",
+    "license": "Public domain",
+    "artist": "",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Wuchereria_bancrofti_1_DPDX.JPG",
+    "file_local": "wuchereria.webp",
+    "dimensions": [
+      280,
+      212
+    ]
+  },
+  "Ancylostoma": {
+    "page": "Ancylostoma duodenale",
+    "file": "File:Hookworm larvaG.jpg",
+    "license": "Public domain",
+    "artist": "DPDx Image Library",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Hookworm_larvaG.jpg",
+    "file_local": "ancylostoma.webp",
+    "dimensions": [
+      280,
+      153
+    ]
+  },
+  "Nereis": {
+    "page": "Nereis",
+    "file": "File:Nereis pelagica.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Alexander Semenov",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nereis_pelagica.jpg",
+    "file_local": "nereis.webp",
+    "dimensions": [
+      280,
+      182
+    ]
+  },
+  "Pheretima": {
+    "page": "Pheretima",
+    "file": "File:Pheretima praepinguis (Big earthworm of Mount Emei).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Panzer VI-II",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pheretima_praepinguis_(Big_earthworm_of_Mount_Emei).jpg",
+    "file_local": "pheretima.webp",
+    "dimensions": [
+      147,
+      220
+    ]
+  },
+  "Hirudinaria": {
+    "page": "Hirudinaria",
+    "file": "File:Hirudinaria-granulosa-leech-labeled-diagram-zoology-practical-rupamdas-in.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "RupamInsilico (Rupam Das)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hirudinaria-granulosa-leech-labeled-diagram-zoology-practical-rupamdas-in.jpg",
+    "file_local": "hirudinaria.webp",
+    "dimensions": [
+      203,
+      220
+    ],
+    "modification": "Hirudinaria granulosa morphology; margin cropped, resized and converted to WebP; derivative under CC BY-SA 4.0."
+  },
+  "Apis": {
+    "page": "Honey bee",
+    "file": "File:The Lone Pollinator.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Tanner Smida",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Lone_Pollinator.jpg",
+    "file_local": "apis.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Bombyx": {
+    "page": "Bombyx",
+    "file": "File:CSIRO ScienceImage 10746 An adult silkworm moth.jpg",
+    "license": "CC BY 3.0",
+    "artist": "division,  CSIRO",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10746_An_adult_silkworm_moth.jpg",
+    "file_local": "bombyx.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Laccifer": {
+    "page": "Kerria lacca",
+    "file": "File:02-Indian-Insect-Life - Harold Maxwell-Lefroy - Kerria-Lacca.jpg",
+    "license": "CC0",
+    "artist": "Harold Maxwell-Lefroy; artist F.M. Howlett",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:02-Indian-Insect-Life_-_Harold_Maxwell-Lefroy_-_Kerria-Lacca.jpg",
+    "file_local": "laccifer.webp",
+    "dimensions": [
+      131,
+      220
+    ]
+  },
+  "Anopheles": {
+    "page": "Anopheles",
+    "file": "File:Anopheles stephensi.jpeg",
+    "license": "Public domain",
+    "artist": "Jim Gathany",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Anopheles_stephensi.jpeg",
+    "file_local": "anopheles.webp",
+    "dimensions": [
+      280,
+      186
+    ]
+  },
+  "Culex": {
+    "page": "Culex",
+    "file": "File:CPipFm.jpg",
+    "license": "Public domain",
+    "artist": "US Centers for Disease Control",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:CPipFm.jpg",
+    "file_local": "culex.webp",
+    "dimensions": [
+      250,
+      195
+    ]
+  },
+  "Aedes": {
+    "page": "Aedes",
+    "file": "File:Aedes Mosquito (25589765250).jpg",
+    "license": "CC BY 2.0",
+    "artist": "NIAID",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aedes_Mosquito_(25589765250).jpg",
+    "file_local": "aedes-0.webp",
+    "dimensions": [
+      220,
+      220
+    ]
+  },
+  "Locusta": {
+    "page": "Migratory locust",
+    "file": "File:Wanderheuschrecke-03.jpg",
+    "license": "CC BY-SA 2.0 de",
+    "artist": "Jonathan Hornung",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Wanderheuschrecke-03.jpg",
+    "file_local": "locusta.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Limulus": {
+    "page": "Atlantic horseshoe crab",
+    "file": "File:Limulus polyphemus (aq.).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Hans Hillewaert",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Limulus_polyphemus_(aq.).jpg",
+    "file_local": "limulus.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Pila": {
+    "page": "Pila globosa",
+    "file": "File:Ampullaria globosa var incrassatula (10.3897-zse.96.47792) Figure 5.jpg",
+    "license": "CC0",
+    "artist": "Tripathy B, Sajan S, Cowie RH (2019) Illustrated catalogue of types of Ampullariidae Gray, 1824 (Mollusca, Gastropoda) in the National Zoological Collection of the Zoological Survey of India, with lectotype designations. Zoosystematics and Evolution 96(1): 1-23.  https://doi.org/10.3897/zse.96.47792",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Ampullaria_globosa_var_incrassatula_(10.3897-zse.96.47792)_Figure_5.jpg",
+    "file_local": "pila.webp",
+    "dimensions": [
+      170,
+      220
+    ]
+  },
+  "Pinctada": {
+    "page": "Pinctada",
+    "file": "File:Pinctada margaritifera MHNT.CON.2002.893.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Didier Descouens",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pinctada_margaritifera_MHNT.CON.2002.893.jpg",
+    "file_local": "pinctada.webp",
+    "dimensions": [
+      280,
+      211
+    ]
+  },
+  "Sepia": {
+    "page": "Sepia (cephalopod)",
+    "file": "File:HPIM1795.JPG",
+    "license": "CC BY-SA 2.5",
+    "artist": "João Carvalho",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:HPIM1795.JPG",
+    "file_local": "sepia.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Loligo": {
+    "page": "Loligo",
+    "file": "File:Loligo vulgaris.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Hans Hillewaert",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Loligo_vulgaris.jpg",
+    "file_local": "loligo.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Octopus": {
+    "page": "Octopus (genus)",
+    "file": "File:Octopus Vulgaris.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Theasereje",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Octopus_Vulgaris.jpg",
+    "file_local": "octopus.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Aplysia": {
+    "page": "Aplysia",
+    "file": "File:Aplysia californica, dorsal.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Jerry Kirkhart",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aplysia_californica,_dorsal.jpg",
+    "file_local": "aplysia.webp",
+    "dimensions": [
+      280,
+      167
+    ]
+  },
+  "Dentalium": {
+    "page": "Dentalium (genus)",
+    "file": "File:Dentalium octangulatum 01.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "H. Zell",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dentalium_octangulatum_01.JPG",
+    "file_local": "dentalium.webp",
+    "dimensions": [
+      280,
+      112
+    ]
+  },
+  "Chaetopleura": {
+    "page": "Chaetopleura",
+    "file": "File:Chaetopleura papilio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Seascapeza",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaetopleura_papilio.jpg",
+    "file_local": "chaetopleura.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Asterias": {
+    "page": "Asterias",
+    "file": "File:Asterias rubens.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Hans Hillewaert",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Asterias_rubens.jpg",
+    "file_local": "asterias.webp",
+    "dimensions": [
+      277,
+      220
+    ]
+  },
+  "Echinus": {
+    "page": "Echinus (echinoderm)",
+    "file": "File:Echinus esculentus Koster.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Bengt Littorin",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Echinus_esculentus_Koster.jpg",
+    "file_local": "echinus.webp",
+    "dimensions": [
+      220,
+      220
+    ]
+  },
+  "Antedon": {
+    "page": "Antedon",
+    "file": "File:Antedon mediterranea (Lamarck, 1816).jpg",
+    "license": "Public domain",
+    "artist": "Parent Géry",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Antedon_mediterranea_(Lamarck,_1816).jpg",
+    "file_local": "antedon.webp",
+    "dimensions": [
+      280,
+      192
+    ]
+  },
+  "Cucumaria": {
+    "page": "Cucumaria",
+    "file": "File:Cucumaria miniata.jpg",
+    "license": "Public domain",
+    "artist": "Jan Haaga",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Cucumaria_miniata.jpg",
+    "file_local": "cucumaria.webp",
+    "dimensions": [
+      275,
+      220
+    ]
+  },
+  "Ophiura": {
+    "page": "Ophiura",
+    "file": "File:Ophiura ophiura.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Hans Hillewaert",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ophiura_ophiura.jpg",
+    "file_local": "ophiura.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Balanoglossus": {
+    "page": "Balanoglossus",
+    "file": "File:Balanoglossus gigas.jpg",
+    "license": "CC0 1.0",
+    "artist": "Naturalis Biodiversity Center (specimen ZMA.V.HE.28_0)",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Balanoglossus_gigas.jpg",
+    "file_local": "balanoglossus.webp",
+    "dimensions": [
+      280,
+      168
+    ],
+    "modification": "Preserved specimen Balanoglossus gigas; cropped, resized and converted to WebP."
+  },
+  "Saccoglossus": {
+    "page": "Saccoglossus",
+    "file": "File:Journal.pbio.0040291.g001.tif",
+    "license": "CC BY 2.5",
+    "artist": "Christopher J. Lowe, Mark Terasaki, Michael Wu, Robert M. Freeman Jr., Linda Runft, Kristen Kwan, Saori Haigo, Jochanan Aronowicz, Eric Lander, Chris Gruber, Mark Smith, Marc Kirschner, John Gerhart",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Journal.pbio.0040291.g001.tif",
+    "file_local": "saccoglossus.webp",
+    "dimensions": [
+      280,
+      111
+    ]
+  },
+  "Ascidia": {
+    "page": "Ascidia",
+    "file": "File:Ascidia.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Gronk",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ascidia.JPG",
+    "file_local": "ascidia.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Salpa": {
+    "page": "Salpa",
+    "file": "File:Salpa (Salpa fusiformis), Nosy Iranja, Madagascar, 2025-09-17, DD 125.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Diego Delso",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Salpa_(Salpa_fusiformis),_Nosy_Iranja,_Madagascar,_2025-09-17,_DD_125.jpg",
+    "file_local": "salpa-0.webp",
+    "dimensions": [
+      220,
+      220
+    ]
+  },
+  "Doliolum": {
+    "page": "Doliolum",
+    "file": "File:Doliolum denticulatum 001.png",
+    "license": "Public domain",
+    "artist": "Unknown author Unknown author  after William Abbott Herdman (1858–1924)",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Doliolum_denticulatum_001.png",
+    "file_local": "doliolum.webp",
+    "dimensions": [
+      280,
+      159
+    ]
+  },
+  "Branchiostoma": {
+    "page": "Branchiostoma",
+    "file": "File:Branchiostoma lanceolatum.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Hans Hillewaert",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Branchiostoma_lanceolatum.jpg",
+    "file_local": "branchiostoma.webp",
+    "dimensions": [
+      278,
+      220
+    ]
+  },
+  "Petromyzon": {
+    "page": "Sea lamprey",
+    "file": "File:Petromyzon marinus.001 - Aquarium Finisterrae.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Fernando Losada Rodríguez",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Petromyzon_marinus.001_-_Aquarium_Finisterrae.jpg",
+    "file_local": "petromyzon.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Myxine": {
+    "page": "Myxine",
+    "file": "File:Goode-Bean OI 1M australis.png",
+    "license": "Public domain",
+    "artist": "from the NOAA National Marine Fisheries Historic Images Service",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Goode-Bean_OI_1M_australis.png",
+    "file_local": "myxine.webp",
+    "dimensions": [
+      280,
+      148
+    ]
+  },
+  "Scoliodon": {
+    "page": "Scoliodon",
+    "file": "File:Spadenose Shark Scoliodon laticaudus 03.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Dr. Raju Kasambe",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spadenose_Shark_Scoliodon_laticaudus_03.jpg",
+    "file_local": "scoliodon.webp",
+    "dimensions": [
+      280,
+      183
+    ]
+  },
+  "Pristis": {
+    "page": "Pristis",
+    "file": "File:Sawfish Pristis zijsron Genova Aquarium.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Flavia Brandi  from Roma, Italy",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sawfish_Pristis_zijsron_Genova_Aquarium.jpg",
+    "file_local": "pristis.webp",
+    "dimensions": [
+      194,
+      220
+    ]
+  },
+  "Carcharodon": {
+    "page": "Great white shark",
+    "file": "File:White shark.jpg",
+    "license": "CC BY 2.5",
+    "artist": "Pterantula  (Terry Goss) at  en.wikipedia",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:White_shark.jpg",
+    "file_local": "carcharodon.webp",
+    "dimensions": [
+      280,
+      195
+    ]
+  },
+  "Trygon": {
+    "page": "Common stingray",
+    "file": "File:Black sea fauna stingray 01.jpg",
+    "license": "Public domain",
+    "artist": "Florin DUMITRESCU",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_sea_fauna_stingray_01.jpg",
+    "file_local": "trygon.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Torpedo": {
+    "page": "Torpedo (genus)",
+    "file": "File:Torpedo torpedo corsica2.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Roberto Pillon",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Torpedo_torpedo_corsica2.jpg",
+    "file_local": "torpedo.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Exocoetus": {
+    "page": "Exocoetus",
+    "file": "File:Exocoetus obtusirostris.jpg",
+    "license": "Public domain",
+    "artist": "Carl Nielsen",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Exocoetus_obtusirostris.jpg",
+    "file_local": "exocoetus.webp",
+    "dimensions": [
+      280,
+      157
+    ]
+  },
+  "Hippocampus": {
+    "page": "Seahorse",
+    "file": "File:Hippocampus hippocampus (on Ascophyllum nodosum).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Hans Hillewaert",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_(on_Ascophyllum_nodosum).jpg",
+    "file_local": "hippocampus.webp",
+    "dimensions": [
+      165,
+      220
+    ]
+  },
+  "Labeo": {
+    "page": "Rohu",
+    "file": "File:Rohu at Giant Hypermarket Kota Damansara 20230203 105829.jpg",
+    "license": "CC0",
+    "artist": "Wiki Farazi",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Rohu_at_Giant_Hypermarket_Kota_Damansara_20230203_105829.jpg",
+    "file_local": "labeo.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Catla": {
+    "page": "Catla",
+    "file": "File:Catla catla.JPG",
+    "license": "CC BY-SA 4.0",
+    "artist": "Khalid Mahmood",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Catla_catla.JPG",
+    "file_local": "catla.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Clarias": {
+    "page": "Clarias magur",
+    "file": "File:Clarias magur Mintern 112.jpg",
+    "license": "Public domain",
+    "artist": "R. Mintern",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Clarias_magur_Mintern_112.jpg",
+    "file_local": "clarias.webp",
+    "dimensions": [
+      280,
+      182
+    ]
+  },
+  "Betta": {
+    "page": "Siamese fighting fish",
+    "file": "File:HM Orange M Sarawut.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Daniella Vereeken",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HM_Orange_M_Sarawut.jpg",
+    "file_local": "betta.webp",
+    "dimensions": [
+      280,
+      186
+    ]
+  },
+  "Pterophyllum": {
+    "page": "Pterophyllum",
+    "file": "File:20110527 Sea Life Blankenberge (6).jpg",
+    "license": "CC BY 3.0",
+    "artist": "Donar Reiskoffer",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20110527_Sea_Life_Blankenberge_(6).jpg",
+    "file_local": "pterophyllum.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Bufo": {
+    "page": "Bufo",
+    "file": "File:Bufo-bufo-erdkroete-maennlich.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Holger Krisp",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bufo-bufo-erdkroete-maennlich.jpg",
+    "file_local": "bufo.webp",
+    "dimensions": [
+      280,
+      181
+    ]
+  },
+  "Rana": {
+    "page": "Rana (genus)",
+    "file": "File:Common Frog.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "dariusz wozniak",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_Frog.jpg",
+    "file_local": "rana.webp",
+    "dimensions": [
+      280,
+      155
+    ]
+  },
+  "Hyla": {
+    "page": "Hyla",
+    "file": "File:Laubfrosch cropped.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Christoph Leeb",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Laubfrosch_cropped.jpg",
+    "file_local": "hyla.webp",
+    "dimensions": [
+      165,
+      220
+    ]
+  },
+  "Salamandra": {
+    "page": "Fire salamander",
+    "file": "File:Salamandra salamandra MHNT 1.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Didier Descouens",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Salamandra_salamandra_MHNT_1.jpg",
+    "file_local": "salamandra.webp",
+    "dimensions": [
+      280,
+      176
+    ]
+  },
+  "Ichthyophis": {
+    "page": "Ichthyophis",
+    "file": "File:Caecilian wynaad1.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Shyamal",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Caecilian_wynaad1.jpg",
+    "file_local": "ichthyophis.webp",
+    "dimensions": [
+      280,
+      161
+    ]
+  },
+  "Chelone": {
+    "page": "Green sea turtle",
+    "file": "File:Green sea turtle (Chelonia mydas) Moorea.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Charles J. Sharp",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
+    "file_local": "chelone.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Testudo": {
+    "page": "Greek tortoise",
+    "file": "File:Tunisian tortoise (Testudo graeca nabeulensis) male Cap Bon.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Charles J. Sharp",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tunisian_tortoise_(Testudo_graeca_nabeulensis)_male_Cap_Bon.jpg",
+    "file_local": "testudo.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Chameleon": {
+    "page": "Indian chameleon",
+    "file": "File:Indian chameleon From Kanakpura, Karnataka.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Girish Gowda",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_chameleon_From_Kanakpura,_Karnataka.jpg",
+    "file_local": "chameleon.webp",
+    "dimensions": [
+      280,
+      200
+    ]
+  },
+  "Calotes": {
+    "page": "Calotes",
+    "file": "File:Calotes versicolor (Oriental Garden Lizard).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Malcom Singh",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Calotes_versicolor_(Oriental_Garden_Lizard).jpg",
+    "file_local": "calotes.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Crocodilus": {
+    "page": "Mugger crocodile",
+    "file": "File:Mugger crocodile (Crocodylus palustris) Gal Oya.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Charles J. Sharp",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mugger_crocodile_(Crocodylus_palustris)_Gal_Oya.jpg",
+    "file_local": "crocodilus.webp",
+    "dimensions": [
+      280,
+      140
+    ]
+  },
+  "Alligator": {
+    "page": "American alligator",
+    "file": "File:American Alligator.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "User:Postdlf",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:American_Alligator.jpg",
+    "file_local": "alligator.webp",
+    "dimensions": [
+      165,
+      220
+    ]
+  },
+  "Hemidactylus": {
+    "page": "Hemidactylus",
+    "file": "File:Flat-tailed House Gecko imported from iNaturalist photo 108879212 on 3 December 2024.jpg",
+    "license": "CC BY 4.0",
+    "artist": "(c) Oleg Kosterin, some rights reserved (CC BY)",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flat-tailed_House_Gecko_imported_from_iNaturalist_photo_108879212_on_3_December_2024.jpg",
+    "file_local": "hemidactylus.webp",
+    "dimensions": [
+      197,
+      220
+    ]
+  },
+  "Naja": {
+    "page": "Naja",
+    "file": "File:Indian Cobra, crop.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Pavan Kumar N",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_Cobra,_crop.jpg",
+    "file_local": "naja.webp",
+    "dimensions": [
+      224,
+      220
+    ]
+  },
+  "Bangarus": {
+    "page": "Bungarus",
+    "file": "File:Banded Krait (Bangarus fasciatus) by David V Raju.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Davidvraju",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Banded_Krait_(Bangarus_fasciatus)_by_David_V_Raju.jpg",
+    "file_local": "bangarus.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Vipera": {
+    "page": "Vipera",
+    "file": "File:Vipera aspis aspis.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Felix Reimann",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vipera_aspis_aspis.jpg",
+    "file_local": "vipera.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Corvus": {
+    "page": "House crow",
+    "file": "File:Corvus splendens.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Pkspks",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corvus_splendens.jpg",
+    "file_local": "corvus.webp",
+    "dimensions": [
+      280,
+      199
+    ]
+  },
+  "Columba": {
+    "page": "Columba (genus)",
+    "file": "File:2018-03-22 Columba oenas, Jesmond Dene 4.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "MPF",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018-03-22_Columba_oenas,_Jesmond_Dene_4.jpg",
+    "file_local": "columba.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Psittacula": {
+    "page": "Psittacula",
+    "file": "File:Psittacula krameri (pair) -Assam -India-8.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Lip Kee Yap",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Psittacula_krameri_(pair)_-Assam_-India-8.jpg",
+    "file_local": "psittacula.webp",
+    "dimensions": [
+      275,
+      220
+    ]
+  },
+  "Struthio": {
+    "page": "Ostrich",
+    "file": "File:Struthio Diversity.jpg",
+    "license": "CC BY 2.0",
+    "artist": "PaleoNeolitic  (montage creator)\n \n  Diego Delso \n  ninara",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Struthio_Diversity.jpg",
+    "file_local": "struthio.webp",
+    "dimensions": [
+      280,
+      145
+    ]
+  },
+  "Pavo": {
+    "page": "Pavo (bird)",
+    "file": "File:Peacock.displaying.better.800pix.jpg",
+    "license": "Public domain",
+    "artist": "Adrian Pingstone",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Peacock.displaying.better.800pix.jpg",
+    "file_local": "pavo.webp",
+    "dimensions": [
+      276,
+      220
+    ]
+  },
+  "Aptenodytes": {
+    "page": "King penguin",
+    "file": "File:SGI-2016-South Georgia (Fortuna Bay)–King penguin (Aptenodytes patagonicus) 04.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Godot13",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SGI-2016-South_Georgia_(Fortuna_Bay)%E2%80%93King_penguin_(Aptenodytes_patagonicus)_04.jpg",
+    "file_local": "aptenodytes.webp",
+    "dimensions": [
+      188,
+      220
+    ]
+  },
+  "Neophron": {
+    "page": "Egyptian vulture",
+    "file": "File:Egyptian Vulture, Socotra.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Rod Waddington",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Egyptian_Vulture,_Socotra.jpg",
+    "file_local": "neophron.webp",
+    "dimensions": [
+      220,
+      220
+    ]
+  },
+  "Ornithorhynchus": {
+    "page": "Platypus",
+    "file": "File:Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Charles J. Sharp",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg",
+    "file_local": "ornithorhynchus.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Macropus": {
+    "page": "Eastern grey kangaroo",
+    "file": "File:Macropus giganteus - Brunkerville.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "JJ Harrison  ( https://www.jjharrison.com.au/ )",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Macropus_giganteus_-_Brunkerville.jpg",
+    "file_local": "macropus.webp",
+    "dimensions": [
+      220,
+      220
+    ]
+  },
+  "Pteropus": {
+    "page": "Pteropus",
+    "file": "File:Polynesian flying fox (Pteropus tonganus) in flight Taveuni.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Charles J. Sharp",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Polynesian_flying_fox_(Pteropus_tonganus)_in_flight_Taveuni.jpg",
+    "file_local": "pteropus.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Camelus": {
+    "page": "Camel",
+    "file": "File:07. Camel Profile, near Silverton, NSW, 07.07.2007.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Jjron",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:07._Camel_Profile,_near_Silverton,_NSW,_07.07.2007.jpg",
+    "file_local": "camelus.webp",
+    "dimensions": [
+      179,
+      220
+    ]
+  },
+  "Macaca": {
+    "page": "Macaque",
+    "file": "File:Bonnet macaque (Macaca radiata) Photograph By Shantanu Kuveskar.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Shantanu Kuveskar",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bonnet_macaque_(Macaca_radiata)_Photograph_By_Shantanu_Kuveskar.jpg",
+    "file_local": "macaca.webp",
+    "dimensions": [
+      130,
+      220
+    ]
+  },
+  "Rattus": {
+    "page": "Rattus",
+    "file": "File:Brown rat (Rattus norvegicus) Drenthe 2.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Charles J. Sharp",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brown_rat_(Rattus_norvegicus)_Drenthe_2.jpg",
+    "file_local": "rattus.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Canis": {
+    "page": "Dog",
+    "file": "File:Lengthy body Kanni.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Crkuberan",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lengthy_body_Kanni.jpg",
+    "file_local": "canis.webp",
+    "dimensions": [
+      278,
+      220
+    ]
+  },
+  "Felis": {
+    "page": "Cat",
+    "file": "File:Siam lilacpoint.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Karin Langner-Bahmann , upload von  Martin Bahmann",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg",
+    "file_local": "felis.webp",
+    "dimensions": [
+      216,
+      220
+    ]
+  },
+  "Elephas": {
+    "page": "Elephas",
+    "file": "File:Elephant Sumatra ProfilG.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Léodras",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Elephant_Sumatra_ProfilG.jpg",
+    "file_local": "elephas.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  },
+  "Equus": {
+    "page": "Horse",
+    "file": "File:Nokota Horses cropped.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nokota_Horses.jpg : François Marchal \n derivative work:  Dana boomer  (  talk  )",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg",
+    "file_local": "equus.webp",
+    "dimensions": [
+      280,
+      193
+    ]
+  },
+  "Delphinus": {
+    "page": "Common dolphin",
+    "file": "File:Common dolphin noaa.jpg",
+    "license": "Public domain",
+    "artist": "NOAA NMFS",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_dolphin_noaa.jpg",
+    "file_local": "delphinus.webp",
+    "dimensions": [
+      280,
+      182
+    ]
+  },
+  "Balaenoptera": {
+    "page": "Blue whale",
+    "file": "File:Anim1754 - Flickr - NOAA Photo Library.jpg",
+    "license": "Public domain",
+    "artist": "NOAA Photo Library",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+    "file_local": "balaenoptera.webp",
+    "dimensions": [
+      280,
+      193
+    ]
+  },
+  "Panthera tigris": {
+    "page": "Tiger",
+    "file": "File:Bengal tiger (Panthera tigris tigris) female 3 crop.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Charles J. Sharp",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg",
+    "file_local": "panthera-tigris.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "Panthera leo": {
+    "page": "Lion",
+    "file": "File:020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Giles Laurent",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+    "file_local": "panthera-leo.webp",
+    "dimensions": [
+      280,
+      187
+    ]
+  },
+  "butterfly": {
+    "page": "Butterfly",
+    "file": "File:Fesoj - Papilio machaon (by).jpg",
+    "license": "CC BY 2.0",
+    "artist": "fesoj",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fesoj_-_Papilio_machaon_(by).jpg",
+    "file_local": "butterfly.webp",
+    "dimensions": [
+      220,
+      220
+    ]
+  },
+  "scorpion": {
+    "page": "Scorpion",
+    "file": "File:Scorpion Photograph By Shantanu Kuveskar.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Shantanu Kuveskar",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Scorpion_Photograph_By_Shantanu_Kuveskar.jpg",
+    "file_local": "scorpion.webp",
+    "dimensions": [
+      280,
+      200
+    ]
+  },
+  "prawn": {
+    "page": "Prawn",
+    "file": "File:Penaeus monodon.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "self",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Penaeus_monodon.jpg",
+    "file_local": "prawn.webp",
+    "dimensions": [
+      280,
+      210
+    ]
+  }
+}

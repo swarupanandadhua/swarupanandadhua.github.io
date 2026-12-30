@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "id": "jigyasa",
+  "source": "Independently authored starter learning and practice, not copied from a textbook.",
+  "resources": [
+    {
+      "id": "weighted-mean",
+      "stage": "mathematics",
+      "subject": "foundations",
+      "title": "Weighted means and data",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 12,
+      "concept": "A weighted mean is the sum of each value multiplied by its weight, divided by the sum of weights. Equal weights reduce it to the arithmetic mean.",
+      "example": "With values 60 and 80 weighted 1 and 3, the mean is (60 + 240)/4 = 75.",
+      "activity": "Find the weighted mean of 10, 20 and 30 using weights 2, 1 and 1; compare with their arithmetic mean.",
+      "questions": [
+        {
+          "prompt": "What is the weighted mean of 40 and 70, weighted 2 and 1?",
+          "options": [
+            "45",
+            "50",
+            "55",
+            "60"
+          ],
+          "answerIndex": 1,
+          "explanation": "(80 + 70)/3 = 50."
+        },
+        {
+          "prompt": "If all nonzero weights are equal, the weighted mean is:",
+          "options": [
+            "The sum",
+            "The median always",
+            "The arithmetic mean",
+            "The range"
+          ],
+          "answerIndex": 2,
+          "explanation": "The common weight cancels."
+        }
+      ]
+    },
+    {
+      "id": "controlled-experiment",
+      "stage": "science",
+      "subject": "foundations",
+      "title": "Design a controlled comparison",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 12,
+      "concept": "In a controlled comparison, vary the intended independent variable and measure a dependent variable while keeping other relevant factors comparable. Randomisation and replication help reduce bias and assess variability.",
+      "example": "To compare effects of two light levels on identical seedlings, assign comparable plants to each treatment, keep watering and soil comparable, and measure growth using the same method.",
+      "activity": "Outline the hypothesis, independent and dependent variables, controls and limitations of this example.",
+      "questions": [
+        {
+          "prompt": "What is the intended independent variable?",
+          "options": [
+            "Seedling growth",
+            "Light level",
+            "Observer handwriting",
+            "Number of leaves at the end"
+          ],
+          "answerIndex": 1,
+          "explanation": "Light level is deliberately varied."
+        },
+        {
+          "prompt": "Why use multiple seedlings per group?",
+          "options": [
+            "To remove every source of uncertainty",
+            "To measure biological variability and improve reliability",
+            "To avoid measuring growth",
+            "To guarantee the hypothesis"
+          ],
+          "answerIndex": 1,
+          "explanation": "Replicates reveal variation and support more reliable comparisons."
+        }
+      ]
+    },
+    {
+      "id": "algorithm-invariant",
+      "stage": "computing",
+      "subject": "foundations",
+      "title": "Reason about a loop invariant",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 12,
+      "concept": "A loop invariant is a statement that holds before the first iteration and is preserved by each iteration. Together with termination it helps prove an algorithm’s correctness.",
+      "example": "To sum a list, set total = 0. After processing k elements, total is the sum of the first k elements. Adding the next element preserves that statement.",
+      "activity": "Trace the summation procedure for [2, 5, 1] using a table with columns k and total.",
+      "questions": [
+        {
+          "prompt": "Before processing any elements, total should be:",
+          "options": [
+            "0",
+            "1",
+            "The list length",
+            "The final sum"
+          ],
+          "answerIndex": 0,
+          "explanation": "The sum of zero elements is zero."
+        },
+        {
+          "prompt": "After processing 2 and 5 from [2,5,1], total equals:",
+          "options": [
+            "2",
+            "5",
+            "7",
+            "8"
+          ],
+          "answerIndex": 2,
+          "explanation": "The invariant states that total is their partial sum."
+        }
+      ]
+    },
+    {
+      "id": "close-reading",
+      "stage": "humanities",
+      "subject": "foundations",
+      "title": "Close reading and interpretation",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 12,
+      "concept": "Close reading considers a text’s particular words, patterns and perspective, then supports an interpretation with specific evidence. Distinguish what is directly stated from inference.",
+      "example": "In the original sentence “The empty bench waited beneath a silent tree,” the verb waited gives an object a human-like action. One possible effect is a feeling of loneliness.",
+      "activity": "Write two evidence-based interpretations of the sentence; explain how the same wording supports different readings.",
+      "questions": [
+        {
+          "prompt": "Which word most directly creates personification?",
+          "options": [
+            "empty",
+            "bench",
+            "waited",
+            "beneath"
+          ],
+          "answerIndex": 2,
+          "explanation": "Waiting is presented as an action of the bench."
+        },
+        {
+          "prompt": "Which is a well-supported interpretation?",
+          "options": [
+            "The author definitely experienced the event",
+            "The phrase can create a solitary mood",
+            "All readers must feel exactly the same",
+            "The tree is physically talking"
+          ],
+          "answerIndex": 1,
+          "explanation": "The interpretation is grounded in the wording without treating inference as certainty."
+        }
+      ]
+    },
+    {
+      "id": "opportunity-cost",
+      "stage": "social",
+      "subject": "foundations",
+      "title": "Opportunity cost",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 11,
+      "concept": "Opportunity cost is the value of the best alternative forgone when making a choice. It is not necessarily a monetary cost.",
+      "example": "If a student spends a free hour studying instead of their next-best choice of sport, the foregone benefit of that sport is part of the opportunity cost.",
+      "activity": "List three possible uses of an afternoon; rank them, choose one, and identify the next-best alternative.",
+      "questions": [
+        {
+          "prompt": "What is the opportunity cost of a choice?",
+          "options": [
+            "The sum of every alternative",
+            "Only the cash paid",
+            "The value of the best alternative forgone",
+            "Always zero when the activity is free"
+          ],
+          "answerIndex": 2,
+          "explanation": "Opportunity cost refers to the best forgone alternative."
+        },
+        {
+          "prompt": "A student chooses a free workshop over a valued hour of paid work. The opportunity cost may include:",
+          "options": [
+            "Nothing because no fee is paid",
+            "The forgone earnings",
+            "The facilitator’s wages only",
+            "The price of every workshop"
+          ],
+          "answerIndex": 1,
+          "explanation": "The lost benefit of the next-best use of time is relevant."
+        }
+      ]
+    },
+    {
+      "id": "accounting-equation",
+      "stage": "commerce",
+      "subject": "foundations",
+      "title": "The accounting equation",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 12,
+      "concept": "Assets represent economic resources, liabilities are obligations, and equity is the residual interest. In the basic accounting equation, Assets = Liabilities + Equity.",
+      "example": "A fictional business has assets of ₹50,000 and liabilities of ₹20,000. The residual equity is ₹30,000.",
+      "activity": "Compute equity for three fictional sets of asset and liability amounts; explain why a loan can increase both assets and liabilities.",
+      "questions": [
+        {
+          "prompt": "Assets ₹90,000; liabilities ₹35,000. Equity is:",
+          "options": [
+            "₹35,000",
+            "₹55,000",
+            "₹90,000",
+            "₹125,000"
+          ],
+          "answerIndex": 1,
+          "explanation": "Equity = 90,000 − 35,000."
+        },
+        {
+          "prompt": "If a business borrows ₹10,000 in cash, which balances initially increase?",
+          "options": [
+            "Only equity",
+            "Assets and liabilities",
+            "Only expenses",
+            "Assets and equity"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cash increases assets and the loan increases liabilities."
+        }
+      ]
+    },
+    {
+      "id": "evaluate-a-source",
+      "stage": "research",
+      "subject": "foundations",
+      "title": "Evaluate a claim and its evidence",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 10,
+      "concept": "Before relying on a claim, examine its source, method, date, scope, and whether evidence supports the stated conclusion. Correlation alone does not establish causation.",
+      "example": "Two study groups have different exam scores and sleep hours. Other differences may explain the association; it is not enough to infer a causal effect.",
+      "activity": "Choose an academic claim and write what evidence would be needed to support it, plus one possible alternative explanation.",
+      "questions": [
+        {
+          "prompt": "Which step strengthens an evaluation?",
+          "options": [
+            "Check the method and original evidence",
+            "Accept the claim because it has many views",
+            "Ignore its scope",
+            "Replace all evidence with personal opinion"
+          ],
+          "answerIndex": 0,
+          "explanation": "Methods and original evidence help assess whether the conclusion is justified."
+        },
+        {
+          "prompt": "Two variables are correlated. Which inference is warranted from correlation alone?",
+          "options": [
+            "One always causes the other",
+            "Neither can vary",
+            "They are associated in the observed data",
+            "Both must have been randomised"
+          ],
+          "answerIndex": 2,
+          "explanation": "Association alone is insufficient for a causal claim."
+        }
+      ]
+    }
+  ]
+}

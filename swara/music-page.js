@@ -35,6 +35,24 @@
     $('catalogue').scrollIntoView({block:'start',behavior:'auto'});
     input.focus({preventScroll:true});
   }
+  function renderPlaylists(){
+    const section=$('playlists'),host=$('playlist-list'),groups=data.playlists||[];
+    if(!groups.length){section.hidden=true;return}
+    $('playlist-count').textContent=groups.reduce((n,g)=>n+g.items.length,0)+' individual recordings';
+    for(const [i,g] of groups.entries()){
+      const box=node('details',null,'swara-playlist-card');box.open=i===0;
+      const summary=node('summary',null,'swara-playlist-summary');
+      summary.append(node('strong',g.displayTitle||g.playlistTitle),node('span',g.items.length+' recordings','swara-meta'));
+      box.append(summary,node('p',g.note||'','swara-meta'));
+      const list=node('ol',null,'swara-playlist-tracks');
+      for(const item of g.items){
+        const li=node('li',null,'swara-playlist-track'),info=node('div');
+        info.append(node('strong',item.title),node('small',[item.artist,item.channel].filter(Boolean).join(' · '),'swara-meta'));
+        const a=safeLink(item.url,'Listen ↗');if(a){a.setAttribute('aria-label','Listen to '+item.title+' on YouTube');li.append(info,a);list.append(li)}
+      }
+      box.append(list);host.append(box);
+    }
+  }
   function renderFeatured(){
     const tabs=$('featured-artists'),panel=$('featured-panel');
     const entries=(data.featuredArtists||[]).filter(f=>artistMap.has(f.artistId));
@@ -119,7 +137,7 @@
         if(e.key==='Escape'&&document.activeElement===input&&input.value){e.preventDefault();input.value='';reset()}
       });
       input.addEventListener('input',reset);for(const el of [artist,language,sort])el.addEventListener('change',reset);
-      next.addEventListener('click',()=>{limit+=40;render()});renderFeatured();render();
+      next.addEventListener('click',()=>{limit+=40;render()});renderPlaylists();renderFeatured();render();
     }catch(e){status.textContent='Could not load the catalogue. Use the website or installed app rather than opening the HTML file directly.';console.warn(e)}
   })();
 })();

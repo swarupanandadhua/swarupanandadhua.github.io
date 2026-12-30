@@ -1,102 +1,24 @@
 {
   "schema": 2,
   "date": "2026-12-30",
-  "version": "1.3",
-  "versionCode": 4,
+  "version": "1.4",
+  "versionCode": 5,
   "apps": [
     {
-      "name": "Medha",
       "id": "medha",
+      "name": "Prajna",
       "files": [
         {
           "platform": "Android",
-          "filename": "Medha.apk",
-          "bytes": 27218425,
-          "sha256": "153e42264a0d39daa4db570b423a1868e320df24ca268f7e882279f80c027910"
+          "filename": "Prajna.apk",
+          "bytes": 27820060,
+          "sha256": "8cf1b0091f5cd894d832c48a9603e346435bfe0cafac5e0f1d5d30bf8b5453a4"
         },
         {
           "platform": "macOS",
-          "filename": "Medha.dmg",
-          "bytes": 32963153,
-          "sha256": "5073abbd2d1de00f797c4d6cdc03ec497fb25b61393583c99d02e29984d3a0fd"
-        },
-        {
-          "platform": "Windows",
-          "filename": "Medha.exe",
-          "bytes": 34057110,
-          "sha256": "40568585ebcc350d0f85787ab161918004794c4afbf56540b870652533b6bcd6"
-        }
-      ]
-    },
-    {
-      "name": "Swara",
-      "id": "swara",
-      "files": [
-        {
-          "platform": "Android",
-          "filename": "Swara.apk",
-          "bytes": 157738,
-          "sha256": "2625672ce9748c70b246056f68b7dde68ae2d40110af2b2ad17500d422acdd22"
-        },
-        {
-          "platform": "macOS",
-          "filename": "Swara.dmg",
-          "bytes": 6025913,
-          "sha256": "4f8eb470c835383954db2c9cba643d20ad5f6ec54836216f3460008b1f912f8e"
-        },
-        {
-          "platform": "Windows",
-          "filename": "Swara.exe",
-          "bytes": 7074629,
-          "sha256": "6877db520b4a36d5647eb777804cad7775ff97710841c78025e6cf1cdebbf77d"
-        }
-      ]
-    },
-    {
-      "name": "Sanskriti",
-      "id": "sanskriti",
-      "files": [
-        {
-          "platform": "Android",
-          "filename": "Sanskriti.apk",
-          "bytes": 62103130,
-          "sha256": "2624d880585c5350687938ba4b35a767b7bc646ff8932338795c954addc1720e"
-        },
-        {
-          "platform": "macOS",
-          "filename": "Sanskriti.dmg",
-          "bytes": 70352161,
-          "sha256": "f66f455eb7a63bda7dbe6babc52df4a0ce2c48ad4a4dc8452f19fed2d6e688dc"
-        },
-        {
-          "platform": "Windows",
-          "filename": "Sanskriti.exe",
-          "bytes": 70008831,
-          "sha256": "6835fb374fb7236e267a9cb051a26e52dae243dc82ec8882510ebb2f517e3513"
-        }
-      ]
-    },
-    {
-      "name": "Akshara",
-      "id": "akshar",
-      "files": [
-        {
-          "platform": "Android",
-          "filename": "Akshara.apk",
-          "bytes": 15525810,
-          "sha256": "f32e7c98592555673f9fd14f21f69c6b9f0cf7e0e290f003c445c6b29feaa855"
-        },
-        {
-          "platform": "macOS",
-          "filename": "Akshara.dmg",
-          "bytes": 22038413,
-          "sha256": "a10495a1c65bc48664f2b4906f1c84c6b802a2b5ec3679ff55a5e4ad7ce399c5"
-        },
-        {
-          "platform": "Windows",
-          "filename": "Akshara.exe",
-          "bytes": 22905978,
-          "sha256": "add5aa83497472350007bfb5dbb3d140fc4941c87727a3c23cf843b6949eea65"
+          "filename": "Prajna.dmg",
+          "bytes": 38716561,
+          "sha256": "58589e45f8453c6e2ba6c95adf6cc5b4997514502f6926025051cea88279e252"
         }
       ]
     }

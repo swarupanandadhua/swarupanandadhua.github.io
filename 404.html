@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Find the selected collection in Sanskriti's four apps.">
-  <title>Page moved · Sanskriti</title>
+  <meta name="description" content="Find the selected collection in the six-module library.">
+  <title>Page moved · Library</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="/site-theme.css">
   <link rel="stylesheet" href="/home.css">
@@ -11,24 +11,29 @@
 <body class="home-page">
   <main class="not-found-main">
     <header class="home-intro">
-      <p class="home-kicker">ॐ · Sanskriti</p>
+      <p class="home-kicker">ॐ · Library</p>
       <h1>Page moved or not found</h1>
-      <p>The library is now organised into four apps. Choose a collection below or return to the main library.</p>
+      <p>The library is now organised into six modules. Choose a collection below or return to the main library.</p>
       <p class="app-download-banner"><a href="/">Open the master library</a></p>
     </header>
     <nav class="app-launcher" aria-label="Choose an app">
+      <a class="app-launcher-link" href="/smriti/index.html">Smriti</a>
       <a class="app-launcher-link" href="/medha/index.html">Medha</a>
+      <a class="app-launcher-link" href="/prajna/index.html">Prajna</a>
+      <a class="app-launcher-link" href="/jigyasa/index.html">Jigyasa</a>
       <a class="app-launcher-link" href="/swara/index.html">Swara</a>
-      <a class="app-launcher-link" href="/sanskriti/index.html">Sanskriti</a>
-      <a class="app-launcher-link" href="/akshar/index.html">Akshara</a>
+      <a class="app-launcher-link" href="/akshara/index.html">Akshara</a>
     </nav>
   </main>
 <script>
 (() => {
   // Preserve legacy GitHub Pages bookmarks without retaining duplicate folders.
-  const exact={'/apps/medha.html':'/medha/index.html','/apps/akshar.html':'/akshar/index.html','/apps/sanskriti.html':'/sanskriti/index.html','/music/music.html':'/swara/index.html'};
-  const prefixes={tests:'medha/tests',notes:'medha/notes',music:'swara',bengali:'akshar',sanskrit:'sanskriti',veda:'sanskriti/veda',purana:'sanskriti/purana',epics:'sanskriti/kavya'};
+  const exact={'/apps/medha.html':'/prajna/index.html','/apps/akshar.html':'/akshara/bengali/index.html','/apps/sanskriti.html':'/akshara/index.html','/apps/swara.html':'/swara/index.html','/music/music.html':'/swara/index.html','/swara/music.html':'/swara/index.html','/sangeet/music.html':'/swara/index.html'};
+  const prefixes={tests:'prajna/tests',notes:'prajna/notes',music:'swara',sangeet:'swara',bengali:'akshara/bengali',akshar:'akshara/bengali',sanskrit:'akshara',veda:'akshara/veda',purana:'akshara/purana',epics:'akshara/kavya',sanskriti:'akshara'};
   let path=location.pathname, next=exact[path];
+  if(!next&&/^\/(?:medha|jigyasa)\/(notes|tests)(\/.*)?$/.test(path))next='/prajna/'+path.replace(/^\/(?:medha|jigyasa)\//,'');
+  // Deep Bengali bookmarks from either interim folder; bare Swara is now music.
+  if(!next&&/^\/(?:swara|akshara)\/(?:authors(?:-data|[-\w]*\.(?:html|js|css))|rabindranath\.(?:html|js|css)|tagore-data|modern(?:-data|\.(?:html|js|css))|bengali[-_]stories\.(?:html|js|css|json)|fonts)(?:\/.*)?$/.test(path))next='/akshara/bengali/'+path.replace(/^\/(?:swara|akshara)\//,'');
   if(!next){const m=path.match(/^\/([^/]+)(\/.*)?$/);if(m && Object.hasOwn(prefixes,m[1]))next='/'+prefixes[m[1]]+(m[2]||'/');}
   if(next && next!==path)location.replace(next+location.search+location.hash);
 })();

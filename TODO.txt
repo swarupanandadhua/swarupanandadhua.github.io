@@ -6,7 +6,7 @@ Reviewed 2026-12-30
     Retain author attribution, source, licence, change notices and ShareAlike
     terms for the OCR transcription. Verify the exact work's permission
     record before release (Wikimedia VRT ticket 2025100810002524 recorded
-    in akshar/licenses/BENGALI-MODERN-SOURCES.txt).
+    in akshara/bengali/licenses/BENGALI-MODERN-SOURCES.txt).
     Licence: https://creativecommons.org/licenses/by-sa/4.0/
 
 [ ] Kisholoy (কিশলয়): 45 offline stories by 18 authors.
@@ -14,9 +14,9 @@ Reviewed 2026-12-30
     redistribution only, with attribution and required notices.
     Confirm individual work permissions and verify these previously
     OCR-corrected files against the author's originals before republishing:
-      akshar/modern-data/kisholoy-350.json
-      akshar/modern-data/kisholoy-766.json
-      akshar/modern-data/kisholoy-596.json
+      akshara/bengali/modern-data/kisholoy-350.json
+      akshara/bengali/modern-data/kisholoy-766.json
+      akshara/bengali/modern-data/kisholoy-596.json
     The three edited collections are held privately, with public catalogue
     entries pointing to the original publication pending permission.
     Do not distribute an adapted version without separate permission.
@@ -35,8 +35,110 @@ Reviewed 2026-12-30
     direction.
 
 
-MEDHA: MTG December 2026 practice content
+PRAJNA: MTG December 2026 practice content
+- Completed: 286 independently authored replacement questions (217 Biology, 69 Chemistry), stable question codes and explicit replacement mapping. Original publisher extraction remains in the separate private study archive; none is included in the public question bank.
 - Keep the user-supplied Biology Today and Chemistry Today extracted questions in a separate private study overlay until release clearance.
 - Before any public GitHub/website/app release containing these questions, independently author replacement practice problems at NEET level, independently solve and validate them, redraw diagrams as original SVG where appropriate, preserve useful stable question tags and chapter alignment, and remove copied text/images only when fully replaced.
 - Do not publish or include publisher-restricted materials in public downloads merely by hiding navigation or changing wording. Retain required attribution for any licensed retained material; no public push of private overlay.
 - Review extracted answer-key discrepancies and maintain NEET syllabus boundaries; omit JEE Advanced, Olympiad, and non-NEET formats.
+
+EDUCATIONAL LIBRARY — new content backlog
+- Smriti: Classes 1–4. Build original, age-appropriate lessons and practice gradually; align with chosen school board and textbook editions.
+- Medha: Classes 5–10. Build class-wise and subject-wise learning notes, diagrams, exercises and question banks; verify the syllabus and edition before adding each course.
+- Prajna: Classes 11–12 (existing NEET library; expand other senior-secondary material as requested).
+- Jigyasa: Bachelor's degree. Build discipline- and course-wise resources after the degree/subjects are specified; do not invent official university credit requirements.
+- Initial homepages/catalogues are blueprints plus clearly labeled starter resources, not claims of full coverage. Maintain one common offline-first renderer and compact content files.
+
+PHYSICS NOTES — ongoing
+- Units and Measurements: original NEET-aligned chapter added with linked topic practice; 87 existing questions audited, 2 moved to their relevant chapters with identifiers unchanged.
+- Motion in a Straight Line: original notes, 56 question review, two corrected keys, 3 relocated; topic practice linked.
+- Motion in a Plane: original notes, 59 question review, one corrected key, 2 relocated; 6 topic practice routes linked.
+- Laws of Motion: original notes, 102 question review, two corrected answer choices/keys including ambiguous loss-of-contact item, 9 relocated, diagrams redrawn; 8 topic practice routes linked.
+- Work, Energy and Power: original notes, 85 questions reviewed, 3 relocated, one missing answer key restored and one radical corrected, duplicate choices and dependent passages clarified; 7 topic practice routes linked.
+- System of Particles and Rotational Motion: original notes, 112 question reviews, 3 relocated; missing correct radius-of-gyration option fixed, source diagrams and choices improved, 7 practice routes linked.
+- Gravitation: original notes, 58 question reviews, 2 relocated; two invalid answer keys corrected, two sets of square roots restored and incorrect signed force choices repaired; 7 practice routes linked.
+- Mechanical Properties of Solids: original notes with elastic moduli, graphs, wire combinations and Searle experiment; 40 reviewed, one moved to centre-of-mass chapter, ambiguities and graph/choice rendering fixed; 5 practice routes linked.
+- Mechanical Properties of Fluids: original notes, 75 questions reviewed, one dimensions problem relocated, source diagram redraws, truncated assertion–reason choice repaired, clarified idealized flow/terminal-speed and capillary assumptions; 7 practice routes linked.
+- Thermal Properties of Matter: original notes, 60 review records, nine relocated to primary chapters (current electricity, solids, kinetic theory and thermodynamics), corrected notation, graph/diagram clarity and physical assumptions; 7 practice routes linked.
+- Thermodynamics: original revision notes, 51 records reviewed, two primary-topic relocations, source P–V axis and cycle sign explanations, explicit zero internal-energy answer, first/second-law and reversible adiabatic assumptions clarified; 6 practice routes linked.
+- Kinetic Theory: 27 reviewed with six original revision sections, corrected source numerical RMS value and key, removed duplicate distractor, clarified equipartition and gauge pressure; 6 practice routes linked.
+- Oscillations: 66 records reviewed, three primary-topic relocations to Work, Energy and Power; corrected ambiguous potential barrier answer, restored two sets of radicals, original graph redraws, clarified initial phase, damping and signed velocity, six practice routes.
+- Waves: 67 records reviewed, one hydrogen-transition matching problem moved to Atoms; corrected sound refraction and surface-wave keys, clarified multi-source beats and listener resolution, original graphs and resonance diagrams, eight practice routes.
+- Electric Charges and Fields: 59 reviewed, five to Electrostatic Potential and Capacitance, one to Atoms; corrected reversed surface-charge answer pair, redrawn seven source crops and other diagrams; restored flux-difference notation and conductor qualifiers; eight practice routes.
+- Electrostatic Potential and Capacitance: 117 questions reviewed, including five previously relocated; clarified energy, voltage direction, floating-node and isolation conditions; repaired diagram and potential graphs, nine practice routes.
+- Current Electricity: 103 reviewed, 102 retained and one capacitor circuit moved to Electrostatic Potential and Capacitance; restored missing exponent in wire radius; corrected source bridge conflict, metre bridge sensitivity, copper graph and open-branch current, redrawn circuit/graph figures, eight topic practice routes.
+- Moving Charges and Magnetism: 83 reviewed, 82 retained, self-inductance question moved to EMI; restored source flux-quantization notation and removed OCR artifacts; corrected semi-infinite-wire field factor and ambiguous velocity, current sensitivity and sign assumptions; eight topic practice routes, original signed-field graphs.
+- Magnetism and Matter: 30 question reviews, all retained; source susceptibility matching table and graph checked, clarified external versus magnetic-field work, nonuniform-field magnetic force, ideal pole models, oscillations, susceptibility regime and eddy-current drag; six practice routes and original hysteresis SVG.
+- Electromagnetic Induction: 67 reviewed, 66 retained and one Maxwell equation matching question moved to Electromagnetic Waves; clarified signed charge versus magnitude, motional emf and ideal inductor limits; redrawn signed emf, cos² power and series/parallel circuits, seven topic practice routes.
+- Alternating Current: all 63 questions reviewed; restored source RMS radical and squared terms, corrected µC to µF circuit label, explicit peak/RMS consistency, ideal coil and transformer rated operation, reactive power in var, and numerical resonance assumptions; seven grouped practice routes and four original notes SVGs.
+- Electromagnetic Waves: 47 audited, 46 retained; X-ray cutoff moved to Dual Nature. Restored independently confirmed two-correct-option Re-NEET Q38 (incorrect statements 2 and 3) via existing multi-select; corrected axis-zero field, source OCR, vacuum/material qualifiers and isotropic power/radiation assumptions; five practice routes.
+- Ray Optics and Optical Instruments: 107 audited; restored source refractive-index radicals, signed combined focal length and impossible prism incidence, repaired inconsistent prism curves using exact Snell-law samples, clarified equivalent mirror power sign and apparent depth, optical tube length and multi-lens assumptions; six practice routes.
+- Wave Optics: 63 source records audited, sound interference moved to Waves (same ID); corrected diffraction angle precision, incoherent intensity, equal-slit and unpolarized-light assumptions; verified collinear source and 2d mica diagrams; six practice routes.
+- Dual Nature: 59 source records audited, one hydrogen transition relocated to Atoms with original ID; clarified classical speed domain, photon rate, non-emitting cell stopping voltage, and photoelectric graph conditions; two original vector graph redraws and six practice routes.
+- Atoms: 40 question review events, including four stable-ID relocations from earlier chapters; clarified historical Bohr angular momentum, limits and Rutherford detector-angle graph; corrected terminal curve using sampled formula; five practice routes.
+- Nuclei: 41 questions reviewed; units matching moved to Units and Measurements and electromagnetic spectrum matching to EM Waves with stable original IDs; repaired mass-energy units, realistic hypothetical reaction wording, binding-curve scale and threshold/approximation clarity; five practice routes.
+- Semiconductor Electronics: 84 source question reviews, original lesson, diode graph/supply SVG fixes, verified original source option pictures, correct NTA multi-answer on transformer phase; restored 39 in-syllabus logic/special diode tags; seven practice routes.
+- All 28 Physics chapter notes now prepared. Full QA and independent question-bank replacement remain required before push.
+
+SWARA — user-curated playlists
+- Two user-curated Gita playlists: 35 individual verified YouTube video IDs (18 Hindi, 17 Bengali; source omits chapter 6). Marathi playlist excluded per user instruction. Metadata only, no audio/video files.
+
+SANSKRIT LITERATURE — contextual Bengali meaning completion
+- User report: many Sanskrit reading cards have no Bengali meanings or only a few generic particles glossed. Review one chapter at a time, split external sandhi and gloss every recoverable word in contextual Bengali, provide independently composed connected meanings as useful, preserve original verses and numbering, correct only source-confirmed transcription errors, and explicitly indicate genuinely uncertain readings.
+- First Brahmanda Purana, Purvabhaga chapter 1: 176 of 176 existing records reviewed, 1985 contextual word glosses, 31 corroborated text repairs; unresolved Sanskrit retained and explained, not guessed. Continue remaining chapter records, then other Sanskrit books including Puranas, epics, Vedas and Upanishads.
+- Structural inventory of verse records is only a triage tool, not a proof of semantic completeness. Existing word lists, legacy Bengali fields and translations need individual review. Do not mark a verse complete solely because a few Bengali words exist.
+
+- Second Brahmanda chapter: 49 of 49 records, 540 contextual glosses, 8 corroborated repairs; unclear readings retained and marked.
+
+- Third Brahmanda chapter: 14 of 14 existing grouped records, 450 contextual glosses, original source text preserved and uncertain readings marked.
+- Apply this same review throughout all eighteen Mahapuranas and every other Sanskrit work in Akshara, not only Brahmanda.
+
+- Fourth Brahmanda chapter: 35 of 35 records, 395 contextual glosses, 5 corroborated repairs; unclear readings retained and marked.
+
+- Fifth Brahmanda chapter: all 140 original records reviewed; two missing verse records restored from the verified printed source. Now 142 records and 1710 contextual glosses. Twelve corroborated transcription repairs; ambiguous readings qualified.
+
+- Sixth Brahmanda chapter: 78 of 78 records, 974 contextual glosses, 0 corroborated repairs; unclear readings retained and marked.
+
+- Seventh Brahmanda chapter: 196 of 196 records, 2435 contextual glosses, 3 corroborated repairs; unclear readings retained and marked.
+
+- Eighth Brahmanda chapter: 67 of 67 records, 891 contextual glosses, 0 corroborated repairs; unclear readings retained and marked.
+
+- Ninth Brahmanda chapter: 93 of 93 records, 1219 contextual glosses, 0 corroborated repairs; unclear readings retained and marked.
+
+- Tenth Brahmanda chapter: 89 of 89 records, 1341 contextual glosses, 1 corroborated repairs; unclear readings retained and marked.
+
+- Eleventh Brahmanda chapter: 46 of 46 records, 557 contextual glosses, 0 corroborated repairs; unclear readings retained and marked.
+
+- Twelfth Brahmanda chapter: 54 of 54 records, 698 contextual glosses, 0 corroborated repairs; unclear readings retained and marked.
+
+- Thirteenth Brahmanda chapter: 152 of 152 records, 1961 contextual glosses, 0 corroborated repairs; unclear readings retained and marked.
+
+- Fourteenth Brahmanda chapter: 76 of 76 records, 947 contextual glosses, 0 corroborated repairs; unclear readings retained and marked.
+
+- Fifteenth Brahmanda chapter: 81 of 81 records, 912 contextual glosses, 1 corroborated repairs; unclear readings retained and marked.
+
+- Sixteenth Brahmanda chapter: 70 of 70 records, 847 contextual glosses, 0 corroborated repairs; unclear readings retained and marked.
+
+- Seventeenth Brahmanda chapter: 38 of 38 records, 414 contextual glosses, 0 corroborated repairs; unclear readings retained and marked.
+
+- Eighteenth Brahmanda chapter: 85 of 85 records, 1018 contextual glosses, 0 corroborated repairs; unclear readings retained and marked.
+
+- Nineteenth Brahmanda chapter: 20 of 198 records, 242 contextual glosses, 0 corroborated repairs; unclear readings retained and marked.
+
+December 30 15:51 user direction: preserve all completed Bengali/Sanskrit and curriculum work; suspend all further Akshara proofreading and other curriculum expansion. Complete 28 Physics chapters and independently rewrite and verify every coaching-source Prajna MCQ before the next authorized source-only push; no installers yet. Keep canonical IDs/tags for progress; distinct labels for original practice vs official PYQs.
+
+MCQ independent replacement checkpoint (2026-12-30 16:15 IST): The Living World + Biological Classification + Plant Kingdom completed content replacement: 204 independent coaching-source originals and 22 official exam-replica records checked, 226 total. All 226 records passed English desktop and Bengali mobile actual practice; four Plant Kingdom diagrams visually checked. IDs, tags, chapter/topic routes, Bengali options and independently checked keys retained. Keep completed Akshara and starter materials unchanged; stop their additional work. Push only after full Prajna MCQ bank is independently rewritten/reviewed and validated; private single Prajna APK snapshot allowed per specific request, no public installer builds or intermediate pushes.
+
+MCQ checkpoint 2026-12-30 16:47 IST: Animal Kingdom all 285 questions reviewed: 150 newly authored coaching replacements, 120 existing original practice questions checked (six clarified), and 15 official exam replica questions checked including two labelled adaptations. Six independent SVGs rendered and visually checked. All 285 records passed English desktop and Bengali mobile real practice interaction. Cumulative 354/7572 coaching replacements, 37/748 official exam replica reviews, 120/608 existing original QA, 511 total across four chapters. Stable question codes/IDs preserved, three Animal Kingdom practice groups updated by concept. Removed stale nested source question/option fields from 68 replacement records. No push or builds.
+
+MCQ checkpoint 2026-12-30 16:57 IST: Morphology of Flowering Plants all 129 records complete: 113 original coaching replacements, 16 user-supplied exam replicas checked against printed keys including restored underline notation and visual figures. All 129 actual practice questions passed English desktop and Bengali mobile, 6 independently drawn SVGs visually checked; axile placentation drawing refined, revalidated. Stable IDs, options and tags, three stale old-NCERT items replaced with relevant current NEET concepts and reassigned to correct practice sections. Cumulative 467/7572 coaching replacements, 53/748 official replica reviews, 120/608 pre-existing originals; 640 total across five chapters. No build or push.
+
+MCQ checkpoint 2026-12-30 17:09 IST: Anatomy of Flowering Plants all 104 questions reviewed: 98 independently authored replacements and six official exam-replica records checked against printed questions/key. 11 independently drawn diagram records visually checked, three refined and retested. All 104 records passed bilingual desktop/mobile actual practice. Replaced stale old-secondary-ray item with primary medullary-ray concept and assigned proper section. Cumulative 565/7572 coaching replacements, 59/748 official replica reviews and 120/608 pre-existing original reviews; 744 total across six chapters. No build/push.
+
+MCQ checkpoint 2026-12-30 17:22 IST: Structural Organisation in Animals all 135 reviewed: 124 independently authored coaching replacements, 11 official replica questions individually verified, two new original frog system SVGs visually checked. All 135 passed English desktop/Bengali mobile actual practice; frog, animal tissue and cockroach coverage maintained. Cumulative 689/7572 coaching replacements, 70/748 official replica reviews and 120/608 earlier original reviews, 879 total across seven chapters. All question IDs/codes stable. No build/push.
+
+MCQ checkpoint 2026-12-30 17:27 IST: Cell: Unit of Life partial chapter batch 59 independent coaching replacements authored, solved and tested in English desktop and Bengali mobile; two SVGs visually checked including refined mitochondrial inner-membrane continuity. Remaining chapter 39 coaching replacements and 19 official exam replicas. Cumulative 748/7572 coaching replacements, 70/748 official replica reviews, 120/608 earlier originals; 938 total verified questions across seven full chapters and one partial chapter. No build/push.
+
+MCQ checkpoint 2026-12-30 17:34 IST: Cell: Unit of Life complete 117 records (98 independently authored coaching replacements, 19 official exam-replica records checked; four 2025 keys also cross-checked against NTA final code 47). NTA final Q113 option 2 retained instead of provisional replica option 3. Three textbook-scope clarifications labelled Adapted; glycocalyx and membrane permeability caveats preserved. All 117 actual English desktop/Bengali mobile practice tests passed; five original SVG question diagrams visually checked and refined triplet diagram retested. Cumulative 787/7572 coaching replacements, 89/748 official replica reviews, 120/608 earlier originals = 996 verified questions across eight chapters. No build/push.
+
+MCQ checkpoint 2026-12-30 17:43 IST: Biomolecules all 120 reviewed (102 independent coaching replacements, 18 original exam replicas; five 2025 official keys cross-checked with NTA final code 47). All 120 actual bilingual practice tests passed. Five independent native SVGs visually checked, amino-acid diagram leaders refined and rechecked; printed lyase formula matches rendered math. Cumulative 889/7572 coaching replacements, 107/748 official replica checks, 120/608 existing originals =1116 verified records across nine chapters. No build/push.

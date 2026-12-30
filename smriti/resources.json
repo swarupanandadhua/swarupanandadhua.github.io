@@ -1,0 +1,295 @@
+{
+  "schema": 1,
+  "id": "smriti",
+  "source": "Independently authored starter learning and practice, not copied from a textbook.",
+  "resources": [
+    {
+      "id": "count-and-group",
+      "stage": "class-1",
+      "subject": "mathematics",
+      "title": "Count and group",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 6,
+      "concept": "Counting tells us how many objects are in a group. Touch or mark each object just once. The last number you say tells you the total.",
+      "example": "Count three spoons and two cups together: 1, 2, 3, 4, 5. There are five objects.",
+      "activity": "Use small safe objects with an adult nearby. Make a group of four and a group of three. Count them together.",
+      "questions": [
+        {
+          "prompt": "You have 4 red blocks and 3 blue blocks. How many blocks are there?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answerIndex": 2,
+          "explanation": "Four and three together make seven."
+        },
+        {
+          "prompt": "Which number comes just after 6?",
+          "options": [
+            "5",
+            "7",
+            "8",
+            "9"
+          ],
+          "answerIndex": 1,
+          "explanation": "The next counting number is seven."
+        }
+      ]
+    },
+    {
+      "id": "read-a-story",
+      "stage": "class-1",
+      "subject": "language",
+      "title": "Read a tiny story",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 5,
+      "concept": "A sentence tells us an idea. Read a short sentence, then say who or what it is about.",
+      "example": "Mina put a seed in a pot. She watered it every morning. A little green leaf appeared.",
+      "activity": "Draw one picture for the beginning and another picture for the end of Mina’s story.",
+      "questions": [
+        {
+          "prompt": "Who planted the seed?",
+          "options": [
+            "The leaf",
+            "Mina",
+            "A bird",
+            "A tree"
+          ],
+          "answerIndex": 1,
+          "explanation": "Mina is named in the first sentence."
+        },
+        {
+          "prompt": "What appeared in the end?",
+          "options": [
+            "A cup",
+            "A spoon",
+            "A leaf",
+            "A pencil"
+          ],
+          "answerIndex": 2,
+          "explanation": "A little green leaf appeared."
+        }
+      ]
+    },
+    {
+      "id": "tens-and-ones",
+      "stage": "class-2",
+      "subject": "mathematics",
+      "title": "Tens and ones",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 7,
+      "concept": "Ten ones can make one ten. Two-digit numbers tell us how many tens and ones there are.",
+      "example": "34 means three tens (30) and four ones (4). Together they make 34.",
+      "activity": "Draw two bundles of ten sticks and six loose sticks. Write the number.",
+      "questions": [
+        {
+          "prompt": "Which number has 5 tens and 2 ones?",
+          "options": [
+            "25",
+            "52",
+            "50",
+            "12"
+          ],
+          "answerIndex": 1,
+          "explanation": "Five tens are 50; add two ones."
+        },
+        {
+          "prompt": "In 47, how many ones are there?",
+          "options": [
+            "4",
+            "7",
+            "40",
+            "47"
+          ],
+          "answerIndex": 1,
+          "explanation": "The digit on the right is the ones digit."
+        }
+      ]
+    },
+    {
+      "id": "living-things",
+      "stage": "class-2",
+      "subject": "world",
+      "title": "Living and non-living things",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 6,
+      "concept": "Living things carry out life processes, including growth and using energy. Non-living objects do not carry out these processes.",
+      "example": "A bean plant grows and needs water and light; a stone does not grow by life processes.",
+      "activity": "Observe a plant and an object at home. Tell an adult how they differ.",
+      "questions": [
+        {
+          "prompt": "Which is a living thing?",
+          "options": [
+            "A stone",
+            "A cup",
+            "A bean plant",
+            "A pencil"
+          ],
+          "answerIndex": 2,
+          "explanation": "Plants are living organisms."
+        },
+        {
+          "prompt": "Which example shows growth of a living thing?",
+          "options": [
+            "A glass breaks",
+            "A seedling develops new leaves",
+            "A toy rolls",
+            "A pencil falls"
+          ],
+          "answerIndex": 1,
+          "explanation": "A seedling grows by biological processes."
+        }
+      ]
+    },
+    {
+      "id": "equal-groups",
+      "stage": "class-3",
+      "subject": "mathematics",
+      "title": "Multiplication as equal groups",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 8,
+      "concept": "Multiplication gives the total in equal groups. Three groups of four means 4 + 4 + 4, or 3 × 4.",
+      "example": "Four baskets each hold five oranges. There are 4 × 5 = 20 oranges.",
+      "activity": "Draw three rows of six dots. Count them by rows and then write a multiplication sentence.",
+      "questions": [
+        {
+          "prompt": "Five trays each have 3 cups. How many cups altogether?",
+          "options": [
+            "8",
+            "12",
+            "15",
+            "18"
+          ],
+          "answerIndex": 2,
+          "explanation": "5 × 3 = 15."
+        },
+        {
+          "prompt": "Which sum is 4 × 6?",
+          "options": [
+            "4 + 6",
+            "6 + 6 + 6 + 6",
+            "4 + 4 + 6",
+            "6 + 6"
+          ],
+          "answerIndex": 1,
+          "explanation": "Four equal groups of six gives 24."
+        }
+      ]
+    },
+    {
+      "id": "water-around-us",
+      "stage": "class-3",
+      "subject": "world",
+      "title": "Water in everyday life",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 6,
+      "concept": "Water is needed by living things. Rain, rivers, lakes and groundwater are sources of water. Clean drinking water should be protected.",
+      "example": "A closed tap avoids losing water while you brush your teeth.",
+      "activity": "List three ways people use water at home. Choose one way to reduce waste.",
+      "questions": [
+        {
+          "prompt": "Which action saves water?",
+          "options": [
+            "Leaving a tap running",
+            "Turning a tap off after use",
+            "Spilling drinking water",
+            "Washing one cup under a running hose"
+          ],
+          "answerIndex": 1,
+          "explanation": "Turning off taps when not needed reduces waste."
+        },
+        {
+          "prompt": "Which water is best to drink?",
+          "options": [
+            "Untreated drain water",
+            "Muddy water",
+            "Safe drinking water",
+            "Sea water"
+          ],
+          "answerIndex": 2,
+          "explanation": "Use water known to be safe to drink."
+        }
+      ]
+    },
+    {
+      "id": "fractions-of-a-whole",
+      "stage": "class-4",
+      "subject": "mathematics",
+      "title": "Fractions of a whole",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 8,
+      "concept": "A fraction describes equal parts of a whole. In 3/4, the denominator four names the number of equal parts and the numerator three names the selected parts.",
+      "example": "A rectangular paper is folded into four equal parts. If three are coloured, 3/4 is coloured.",
+      "activity": "Draw a rectangle and divide it into eight equal parts. Shade five and write the fraction.",
+      "questions": [
+        {
+          "prompt": "Which fraction means 2 of 5 equal parts?",
+          "options": [
+            "5/2",
+            "2/5",
+            "3/5",
+            "1/5"
+          ],
+          "answerIndex": 1,
+          "explanation": "The numerator counts selected parts."
+        },
+        {
+          "prompt": "What fraction is the entire whole divided into 6 equal parts, all chosen?",
+          "options": [
+            "1/6",
+            "5/6",
+            "6/6",
+            "0/6"
+          ],
+          "answerIndex": 2,
+          "explanation": "Six out of six equals one whole."
+        }
+      ]
+    },
+    {
+      "id": "main-idea",
+      "stage": "class-4",
+      "subject": "language",
+      "title": "Find the main idea",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 8,
+      "concept": "The main idea is what a passage is mostly about. Supporting details describe or explain that idea.",
+      "example": "The school garden attracts butterflies. Flowers provide nectar. Students watch insects without disturbing them. The main idea is the garden as a place for observing butterflies.",
+      "activity": "Write one sentence about your favourite place. Add two sentences that support it.",
+      "questions": [
+        {
+          "prompt": "What is the main idea of the example passage?",
+          "options": [
+            "A school garden attracts butterflies",
+            "The size of a classroom",
+            "How to solve a sum",
+            "A rainy bus journey"
+          ],
+          "answerIndex": 0,
+          "explanation": "The flowers and observation are details about the butterflies in the garden."
+        },
+        {
+          "prompt": "Which detail supports the main idea?",
+          "options": [
+            "The school has a gate",
+            "Flowers provide nectar",
+            "A bell rings",
+            "The day is Tuesday"
+          ],
+          "answerIndex": 1,
+          "explanation": "Nectar explains why butterflies come to the garden."
+        }
+      ]
+    }
+  ]
+}

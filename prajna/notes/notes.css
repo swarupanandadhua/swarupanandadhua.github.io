@@ -1,0 +1,147 @@
+body.ncert-reader{margin:0;--reader-sidebar-width:290px;--reader-main-max:1210px;--reader-main-padding:22px clamp(20px,4vw,56px) 60px;--reader-sidebar-padding:20px 14px 24px;--reader-main-mobile-padding:16px 15px 44px}
+.ncert-sidebar h2{margin:0 0 15px;color:#fff;font-size:1.15rem}
+.ncert-sidebar label{font-size:.78rem;color:#d9e4ef;margin-bottom:5px}
+.ncert-sidebar input{border:1px solid #ffffff45;border-radius:7px;padding:10px;background:#223a53;color:#fff;font:inherit;width:100%;margin-bottom:11px}
+.ncert-sidebar input::placeholder{color:#c0cce0}
+.ncert-sidebar details{margin:4px 0}
+.ncert-sidebar summary{font-weight:650;padding:9px 7px;cursor:pointer;color:#f4f7ff;border-radius:5px}
+.ncert-sidebar summary:hover{background:#ffffff15}
+.ncert-sidebar .class-group{margin-left:9px}
+.ncert-sidebar .chapter-list{list-style:none;margin:0;padding:0 0 0 12px}
+.ncert-sidebar a{display:block;padding:8px 7px;color:#e2e9f3;line-height:1.35;text-decoration:none;font-size:.9rem;border:1px solid transparent;border-radius:5px}
+.ncert-sidebar a:hover,.ncert-sidebar a[aria-current=page]{background:#0e1b2b;border-color:#6d8baa;color:#fff}
+.ncert-sidebar #nav-status{color:#d9e4ef;font-size:.83rem}
+.ncert-main .reader-menu-button{margin-bottom:10px}
+.chapter-meta{font-size:.85rem;font-weight:650;color:var(--site-muted);margin:0 0 6px}
+.chapter-heading h1{margin:0 0 20px;font-size:clamp(1.55rem,3.5vw,2.25rem);line-height:1.25;letter-spacing:-.02em}
+.ncert-section{padding:clamp(15px,2.5vw,24px);margin:0 0 15px;background:#fff;border:1px solid var(--site-border);border-radius:10px}
+.ncert-section h2{margin:0 0 13px;font-size:1.2rem;line-height:1.35}
+.ncert-section p,.ncert-section li{font-size:1rem;line-height:1.7;overflow-wrap:anywhere}
+.ncert-section p{margin:0 0 10px}
+.ncert-section ul{padding-left:1.3em;margin:7px 0 14px}
+.ncert-section li{margin:4px 0}
+.ncert-section .table-scroll{overflow:auto;max-width:100%;margin:12px 0}
+.ncert-section table{border-collapse:collapse;min-width:100%;font-size:.94rem}
+.ncert-section th,.ncert-section td{text-align:left;vertical-align:top;padding:10px;border:1px solid var(--site-border);line-height:1.45}
+.ncert-section th{background:var(--site-blue-soft);color:var(--site-navy);font-weight:700}
+.ncert-section .formula-block{overflow:auto;padding:7px 0}
+.ncert-section figure{margin:12px auto;text-align:center}
+.ncert-section figure img{max-width:100%;height:auto}
+.ncert-section figcaption{color:var(--site-muted);font-size:.85rem;margin-top:6px}
+.ncert-section .katex-display{overflow:auto;overflow-y:hidden}
+.ncert-section .katex{font-size:1.03em}
+.ncert-main .status{padding:15px;background:#fff;color:var(--site-muted)}
+.ncert-main .error{color:#9b1c1c}
+@media print{.ncert-sidebar,.site-header,.reader-menu-button{display:none!important}.ncert-main{width:100%!important;margin:0!important;padding:0!important}.ncert-section{break-inside:avoid}}
+
+.verbatim-block{white-space:pre-wrap;line-height:1.65;overflow-wrap:anywhere;margin:0 0 .8em;font-size:1rem}.ncert-section img{object-fit:contain}
+
+/* Chapter pages are complete HTML documents; the catalogue contains navigation only. */
+.ncert-section h3,.ncert-section h4{margin:.1em 0 .75em;font-size:1.12rem;line-height:1.35;color:var(--site-navy)}
+.ncert-section ol{padding-left:1.4em;margin:7px 0 14px}
+.ncert-section strong{color:var(--site-navy,#142840);font-weight:720}
+.ncert-section figure img{display:block;margin:0 auto;max-height:85vh;width:auto}
+.ncert-section .table-scroll{overscroll-behavior-x:contain}
+.ncert-section[id]{scroll-margin-top:84px}
+.chapter-sections{list-style:none;padding:0 0 0 5px;margin:0 0 8px 4px;border-left:1px solid #5f7690}
+.chapter-sections a{font-size:.81rem;padding:5px 6px}
+.chapter-sections .level-2{padding-left:14px}.chapter-sections .level-3{padding-left:22px}
+.chapter-practice-link{border-top:1px solid var(--site-border);padding-top:10px;margin:12px 0 0!important}
+.chapter-practice-link a{display:inline-block;font-weight:650;color:var(--site-navy);text-decoration:underline;text-underline-offset:3px}
+.chapter-quick-review{margin:20px 0;background:#fff;border:1px solid var(--site-border);border-radius:9px;padding:16px}
+.chapter-quick-review summary{cursor:pointer;font-weight:650;margin:0 0 8px}.chapter-quick-review .ncert-section{padding:10px 0;border:0;box-shadow:none}
+.chapter-index-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:6px 18px}
+.chapter-index-list li{margin:0}
+.notes-edition{color:var(--site-muted);padding:10px 0}
+[data-requires-tests][hidden]{display:none!important}
+/* The same chapter sections appear inside the Biology practice reader. */
+.bio-page .concept-body.ncert-section h2{font-size:clamp(1.2rem,2.5vw,1.55rem)}
+.bio-page .concept-body.ncert-section img{max-width:100%;height:auto}
+/* Keep long inline chemical reactions scrollable inside the reading card. */
+.ncert-section .katex{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle;padding-block:.08em}
+.ncert-section .katex-display>.katex{display:block;text-align:center}
+
+/* A compact visual revision sheet using the existing Material 3 colour roles. */
+.amines-notes{--amine-line:var(--md-outline-variant,#c6d2c8);--amine-tonal:var(--md-surface-container-low,#f2f6f0)}
+.amines-notes .amine-intro{background:var(--md-primary-container,#bcebdd);color:var(--md-on-primary-container,#06382d);border-radius:24px;padding:clamp(18px,3vw,30px);margin-bottom:18px}
+.amine-kicker{font-size:.73rem;font-weight:750;letter-spacing:.09em}
+.amine-intro>p{font-size:1.11rem;line-height:1.55;margin:12px 0 18px}
+.amine-hero-grid,.amine-route-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
+.amine-hero-grid>div{display:flex;flex-direction:column;gap:5px;background:rgba(255,255,255,.59);border-radius:14px;padding:13px 14px}
+.amine-hero-grid small,.amine-order small,.amine-hub small{font-size:.7rem;font-weight:750;letter-spacing:.055em}
+.amine-hero-grid b{font-size:1.24rem;line-height:1.35}
+.amine-hero-grid span,.amine-order span,.amine-hub span{font-size:.87rem;line-height:1.45}
+.amines-notes .amine-section{min-width:0;border-radius:20px;padding:clamp(15px,2.6vw,24px)}
+.amine-section h2{display:flex;align-items:baseline;gap:9px;font-size:clamp(1.17rem,2.2vw,1.42rem)}
+.amine-number{flex-shrink:0;font-size:.78rem;color:var(--md-primary);background:var(--md-primary-container);border-radius:8px;padding:4px 8px;font-variant-numeric:tabular-nums}
+.amine-section h3{margin:16px 0 7px}
+.amines-notes .amine-section li,.amines-notes .amine-section p{line-height:1.5;margin-block:6px}
+.amine-structure{display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:14px;align-items:center}
+.amine-structure svg{display:block;width:100%;max-width:220px;height:auto;color:var(--md-primary);margin:auto}
+.amine-route{min-width:0;border-radius:14px;border:1px solid var(--amine-line);background:var(--amine-tonal);padding:13px;margin:8px 0}
+.amine-route-grid .amine-route{margin:0}
+.amine-route h3{font-size:1rem;margin:0 0 10px}
+.amine-flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;text-align:center;min-width:0;font-size:1.03rem;font-weight:700;padding:7px 2px}
+.amine-flow>span{max-width:100%;overflow-wrap:anywhere}
+.amine-arrow{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-width:48px;color:var(--md-primary)}
+.amine-arrow small{font-size:.71rem;line-height:1.2;font-weight:600;max-width:14em}
+.amine-arrow>span{font-size:1.45rem;line-height:1}
+.amines-notes .amine-route p{font-size:.9rem;line-height:1.45;margin:8px 0 0;color:var(--md-on-surface-variant)}
+.amine-equation{background:var(--amine-tonal);border-radius:10px;border-left:3px solid var(--md-primary);margin:9px 0;padding:12px;font-size:1.03rem;line-height:1.5;font-weight:650;overflow-wrap:anywhere}
+.amine-tip{background:var(--md-tertiary-container,#ffdcba);color:var(--md-on-tertiary-container,#48290b);border-radius:12px;padding:12px 14px;margin-top:14px}
+.amine-tip strong{color:inherit;font-size:.8rem;letter-spacing:.02em}
+.amines-notes .amine-tip p{margin:5px 0 0;font-size:.95rem}
+.amine-order,.amine-hub{display:flex;flex-direction:column;gap:6px;background:var(--md-primary-container);color:var(--md-on-primary-container);border-radius:12px;padding:13px 15px;margin:10px 0}
+.amine-order b,.amine-hub b{font-size:1.08rem;overflow-wrap:anywhere}
+.amine-hub{text-align:center;padding:18px}.amine-hub b{font-size:1.55rem}
+.amines-notes .table-scroll{border:1px solid var(--amine-line);border-radius:12px}
+.amines-notes table th,.amines-notes table td{padding:9px 10px;border-inline:0;border-top:0;line-height:1.45}
+.amines-notes table tr:last-child td{border-bottom:0}
+.amines-notes tbody tr:nth-child(even){background:var(--amine-tonal)}
+.amines-notes .chapter-practice-link{margin-top:16px!important}
+.amines-notes .amine-practice{display:inline-flex;align-items:center;gap:10px;padding:10px 15px;background:var(--md-primary);color:var(--md-on-primary);border-radius:999px;text-decoration:none;font-size:.93rem}
+.amines-notes .amine-practice:hover{filter:brightness(1.1)}
+.amine-check{list-style:none;padding-left:0!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:8px}
+.amine-check li{border:1px solid var(--amine-line);border-radius:10px;padding:9px 11px;margin:0!important}
+.amine-check li::before{content:"✓ ";color:var(--md-primary);font-weight:750}
+@media(max-width:560px){.amine-structure{grid-template-columns:1fr}.amine-structure svg{max-width:165px}.amine-flow{font-size:1rem}.amine-section h2{align-items:flex-start}.amines-notes table{font-size:.86rem}.amine-intro>p{font-size:1rem}}
+@media(max-width:560px){.amine-hero-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.amine-hero-grid>div{padding:8px 6px;gap:5px}.amine-hero-grid small{font-size:.6rem;letter-spacing:0;overflow-wrap:anywhere}.amine-hero-grid b{font-size:.88rem;overflow-wrap:anywhere}.amine-hero-grid>div>span:not(.katex){display:none}.amine-intro>p{margin:9px 0 12px}.amines-notes .amine-intro{padding:16px}}
+
+/* Biodiversity: source-aligned NEET revision cards and numerical comparisons. */
+.biodiversity-notes .biodiversity-section{border-radius:19px;min-width:0}
+.biodiversity-notes .biodiversity-section h2{font-size:clamp(1.16rem,2.5vw,1.42rem);line-height:1.32}
+.biodiversity-notes .biodiversity-section p,.biodiversity-notes .biodiversity-section li{line-height:1.55}
+.bio-ecology-hero{border-radius:15px;background:var(--md-primary-container);color:var(--md-on-primary-container);padding:14px;margin:8px 0 14px}
+.bio-fact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:8px;margin:10px 0 13px}
+.bio-fact-grid>div{display:flex;flex-direction:column;gap:4px;background:var(--md-surface-container-low);color:var(--md-on-surface);border:1px solid var(--md-outline-variant);border-radius:12px;padding:11px 12px}
+.bio-fact-grid strong{font-size:clamp(1rem,2vw,1.24rem);line-height:1.25;color:var(--md-primary)!important}
+.bio-fact-grid span{font-size:.83rem;color:var(--md-on-surface-variant);line-height:1.35}
+.biodiversity-notes .bio-small{font-size:.84rem;margin-bottom:0}
+.bio-formula-card{background:var(--md-secondary-container);color:var(--md-on-secondary-container);border-radius:13px;border-left:4px solid var(--md-primary);padding:13px 15px;margin:12px 0}
+.bio-formula-card p{font-size:1.15rem;margin:4px 0!important}.bio-formula-card small{display:block;font-size:.85rem;line-height:1.5}
+.bio-neet-tip{padding:12px 14px;margin:13px 0 0;border-radius:12px;background:var(--md-tertiary-container);color:var(--md-on-tertiary-container)}
+.bio-neet-tip>b{font-size:.8rem;letter-spacing:.035em}.bio-neet-tip p{margin:5px 0 0;font-size:.94rem}
+.biodiversity-notes .table-scroll{border:1px solid var(--md-outline-variant);border-radius:12px}
+.biodiversity-notes table th,.biodiversity-notes table td{padding:9px 11px;border-inline:0;border-top:0;line-height:1.45}
+.biodiversity-notes tbody tr:nth-child(even){background:var(--md-surface-container-low)}
+.biodiversity-notes tbody tr:last-child td{border-bottom:0}
+.biodiversity-notes figure img{max-height:500px}
+@media(max-width:560px){.bio-fact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bio-fact-grid>div{padding:9px}.biodiversity-notes table{font-size:.86rem}.biodiversity-notes section{padding:16px}}
+
+/* Animal Kingdom: compact local illustrated example cards within phylum rows. */
+.ncert-section .animal-examples-table {table-layout:fixed;width:100%;min-width:0}
+.ncert-section .animal-examples-table th:first-child {width:clamp(88px,22%,180px);overflow-wrap:anywhere}
+.ncert-section .animal-examples-table td {padding:8px;vertical-align:top}
+.animal-example-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));gap:8px}
+.ncert-section .animal-example {margin:0;padding:5px;border:1px solid var(--md-outline-variant);border-radius:12px;background:var(--md-surface-container-lowest);min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center}
+.ncert-section .animal-example img {width:100%;height:90px;max-width:190px;object-fit:contain;display:block;margin:0;border-radius:6px;background:white}
+.ncert-section .animal-example figcaption {font-size:.83rem;line-height:1.3;margin:5px 0 0;overflow-wrap:anywhere}
+.animal-example figcaption span {display:block;font-size:.72rem;color:var(--md-on-surface-variant)}
+.ncert-section th[scope="rowgroup"] {vertical-align:top}
+.animal-image-credits {font-size:.82rem;color:var(--md-on-surface-variant);margin-top:12px}
+.animal-image-credits li {overflow-wrap:anywhere}
+@media(max-width:520px) {
+ .animal-example-grid {grid-template-columns:repeat(auto-fit,minmax(min(100%,90px),1fr));gap:5px}
+ .ncert-section .animal-example img {height:75px}
+ .ncert-section .animal-examples-table th:first-child {width:28%}
+}

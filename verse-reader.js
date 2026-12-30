@@ -74,7 +74,7 @@
       config.category.open=true;config.details.open=true;
       ui.setCurrent(nav,'.sv-chapter-button',b=>config.list.contains(b)&&b.dataset.group===group.id);const part=config.list.querySelector('[aria-current=page]')?.closest('.sv-part');if(part)part.open=true;
       title.textContent=group.title;subtitle.textContent=book.label!==group.title?book.label:'';
-      document.title=book.label+' · '+group.title+' | Sanskriti';
+      document.title=book.label+' · '+group.title+' | Akshara';
       const fragment=document.createDocumentFragment();
       for(const e of group.entries)if(e.text.trim())fragment.append(card(e));
       body.replaceChildren(fragment);body.dataset.current=book.id+'/'+group.id;body.setAttribute('aria-busy','false');if(!group.entries.length)ui.renderStatus(body,'Text unavailable in this section.');

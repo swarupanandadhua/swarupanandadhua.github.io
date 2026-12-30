@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "name": "Prajna",
+  "audience": "Classes 11–12",
+  "scope": "Current learning material focuses on NEET. Other senior-secondary subjects are planned; board and editions must be established first.",
+  "areas": [
+    {
+      "id": "biology",
+      "title": "Biology",
+      "status": "available",
+      "notes": "notes/ncert-extract.html",
+      "practice": "tests/biology-mcq.html"
+    },
+    {
+      "id": "chemistry",
+      "title": "Chemistry",
+      "status": "available",
+      "notes": "notes/ncert-extract.html",
+      "practice": "tests/chemistry-mcq.html"
+    },
+    {
+      "id": "physics",
+      "title": "Physics",
+      "status": "practice-available",
+      "practice": "tests/physics-mcq.html",
+      "planned": "Notes for remaining Physics chapters",
+      "notes": "notes/chapters/phy-11-02.html"
+    },
+    {
+      "id": "mathematics",
+      "title": "Mathematics",
+      "status": "planned"
+    },
+    {
+      "id": "languages",
+      "title": "Languages",
+      "status": "planned"
+    },
+    {
+      "id": "humanities-commerce",
+      "title": "Humanities and commerce",
+      "status": "planned"
+    }
+  ]
+}

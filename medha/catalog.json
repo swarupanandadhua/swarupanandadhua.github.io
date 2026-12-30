@@ -1,0 +1,268 @@
+{
+  "schema": 1,
+  "id": "medha-school",
+  "name": "Medha",
+  "audience": "Classes 5–10",
+  "description": "A class-by-class library for school mathematics, science, languages, social studies and projects.",
+  "scope": "Provisional India/NCERT-aligned topic framework, not an official or complete syllabus; board and edition will be confirmed before chapter mapping.",
+  "stages": [
+    {
+      "id": "class-5",
+      "label": "Class 5",
+      "subjects": [
+        {
+          "id": "mathematics",
+          "label": "Mathematics",
+          "outline": "Whole numbers, fractions, decimals, area and volume",
+          "status": "starter",
+          "resourceIds": [
+            "decimal-place-value"
+          ]
+        },
+        {
+          "id": "science",
+          "label": "Science",
+          "outline": "Living organisms, health, environment and observation",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "social",
+          "label": "Social studies",
+          "outline": "Community, maps, resources and daily life",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "language",
+          "label": "Languages",
+          "outline": "Reading, vocabulary, grammar and writing",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "skills",
+          "label": "Skills & projects",
+          "outline": "Digital literacy, art and practical projects",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "class-6",
+      "label": "Class 6",
+      "subjects": [
+        {
+          "id": "mathematics",
+          "label": "Mathematics",
+          "outline": "Numbers, fractions, algebraic thinking and geometry",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "science",
+          "label": "Science",
+          "outline": "Materials, plants, animals, motion and investigations",
+          "status": "starter",
+          "resourceIds": [
+            "food-chains"
+          ]
+        },
+        {
+          "id": "social",
+          "label": "Social studies",
+          "outline": "Early societies, geography and civic life",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "language",
+          "label": "Languages",
+          "outline": "Comprehension, grammar and composition",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "skills",
+          "label": "Skills & projects",
+          "outline": "Digital literacy, art and practical projects",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "class-7",
+      "label": "Class 7",
+      "subjects": [
+        {
+          "id": "mathematics",
+          "label": "Mathematics",
+          "outline": "Integers, rational numbers, equations and geometry",
+          "status": "starter",
+          "resourceIds": [
+            "integer-changes"
+          ]
+        },
+        {
+          "id": "science",
+          "label": "Science",
+          "outline": "Nutrition, heat, acids and bases, motion and ecosystems",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "social",
+          "label": "Social studies",
+          "outline": "Historical societies, earth systems and governance",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "language",
+          "label": "Languages",
+          "outline": "Reading, vocabulary and structured writing",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "skills",
+          "label": "Skills & projects",
+          "outline": "Digital literacy, art and investigations",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "class-8",
+      "label": "Class 8",
+      "subjects": [
+        {
+          "id": "mathematics",
+          "label": "Mathematics",
+          "outline": "Rational numbers, linear equations, mensuration and data",
+          "status": "starter",
+          "resourceIds": [
+            "simple-linear-equations"
+          ]
+        },
+        {
+          "id": "science",
+          "label": "Science",
+          "outline": "Cells, microorganisms, forces, sound and resources",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "social",
+          "label": "Social studies",
+          "outline": "Modern history, resources, geography and institutions",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "language",
+          "label": "Languages",
+          "outline": "Reading, grammar and extended writing",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "skills",
+          "label": "Skills & projects",
+          "outline": "Digital literacy, art and practical projects",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "class-9",
+      "label": "Class 9",
+      "subjects": [
+        {
+          "id": "mathematics",
+          "label": "Mathematics",
+          "outline": "Number systems, polynomials, coordinate geometry and statistics",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "science",
+          "label": "Science",
+          "outline": "Matter, atoms, cells, tissues, motion, forces and energy",
+          "status": "starter",
+          "resourceIds": [
+            "speed-and-velocity"
+          ]
+        },
+        {
+          "id": "social",
+          "label": "Social studies",
+          "outline": "History, physical geography, civics and economics",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "language",
+          "label": "Languages",
+          "outline": "Reading, literary analysis and structured writing",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "skills",
+          "label": "Skills & projects",
+          "outline": "Digital literacy, projects and data interpretation",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "class-10",
+      "label": "Class 10",
+      "subjects": [
+        {
+          "id": "mathematics",
+          "label": "Mathematics",
+          "outline": "Real numbers, algebra, geometry, trigonometry and statistics",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "science",
+          "label": "Science",
+          "outline": "Chemical reactions, life processes, heredity, light and electricity",
+          "status": "starter",
+          "resourceIds": [
+            "ohms-law"
+          ]
+        },
+        {
+          "id": "social",
+          "label": "Social studies",
+          "outline": "Modern history, resources, government and development",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "language",
+          "label": "Languages",
+          "outline": "Literary comprehension, language and composition",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "skills",
+          "label": "Skills & projects",
+          "outline": "Projects, digital literacy and examination preparation",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    }
+  ]
+}

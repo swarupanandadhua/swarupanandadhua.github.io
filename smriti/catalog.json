@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "id": "smriti",
+  "name": "Smriti",
+  "audience": "Classes 1–4",
+  "description": "An age-appropriate primary learning library: guided reading, everyday mathematics, environmental observation and creative activities.",
+  "scope": "Provisional India school-learning framework; board, language medium and official book sequence are not yet selected.",
+  "stages": [
+    {
+      "id": "class-1",
+      "label": "Class 1",
+      "subjects": [
+        {
+          "id": "language",
+          "label": "Language & reading",
+          "outline": "Letter sounds, everyday words, picture stories, listening and speaking",
+          "status": "starter",
+          "resourceIds": [
+            "read-a-story"
+          ]
+        },
+        {
+          "id": "mathematics",
+          "label": "Mathematics",
+          "outline": "Counting, number order, shapes, simple addition and subtraction",
+          "status": "starter",
+          "resourceIds": [
+            "count-and-group"
+          ]
+        },
+        {
+          "id": "world",
+          "label": "Our world",
+          "outline": "Home, family, plants, animals and healthy habits",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "creative",
+          "label": "Creative activities",
+          "outline": "Drawing, patterns and observation",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "class-2",
+      "label": "Class 2",
+      "subjects": [
+        {
+          "id": "language",
+          "label": "Language & reading",
+          "outline": "Short sentences, simple stories, familiar vocabulary and speaking",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "mathematics",
+          "label": "Mathematics",
+          "outline": "Place value, addition, subtraction, length and time",
+          "status": "starter",
+          "resourceIds": [
+            "tens-and-ones"
+          ]
+        },
+        {
+          "id": "world",
+          "label": "Our world",
+          "outline": "Neighbourhood, living things, water and food",
+          "status": "starter",
+          "resourceIds": [
+            "living-things"
+          ]
+        },
+        {
+          "id": "creative",
+          "label": "Creative activities",
+          "outline": "Observation, drawing and practical activities",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "class-3",
+      "label": "Class 3",
+      "subjects": [
+        {
+          "id": "language",
+          "label": "Language & reading",
+          "outline": "Story comprehension, spelling, sentence building and oral expression",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "mathematics",
+          "label": "Mathematics",
+          "outline": "Multiplication, division, shapes, measures and money",
+          "status": "starter",
+          "resourceIds": [
+            "equal-groups"
+          ]
+        },
+        {
+          "id": "world",
+          "label": "Environmental learning",
+          "outline": "Plants, animals, surroundings, safety and community",
+          "status": "starter",
+          "resourceIds": [
+            "water-around-us"
+          ]
+        },
+        {
+          "id": "creative",
+          "label": "Creative activities",
+          "outline": "Patterns, crafts and simple investigations",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "class-4",
+      "label": "Class 4",
+      "subjects": [
+        {
+          "id": "language",
+          "label": "Language & reading",
+          "outline": "Reading longer passages, summaries, vocabulary and writing",
+          "status": "starter",
+          "resourceIds": [
+            "main-idea"
+          ]
+        },
+        {
+          "id": "mathematics",
+          "label": "Mathematics",
+          "outline": "Multi-digit arithmetic, fractions, time and measurement",
+          "status": "starter",
+          "resourceIds": [
+            "fractions-of-a-whole"
+          ]
+        },
+        {
+          "id": "world",
+          "label": "Environmental learning",
+          "outline": "Food, water, transport, habitats and local environment",
+          "status": "planned",
+          "resourceIds": []
+        },
+        {
+          "id": "creative",
+          "label": "Creative activities",
+          "outline": "Projects, maps, diagrams and creative expression",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    }
+  ]
+}

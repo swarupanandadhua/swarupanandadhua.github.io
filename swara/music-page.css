@@ -64,3 +64,15 @@
 .swara-discovery summary{cursor:pointer;font-size:.85rem;color:var(--md-primary);font-weight:600;padding:5px 0}
 #catalogue{scroll-margin-top:90px}
 @media(max-width:690px){.swara-feature-columns{grid-template-columns:1fr}.swara-feature-tab{flex-direction:column;text-align:center;gap:6px;padding:9px 5px}.swara-feature-mark{flex:none;width:32px;height:32px}.swara-feature-label strong{font-size:.82rem}.swara-feature-label small{font-size:.68rem}.swara-feature-tabs{gap:5px}.swara-outline{padding:6px 10px;font-size:.77rem}}
+
+/* Local playlist metadata; all recordings retain their own verified link. */
+.swara-playlists{scroll-margin-top:90px;margin:20px 0;padding:clamp(12px,3vw,22px);border-radius:20px;background:var(--md-surface-container-low);border:1px solid var(--md-outline-variant)}
+.swara-playlist-card{background:var(--md-surface);border:1px solid var(--md-outline-variant);border-radius:14px;margin:10px 0;padding:12px}
+.swara-playlist-summary{cursor:pointer;display:flex;gap:10px;align-items:center;justify-content:space-between;list-style:none}
+.swara-playlist-summary:before{content:'▸';color:var(--md-primary)}.swara-playlist-card[open] .swara-playlist-summary:before{content:'▾'}
+.swara-playlist-summary strong{flex:1;min-width:0;overflow-wrap:anywhere}
+.swara-playlist-tracks{margin:8px 0 0;padding-left:1.65rem}
+.swara-playlist-track{padding:8px 0;border-top:1px solid var(--md-outline-variant)}
+.swara-playlist-track>div{display:inline-block;width:calc(100% - 85px);vertical-align:middle;overflow-wrap:anywhere;line-height:1.45;padding-right:8px}
+.swara-playlist-track small{display:block;margin-top:3px}.swara-playlist-track>a{vertical-align:middle;white-space:nowrap}
+@media(max-width:440px){.swara-playlist-track>div{width:calc(100% - 70px)}.swara-playlist-track>a{padding:5px 8px;font-size:.74rem}}

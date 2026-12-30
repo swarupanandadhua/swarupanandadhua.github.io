@@ -54,7 +54,7 @@ def resolve(page,value):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('--stage',action='store_true',help='verify all four staged offline apps')
+    ap.add_argument('--stage',action='store_true',help='verify all staged offline apps')
     args=ap.parse_args()
     errors=[]
     jfiles=files('.json')
@@ -86,7 +86,7 @@ def main():
     print(f'HTML: {len(hfiles)} pages, {links} local paths; {descs} descriptions, {heads} h1, {icons} icons')
     # Also examine the generated catalogue destinations in the shared source.
     header=(ROOT/'site-header.js').read_text()
-    catalog=set(re.findall(r"""['"]((?:medha|swara|sanskriti|akshar)/[^'"\s]+\.html(?:[?#][^'"\s]*)?)['"]""",header))
+    catalog=set(re.findall(r"""['"]((?:smriti|medha|jigyasa|prajna|swara|akshara)/[^'"\s]+\.html(?:[?#][^'"\s]*)?)['"]""",header))
     for value in sorted(catalog):
         target=resolve(ROOT/'index.html',value)
         if target is None or not target.is_file():errors.append(f'site-header.js: missing catalogue destination {value}')

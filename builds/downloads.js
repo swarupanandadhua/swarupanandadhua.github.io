@@ -1,19 +1,19 @@
 (() => {
   'use strict';
   const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
-  async function load(){
+  async function load(file, prefix=''){
     try{
-      const res=await fetch('release-manifest.json');
+      const res=await fetch(file);
       if(!res.ok)throw new Error('Release manifest unavailable');
       const data=await res.json();
-      if(/^\d{4}-\d{2}-\d{2}$/.test(data.date)){
+      if(!prefix && /^\d{4}-\d{2}-\d{2}$/.test(data.date)){
         const date=new Date(data.date+'T00:00:00Z');
         const node=document.getElementById('release-date');
         node.textContent='Release: '+date.toLocaleDateString('en-GB',{dateStyle:'long',timeZone:'UTC'});
         node.hidden=false;
       }
       for(const app of data.apps||[]){
-        const section=document.getElementById(app.id);if(!section)continue;
+        const section=document.getElementById(prefix+app.id);if(!section)continue;
         const detail=section.querySelector('.checksum-details'),list=section.querySelector('.checksum-list'),status=section.querySelector('.checksum-status');
         for(const f of app.files||[]){
           if(!/^[a-zA-Z]+\.(apk|dmg|exe)$/.test(f.filename)||!/^([0-9a-f]{64})$/i.test(f.sha256))continue;
@@ -35,5 +35,6 @@
       }
     }catch(e){/* Static links and manifest link remain available offline. */}
   }
-  load();
+  load('release-manifest.json');
+  load('release-manifest-v1.3.json', 'legacy-');
 })();

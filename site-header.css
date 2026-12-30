@@ -65,3 +65,19 @@ body.native-app .native-swara-artists h2{font-size:1rem;margin:0 0 9px}
 body.native-app .native-swara-artists .swara-artist-chips{display:grid!important;grid-template-columns:1fr;gap:6px;margin:0}
 body.native-app .native-swara-artists .swara-chip{text-align:left;min-height:42px}
 @media(max-width:760px){html body.native-app-standalone main.reader-main{width:100%;margin-left:0;padding:var(--reader-main-mobile-padding)!important}}
+
+/* Seven public modules; keep every destination directly reachable on phones. */
+@media(max-width:760px) {
+  :root {--site-header-height:102px}
+  .site-header {padding:6px 9px;gap:6px}
+  .site-header .site-brand-name {display:none}
+  .site-header .site-brand-mark {width:34px;height:34px;flex-basis:34px}
+  .site-header .site-nav {flex:1;min-width:0}
+  .site-header .site-nav > ul {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+  .site-header .site-nav a {font-size:clamp(.72rem,3.2vw,.86rem);padding:8px 3px;min-height:44px}
+}
+@media(min-width:761px) and (max-width:1000px) {
+  .site-header {padding-inline:12px;gap:6px}
+  .site-header .site-brand-name {display:none}
+  .site-header .site-nav a {padding-inline:10px}
+}

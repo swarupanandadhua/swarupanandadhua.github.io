@@ -7,53 +7,62 @@
   const included = null; // @module-selection
   window.SanskritiContentModules=included;
   const packagedApp = null; // @app-selection
+  // Ordered by public module name; stable internal IDs retain native progress.
   const apps = {
-    medha:{name:'Medha',mark:'मे',entry:'medha/index.html',modules:['notes','tests']},
-    swara:{name:'Swara',mark:'♫',entry:'swara/index.html',modules:['swara']},
-    sanskriti:{name:'Sanskriti',mark:'ॐ',entry:'sanskriti/index.html',modules:['veda','purana','kavya','sanskrit']},
-    akshar:{name:'Akshara',mark:'অ',entry:'akshar/index.html',modules:['akshar']}
+    smriti:{name:'Smriti',mark:'स्मृ',entry:'smriti/index.html',modules:['smriti-school'],description:'Classes 1–4: primary learning and practice.'},
+    'medha-school':{name:'Medha',mark:'मे',entry:'medha/index.html',modules:['medha-school'],description:'Classes 5–10: school subject blueprints and starter lessons.'},
+    medha:{name:'Prajna',mark:'प्र',entry:'prajna/index.html',modules:['notes','tests'],description:'Classes 11–12: NCERT notes and NEET question bank.'},
+    jigyasa:{name:'Jigyasa',mark:'जि',entry:'jigyasa/index.html',modules:['jigyasa-college'],description:'Bachelor’s degree: undergraduate discipline blueprints and starter lessons.'},
+    swara:{name:'Swara',mark:'♫',entry:'swara/index.html',modules:['swara'],description:'Bengali and Hindi songs, playlists and audio links.'},
+    sanskriti:{name:'Akshara',mark:'ॐ',entry:'akshara/index.html',modules:['veda','purana','kavya','sanskrit','akshar'],description:'Sanskrit and Bengali literature: classical texts, novels, stories, poetry and more.'}
   };
   const app = apps[packagedApp] || null;
   const selectedHome = document.body.dataset.siteApp || packagedApp;
   window.SanskritiAppId=packagedApp;
 
   const groups = [
+    {"id":"smriti-education","app":"smriti","label":"Primary education","title":"Primary education","mark":"स्मृ","description":"An age-appropriate primary learning library: guided reading, everyday mathematics, environmental observation and creative activities.","items":[["smriti-school","Learning home","smriti/index.html","Classes 1–4 · Starter learning resources","Classes 1–4"],["smriti-school","Class 1","smriti/index.html#class-1","Language & reading · Mathematics · Our world · Creative activities · learning outline","Class 1"],["smriti-school","Class 2","smriti/index.html#class-2","Language & reading · Mathematics · Our world · Creative activities · learning outline","Class 2"],["smriti-school","Class 3","smriti/index.html#class-3","Language & reading · Mathematics · Environmental learning · Creative activities · learning outline","Class 3"],["smriti-school","Class 4","smriti/index.html#class-4","Language & reading · Mathematics · Environmental learning · Creative activities · learning outline","Class 4"]]},
+    {"id":"medha-school-education","app":"medha-school","label":"Middle and secondary education","title":"Middle and secondary education","mark":"मे","description":"A class-by-class library for school mathematics, science, languages, social studies and projects.","items":[["medha-school","Learning home","medha/index.html","Classes 5–10 · Starter learning resources","Classes 5–10"],["medha-school","Class 5","medha/index.html#class-5","Mathematics · Science · Social studies · Languages · Skills & projects · learning outline","Class 5"],["medha-school","Class 6","medha/index.html#class-6","Mathematics · Science · Social studies · Languages · Skills & projects · learning outline","Class 6"],["medha-school","Class 7","medha/index.html#class-7","Mathematics · Science · Social studies · Languages · Skills & projects · learning outline","Class 7"],["medha-school","Class 8","medha/index.html#class-8","Mathematics · Science · Social studies · Languages · Skills & projects · learning outline","Class 8"],["medha-school","Class 9","medha/index.html#class-9","Mathematics · Science · Social studies · Languages · Skills & projects · learning outline","Class 9"],["medha-school","Class 10","medha/index.html#class-10","Mathematics · Science · Social studies · Languages · Skills & projects · learning outline","Class 10"]]},
+    {"id":"jigyasa-education","app":"jigyasa","label":"Undergraduate studies","title":"Undergraduate studies","mark":"जि","description":"A foundation-first undergraduate library, organized by discipline, with study skills and independently authored practice.","items":[["jigyasa-college","Learning home","jigyasa/index.html","Bachelor’s degree · Starter learning resources","Bachelor’s degree"],["jigyasa-college","Mathematics & statistics","jigyasa/index.html#mathematics","Foundations · Further study · learning outline","Mathematics & statistics"],["jigyasa-college","Natural sciences","jigyasa/index.html#science","Foundations · Further study · learning outline","Natural sciences"],["jigyasa-college","Computing & data","jigyasa/index.html#computing","Foundations · Further study · learning outline","Computing & data"],["jigyasa-college","Humanities & languages","jigyasa/index.html#humanities","Foundations · Further study · learning outline","Humanities & languages"],["jigyasa-college","Social sciences","jigyasa/index.html#social","Foundations · Further study · learning outline","Social sciences"],["jigyasa-college","Commerce & management","jigyasa/index.html#commerce","Foundations · Further study · learning outline","Commerce & management"],["jigyasa-college","Research & study skills","jigyasa/index.html#research","Foundations · Further study · learning outline","Research & study skills"]]},
+
     {id:'scriptures',app:'sanskriti',label:'Scriptures',title:'Sacred texts & epics',mark:'ॐ',description:'Original Sanskrit texts, with meanings and stories where available.',items:[
-      ['veda','Vedas & Upanishads','sanskriti/veda/veda.html','Four Vedas and the 108 Muktika Upanishads','वेद उपनिषद्'],
-      ['purana','Puranas','sanskriti/purana/purana.html','The eighteen Mahapuranas, organized by chapter','पुराण'],
-      ['kavya','Ramayana','sanskriti/kavya/ramayana.html','Original verses, kāṇḍas and chapters','रामायण'],
-      ['kavya','Mahabharata','sanskriti/kavya/mahabharata.html','Original text, parvas and chapters','महाभारत'],
-      ['kavya','Ramayana stories','sanskriti/kavya/ramayana_stories.html','100 source-based Sanskrit prose stories with Bengali translations','रामकथा'],
-      ['kavya','Mahabharata stories','sanskriti/kavya/mahabharata_stories.html','100 source-based Sanskrit prose stories with Bengali translations','भारतकथा'],
-      ['sanskrit','Gita collection','sanskriti/sanskrit.html#book=bhagvad_gita','Gita texts and available meanings','गीता'],
+      ['veda','Vedas & Upanishads','akshara/veda/veda.html','Four Vedas and the 108 Muktika Upanishads','वेद उपनिषद्'],
+      ['purana','Puranas','akshara/purana/purana.html','The eighteen Mahapuranas, organized by chapter','पुराण'],
+      ['kavya','Ramayana','akshara/kavya/ramayana.html','Original verses, kāṇḍas and chapters','रामायण'],
+      ['kavya','Mahabharata','akshara/kavya/mahabharata.html','Original text, parvas and chapters','महाभारत'],
+      ['kavya','Ramayana stories','akshara/kavya/ramayana_stories.html','100 source-based Sanskrit prose stories with Bengali translations','रामकथा'],
+      ['kavya','Mahabharata stories','akshara/kavya/mahabharata_stories.html','100 source-based Sanskrit prose stories with Bengali translations','भारतकथा'],
+      ['sanskrit','Gita collection','akshara/sanskrit.html#book=bhagvad_gita','Gita texts and available meanings','गीता'],
     ]},
     {id:'sanskrit',app:'sanskriti',label:'Sanskrit',title:'Sanskrit studies',mark:'अ',description:'Language learning, traditional literature and practice.',items:[
-      ['sanskrit','Classical Sanskrit library','sanskriti/sanskrit.html','Browse yoga, Gita, grammar and other classical texts','संस्कृत वाङ्मय'],
-      ['sanskrit','Vyakarana texts','sanskriti/sanskrit.html#book=ashtadhyayi','Aṣṭādhyāyī, Dhātupāṭha, Laghu Siddhānta Kaumudī and Amarakośa','व्याकरण grammar पाणिनि'],
-      ['sanskrit','Vyakarana lessons','sanskriti/vyakarana/vyakarana.html','Sanskrit grammar and practice','व्याकरण grammar'],
-      ['sanskrit','Yoga','sanskriti/sanskrit.html#book=patanjali_yogasutra','Yoga texts','योग'],
-      ['sanskrit','Stotram','sanskriti/sanskrit.html#book=stotram','Sanskrit hymns and devotional verses','स्तोत्र'],
-      ['sanskrit','Manu Smriti','sanskriti/sanskrit.html#book=manu_smriti','Text and available word meanings','मनुस्मृति'],
-      ['sanskrit','Kautilya Arthashastra','sanskriti/sanskrit.html#book=kautilya_artha_shastra_01','Classical treatise on polity and statecraft','अर्थशास्त्र'],
-      ['sanskrit','Brihat Parashara Hora Shastra','sanskriti/sanskrit.html#book=brihat_parashara_hora_shastram','Traditional Sanskrit text','ज्योतिष'],
-      ['sanskrit','Shri Parashurama Kalpasutram','sanskriti/sanskrit.html#book=shri_parashurama_kalpasutram','Traditional Sanskrit text','कल्पसूत्र'],
-      ['sanskrit','Agastya stories','sanskriti/stories/agastya.html','Stories in Sanskrit','अगस्त्य'],
+      ['sanskrit','Classical Sanskrit library','akshara/sanskrit.html','Browse yoga, Gita, grammar and other classical texts','संस्कृत वाङ्मय'],
+      ['sanskrit','Vyakarana texts','akshara/sanskrit.html#book=ashtadhyayi','Aṣṭādhyāyī, Dhātupāṭha, Laghu Siddhānta Kaumudī and Amarakośa','व्याकरण grammar पाणिनि'],
+      ['sanskrit','Vyakarana lessons','akshara/vyakarana/vyakarana.html','Sanskrit grammar and practice','व्याकरण grammar'],
+      ['sanskrit','Yoga','akshara/sanskrit.html#book=patanjali_yogasutra','Yoga texts','योग'],
+      ['sanskrit','Stotram','akshara/sanskrit.html#book=stotram','Sanskrit hymns and devotional verses','स्तोत्र'],
+      ['sanskrit','Manu Smriti','akshara/sanskrit.html#book=manu_smriti','Text and available word meanings','मनुस्मृति'],
+      ['sanskrit','Kautilya Arthashastra','akshara/sanskrit.html#book=kautilya_artha_shastra_01','Classical treatise on polity and statecraft','अर्थशास्त्र'],
+      ['sanskrit','Brihat Parashara Hora Shastra','akshara/sanskrit.html#book=brihat_parashara_hora_shastram','Traditional Sanskrit text','ज्योतिष'],
+      ['sanskrit','Shri Parashurama Kalpasutram','akshara/sanskrit.html#book=shri_parashurama_kalpasutram','Traditional Sanskrit text','कल्पसूत्र'],
+      ['sanskrit','Agastya stories','akshara/stories/agastya.html','Stories in Sanskrit','अगस्त्य'],
     ]},
-    {id:'literature',app:'akshar',label:'Bengali',title:'Bengali literature',mark:'অ',description:'A Bengali reading library, with bilingual stories.',items:[
-      ['akshar','বাংলা লেখক ও রচনা','akshar/authors.html','Featured Bengali authors and selected works','বাংলা সাহিত্য বঙ্কিম শরৎচন্দ্র বিভূতিভূষণ সুকুমার'],
-      ['akshar','Rabindranath Tagore','akshar/rabindranath.html','Poems, songs, stories, novels, plays and essays','রবীন্দ্রনাথ ঠাকুর রবীন্দ্র পাঠাগার'],
-      ['akshar','সমকালীন বাংলা গল্প','akshar/modern.html','Contemporary Bengali fiction and published reading links','আধুনিক দেবারতি অভীক স্মরণজিৎ সায়ক'],
-      ['akshar','Bengali & Sanskrit stories','akshar/bengali_stories.html','Bengali stories with Sanskrit translations','বাংলা গল্প संस्कृत'],
+    {id:'literature',app:'sanskriti',label:'Bengali',title:'Bengali literature',mark:'স',description:'A Bengali reading library, with bilingual stories.',items:[
+      ['akshar','বাংলা পাঠাগার','akshara/bengali/index.html','Featured Bengali writers and original works','বাংলা সাহিত্য'],
+      ['akshar','বাংলা লেখক ও রচনা','akshara/bengali/authors.html','Featured Bengali authors and selected works','বাংলা সাহিত্য বঙ্কিম শরৎচন্দ্র বিভূতিভূষণ সুকুমার'],
+      ['akshar','Rabindranath Tagore','akshara/bengali/rabindranath.html','Poems, songs, stories, novels, plays and essays','রবীন্দ্রনাথ ঠাকুর রবীন্দ্র পাঠাগার'],
+      ['akshar','সমকালীন বাংলা গল্প','akshara/bengali/modern.html','Contemporary Bengali fiction and published reading links','আধুনিক দেবারতি অভীক স্মরণজিৎ সায়ক'],
+      ['akshar','Bengali & Sanskrit stories','akshara/bengali/bengali_stories.html','Bengali stories with Sanskrit translations','বাংলা গল্প संस्कृत'],
     ]},
-    {id:'neet',app:'medha',label:'NEET',title:'NEET preparation',mark:'मे',description:'NCERT textbook extracts and chapter-wise practice.',items:[
-      ['tests','Biology','medha/tests/biology-mcq.html','NCERT Biology concepts and section-wise MCQ exercises','NCERT biology botany physiology ecology'],
-      ['tests','বাংলা PYQ','medha/tests/biology-mcq.html?mode=pyq&lang=bn','NEET Biology previous-year questions in Bengali, organised by examination','NEET Bengali বাংলা বিগত বছরের প্রশ্ন biology PYQ'],
-      ['notes','NCERT-Extract','medha/notes/ncert-extract.html','Full chapter notes organized by topic; diagrams and section exercises','NCERT chemistry biology'],
-      ['tests','QBank','medha/tests/qbank.html','Chemistry, physics and integrated Biology practice','NEET quiz questions test'],
+    {id:'neet',app:'medha',label:'NEET',title:'NEET preparation',mark:'प्र',description:'Classes 11–12: NCERT textbook extracts and NEET chapter-wise practice.',items:[
+      ['tests','Biology','prajna/tests/biology-mcq.html','NCERT Biology concepts and section-wise MCQ exercises','NCERT biology botany physiology ecology'],
+      ['tests','বাংলা PYQ','prajna/tests/biology-mcq.html?mode=pyq&lang=bn','NEET Biology previous-year questions in Bengali, organised by examination','NEET Bengali বাংলা বিগত বছরের প্রশ্ন biology PYQ'],
+      ['notes','NCERT-Extract','prajna/notes/ncert-extract.html','Chapter notes organized by topic; diagrams and section exercises','NCERT chemistry biology physics'],
+      ['tests','QBank','prajna/tests/qbank.html','Chemistry, physics and integrated Biology practice','NEET quiz questions test'],
     ]},
     {id:'music',app:'swara',label:'Music',title:'Music catalogue',mark:'♫',description:'Browse Bengali and Hindi songs offline; listening links need internet.',items:[
       ['swara','Featured Bengali artists','swara/index.html#featured','Subhamita, Shreya and Srikanta albums and songs','বাংলা শুভমিতা শ্রেয়া শ্রীকান্ত'],
       ['swara','Song catalogue','swara/index.html#catalogue','Artists, albums, movies and original release years','music গান Hindi Bengali artist songs'],
+      ['swara','Saved playlists','swara/index.html#playlists','Bhagavad Gita recordings in Hindi and Bengali; individual video links','गीता গীতা audio playlists'],
       ['swara','Devotional music','swara/index.html#devotional','Saved links to devotional songs and chants','mantra devotional'],
     ]}
   ];
@@ -94,13 +103,13 @@
     // Subjects are direct destinations in the installed NEET app.
     if(packagedApp==='medha'){
       const items=[];
-      if(included===null||included.includes('notes'))items.push(['notes','NCERT notes','medha/notes/ncert-extract.html']);
+      if(included===null||included.includes('notes'))items.push(['notes','NCERT notes','prajna/notes/ncert-extract.html']);
       if(included===null||included.includes('tests'))items.push(
-        ['tests','Biology','medha/tests/biology-mcq.html'],
-        ['tests','Chemistry','medha/tests/chemistry-mcq.html'],
-        ['tests','Physics','medha/tests/physics-mcq.html'],
-        ['tests','বাংলা PYQ','medha/tests/biology-mcq.html?mode=pyq&lang=bn'],
-        ['tests','QBank','medha/tests/qbank.html']);
+        ['tests','Biology','prajna/tests/biology-mcq.html'],
+        ['tests','Chemistry','prajna/tests/chemistry-mcq.html'],
+        ['tests','Physics','prajna/tests/physics-mcq.html'],
+        ['tests','বাংলা PYQ','prajna/tests/biology-mcq.html?mode=pyq&lang=bn'],
+        ['tests','QBank','prajna/tests/qbank.html']);
       groupsForApp=[{title:'NEET',items}];
     }
     for(const g of groupsForApp){
@@ -131,9 +140,9 @@
   else if(mount){
     const header=el('header',null,'site-header');
     const brand=link(null,'index.html','site-brand');
-    brand.setAttribute('aria-label','Sanskriti library homepage');
+    brand.setAttribute('aria-label','Library homepage');
     const om=el('span','ॐ','site-brand-mark');om.setAttribute('aria-hidden','true');
-    brand.append(om,el('span','Sanskriti','site-brand-name'));header.append(brand);
+    brand.append(om,el('span','Library','site-brand-name'));header.append(brand);
     const nav=el('nav',null,'site-nav');nav.id='site-navigation';nav.setAttribute('aria-label','Main navigation');
     const list=el('ul');nav.append(list);
     for(const [id,info] of Object.entries(apps)){
@@ -159,7 +168,7 @@
   const sections=[];
   const homeGroups = selectedHome ? catalog.filter(g=>g.app===selectedHome) : Object.entries(apps).map(([id,info])=>{
     const parts=catalog.filter(g=>g.app===id);
-    const desc={medha:'NCERT notes and NEET question bank.',swara:'Bengali and Hindi songs, with external listening links.',sanskriti:'Vedas, Puranas, epics and Sanskrit literature.',akshar:'Tagore, modern Bengali fiction and bilingual stories.'}[id];
+    const desc=info.description;
     return {id,app:id,label:info.name,title:info.name,mark:info.mark,description:desc,entry:info.entry,items:parts.flatMap(g=>g.items)};
   }).filter(g=>g.items.length);
   for(const g of homeGroups){
