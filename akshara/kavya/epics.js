@@ -4,6 +4,7 @@
  const drawer=window.SiteReaderUI?.initSidebar(sidebar,menu);
  const relatedBox=document.getElementById('related-box'),relatedTitle=document.getElementById('related-title'),relatedLinks=document.getElementById('related-links');
  if(!drawer)menu.addEventListener('click',()=>{const open=sidebar.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
+ const pagination=document.getElementById('epics-pagination'), previous=document.getElementById('epics-previous'), next=document.getElementById('epics-next');
  const leafMap=new Map(), paths=new Map(), cache=new Map(), opened=new Set();
  let index, active='', sequence=0;
  const make=(tag,cls,text)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(text!=null)x.textContent=text;return x};
@@ -48,6 +49,20 @@
   for(const n of index.roots){const el=render(n);if(el)fragment.append(el)}
   if(!fragment.childNodes.length)fragment.append(make('p','nav-status','কোনো পাঠ পাওয়া যায়নি।'));
   nav.replaceChildren(fragment);
+ }
+ function renderPagination(){
+  const path=paths.get(active);
+  const collection=path?.[1];
+  if(!collection){pagination.hidden=true;return}
+  const ids=[];
+  function collect(n){if(n.children)n.children.forEach(collect);else ids.push(n.id)}
+  collect(collection);
+  const i=ids.indexOf(active);
+  function link(el,id,action){
+   if(id){el.href='#'+encodeURIComponent(id);el.removeAttribute('aria-disabled');el.removeAttribute('tabindex');el.title=leafMap.get(id).title;el.setAttribute('aria-label',action+': '+leafMap.get(id).title)}
+   else{el.removeAttribute('href');el.setAttribute('aria-disabled','true');el.tabIndex=-1;el.removeAttribute('title');el.setAttribute('aria-label',action+' reading unavailable')}
+  }
+  link(previous,ids[i-1],'Previous');link(next,ids[i+1],'Next');pagination.hidden=false;
  }
  function renderRelated(){
   const node=leafMap.get(active), refs=node?.source_refs||[];
@@ -113,7 +128,7 @@
   const serial=++sequence; if(active!==id)opened.clear();active=id;
   const path=paths.get(id);for(const p of path.slice(0,-1))opened.add(p.id);
   const labels=path.map(n=>n.title);heading.textContent=[labels[0],...labels.slice(2)].join(' · ');heading.lang=lang(labels[labels.length-1]);renderTree();renderRelated();
-  reading.replaceChildren(make('p','status','পাঠ আসছে…'));reading.setAttribute('aria-busy','true');
+  pagination.hidden=true;reading.replaceChildren(make('p','status','পাঠ আসছে…'));reading.setAttribute('aria-busy','true');
   try {
    const g=await group(id), entries=await Promise.all(g.entries.map(resolve));
    if(serial!==sequence)return;
@@ -130,7 +145,7 @@
     fragment.append(item);
    }
    if(g.meanings){const overview=make('div','section-meaning');addMeanings(overview,g.meanings);if(overview.childNodes.length)fragment.append(overview)}
-   reading.replaceChildren(fragment);reading.dataset.current=id;reading.setAttribute('aria-busy','false');window.scrollTo(0,0);
+   reading.replaceChildren(fragment);reading.dataset.current=id;reading.setAttribute('aria-busy','false');renderPagination();window.scrollTo(0,0);
    if(focus)heading.focus({preventScroll:true});
    const v=currentVerse();
    if(v&&/^\d+$/.test(v)){

@@ -28,6 +28,7 @@
     {id:'scriptures',app:'sanskriti',label:'Scriptures',title:'Sacred texts & epics',mark:'ॐ',description:'Original Sanskrit texts, with meanings and stories where available.',items:[
       ['veda','Vedas & Upanishads','akshara/veda/veda.html','Four Vedas and the 108 Muktika Upanishads','वेद उपनिषद्'],
       ['purana','Puranas','akshara/purana/purana.html','The eighteen Mahapuranas, organized by chapter','पुराण'],
+      ['purana','श्रीमद्भागवतम् · सरलकथाः','akshara/purana/bhagavata-stories.html','Simple Sanskrit retellings with Bengali meanings','Bhagavata Purana ভাগবত सरलकथाः'],
       ['kavya','Ramayana','akshara/kavya/ramayana.html','Original verses, kāṇḍas and chapters','रामायण'],
       ['kavya','Mahabharata','akshara/kavya/mahabharata.html','Original text, parvas and chapters','महाभारत'],
       ['kavya','Ramayana stories','akshara/kavya/ramayana_stories.html','100 source-based Sanskrit prose stories with Bengali translations','रामकथा'],
@@ -57,6 +58,7 @@
       ['tests','Biology','prajna/tests/biology-mcq.html','NCERT Biology concepts and section-wise MCQ exercises','NCERT biology botany physiology ecology'],
       ['tests','বাংলা PYQ','prajna/tests/biology-mcq.html?mode=pyq&lang=bn','NEET Biology previous-year questions in Bengali, organised by examination','NEET Bengali বাংলা বিগত বছরের প্রশ্ন biology PYQ'],
       ['notes','NCERT-Extract','prajna/notes/ncert-extract.html','Chapter notes organized by topic; diagrams and section exercises','NCERT chemistry biology physics'],
+      ['notes','Physics cheatsheets','prajna/notes/physics-cheatsheets.html','Final revision: formulae, diagrams and concise notes','Physics final revision handwritten formulas cheatsheets'],
       ['tests','QBank','prajna/tests/qbank.html','Chemistry, physics and integrated Biology practice','NEET quiz questions test'],
     ]},
     {id:'music',app:'swara',label:'Music',title:'Music catalogue',mark:'♫',description:'Browse Bengali and Hindi songs offline; listening links need internet.',items:[
@@ -103,7 +105,7 @@
     // Subjects are direct destinations in the installed NEET app.
     if(packagedApp==='medha'){
       const items=[];
-      if(included===null||included.includes('notes'))items.push(['notes','NCERT notes','prajna/notes/ncert-extract.html']);
+      if(included===null||included.includes('notes'))items.push(['notes','NCERT notes','prajna/notes/ncert-extract.html'],['notes','Physics cheatsheets','prajna/notes/physics-cheatsheets.html']);
       if(included===null||included.includes('tests'))items.push(
         ['tests','Biology','prajna/tests/biology-mcq.html'],
         ['tests','Chemistry','prajna/tests/chemistry-mcq.html'],
@@ -165,6 +167,8 @@
   const library=document.querySelector('[data-site-library]');
   if(!library)return;
   const search=document.querySelector('#library-search'),status=document.querySelector('#library-status');
+  const revisionHighlight=document.querySelector('#final-revision-highlight');
+  if(revisionHighlight){const sync=()=>{revisionHighlight.hidden=(included!==null&&!included.includes('notes'))||!!search?.value.trim()};search?.addEventListener('input',sync);document.addEventListener('keydown',e=>{if(e.key==='Escape')requestAnimationFrame(sync)});sync()}
   const sections=[];
   const homeGroups = selectedHome ? catalog.filter(g=>g.app===selectedHome) : Object.entries(apps).map(([id,info])=>{
     const parts=catalog.filter(g=>g.app===id);

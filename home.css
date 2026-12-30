@@ -83,3 +83,11 @@ body.home-page{margin:0;min-height:100vh;background:var(--site-bg)}
 .app-launcher:not(.not-found-main .app-launcher) {grid-template-columns:repeat(auto-fit,minmax(116px,1fr))}
 @media(max-width:600px){.app-launcher:not(.not-found-main .app-launcher){grid-template-columns:repeat(2,minmax(0,1fr))}}
 #smriti .library-mark,#medha-school .library-mark,#jigyasa .library-mark{background:var(--md-secondary-container);color:var(--md-on-secondary-container)}
+
+/* Prajna's dedicated homepage entry, also usable in installed app. */
+.prajna-cheat-highlight{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:1rem;border-radius:1.25rem;background:var(--md-tertiary-container);color:var(--md-on-tertiary-container);padding:1.15rem 1.3rem;margin:0 0 1rem}
+.prajna-cheat-mark{display:grid;place-items:center;width:3.35rem;height:3.35rem;border-radius:1rem;background:var(--md-surface-container-lowest);color:var(--md-primary);font-size:2rem;font-weight:650}
+.prajna-cheat-highlight h2{font-size:1.4rem;margin:.1rem 0;line-height:1.25}.prajna-cheat-highlight p{margin:.22rem 0;line-height:1.45;font-size:.9rem}.prajna-cheat-highlight .cheat-kicker{font-size:.73rem;font-weight:700;letter-spacing:.06em}
+.prajna-cheat-highlight a{display:inline-flex;justify-content:center;align-items:center;gap:.45rem;min-height:44px;padding:.65rem 1rem;background:var(--md-primary);color:var(--md-on-primary);border-radius:999px;text-decoration:none;font-weight:650;font-size:.9rem}.prajna-cheat-highlight a:is(:hover,:focus-visible){outline:2px solid var(--md-on-tertiary-container);outline-offset:2px}
+.prajna-cheat-highlight[hidden]{display:none}
+@media(max-width:650px){.prajna-cheat-highlight{grid-template-columns:auto minmax(0,1fr);gap:.75rem;padding:1rem}.prajna-cheat-highlight a{grid-column:1/-1;justify-self:start}}

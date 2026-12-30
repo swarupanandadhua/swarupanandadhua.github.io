@@ -1,0 +1,99 @@
+.physics-cheat-reader{--reader-sidebar-width:260px;--reader-main-padding:clamp(1.1rem,3.2vw,2.7rem);--reader-main-max:1120px}
+.cheat-sidebar h2{font-size:1.2rem;line-height:1.3;margin:.5rem 0;color:var(--site-text)}
+#cheat-nav{display:grid;gap:.35rem}
+#cheat-nav a{display:flex;align-items:center;min-height:44px;border-radius:1rem;padding:.55rem .85rem;color:var(--site-text);text-decoration:none;font-weight:600}
+#cheat-nav a:is(:hover,:focus-visible,[aria-current]){background:var(--md-secondary-container);color:var(--md-on-secondary-container)}
+.cheat-main{min-width:0}
+.cheat-heading{background:var(--md-primary-container);color:var(--md-on-primary-container);border-radius:1.5rem;padding:clamp(1rem,2vw,1.8rem);margin:0 0 1rem}
+.cheat-kicker{font-size:.74rem;letter-spacing:.08em;font-weight:700}.cheat-heading h1{margin:.3rem 0;font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.2}.cheat-heading p{margin:.3rem 0 0}
+.cheat-topic{min-width:0;scroll-margin-top:calc(var(--site-header-height,60px) + 1rem);border:1px solid var(--md-outline-variant);border-radius:1.3rem;background:var(--md-surface-container-lowest);padding:clamp(.95rem,2.4vw,1.65rem);margin:0 0 1.1rem;line-height:1.65;color:var(--site-text);overflow-wrap:anywhere}
+.cheat-topic h2{margin:0 0 .8rem;font-size:1.5rem;color:var(--md-primary);line-height:1.3}
+.cheat-topic h3{font-size:1.1rem;line-height:1.35;margin:1rem 0 .4rem;border-bottom:1px solid var(--md-outline-variant);padding-bottom:.3rem}
+.cheat-topic p{margin:.35rem 0}.cheat-topic ul,.cheat-topic ol{padding-inline-start:1.25rem;margin:.35rem 0}.cheat-topic li{margin:.25rem 0}
+.cheat-topic .formula,.cheat-topic .eq,.cheat-topic .formula-box,.cheat-topic .equation{display:block;border-radius:.7rem;padding:.55rem .8rem;margin:.55rem 0;background:var(--md-primary-container);color:var(--md-on-primary-container);font-size:1.05rem;font-weight:600;overflow-wrap:anywhere}
+.cheat-topic figure{margin:.75rem 0;padding:.5rem;border-radius:.9rem;background:var(--md-surface-container-low);min-width:0}
+.cheat-topic svg{display:block;max-width:100%;height:auto;margin:auto;overflow:visible}
+.cheat-topic figcaption{font-size:.85rem;text-align:center;color:var(--site-muted);margin-top:.3rem}
+.cheat-topic table{border-collapse:collapse;max-width:100%;width:100%;font-size:.95rem;margin:.7rem 0}
+.cheat-topic th,.cheat-topic td{border:1px solid var(--md-outline-variant);padding:.45rem .6rem;vertical-align:top;text-align:left;overflow-wrap:anywhere}.cheat-topic th{background:var(--md-secondary-container);color:var(--md-on-secondary-container)}
+.cheat-topic .source-note,.cheat-topic .uncertain{font-size:.85rem;background:var(--md-tertiary-container);color:var(--md-on-tertiary-container);border-radius:.6rem;padding:.6rem .8rem}
+.cheat-topic .grid,.cheat-topic .cheat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+@media(max-width:700px){.cheat-topic .grid,.cheat-topic .cheat-grid{grid-template-columns:1fr}.cheat-topic table{font-size:.87rem}.cheat-topic th,.cheat-topic td{padding:.35rem}.cheat-topic .formula,.cheat-topic .eq,.cheat-topic .equation{font-size:.98rem}}
+@media print{.reader-sidebar,.reader-menu-button,.site-header,[data-site-header]{display:none!important}.cheat-main{margin:0!important;width:100%!important;padding:0!important}.cheat-topic{border:1px solid #bbb;box-shadow:none}.cheat-topic figure,.cheat-topic table{break-inside:avoid}.cheat-heading{background:white}}
+
+/* Render vector arrows independently of platform combining-mark fonts. */
+.cheat-vector{position:relative;display:inline-block;font-style:italic;font-weight:600;padding-top:.12em;line-height:1}
+.cheat-vector::before{content:"→";position:absolute;top:-.53em;left:50%;transform:translateX(-50%);font-size:.7em;line-height:1;letter-spacing:0;font-style:normal}
+@media(max-width:700px){.cheat-topic th,.cheat-topic td{overflow-wrap:normal;word-break:normal}.cheat-topic table:has(tr>:nth-child(4)){display:block;overflow-x:auto;overscroll-behavior-inline:contain}.cheat-topic table:has(tr>:nth-child(4)) :is(th,td){min-width:88px}}
+
+/* Topic hierarchy and one-column on-screen reading. */
+.cheat-group-title{font-size:1.05rem;padding:.52rem .8rem;margin:1.2rem 0 .65rem;border-radius:.55rem;background:var(--md-secondary-container);color:var(--md-on-secondary-container);line-height:1.25;font-weight:750;letter-spacing:.015em}
+.cheat-nav-group{font-size:.76rem;line-height:1.2;font-weight:750;text-transform:uppercase;letter-spacing:.025em;padding:.7rem .8rem .1rem;color:var(--site-muted)}
+.cheat-print{margin:.65rem 0 0;background:var(--md-primary);color:var(--md-on-primary);border:0;border-radius:1.2rem;padding:.55rem .9rem;min-height:44px;font:inherit;font-size:.91rem;font-weight:650;cursor:pointer}
+
+/* Compact two-column A4 print only. No large cards, unused margins, or page-sized
+   section blocks. Keep diagrams and equations together but allow topics to flow. */
+@page {size:A4 portrait; margin:7mm 7mm 8mm}
+@media print{
+  html,body.physics-cheat-reader{margin:0!important;padding:0!important;background:#fff!important;color:#111!important; min-width:0!important;width:auto!important;min-height:0!important}
+  .reader-sidebar,.reader-menu-button,.site-header,[data-site-header],.cheat-print,.reader-floating-toggle,.reader-sidebar-toggle,[class*="reader-overlay"]{display:none!important}
+  body.physics-cheat-reader .cheat-main{display:block!important;position:static!important;margin:0!important;padding:0!important;width:auto!important;max-width:none!important;min-width:0!important;height:auto!important;background:#fff!important;column-count:2;column-gap:5mm;column-rule:.3pt solid #aaa;column-fill:balance;font-size:9pt;line-height:1.19;color:#111}
+  .cheat-heading{column-span:all!important;display:block!important;margin:0 0 1.8mm!important;padding:0 0 1mm!important;border:0!important;border-bottom:.8pt solid #444!important;border-radius:0!important;background:#fff!important;color:#111!important}
+  .cheat-heading h1{font-size:15pt;line-height:1.05;margin:.4mm 0}
+  .cheat-heading p{font-size:8pt;line-height:1.05;margin:.3mm 0}
+  .cheat-kicker{font-size:7pt;letter-spacing:.04em;color:#222}
+  .cheat-group{display:contents}
+  .cheat-group-title{break-after:avoid;break-inside:avoid;box-decoration-break:clone;border:0;border-bottom:.8pt solid #333!important;background:#efefef!important;color:#111!important;font-size:10.5pt;line-height:1.1;margin:1.5mm 0 .65mm;padding:.7mm .6mm;border-radius:0!important}
+  .cheat-topic{display:block!important;margin:0 0 1mm!important;padding:0!important;border:0!important;background:white!important;box-shadow:none!important;border-radius:0!important;break-inside:auto!important;font-size:9pt!important;line-height:1.19;color:#111!important;overflow:visible!important}
+  .cheat-topic h2{font-size:11pt;color:#111;line-height:1.12;margin:1mm 0 .55mm;break-after:avoid}
+  .cheat-topic h3{font-size:9.5pt;line-height:1.15;margin:1mm 0 .45mm;border-bottom:.35pt solid #aaa;padding-bottom:.2mm;break-after:avoid}
+  .cheat-topic p,.cheat-topic li{margin:.45mm 0;line-height:1.19;orphans:2;widows:2}
+  .cheat-topic li{break-inside:avoid}.cheat-topic ul,.cheat-topic ol{margin:.35mm 0;padding-inline-start:3.6mm}
+  .cheat-topic .formula,.cheat-topic .eq,.cheat-topic .formula-box,.cheat-topic .equation{background:#fff!important;color:#111!important;border:0!important;border-left:.9pt solid #777!important;border-radius:0!important;font-size:9.1pt!important;margin:.5mm 0!important;padding:.35mm .7mm!important;line-height:1.17;break-inside:avoid}
+  .cheat-topic figure{margin:.4mm 0!important;padding:0!important;border:0!important;border-radius:0!important;background:white!important;break-inside:avoid}
+  .cheat-topic svg{display:block;overflow:visible!important;max-width:100%!important;width:auto!important;height:auto!important;max-height:34mm!important;margin:.5mm auto!important;break-inside:avoid;page-break-inside:avoid}
+  .cheat-topic figcaption{font-size:8pt;line-height:1.12;margin:0}
+  .cheat-topic table{display:table!important;border-collapse:collapse;max-width:100%;width:100%;font-size:8pt;margin:.5mm 0;break-inside:avoid}
+  .cheat-topic th,.cheat-topic td{border:.4pt solid #777!important;padding:.4mm .5mm;line-height:1.14;min-width:0!important;overflow-wrap:anywhere!important}
+  .cheat-topic th{background:#eee!important;color:#111!important}
+  .cheat-topic .source-note,.cheat-topic .uncertain{font-size:7.8pt;background:#fff!important;color:#333!important;border-left:.7pt solid #666;padding:.5mm .7mm;margin:.55mm 0;border-radius:0;break-inside:avoid;line-height:1.12}
+  .cheat-topic .grid,.cheat-topic .cheat-grid{display:block;gap:0}.cheat-topic .grid>*,.cheat-topic .cheat-grid>*{min-width:0}
+  .cheat-topic a{color:#111!important;text-decoration:underline}
+}
+@page {size:A4 portrait; margin:6mm 6mm 7mm}
+@media print{
+ body.physics-cheat-reader .cheat-main{column-gap:4mm;font-size:8.8pt;line-height:1.15}
+ .cheat-topic{font-size:8.8pt!important;line-height:1.15}
+ .cheat-topic p,.cheat-topic li{margin:.35mm 0;line-height:1.15}
+ .cheat-topic svg{max-height:25mm!important;margin:.25mm auto!important}
+ .cheat-topic h2{margin:.7mm 0 .4mm}
+ .cheat-topic h3{margin:.75mm 0 .35mm}
+ .cheat-topic .formula,.cheat-topic .eq,.cheat-topic .equation{padding:.25mm .55mm!important;margin:.35mm 0!important;font-size:8.8pt!important;line-height:1.14}
+}
+
+/* Native MathML compiled offline from LaTeX, without a downloaded JS renderer. */
+.cheat-topic math{font-size:1.03em;math-style:normal;vertical-align:middle;max-width:100%;color:inherit}
+.cheat-topic math mfrac{math-style:normal}
+@media print{
+ .cheat-topic math{font-size:1em;math-style:normal}
+ .cheat-topic .formula:has(math){padding:.3mm .55mm!important}
+}
+@media print{
+ .cheat-topic svg{max-height:22mm!important;margin:.18mm auto!important}
+ .cheat-topic math{font-size:1.05em;math-style:normal}
+ .cheat-topic .formula:has(math){padding:.20mm .55mm!important;margin:.25mm 0!important}
+}
+@media print{
+ .cheat-topic svg[data-print-size="simple"]{max-height:16mm!important}
+ .cheat-topic svg:not([data-print-size="simple"]){max-height:24mm!important}
+}
+@media print{
+ body.physics-cheat-reader .cheat-main{column-fill:auto!important}
+ .cheat-heading{column-span:none!important;break-after:avoid}
+}
+@page {size:A4 portrait; margin:6mm}
+@media print{
+ .cheat-topic p,.cheat-topic li{margin:.22mm 0;line-height:1.13}
+ .cheat-topic .formula:has(math){margin:.16mm 0!important}
+ .cheat-topic{margin-bottom:.7mm!important}
+}

@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "date": "2026-12-30",
-  "version": "1.4",
-  "versionCode": 5,
+  "version": "1.5",
+  "versionCode": 6,
   "apps": [
     {
       "id": "medha",
@@ -11,14 +11,68 @@
         {
           "platform": "Android",
           "filename": "Prajna.apk",
-          "bytes": 27820060,
-          "sha256": "8cf1b0091f5cd894d832c48a9603e346435bfe0cafac5e0f1d5d30bf8b5453a4"
+          "bytes": 28004647,
+          "sha256": "bd40267d20a06ef92b61759d0fc710959a4afac56f187ebc2422e74d34f5c57c"
         },
         {
           "platform": "macOS",
           "filename": "Prajna.dmg",
-          "bytes": 38716561,
-          "sha256": "58589e45f8453c6e2ba6c95adf6cc5b4997514502f6926025051cea88279e252"
+          "bytes": 33590060,
+          "sha256": "105234f2f7596c427b0417e75fc4023cfcd0ef5460e363a9a3d2cecf624a2be5"
+        },
+        {
+          "platform": "Windows",
+          "filename": "Prajna.exe",
+          "bytes": 34709957,
+          "sha256": "e27cb6d9de8a46771f6c7eafe3e5f7f6f7f6c40154e0aa2d11828ef42af1491d"
+        }
+      ]
+    },
+    {
+      "id": "swara",
+      "name": "Swara",
+      "files": [
+        {
+          "platform": "Android",
+          "filename": "Swara.apk",
+          "bytes": 170026,
+          "sha256": "84fbfea6608954c46a12c61bfb37a42acc27c0679ccd684d6dab9a8161c9a6b1"
+        },
+        {
+          "platform": "macOS",
+          "filename": "Swara.dmg",
+          "bytes": 6036035,
+          "sha256": "9a4ce9039ebff45f89dc9176c8208c730907251ee7bb8658747f98f9ea07b656"
+        },
+        {
+          "platform": "Windows",
+          "filename": "Swara.exe",
+          "bytes": 7084874,
+          "sha256": "e65650b736d30e0eb9bc43964d1bbd78cafe83491109b9fac89b8a4cde9eb9d8"
+        }
+      ]
+    },
+    {
+      "id": "sanskriti",
+      "name": "Akshara",
+      "files": [
+        {
+          "platform": "Android",
+          "filename": "Akshara.apk",
+          "bytes": 87654776,
+          "sha256": "ac165121a7a5db552a4490b801ab7c67bdd8b11d405fc3669b2faad0c10a7212"
+        },
+        {
+          "platform": "macOS",
+          "filename": "Akshara.dmg",
+          "bytes": 86828203,
+          "sha256": "518a26f89b5986ff020acd20b5abba14a0c611993b0c73d22e58d4991a789c4d"
+        },
+        {
+          "platform": "Windows",
+          "filename": "Akshara.exe",
+          "bytes": 86293139,
+          "sha256": "ebea7f1fae0a98316425797aec67c1106563e7cbe81fcb614b17a9e45229ad0d"
         }
       ]
     }

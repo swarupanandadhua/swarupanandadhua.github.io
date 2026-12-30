@@ -1,0 +1,12 @@
+.bhagavata-reader .purana-sidebar h2{line-height:1.4;font-size:1.3rem;color:var(--site-text)}
+.bhagavata-reader #story-search{width:100%;min-height:44px;border-radius:1.5rem;border:1px solid var(--site-border);background:var(--site-surface);color:var(--site-text);padding:.6rem .9rem;font:inherit}
+.bhagavata-all-source,.bhagavata-source-links a,.bhagavata-pagination a{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:.65rem .9rem;border-radius:999px;color:var(--md-on-secondary-container,#183e31);background:var(--md-secondary-container,#d8e8df);text-decoration:none;font-weight:650;line-height:1.35;overflow-wrap:anywhere}
+.bhagavata-all-source{align-self:flex-start}
+.bhagavata-reader .bhagavata-intro{font-size:.88rem;margin:0 0 .5rem;color:var(--md-on-surface-variant,#53615b)}
+.bhagavata-source-links{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem;margin-top:1.1rem}
+.bhagavata-source-links h2{width:100%;font-size:1rem;margin:0 0 .15rem;color:var(--site-text)}
+.bhagavata-pagination{display:flex;justify-content:space-between;gap:.6rem;margin:1.4rem 0 0}
+.bhagavata-pagination [aria-disabled=true]{opacity:.42;pointer-events:none}
+.bhagavata-pagination[hidden],.bhagavata-source-links[hidden]{display:none}
+.bhagavata-reader .chapter-list a{font-size:1rem;line-height:1.55}
+.bhagavata-reader .bhagavata-source-links a:is(:hover,:focus-visible),.bhagavata-reader .bhagavata-pagination a:is(:hover,:focus-visible){outline:2px solid currentColor;outline-offset:2px}

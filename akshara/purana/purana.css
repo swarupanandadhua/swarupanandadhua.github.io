@@ -56,3 +56,10 @@ body.purana-reader{margin:0;--reader-sidebar-width:290px;--reader-main-max:1440p
 .section-node:not(.part-node)>summary{cursor:pointer;font-weight:700;padding:.52rem .3rem;color:inherit}
 .subpart-list{margin-left:.55rem;padding-left:.4rem;border-left:1px solid rgba(120,145,175,.45)}
 .section-node.current-node>summary{font-weight:750}
+
+/* Bhagavata story gateway and reverse links to independently written retellings. */
+.bhagavata-story-gateway{margin:.35rem auto;width:calc(100% - 1rem);font-weight:650;text-align:center;background:var(--md-secondary-container,#d8e8df);color:var(--md-on-secondary-container,#183e31)}
+.bhagavata-related-stories{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;padding:.85rem 1rem;border:1px solid var(--site-border);border-radius:var(--site-radius);background:var(--md-sys-color-surface-container-low,#edf3ee)}
+.bhagavata-related-stories h2{width:100%;font-size:1rem;margin:0;color:var(--site-text)}
+.bhagavata-related-stories a{display:inline-flex;padding:.5rem .75rem;min-height:44px;align-items:center;border-radius:999px;background:var(--md-secondary-container,#d8e8df);color:var(--md-on-secondary-container,#183e31);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.bhagavata-related-stories a:is(:hover,:focus-visible){outline:2px solid currentColor;outline-offset:2px}

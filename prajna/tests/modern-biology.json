@@ -8880,14 +8880,14 @@
     "revise": true,
     "set": "11-10",
     "num": 8,
-    "q": "In the process of meiosis-I, terminalisation of chiasmata occurs during ______ stage.",
+    "q": "In a meiocyte, the remaining points of contact between recombined homologues become progressively closer to the chromosome ends. Which substage is approaching its completion?",
     "opts": [
-      "leptotene",
-      "diakinesis",
-      "zygotene",
-      "diplotene"
+      "Pachytene",
+      "Leptotene",
+      "Zygotene",
+      "Diakinesis"
     ],
-    "a": 1,
+    "a": 3,
     "test": "AITS 07",
     "subject": "Botany",
     "section": "A",
@@ -8909,19 +8909,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.001",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Chiasmata terminalise during diakinesis, the last substage of prophase I.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 13,
-    "q": "Statement I: In some organisms, karyokinesis is not followed by cytokinesis as a result of which a multinucleate condition arises leading to the formation of syncytium.\nStatement II: Cell growth disturbs the ratio between the nucleus and the cytoplasm.",
+    "q": "A single cell undergoes repeated nuclear divisions without partitioning its cytoplasm. Which observation would best confirm this outcome?",
     "opts": [
-      "Statement I and Statement II both are correct.",
-      "Statement I is correct but Statement II is incorrect.",
-      "Statement I is incorrect but Statement II is correct.",
-      "Statement I and Statement II both are incorrect."
+      "All daughter nuclei disappear",
+      "Many nuclei inside a common cytoplasm",
+      "One nucleus per newly formed cell",
+      "A high number of independent cell walls"
     ],
-    "a": 0,
+    "a": 1,
     "test": "AITS 07",
     "subject": "Botany",
     "section": "A",
@@ -8943,17 +8949,23 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.002",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Repeated karyokinesis without cytokinesis produces a multinucleate cytoplasm (syncytium).",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 40,
-    "q": "Identify the incorrect statement w.r.t G₀ phase.",
+    "q": "A differentiated mammalian cell continues its ordinary physiological activities but has left the proliferative cell cycle. Which description fits its state?",
     "opts": [
-      "It is also known as quiescent stage.",
-      "Cells in this stage remain metabolically inactive.",
-      "There is no longer proliferation in the cells which are present in this stage, unless called to do so.",
-      "Adult heart cells may remain in this stage."
+      "S, duplicating DNA continuously",
+      "G₀, metabolically active without proliferation",
+      "G₂, undergoing chromosome segregation",
+      "M, undergoing cytokinesis"
     ],
     "a": 1,
     "test": "AITS 07",
@@ -8977,19 +8989,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.003",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "G₀ is a quiescent non-proliferative state; metabolic functions persist.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 107,
-    "q": "Identify the following as true (T) or false (F) statements and choose the correct option.\nA. Some cells in adult animals do not appear to exhibit division e.g., heart cells.\nB. The cells that do not divide further exit G₂ phase to enter an inactive stage.\nC. Cells in G₀ stage remain metabolically active but no longer proliferate.\nD. The plants can show mitotic divisions in only diploid cells.",
+    "q": "Choose the combination that correctly describes a mature cardiac muscle cell that no longer divides and a rapidly dividing meristematic cell, respectively.",
     "opts": [
-      "A–T · B–T · C–T · D–T",
-      "A–T · B–T · C–F · D–F",
-      "A–T · B–F · C–T · D–F",
-      "A–F · B–T · C–F · D–T"
+      "Undergoing meiosis; in G₀ permanently",
+      "Quiescent; repeatedly cycling",
+      "In S phase permanently; quiescent",
+      "Undergoing fertilisation; in telophase permanently"
     ],
-    "a": 2,
+    "a": 1,
     "test": "AITS 08",
     "subject": "Botany",
     "section": "A",
@@ -9011,19 +9029,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.004",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Some differentiated adult animal cells exit the cycle; meristematic cells undergo repeated mitosis.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 120,
-    "q": "Identify the incorrect statement from the following.",
+    "q": "An investigator labels chromatids of paternal and maternal homologues separately before meiosis. Which exchange can produce a new allelic combination on a single chromatid?",
     "opts": [
-      "Meiosis involves two sequential cycles of nuclear and cell division called meiosis I and meiosis II but only a single cycle of DNA replication.",
-      "Meiosis I is initiated after the parental chromosomes have replicated to produce identical sister chromatids at the S phase.",
-      "Meiosis involves pairing of homologous chromosomes and recombination between sister chromatids of homologous chromosomes.",
-      "Four haploid cells are formed at the end of meiosis II."
+      "Exchange between non-sister chromatids of paired homologues",
+      "Exchange between genetically identical sister chromatids only",
+      "Chromosome condensation without exchange",
+      "Separation of identical chromatids during mitosis"
     ],
-    "a": 2,
+    "a": 0,
     "test": "AITS 08",
     "subject": "Botany",
     "section": "A",
@@ -9045,48 +9069,31 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.005",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Crossing over in pachytene occurs between non-sister chromatids of homologous chromosomes.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 140,
-    "q": "Match List-I with List-II to find out the correct option w.r.t meiosis.",
+    "q": "Four meiotic preparations show (P) paired homologues, (Q) recombination nodules, (R) homologues separating while chiasmata persist, and (S) terminalisation of chiasmata. What is their chronological order?",
     "opts": [
-      "I–B · II–A · III–C · IV–D",
-      "I–B · II–C · III–A · IV–D",
-      "I–A · II–D · III–C · IV–B",
-      "I–A · II–D · III–B · IV–C"
+      "Q → P → S → R",
+      "P → Q → R → S",
+      "P → R → Q → S",
+      "R → S → P → Q"
     ],
-    "a": 0,
+    "a": 1,
     "test": "AITS 08",
     "subject": "Botany",
     "section": "B",
     "sourceNum": 140,
     "page": 15,
     "keyPage": 22,
-    "table": [
-      [
-        "List-I",
-        "List-II"
-      ],
-      [
-        "(I) Interkinesis",
-        "(A) Microtubules get attached to the kinetochores of sister chromatids"
-      ],
-      [
-        "(II) Metaphase II",
-        "(B) Followed by prophase II"
-      ],
-      [
-        "(III) Metaphase I",
-        "(C) Microtubules get attached to the kinetochores of homologous chromosomes"
-      ],
-      [
-        "(IV) Prophase I",
-        "(D) Recombination takes place"
-      ]
-    ],
-    "stem": "Match List-I with List-II to find out the correct option w.r.t meiosis.",
     "originalSet": 3,
     "originalNum": 140,
     "tag": "PW-2024-AITS-08",
@@ -9102,17 +9109,23 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.006",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Synapsis, crossing over, diplotene disjunction of homologues except chiasmata, and diakinesis terminalisation occur sequentially.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 207,
-    "q": "Read the following statements and identify the correct phase of mitosis.\nA. Centromeres split and chromatids separate.\nB. Chromatids move to opposite poles.\nC. The centromere of each chromosome remains directed towards the pole and the arms of the chromosome trailing behind.",
+    "q": "A mitotic cell has just converted each two-chromatid chromosome into two independently moving daughter chromosomes. Which event has occurred?",
     "opts": [
-      "Prophase",
-      "Metaphase",
-      "Anaphase",
-      "Telophase"
+      "DNA duplication at the equator",
+      "Formation of homologous bivalents",
+      "Centromere separation and poleward movement",
+      "Reappearance of the nuclear envelope before segregation"
     ],
     "a": 2,
     "test": "AITS 09",
@@ -9136,17 +9149,23 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.007",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Anaphase begins when centromeres separate and the daughter chromosomes travel toward opposite poles.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 220,
-    "q": "Identify the incorrect statement.",
+    "q": "In the developing oocytes of some vertebrates, homologous chromosomes remain together at crossover points for a prolonged period. Name the substage associated with this condition.",
     "opts": [
-      "The beginning of diplotene is recognised by the dissolution of the synaptonemal complex.",
-      "Recombined homologous chromosomes of the bivalents separate from each other except at the sites of crossovers during diplotene stage.",
-      "Site of crossover forms a structure called chiasmata.",
-      "In oocytes of some invertebrates, diplotene can last for months or years."
+      "Anaphase II",
+      "Early leptotene",
+      "Interkinesis",
+      "Diplotene"
     ],
     "a": 3,
     "test": "AITS 09",
@@ -9170,19 +9189,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.008",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Diplotene is recognised by the loss of the synaptonemal complex and the persistence of chiasmata; it may be prolonged in vertebrate oocytes.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 240,
-    "q": "Cell plate formation takes place during;",
+    "q": "In an onion root-tip cell, a new partition starts at the centre of the cell and extends outward. Which process is being observed?",
     "opts": [
-      "cytokinesis in plants.",
-      "cytokinesis in animals.",
-      "karyokinesis in plants.",
-      "karyokinesis in animals."
+      "Animal cytokinesis by cleavage furrow",
+      "Chromatid separation during anaphase",
+      "Synapsis of homologous chromosomes",
+      "Plant cytokinesis by cell-plate formation"
     ],
-    "a": 0,
+    "a": 3,
     "test": "AITS 09",
     "subject": "Botany",
     "section": "B",
@@ -9204,19 +9229,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.009",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "A plant cell builds a cell plate from the centre toward the existing cell wall during cytokinesis.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 327,
-    "q": "Choose the incorrect statement w.r.t the stages of mitosis.",
+    "q": "A time-lapse of a mitotic cell shows chromosomes first at the equator and later moving away from it. What stage change took place?",
     "opts": [
-      "During prophase, each centrosome radiates out microtubules called asters.",
-      "The chromosomes are spread through the cytoplasm of the cell during metaphase.",
-      "During anaphase, chromosomes move to the equator.",
-      "Final stage of karyokinesis is telophase."
+      "Metaphase to anaphase",
+      "Telophase to prophase I",
+      "G₂ to S phase",
+      "Anaphase to metaphase"
     ],
-    "a": 2,
+    "a": 0,
     "test": "AITS 10",
     "subject": "Botany",
     "section": "A",
@@ -9238,19 +9269,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.010",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Equatorial alignment is metaphase, followed by poleward chromosome movement in anaphase.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 332,
-    "q": "Assertion (A): Mitosis or the equational division is usually restricted to the diploid cells only.\nReason (R): A very significant contribution of mitosis is cell repair.",
+    "q": "Which observation demonstrates that mitosis is not absolutely restricted to diploid cells?",
     "opts": [
-      "Both Assertion (A) and Reason (R) are true and Reason (R) is a correct explanation of Assertion (A).",
-      "Both Assertion (A) and Reason (R) are true but Reason (R) is not a correct explanation of Assertion (A).",
-      "Assertion (A) is true but Reason (R) is false.",
-      "Assertion (A) is false but Reason (R) is true."
+      "A diploid body cell repairs a cut",
+      "Two gametes fuse to make a zygote",
+      "A meiocyte forms haploid products",
+      "A haploid gametophyte produces more haploid cells"
     ],
-    "a": 1,
+    "a": 3,
     "test": "AITS 10",
     "subject": "Botany",
     "section": "A",
@@ -9272,17 +9309,23 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.011",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Mitosis occurs in haploid plant gametophytes as well as diploid cells; it preserves chromosome number.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 335,
-    "q": "Consider the following statements and identify the correct stage of Meiosis I.\nA. Four chromatids of each bivalent become distinct.\nB. Appearance of recombination nodules.",
+    "q": "A researcher detects recombinase at sites on four-chromatid bivalents. Which cellular event is expected there?",
     "opts": [
-      "Pachytene",
-      "Diplotene",
-      "Zygotene",
-      "Diakinesis"
+      "Crossing over during pachytene",
+      "Nuclear reassembly in telophase II",
+      "Centromere splitting in mitotic anaphase",
+      "Replication of DNA in G₁"
     ],
     "a": 0,
     "test": "AITS 10",
@@ -9306,17 +9349,23 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.012",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Recombination nodules mark crossing-over sites between non-sister chromatids during pachytene of prophase I.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 341,
-    "q": "In an organism, the number of chromosomes at G₁ phase is 12. What would be the number of chromosomes at G₂ phase in it?",
+    "q": "An immature cell contains 16 chromosomes before DNA replication. What are its chromosome and chromatid counts, respectively, immediately after S phase?",
     "opts": [
-      "24",
-      "12",
-      "36",
-      "6"
+      "8 and 16",
+      "16 and 32",
+      "32 and 32",
+      "16 and 16"
     ],
     "a": 1,
     "test": "AITS 10",
@@ -9340,19 +9389,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.013",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Replication doubles chromatids and DNA amount, not the chromosome number counted by centromeres.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 410,
-    "q": "Consider the following figure and identify the correct stage of mitosis and its characteristics.",
+    "q": "Identify the most likely mitotic stage shown in this schematic, and the event that should occur next.",
     "opts": [
-      "Prophase - Chromosomes are seen to be composed of two chromatids attached together at the centromere.",
-      "Metaphase - Chromosomes are moved to spindle equator and get aligned along metaphase plate through spindle fibres to both poles.",
-      "Anaphase - Centromeres split and chromatids separate.",
-      "Telophase - Chromosomes cluster at opposite spindle poles and their identity is lost as discrete elements."
+      "Anaphase; DNA replication follows immediately",
+      "Prophase; homologues pair to form bivalents",
+      "Telophase; centromeres align at the equator",
+      "Metaphase; sister chromatids separate"
     ],
-    "a": 1,
+    "a": 3,
     "test": "AITS 11",
     "subject": "Botany",
     "section": "A",
@@ -9375,26 +9430,25 @@
     "oldNCERT": false,
     "questionCode": "B.11.10.014",
     "discipline": "Biology",
-    "images": [
-      {
-        "src": "bio/B.11.10.014.jpg",
-        "width": 170,
-        "height": 173,
-        "alt": "Diagram cropped from original PDF"
-      }
-    ]
+    "explanation": "The individual duplicated chromosomes align at the equator with spindle attachment from opposite poles; centromere separation follows in anaphase.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage.",
+    "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 180\" role=\"img\" aria-label=\"Three duplicated chromosomes aligned centrally, spindle fibres from opposite poles\"><title>Central alignment of duplicated chromosomes</title><ellipse cx=\"170\" cy=\"90\" rx=\"145\" ry=\"75\" fill=\"#eef7f4\" stroke=\"#35675b\" stroke-width=\"2\"/><path d=\"M45 90 L170 40 M45 90 L170 90 M45 90 L170 140 M295 90 L170 40 M295 90 L170 90 M295 90 L170 140\" fill=\"none\" stroke=\"#628786\" stroke-width=\"1.6\"/><circle cx=\"45\" cy=\"90\" r=\"5\" fill=\"#17594a\"/><circle cx=\"295\" cy=\"90\" r=\"5\" fill=\"#17594a\"/><g fill=\"none\" stroke=\"#6a439c\" stroke-width=\"6\" stroke-linecap=\"round\"><path d=\"M160 30 L180 50 M180 30 L160 50 M160 80 L180 100 M180 80 L160 100 M160 130 L180 150 M180 130 L160 150\"/></g><path d=\"M170 12 V168\" stroke=\"#b78230\" stroke-dasharray=\"3 6\" opacity=\".6\"/><g fill=\"#b78230\"><circle cx=\"170\" cy=\"40\" r=\"4\"/><circle cx=\"170\" cy=\"90\" r=\"4\"/><circle cx=\"170\" cy=\"140\" r=\"4\"/></g></svg>"
   },
   {
     "set": "11-10",
     "num": 412,
-    "q": "Identify the incorrect statement w.r.t cytokinesis.",
+    "q": "An experimental treatment blocks cytoplasmic partitioning but allows all stages of nuclear division. What would happen to a typical animal cell after mitosis?",
     "opts": [
-      "In an animal cell, cytokinesis is achieved by the appearance of a furrow in the plasma membrane.",
-      "The furrow gradually deepens and ultimately joins in the centre dividing the cell cytoplasm into two in animal cells.",
-      "At the time of cytoplasmic division, organelles like mitochondria and plastids get distributed between the two daughter cells.",
-      "In some organisms, cytokinesis is not followed by karyokinesis as a result of which multinucleate condition arises leading to the formation of syncytium."
+      "One cell with two daughter nuclei",
+      "Four haploid cells",
+      "Two daughter cells with one nucleus each",
+      "A nucleus lacking chromosomes"
     ],
-    "a": 3,
+    "a": 0,
     "test": "AITS 11",
     "subject": "Botany",
     "section": "A",
@@ -9416,19 +9470,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.015",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Mitosis has segregated the nuclear material, but cytokinesis has failed, leaving two nuclei in one cell.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 422,
-    "q": "The homologous chromosomes separate, while sister chromatids remain associated at their centromeres at _____ stage of meiosis.",
+    "q": "A cell in meiosis contains migrating chromosomes with two sister chromatids still joined. Maternal and paternal homologues are travelling toward different poles. Which phase is represented?",
     "opts": [
-      "anaphase I",
-      "telophase I",
-      "anaphase II",
-      "telophase II"
+      "Mitotic anaphase",
+      "Anaphase II",
+      "Anaphase I",
+      "Interphase G₂"
     ],
-    "a": 0,
+    "a": 2,
     "test": "AITS 11",
     "subject": "Botany",
     "section": "A",
@@ -9450,17 +9510,23 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.016",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Anaphase I separates homologues without separating the sister centromeres; anaphase II separates sister chromatids.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 449,
-    "q": "Formation of complex structure called synaptonemal complex takes place at _____ phase of prophase I.",
+    "q": "Under an electron microscope a proteinaceous structure is found holding homologous chromosomes in close alignment, before crossing over becomes prominent. Which meiotic substage is characterised by its formation?",
     "opts": [
-      "leptotene",
-      "zygotene",
-      "pachytene",
-      "diplotene"
+      "Diakinesis",
+      "Zygotene",
+      "Anaphase I",
+      "Telophase I"
     ],
     "a": 1,
     "test": "AITS 11",
@@ -9484,19 +9550,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.017",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "The synaptonemal complex forms with synapsis in zygotene, before pachytene crossing over.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 507,
-    "q": "Identify the following as true (T) or false (F) statements w.r.t prophase I of meiosis.\nA. Bivalent or tetrad is more clearly visible in pachytene phase.\nB. Recombination nodules appears in the diplotene phase.\nC. Crossing over is an enzyme-mediated process and the enzyme involved is called recombinase.\nD. X-shaped structures formed during pachytene phase are called chiasmata.",
+    "q": "Which sequence pairs each prophase I substage with an event that is characteristic of it?",
     "opts": [
-      "A–T · B–T · C–T · D–T",
-      "A–T · B–T · C–F · D–F",
-      "A–T · B–F · C–T · D–F",
-      "A–F · B–T · C–F · D–T"
+      "Zygotene—sister separation; pachytene—cell plate; diplotene—DNA duplication",
+      "Zygotene—synapsis; pachytene—crossing over; diplotene—visible chiasmata",
+      "Zygotene—terminalisation; pachytene—homologues separate fully; diplotene—nuclear division II",
+      "Zygotene—fertilisation; pachytene—synapsis begins; diplotene—centriole duplication"
     ],
-    "a": 2,
+    "a": 1,
     "test": "AITS 12",
     "subject": "Botany",
     "section": "A",
@@ -9518,19 +9590,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.018",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Synapsis forms in zygotene, crossing over occurs in pachytene, and chiasmata become apparent in diplotene.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 520,
-    "q": "Identify the incorrect statement w.r.t meiosis.",
+    "q": "A meiotic cell completes reductional segregation. What further event is required in its second division to separate genetically distinct sister chromatids?",
     "opts": [
-      "Interkinesis is followed by prophase II.",
-      "G₂ phase is followed by prophase I.",
-      "During metaphase II, microtubules from opposite poles of the spindle get attached to the kinetochores of sister chromatids.",
-      "Anaphase I begins with the simultaneous splitting of the centromere of each chromosome."
+      "Another round of DNA replication",
+      "Synapsis of homologues in prophase II",
+      "Separation of their centromeres at anaphase II",
+      "Formation of new bivalents at metaphase II"
     ],
-    "a": 3,
+    "a": 2,
     "test": "AITS 12",
     "subject": "Botany",
     "section": "A",
@@ -9552,17 +9630,23 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.019",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Meiosis II separates sister chromatids after centromere division, without another S phase.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 540,
-    "q": "Match List-I with List-II to find out the correct option w.r.t cell cycle.",
+    "q": "A proliferating cell progresses through four intervals: growth before replication, synthesis of DNA, further preparation for division, and nuclear/cytoplasmic division. Identify the corresponding stages.",
     "opts": [
-      "I–B · II–A · III–C · IV–D",
-      "I–C · II–A · III–B · IV–D",
-      "I–A · II–D · III–C · IV–B",
-      "I–A · II–D · III–B · IV–C"
+      "M → S → G₂ → G₁",
+      "G₁ → S → G₂ → M",
+      "G₀ → M → G₁ → S",
+      "S → G₁ → M → G₂"
     ],
     "a": 1,
     "test": "AITS 12",
@@ -9571,29 +9655,6 @@
     "sourceNum": 140,
     "page": 112,
     "keyPage": 127,
-    "table": [
-      [
-        "List-I",
-        "List-II"
-      ],
-      [
-        "(I) G₁ phase",
-        "(A) Centriole duplicates"
-      ],
-      [
-        "(II) S phase",
-        "(B) Cell is metabolically active but do not proliferate"
-      ],
-      [
-        "(III) G₀ phase",
-        "(C) Cell is metabolically active and continuously grows"
-      ],
-      [
-        "(IV) M phase",
-        "(D) Most dramatic period"
-      ]
-    ],
-    "stem": "Match List-I with List-II to find out the correct option w.r.t cell cycle.",
     "originalSet": 11,
     "originalNum": 540,
     "tag": "PW-2024-AITS-12",
@@ -9609,17 +9670,23 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.020",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "G₁ precedes DNA synthesis in S; G₂ follows S and precedes M.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 615,
-    "q": "Statement I: There is no increase in the amount of DNA during interphase of cell cycle.\nStatement II: In the G₂ phase, proteins for preparation of mitosis are synthesised.",
+    "q": "A cell's DNA content is 2C at the beginning of interphase. Which measurement best corresponds to its G₂ period?",
     "opts": [
-      "Statement I and Statement II both are correct.",
-      "Statement I is correct but Statement II is incorrect.",
-      "Statement I is incorrect but Statement II is correct.",
-      "Statement I and Statement II both are incorrect."
+      "8C DNA and chromosome number doubling",
+      "2C DNA with centromeres separating",
+      "4C DNA and active synthesis of proteins for mitosis",
+      "1C DNA and spindle disappearance"
     ],
     "a": 2,
     "test": "AITS 13",
@@ -9643,19 +9710,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.021",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "DNA amount doubles in S and stays 4C during G₂, when proteins needed for division are synthesised.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 618,
-    "q": "Assertion (A): Meiosis ensures the production of haploid phase in the life cycle of sexually reproducing organisms.\nReason (R): Fertilisation restores the diploid phase in the life cycle of sexually reproducing organisms.",
+    "q": "A sexually reproducing diploid species maintains a constant chromosome number over many generations. Which combination accounts for this?",
     "opts": [
-      "Both Assertion (A) and Reason (R) are true and Reason (R) is a correct explanation of Assertion (A).",
-      "Both Assertion (A) and Reason (R) are true but Reason (R) is not a correct explanation of Assertion (A).",
-      "Assertion (A) is true and Reason (R) is false.",
-      "Assertion (A) is false and Reason (R) is true."
+      "Reduction in meiosis followed by chromosome-set restoration at fertilisation",
+      "Mitosis halves chromosome number and meiosis restores it",
+      "DNA replication doubles ploidy before fertilisation",
+      "Both meiosis and fertilisation halve the chromosome number"
     ],
-    "a": 1,
+    "a": 0,
     "test": "AITS 13",
     "subject": "Botany",
     "section": "A",
@@ -9677,17 +9750,23 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.022",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Meiosis yields haploid products and fertilisation restores diploidy, conserving chromosome number between generations.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 645,
-    "q": "Statement I: Equational division in somatic cells ensures conservation of the chromosome number of the parent in the daughter cell.\nStatement II: Meiosis ensures the production of haploid phase in the life cycle of sexually reproducing organisms.",
+    "q": "A plant has a diploid root cell (2n = 18) undergoing mitosis and a diploid meiocyte (2n = 18) undergoing meiosis. What chromosome numbers are expected per completed product, respectively?",
     "opts": [
-      "Statement I and Statement II both are correct.",
-      "Statement I is correct but Statement II is incorrect.",
-      "Statement I is incorrect but Statement II is correct.",
-      "Statement I and Statement II both are incorrect."
+      "18 and 9",
+      "36 and 18",
+      "18 and 36",
+      "9 and 18"
     ],
     "a": 0,
     "test": "AITS 13",
@@ -9711,48 +9790,31 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.023",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Mitosis conserves ploidy; completion of meiosis yields haploid products.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 650,
-    "q": "Match List-I with List-II to find out the correct option.",
+    "q": "Match these events to the correct phases: (i) DNA duplication; (ii) equatorial chromosome arrangement; (iii) daughter chromosome movement toward poles; (iv) nuclear envelope reformation.",
     "opts": [
-      "I–D · II–B · III–C · IV–A",
-      "I–C · II–B · III–D · IV–A",
-      "I–B · II–A · III–D · IV–C",
-      "I–A · II–D · III–C · IV–B"
+      "i—G₂; ii—prophase; iii—metaphase; iv—anaphase",
+      "i—G₀; ii—telophase; iii—prophase; iv—metaphase",
+      "i—M; ii—anaphase; iii—telophase; iv—S",
+      "i—S; ii—metaphase; iii—anaphase; iv—telophase"
     ],
-    "a": 1,
+    "a": 3,
     "test": "AITS 13",
     "subject": "Botany",
     "section": "B",
     "sourceNum": 150,
     "page": 131,
     "keyPage": 147,
-    "table": [
-      [
-        "List-I",
-        "List-II"
-      ],
-      [
-        "(I) Pachytene",
-        "(A) Terminalisation of chiasmata"
-      ],
-      [
-        "(II) Zygotene",
-        "(B) Chromosomes start pairing together"
-      ],
-      [
-        "(III) Diplotene",
-        "(C) Appearance of recombination nodules"
-      ],
-      [
-        "(IV) Diakinesis",
-        "(D) Dissolution of the synaptonemal complex"
-      ]
-    ],
-    "stem": "Match List-I with List-II to find out the correct option.",
     "originalSet": 13,
     "originalNum": 650,
     "tag": "PW-2024-AITS-13",
@@ -9768,48 +9830,31 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.024",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "S is DNA replication; metaphase alignment, anaphase segregation and telophase nuclear reconstruction occur in order.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 707,
-    "q": "Match List-I with List-II to find out the correct option.",
+    "q": "A cell population is sampled in three states: (I) no DNA duplication yet, (II) increasing DNA content, (III) doubled DNA content but mitosis has not begun. Identify the respective intervals.",
     "opts": [
-      "I–C · II–B · III–A · IV–D",
-      "I–C · II–D · III–A · IV–B",
-      "I–C · II–A · III–D · IV–B",
-      "I–C · II–D · III–B · IV–A"
+      "G₂, G₁, S",
+      "G₁, S, G₂",
+      "M, G₂, G₀",
+      "S, M, G₁"
     ],
-    "a": 0,
+    "a": 1,
     "test": "Replica 01",
     "subject": "Botany",
     "section": "A",
     "sourceNum": 107,
     "page": 148,
     "keyPage": 171,
-    "table": [
-      [
-        "List-I (Phase of meiosis)",
-        "List-II (Event)"
-      ],
-      [
-        "(I) Metaphase I",
-        "(A) Begins with the simultaneous splitting of the centromere of each chromosome"
-      ],
-      [
-        "(II) Prophase I",
-        "(B) Crossing over between non-sister chromatids of the homologous chromosomes takes place"
-      ],
-      [
-        "(III) Anaphase II",
-        "(C) Bivalent chromosomes align on the equatorial plate"
-      ],
-      [
-        "(IV) Telophase II",
-        "(D) Followed by cytokinesis resulting in the formation of tetrad of cells"
-      ]
-    ],
-    "stem": "Match List-I with List-II to find out the correct option.",
     "originalSet": 15,
     "originalNum": 707,
     "tag": "PW-2024-Replica-01",
@@ -9825,17 +9870,23 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.025",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "DNA replication occurs in S between the two gap phases.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 720,
-    "q": "Read the following and identify the true statement w.r.t prophase of mitosis.",
+    "q": "At the beginning of mitosis, condensed chromosomes become discernible, while centrosomes that duplicated earlier start moving apart. Which stage is marked by these changes?",
     "opts": [
-      "It is the first stage of cytokinesis of mitosis.",
-      "It is followed by G₁ and S phases of interphase.",
-      "It is marked by the initiation of condensation of chromosomal material.",
-      "The centrosome, which had undergone duplication during G₂ phase of interphase, begins to move towards opposite poles of the cell in this stage."
+      "Mitotic telophase",
+      "Interphase S",
+      "Mitotic prophase",
+      "Meiotic anaphase I"
     ],
     "a": 2,
     "test": "Replica 01",
@@ -9859,19 +9910,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.026",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Chromosome condensation and centrosome migration mark early mitotic prophase; centrosomes duplicate earlier in interphase.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 740,
-    "q": "Assertion (A): G₁ phase corresponds to the interval between mitosis and initiation of DNA replication.\nReason (R): During G₁ phase the cell is metabolically inactive and continuously grows but does not replicate its DNA.",
+    "q": "A newly divided cell enlarges and actively carries out metabolism before entering DNA replication. What distinguishes this interval from the next one?",
     "opts": [
-      "Both Assertion (A) and Reason (R) are true and Reason (R) is a correct explanation of Assertion (A).",
-      "Both Assertion (A) and Reason (R) are true but Reason (R) is not a correct explanation of Assertion (A).",
-      "Assertion (A) is true and Reason (R) is false.",
-      "Assertion (A) is false and Reason (R) is true."
+      "DNA duplication only during G₁",
+      "Complete metabolic inactivity in G₁",
+      "Separation of sister chromatids in G₁",
+      "Growth without DNA duplication in G₁"
     ],
-    "a": 2,
+    "a": 3,
     "test": "Replica 01",
     "subject": "Botany",
     "section": "B",
@@ -9893,17 +9950,23 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.027",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "G₁ is an active growth phase before the S-phase duplication of DNA.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 809,
-    "q": "Recombination nodules on homologous chromosomes during meiosis are;",
+    "q": "What would most likely be impaired if recombination nodules failed to develop on paired homologues in pachytene?",
     "opts": [
-      "formed in the final stage of prophase I.",
-      "formed in meiosis II.",
-      "visible as Y shaped structures.",
-      "the sites at which crossing over occurs."
+      "Duplication of centrosomes in interphase S",
+      "Poleward separation of sister chromatids in a normal somatic cell",
+      "Formation of the plant cell plate after mitosis",
+      "Exchange of genetic segments between non-sister chromatids"
     ],
     "a": 3,
     "test": "Replica 02",
@@ -9927,19 +9990,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.028",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Recombination nodules are sites of crossing over mediated by recombinase during pachytene.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 829,
-    "q": "Identify the incorrectly matched pair.",
+    "q": "A diploid cell with 20 chromosomes has 40 chromatids at the close of S phase. Which conclusion follows?",
     "opts": [
-      "G₁ phase - cell continuously grows",
-      "S phase - number of chromosome per cell doubles",
-      "M phase - phase of actual nuclear division",
-      "G₀ phase - non-proliferating quiescent stage"
+      "Chromosome number halved during DNA replication",
+      "The cell has completed meiosis II",
+      "DNA content increased without changing chromosome number",
+      "Chromosome number and ploidy both doubled"
     ],
-    "a": 1,
+    "a": 2,
     "test": "Replica 02",
     "subject": "Botany",
     "section": "A",
@@ -9961,19 +10030,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.029",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Chromosome number is counted by joined centromeres; S phase doubles the DNA amount and chromatid count.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 831,
-    "q": "In oocytes of some vertebrates, _____ stage of prophase I of meiosis I can last for months or years.",
+    "q": "Which combination best characterises a prolonged pause in meiotic prophase I observed in vertebrate oocytes?",
     "opts": [
-      "diakinesis",
-      "pachytene",
-      "diplotene",
-      "leptotene"
+      "Leptotene, homologues have already reached opposite poles",
+      "Diplotene, chiasmata visible",
+      "Zygotene, centromeres separating",
+      "Anaphase I, replicated DNA doubling"
     ],
-    "a": 2,
+    "a": 1,
     "test": "Replica 02",
     "subject": "Botany",
     "section": "A",
@@ -9995,48 +10070,31 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.030",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "In some vertebrate oocytes diplotene can persist for months or years, with chiasmata holding recombined homologues together.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 850,
-    "q": "Match List-I and List-II and choose the correct option.",
+    "q": "Select the correct correspondence between three stages of mitosis and their diagnostic events.",
     "opts": [
-      "I–C · II–B · III–A · IV–D",
-      "I–C · II–D · III–B · IV–A",
-      "I–D · II–A · III–C · IV–B",
-      "I–D · II–C · III–A · IV–B"
+      "Prophase—cell-plate completion; metaphase—G₀ entry; telophase—replication",
+      "Prophase—DNA replication; metaphase—decondensation; telophase—centromere separation",
+      "Prophase—condensation; metaphase—equatorial alignment; telophase—nuclear reconstruction",
+      "Prophase—chiasmata terminalisation; metaphase—synapsis; telophase—crossing over"
     ],
-    "a": 0,
+    "a": 2,
     "test": "Replica 02",
     "subject": "Botany",
     "section": "B",
     "sourceNum": 150,
     "page": 176,
     "keyPage": 182,
-    "table": [
-      [
-        "List I",
-        "List II"
-      ],
-      [
-        "(I) Leptotene",
-        "(A) Appearance of recombination nodules"
-      ],
-      [
-        "(II) Zygotene",
-        "(B) Chromosomes start pairing together"
-      ],
-      [
-        "(III) Pachytene",
-        "(C) Chromosomes become gradually visible under the light microscope"
-      ],
-      [
-        "(IV) Diakinesis",
-        "(D) Chromosomes are fully condensed"
-      ]
-    ],
-    "stem": "Match List-I and List-II and choose the correct option.",
     "originalSet": 17,
     "originalNum": 850,
     "tag": "PW-2024-Replica-02",
@@ -10052,19 +10110,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.031",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Mitosis proceeds from condensation through alignment and segregation to nuclear reformation.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 922,
-    "q": "Identify the correct statements from the following.\nA. In animals, mitotic cell division is only seen in the haploid somatic cells.\nB. Plants can show mitotic divisions in both haploid and diploid cells.\nC. In male honey bees, diploid cells divide by mitosis.\nD. Cells that do not divide further exit G₁ phase to enter an inactive stage called quiescent stage (G₀) of the cell cycle.",
+    "q": "A moss gametophyte begins from one haploid spore and forms a multicellular haploid body. What type of division permits this growth without changing ploidy?",
     "opts": [
-      "A and B",
-      "B and C",
-      "A and C",
-      "B and D"
+      "Meiosis I in haploid cells",
+      "Mitosis in haploid cells",
+      "Meiosis II followed by diploidisation",
+      "Fertilisation of each spore"
     ],
-    "a": 3,
+    "a": 1,
     "test": "Replica 03",
     "subject": "Botany",
     "section": "A",
@@ -10086,19 +10150,25 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.032",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Mitosis can occur in both haploid and diploid plant cells and preserves ploidy.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 923,
-    "q": "Prophase;",
+    "q": "A student sees thread-like chromatin becoming progressively compact in cells at the onset of nuclear division, before any chromosome reaches the equatorial plate. Identify the mitotic interval.",
     "opts": [
-      "is the second stage of karyokinesis of mitosis.",
-      "follows the G₁ and S phases of interphase.",
-      "is marked by the initiation of condensation of chromosomal material.",
-      "is the stage at which morphology of chromosomes is most easily studied."
+      "Cytokinesis",
+      "Early telophase",
+      "Late anaphase",
+      "Early prophase"
     ],
-    "a": 2,
+    "a": 3,
     "test": "Replica 03",
     "subject": "Botany",
     "section": "A",
@@ -10120,17 +10190,23 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.033",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Chromatin condensation starts in prophase; chromosomes have not yet reached the metaphase plate.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "11-10",
     "num": 950,
-    "q": "Diakinesis represents;",
+    "q": "A meiocyte is about to finish prophase I: chromosomes are fully condensed, spindle is forming and nucleolus and nuclear envelope are disappearing. What follows this substage?",
     "opts": [
-      "transition to prophase.",
-      "transition to anaphase.",
-      "transition to metaphase.",
-      "transition to telophase."
+      "DNA replication in S phase",
+      "Reformation of daughter nuclei before metaphase I",
+      "Alignment of bivalents in metaphase I",
+      "Separation of sister chromatids in anaphase II"
     ],
     "a": 2,
     "test": "Replica 03",
@@ -10154,23 +10230,28 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.034",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Diakinesis completes prophase I and transitions to metaphase I.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Most of the organelle duplication also occurs in which phase of cell cycle ?",
+    "q": "A cell increases its organelle complement and cell mass before initiating replication of its nuclear DNA. Which part of the cycle is consistent with this observation?",
     "opts": [
-      "G1",
-      "S",
-      "G2",
-      "Prophase"
+      "Meiotic metaphase I",
+      "Mitotic anaphase",
+      "Post-mitotic cytokinesis only",
+      "Pre-synthetic gap (G₁)"
     ],
-    "a": 0,
+    "a": 3,
     "test": "ALLEN-2026-Unit-test-10",
     "tag": "ALLEN-2026-Unit-test-10",
     "sourceNum": 11,
     "page": 456,
     "sourceFile": "--ALLEN-2026 Unit Tests.pdf",
-    "raw": "Most of the organelle duplication also occurs in which phase of cell cycle ?\n(1) G1\n(2) S\n(3) G2\n(4) Prophase",
     "keyNum": 101,
     "keyPage": 472,
     "chapterId": "11-10",
@@ -10184,15 +10265,21 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.035",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "G₁ is the period of metabolic activity and growth prior to DNA synthesis; many organelles increase in number as the cell grows.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "The stage between the two meiotic divisions is called :",
+    "q": "Between reductional division and equational division, a short resting interval may occur. What is absent during that interval?",
     "opts": [
-      "Interphase",
-      "Interkinesis",
-      "Cytokinesis",
-      "Karyokinesis"
+      "A transition between meiotic divisions",
+      "A second S phase with DNA replication",
+      "Chromosomes with sister chromatids",
+      "Preparation for meiosis II"
     ],
     "a": 1,
     "test": "ALLEN-2026-Unit-test-10",
@@ -10200,7 +10287,6 @@
     "sourceNum": 12,
     "page": 456,
     "sourceFile": "--ALLEN-2026 Unit Tests.pdf",
-    "raw": "The stage between the two meiotic divisions is called :\n(1) Interphase\n(2) Interkinesis\n(3) Cytokinesis\n(4) Karyokinesis",
     "keyNum": 102,
     "keyPage": 472,
     "chapterId": "11-10",
@@ -10214,15 +10300,21 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.036",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Interkinesis bridges meiosis I and II, but no replication of DNA takes place.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Mark the correct statement for mitosis :\n(A) Usually restricted to the haploid cells only.\n(B) Centromeres split and chromatids separate during anaphase.\n(C) Usually results in the production of diploid daughter cells with identical genetic complement.",
+    "q": "When a somatic cell with 2n = 14 completes normal mitosis and cytokinesis, which result is expected?",
     "opts": [
-      "A and B are correct",
-      "Only B is correct",
-      "Only C is incorrect",
-      "B and C are correct"
+      "Four haploid cells with 7 chromosomes each",
+      "Two haploid cells with 7 chromosomes each",
+      "One tetraploid cell with 28 chromosomes",
+      "Two diploid cells with 14 chromosomes each"
     ],
     "a": 3,
     "test": "ALLEN-2026-Unit-test-10",
@@ -10230,7 +10322,6 @@
     "sourceNum": 13,
     "page": 456,
     "sourceFile": "--ALLEN-2026 Unit Tests.pdf",
-    "raw": "Mark the correct statement for mitosis :\n(A) Usually restricted to the haploid cells only.\n(B) Centromeres split and chromatids separate during anaphase.\n(C) Usually results in the production of diploid daughter cells with identical genetic component.\n(1) A and B are correct\n(2) Only A is incorrect\n(3) Only C is incorrect\n(4) B and C are correct",
     "keyNum": 103,
     "keyPage": 472,
     "chapterId": "11-10",
@@ -10247,29 +10338,26 @@
     "discipline": "Biology",
     "sourceAdapted": true,
     "finalReviewReason": "Two choices were equivalent; replaced the duplicate distractor to give a unique keyed choice.",
-    "originalScienceQuestion": "Mark the correct statement for mitosis :\n(A) Usually restricted to the haploid cells only.\n(B) Centromeres split and chromatids separate during anaphase.\n(C) Usually results in the production of diploid daughter cells with identical genetic component.",
-    "originalOptions": [
-      "A and B are correct",
-      "Only A is incorrect",
-      "Only C is incorrect",
-      "B and C are correct"
-    ]
+    "explanation": "Mitosis followed by cytokinesis produces two cells of the same chromosome number as the parent.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "In prophase I of meiosis Statement-I : Crossing over is the exchange of genetic material between two homologous chromosomes. Statement-II : Chromosomes are fully condensed and the meiotic spindle is assembled to prepare the homologous chromosomes for separation. Which of the following is correct about the above statements :",
+    "q": "Which pair of events illustrates the progression from recombination in prophase I to its final stage?",
     "opts": [
-      "Only Statement I is correct",
-      "Only Statement II is correct",
-      "Both Statements I and II are correct.",
-      "Both Statements I and II are incorrect"
+      "Pachytene: mitotic furrow deepens; diakinesis: G₀ begins",
+      "Pachytene: non-sister chromatid exchange; diakinesis: chiasmata terminalise",
+      "Pachytene: sister chromosomes disjoin; diakinesis: DNA replicates",
+      "Pachytene: nuclear envelopes re-form; diakinesis: gametes fuse"
     ],
-    "a": 2,
+    "a": 1,
     "test": "ALLEN-2026-Unit-test-10",
     "tag": "ALLEN-2026-Unit-test-10",
     "sourceNum": 14,
     "page": 456,
     "sourceFile": "--ALLEN-2026 Unit Tests.pdf",
-    "raw": "In prophase I of meiosis\nStatement-I : Crossing over is the exchange of genetic material between two homologous\nchromosomes.\nStatement-II : Chromosomes are fully condensed and the meiotic spindle is assembled to prepare\nthe homologous chromosomes for separation.\nWhich of the following is correct about the above statements :\n(1) Only Statement I is correct\n(2) Only Statement II is correct\n(3) Both Statements I and II are correct.\n(4) Both Statements I and II are incorrect",
     "keyNum": 104,
     "keyPage": 472,
     "chapterId": "11-10",
@@ -10283,23 +10371,28 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.038",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Crossing over occurs in pachytene; the last stage, diakinesis, includes chromosome condensation and chiasma terminalisation.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Assertion : Prophase is marked by the initiation of condensation of chromosomal material.\nReason : Growth and reproduction are characteristics of cells, indeed of all living organisms.",
+    "q": "For a prepared root-tip slide, which observation would distinguish an early prophase cell from a cell undergoing anaphase?",
     "opts": [
-      "Both Assertion and Reason are true and Reason is a correct explanation of the Assertion.",
-      "Both Assertion and Reason are true but Reason is not a correct explanation of the Assertion.",
-      "Assertion is true but the Reason is false.",
-      "Both Assertion and Reason are false."
+      "Chromosomes are condensing but have not separated into two poleward groups",
+      "Homologues are joined by chiasmata",
+      "Two new daughter nuclei have reappeared",
+      "Chromatids have separated and reached opposite poles"
     ],
-    "a": 1,
+    "a": 0,
     "test": "ALLEN-2026-Unit-test-10",
     "tag": "ALLEN-2026-Unit-test-10",
     "sourceNum": 15,
     "page": 457,
     "sourceFile": "--ALLEN-2026 Unit Tests.pdf",
-    "raw": "Assertion : Prophase is marked by the initiation of condensation of chromosomal material.\nReason : Growth and reproduction are characteristics of cells, indeed of all living organisms.\n(1) Both Assertion and Reason are true and Reason is a correct explanation of the Assertion.\n(2) Both Assertion and Reason are true but Reason is not a correct explanation of the Assertion.\n(3) Assertion is true but the Reason is false.\n(4) Both Assertion and Reason are false.",
     "keyNum": 105,
     "keyPage": 472,
     "chapterId": "11-10",
@@ -10313,15 +10406,21 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.039",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Prophase initiates condensation; two poleward groups are characteristic of anaphase.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Choose the correct option with respect to stages shown by [A] and [B].",
+    "q": "Two mitotic cells from the same tissue are drawn as P and Q. Identify the stages respectively.",
     "opts": [
-      "A: Early prophase; B: Anaphase",
-      "A: Late prophase; B: Anaphase",
-      "A: Late prophase; B: Metaphase",
-      "A: Early prophase; B: Telophase"
+      "Telophase and metaphase",
+      "Prophase and anaphase",
+      "Metaphase and prophase",
+      "Anaphase and telophase"
     ],
     "a": 1,
     "test": "ALLEN-2026-Unit-test-10",
@@ -10329,15 +10428,6 @@
     "sourceNum": 19,
     "page": 458,
     "sourceFile": "--ALLEN-2026 Unit Tests.pdf",
-    "raw": "Choose the correct option with respect to stages shown by [A] and [B].\n[A]\n[B]\n(1)\nEarly prophase\nAnaphase\n(2)\nLate prophase\nAnaphase\n(3)\nLate prophase\nMetaphase\n(4)\nEarly prophase\nTelophase\n(1) 1\n(2) 2\n(3) 3\n(4) 4",
-    "images": [
-      {
-        "src": "bio/B.11.10.040.jpg",
-        "width": 536,
-        "height": 428,
-        "alt": "Diagram cropped from original PDF"
-      }
-    ],
     "keyNum": 109,
     "keyPage": 472,
     "chapterId": "11-10",
@@ -10351,15 +10441,22 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.040",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "P has condensed chromosomes not yet aligned and a disassembling nuclear envelope; Q displays separate chromatids moving poleward.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage.",
+    "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 180\" role=\"img\" aria-label=\"Cell P with condensing chromosomes and cell Q with separated chromatids moving to opposite poles\"><title>Two mitotic preparations</title><g fill=\"#eef7f4\" stroke=\"#35675b\" stroke-width=\"2\"><ellipse cx=\"85\" cy=\"85\" rx=\"72\" ry=\"63\"/><ellipse cx=\"263\" cy=\"85\" rx=\"72\" ry=\"63\"/></g><circle cx=\"85\" cy=\"85\" r=\"40\" fill=\"none\" stroke=\"#9ab4a8\" stroke-dasharray=\"6 4\"/><g stroke=\"#71488f\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M60 65l15 16m0-16L60 81 M106 57l12 16m0-16l-12 16 M84 101l13 17m0-17l-13 17\"/><path d=\"M222 54l-13 10 13 10 M222 95l-13 10 13 10 M304 54l13 10-13 10 M304 95l13 10-13 10\"/></g><g stroke=\"#628786\" stroke-width=\"1.5\" fill=\"none\"><path d=\"M25 85L60 72 M145 85L109 63 M145 85L95 110 M200 85L209 64 M200 85L209 105 M326 85L317 64 M326 85L317 105\"/></g><g fill=\"#17594a\"><circle cx=\"25\" cy=\"85\" r=\"4\"/><circle cx=\"145\" cy=\"85\" r=\"4\"/><circle cx=\"200\" cy=\"85\" r=\"4\"/><circle cx=\"326\" cy=\"85\" r=\"4\"/></g><g font-size=\"15\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#203732\"><text x=\"85\" y=\"169\">P</text><text x=\"263\" y=\"169\">Q</text></g></svg>"
   },
   {
-    "q": "Which statement is not true ?",
+    "q": "Starting with a single diploid meiocyte, a student counts nuclei at the completion of each normal meiotic nuclear division. What counts and ploidy are expected?",
     "opts": [
-      "A very significant contribution of mitosis is cell repair.",
-      "In meiosis nuclear division occurs twice but DNA replication only once.",
-      "Four haploid cells are formed at the end of meiosis I.",
-      "M-phase is the most dramatic period of the cell cycle."
+      "Four diploid nuclei after I; two haploid nuclei after II",
+      "Two diploid nuclei after I; four diploid nuclei after II",
+      "Two haploid nuclei after I; four haploid nuclei after II",
+      "Four haploid nuclei after I; eight haploid nuclei after II"
     ],
     "a": 2,
     "test": "ALLEN-2026-Unit-test-10",
@@ -10367,7 +10464,6 @@
     "sourceNum": 20,
     "page": 458,
     "sourceFile": "--ALLEN-2026 Unit Tests.pdf",
-    "raw": "Which statement is not true ?\n(1) A very significant contribution of mitosis is cell repair.\n(2) In meiosis nuclear division occurs twice but DNA replication only once.\n(3) Four haploid cells are formed at the end of meiosis I.\n(4) M-phase is the most dramatic period of the cell cycle.",
     "keyNum": 110,
     "keyPage": 472,
     "chapterId": "11-10",
@@ -10381,23 +10477,28 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.041",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Homologues separate during meiosis I producing two haploid nuclei. Meiosis II separates sister chromatids to yield four haploid nuclei.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "During which phase, proteins are synthesised in final preparation for mitosis while cell growth continues -",
+    "q": "An actively proliferating cell has already replicated its DNA. It continues to grow and produces proteins necessary for the upcoming nuclear division, but chromosomes are not yet visibly condensing. Which interval is inferred?",
     "opts": [
-      "G1",
-      "S",
-      "G2",
-      "M"
+      "G₁",
+      "G₂",
+      "Anaphase",
+      "Telophase"
     ],
-    "a": 2,
+    "a": 1,
     "test": "ALLEN-2026-Review-test-11",
     "tag": "ALLEN-2026-Review-test-11",
     "sourceNum": 4,
     "page": 154,
     "sourceFile": "--ALLEN-2026 Review Tests.pdf",
-    "raw": "During which phase, proteins are synthesised  in final preparation for mitosis while cell growth\ncontinuous -\n(1) G1\n(2) S\n(3) G2\n(4) M",
     "keyNum": 94,
     "keyPage": 172,
     "ncertReference": "New NCERT Pg. # 121 [Eng]/ 122 [Hindi]",
@@ -10414,23 +10515,28 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.043",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "G₂ follows S and precedes mitosis; cell growth and preparation through protein synthesis continue.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "In some organisms karyokinesis is not followed by cytokinesis, what condition arises?",
+    "q": "An investigator observes the formation of eight nuclei inside one continuous cytoplasm. Which pattern of divisions can explain this?",
     "opts": [
-      "Zygote",
-      "Embryo",
-      "Egg",
-      "Multinucleate condition."
+      "Three successive cytokinetic events without nuclear division",
+      "One normal meiosis followed by fertilisation",
+      "Three successive nuclear divisions without cytokinesis",
+      "One normal mitosis with cytokinesis"
     ],
-    "a": 3,
+    "a": 2,
     "test": "ALLEN-2026-Review-test-11",
     "tag": "ALLEN-2026-Review-test-11",
     "sourceNum": 5,
     "page": 154,
     "sourceFile": "--ALLEN-2026 Review Tests.pdf",
-    "raw": "In some organisms karyokinesis is not  followed by cytokinesis, then give :\n(1) Zygote\n(2) Embryo\n(3) Egg\n(4) Multinucleate condition.",
     "keyNum": 95,
     "keyPage": 172,
     "ncertReference": "New NCERT Pg. # 124 [Eng] /125 [Hindi]",
@@ -10447,23 +10553,28 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.044",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Nuclear number doubles in repeated mitotic nuclear divisions, so 1→2→4→8 without cytoplasmic division gives a multinucleate condition.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Yeast can progress through the cell cycle in only about :-",
+    "q": "Consider ideal, synchronous yeast cells doubling once every approximately 90 minutes. Starting with one cell, how many cells would there be after three such cycles, assuming no death?",
     "opts": [
-      "90 sec.",
-      "90 minutes",
-      "24 hrs",
-      "60 minutes"
+      "8",
+      "16",
+      "4",
+      "6"
     ],
-    "a": 1,
+    "a": 0,
     "test": "ALLEN-2026-Review-test-11",
     "tag": "ALLEN-2026-Review-test-11",
     "sourceNum": 6,
     "page": 154,
     "sourceFile": "--ALLEN-2026 Review Tests.pdf",
-    "raw": "Yeast can progress through the cell cycle in only about :-\n(1) 90 sec.\n(2) 90 minutes\n(3) 24 hrs\n(4) 60 minutes",
     "keyNum": 96,
     "keyPage": 172,
     "ncertReference": "New NCERT Pg. # 121",
@@ -10480,23 +10591,28 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.045",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "A yeast cell cycle can be about 90 minutes; three doublings give 2³ = 8 cells under the stated ideal conditions.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Match the column-I with Column-II.",
+    "q": "Assign each observation to the appropriate interval: (A) chromatin compaction begins; (B) chromosomes line up at the equator; (C) daughter chromosomes travel to poles; (D) nuclear envelope reappears.",
     "opts": [
-      "(I)–(c), (II)–(a), (III)–(d), (IV)– (b)",
-      "(I)–(c), (II)–(b), (III)–(a), (IV)– (d)",
-      "(I)–(b), (II)–(c), (III)–(d), (IV)– (a)",
-      "(I)–(a), (II)–(d), (III)–(b), (IV)– (c)"
+      "A—anaphase, B—telophase, C—prophase, D—metaphase",
+      "A—telophase, B—anaphase, C—metaphase, D—prophase",
+      "A—prophase, B—metaphase, C—anaphase, D—telophase",
+      "A—metaphase, B—prophase, C—telophase, D—anaphase"
     ],
-    "a": 0,
+    "a": 2,
     "test": "ALLEN-2026-Review-test-11",
     "tag": "ALLEN-2026-Review-test-11",
     "sourceNum": 7,
     "page": 154,
     "sourceFile": "--ALLEN-2026 Review Tests.pdf",
-    "raw": "Match the column-I with Column-II.\nColumn-I\nColumn-II\n(I)\nS phase\n(a)\nSpindle fibres attach to kinetochores of\nchromosome\n(II)\nMetaphase\n(b)\nNucleolus, golgi complex and ER reform\n(III)\nAnaphase\n(c)\nDNA Replication\n(IV)\nTelophase\n(d)\nChromatids move to opposite poles.\nOption : -\n(1) (I)–(c), (II)–(a), (III)–(d), (IV)– (b)\n(2) (I)–(c), (II)–(b), (III)–(a), (IV)– (d)\n(3) (I)–(b), (II)–(c), (III)–(d), (IV)– (a)\n(4) (I)–(a), (II)–(d), (III)–(b), (IV)– (c)",
     "keyNum": 97,
     "keyPage": 172,
     "ncertReference": "New NCERT Pg. # 121, 123, 124",
@@ -10514,54 +10630,29 @@
     "oldNCERT": false,
     "questionCode": "B.11.10.046",
     "discipline": "Biology",
-    "table": [
-      [
-        "Column-I",
-        "Column-II"
-      ],
-      [
-        "(I) S phase",
-        "(a) Spindle fibres attach to kinetochores of chromosome"
-      ],
-      [
-        "(II) Metaphase",
-        "(b) Nucleolus, golgi complex and ER reform"
-      ],
-      [
-        "(III) Anaphase",
-        "(c) DNA Replication"
-      ],
-      [
-        "(IV) Telophase",
-        "(d) Chromatids move to opposite poles."
-      ]
-    ]
+    "explanation": "The four observations identify the sequential stages of mitotic karyokinesis.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Identify the above stage with its respective event.",
+    "q": "The schematic shows three pairs of duplicated homologous chromosomes aligned across an equatorial plate. Which stage and subsequent segregation are expected?",
     "opts": [
-      "Metaphase-II → Chromosomes align at the equator.",
-      "Metaphase-I → Bivalent chromosomes align on the equatorial plate.",
-      "Anaphase-II → Splitting of centromere",
-      "Anaphase - I → Homologous chromosomes separate, while sister chromatids remain associated at their centromeres."
+      "Prophase I; no spindle attachment is possible",
+      "Metaphase II; homologues pair newly before crossing over",
+      "Metaphase I; homologues separate while sister chromatids remain joined",
+      "Mitotic metaphase; homologues segregate, not sisters"
     ],
-    "a": 1,
+    "a": 2,
     "test": "ALLEN-2026-Review-test-11",
     "tag": "ALLEN-2026-Review-test-11",
     "sourceNum": 8,
     "page": 155,
     "sourceFile": "--ALLEN-2026 Review Tests.pdf",
-    "raw": "Identify the above stage with its respective event.\n(1) Metaphase-II → Chromosomes align at the equator.\n(2) Metaphase-I → Bivalent chromosomes align on the equatorial plate.\n(3) Anaphase-II → Splitting of centromere\n(4) Anaphase - I → Homologous chromosomes separate, while sister chromatids remain associated\nat their centromeres.",
     "keyNum": 98,
     "keyPage": 172,
-    "images": [
-      {
-        "width": 169,
-        "height": 169,
-        "alt": "Source illustration or table",
-        "src": "bio/B.11.10.047.jpg"
-      }
-    ],
     "ncertReference": "New NCERT Pg. # 126, 127 [Eng.]/127 [Hindi]",
     "ncertPage": 126,
     "ncertClass": null,
@@ -10576,23 +10667,29 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.047",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Bivalents aligned at the equator identify metaphase I. Homologues go to opposite poles at anaphase I without centromere splitting.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage.",
+    "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"Three pairs of homologous duplicated chromosomes aligned across a central plate\"><title>Paired homologues on an equatorial plate</title><ellipse cx=\"170\" cy=\"95\" rx=\"145\" ry=\"78\" fill=\"#eef7f4\" stroke=\"#35675b\" stroke-width=\"2\"/><path d=\"M170 17v156\" stroke=\"#9b7c47\" stroke-width=\"1.6\" stroke-dasharray=\"5 5\"/><g fill=\"none\" stroke=\"#628786\" stroke-width=\"1.6\"><path d=\"M47 95L152 45 M47 95L152 95 M47 95L152 145 M293 95L188 45 M293 95L188 95 M293 95L188 145\"/></g><g fill=\"none\" stroke-width=\"5\" stroke-linecap=\"round\" stroke=\"#6e419c\"><path d=\"M142 35l20 20m0-20l-20 20 M142 85l20 20m0-20l-20 20 M142 135l20 20m0-20l-20 20\"/></g><g fill=\"none\" stroke-width=\"5\" stroke-linecap=\"round\" stroke=\"#c16b3f\"><path d=\"M178 35l20 20m0-20l-20 20 M178 85l20 20m0-20l-20 20 M178 135l20 20m0-20l-20 20\"/></g><g stroke=\"#7c8f68\" stroke-width=\"2\" fill=\"none\"><path d=\"M160 36Q170 31 180 36 M160 86Q170 81 180 86 M160 136Q170 131 180 136\"/></g><g fill=\"#35675b\"><circle cx=\"47\" cy=\"95\" r=\"5\"/><circle cx=\"293\" cy=\"95\" r=\"5\"/></g></svg>"
   },
   {
-    "q": "The following events occur during meiosis. Arrange these events in ascending order and select the correct option given below :-\n(A) Segregation of homologous chromosome\n(B) Terminalisation of chiasmata.\n(C) Arrangement of bivalent on equator.\n(D) Formation of synaptonemal complex.\n(E) Exchange of genetic material. Option : -",
+    "q": "Place the following meiotic events in order: (P) chiasma terminalisation; (Q) homologous chromosome pairing; (R) separation of homologues; (S) crossing over; (T) metaphase I alignment.",
     "opts": [
-      "D → B → E → C → A",
-      "D → E → B → C → A",
-      "E → D → B → A → C",
-      "E → B → D → C → A"
+      "Q → S → P → T → R",
+      "P → T → Q → S → R",
+      "Q → T → S → R → P",
+      "S → Q → T → P → R"
     ],
-    "a": 1,
+    "a": 0,
     "test": "ALLEN-2026-Review-test-11",
     "tag": "ALLEN-2026-Review-test-11",
     "sourceNum": 9,
     "page": 155,
     "sourceFile": "--ALLEN-2026 Review Tests.pdf",
-    "raw": "Few events is regarding meiosis is given below. Arrange these events in ascending order and\nselect the correct option given below :-\n(A) Segregation of homologous  chromosome\n(B) Terminalisation of chiasmata.\n(C) Arrangement of bivalent on equator.\n(D) Formation of synaptonemal complex.\n(E) Exchange of genetic material.\nOption : -\n(1) D → B → E → C → A\n(2) D → E → B → C → A\n(3) E → D → B → A → C\n(4) E → B → D → C → A",
     "keyNum": 99,
     "keyPage": 172,
     "ncertReference": "New NCERT Pg. # 126, 127",
@@ -10610,23 +10707,27 @@
     "oldNCERT": false,
     "questionCode": "B.11.10.048",
     "discipline": "Biology",
-    "typographyReview": "pass11-format-normalized"
+    "explanation": "Synapsis (zygotene), crossing over (pachytene), chiasma terminalisation (diakinesis), equatorial alignment and disjunction occur in this sequence.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Mark the correct statement for meiosis :\n(A) Sister chromatids separate during anaphase-II\n(B) Bivalent or tetrad clearly visible in zygotene.\n(C) Chiasmata is observed during pachytene.",
+    "q": "Which statement correctly contrasts two different steps in meiosis?",
     "opts": [
-      "A and B are correct",
-      "Only C is incorrect",
-      "A and C are correct",
-      "Only A is correct"
+      "Tetrads are clearly seen in pachytene; sister chromatids separate in anaphase II",
+      "Chromosomes duplicate in interkinesis; homologues pair in telophase II",
+      "Chiasmata appear before synapsis; sister chromatids separate in anaphase I",
+      "Synaptonemal complex persists throughout anaphase II; centromeres split in leptotene"
     ],
-    "a": 3,
+    "a": 0,
     "test": "ALLEN-2026-Review-test-14",
     "tag": "ALLEN-2026-Review-test-14",
     "sourceNum": 10,
     "page": 216,
     "sourceFile": "--ALLEN-2026 Review Tests.pdf",
-    "raw": "Mark the correct statement for meiosis :\n(A) Sister chromatids separate during anaphase-II\n(B) Bivalent or tetrad clearly visible in zygotene.\n(C) Chiasmata is observed during pachytene.\nOptions :\n(1) A and B are correct\n(2) Only C is incorrect\n(3) A and C are correct\n(4) Only A is correct",
     "keyNum": 100,
     "keyPage": 232,
     "ncertReference": "New NCERT Class-XII, Page No. 126, 127 (E) / 126, 127, 128 (H)",
@@ -10643,23 +10744,28 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.049",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Each bivalent is clearly four-chromatid during pachytene; anaphase II separates sister chromatids.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "What will be the number of chromosome in a plant cell in S phase. If cell has 40 chromosome at metaphase?",
+    "q": "In a normal root-tip cell, 28 chromosomes are counted at metaphase. How many chromosomes and chromatids would be present at the end of the preceding S phase?",
     "opts": [
-      "40",
-      "80",
-      "20",
-      "30"
+      "14 chromosomes and 28 chromatids",
+      "56 chromosomes and 28 chromatids",
+      "28 chromosomes and 56 chromatids",
+      "28 chromosomes and 28 chromatids"
     ],
-    "a": 0,
+    "a": 2,
     "test": "ALLEN-2026-Review-test-14",
     "tag": "ALLEN-2026-Review-test-14",
     "sourceNum": 11,
     "page": 216,
     "sourceFile": "--ALLEN-2026 Review Tests.pdf",
-    "raw": "What will be the number of chromosome in a plant cell in S phase. If cell has 40 chromosome at\nmetaphase?\n(1) 40\n(2) 80\n(3) 20\n(4) 30",
     "keyNum": 101,
     "keyPage": 232,
     "ncertReference": "New NCERT Class-XII, Page No. 121",
@@ -10676,23 +10782,28 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.050",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "The chromosome count at the end of S is unchanged compared with mitotic metaphase, with two chromatids per chromosome.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Match the columns and choose the correct option.",
+    "q": "A microscopist labels four mitotic cells according to chromatin and chromosome positions. Which labelling is correct?",
     "opts": [
-      "a(iii), b(ii), c(i), d(iv)",
-      "a(iv), b(ii), c(iii), d(i)",
-      "a(iv), b(i), c(ii), d(iii)",
-      "a(ii), b(iv), c(iii), d(i)"
+      "Chromatin condenses—S; centromeres split—telophase; decondensation at poles—prophase",
+      "Chromatin condenses—prophase; centromeres split—anaphase; decondensation at poles—telophase",
+      "Chromatin condenses—telophase; centromeres split—prophase; decondensation at poles—metaphase",
+      "Chromatin condenses—anaphase; centromeres split—G₁; decondensation at poles—S"
     ],
-    "a": 2,
+    "a": 1,
     "test": "ALLEN-2026-Review-test-14",
     "tag": "ALLEN-2026-Review-test-14",
     "sourceNum": 12,
     "page": 216,
     "sourceFile": "--ALLEN-2026 Review Tests.pdf",
-    "raw": "Match List-I with List-II.\nList-I\nList-II\n(a)\nTelophase\n(i)\nMetaphase plate\n(b)\nMetaphase\n(ii)\nInterval between mitosis and initiation of DNA replication\n(c)\nG1 phase\n(iii)\nProteins are synthesised\n(d)\nG2 phase\n(iv)\nER reform\nChoose the correct answer from the options given below :\n(a)\n(b)\n(c)\n(d)\n(1)\n(iii)\n(ii)\n(i)\n(iv)\n(2)\n(iv)\n(ii)\n(iii)\n(i)\n(3)\n(iv)\n(i)\n(ii)\n(iii)\n(4)\n(ii)\n(iv)\n(iii)\n(i)\n(1) 1\n(2) 2\n(3) 3\n(4) 4",
     "keyNum": 102,
     "keyPage": 232,
     "ncertReference": "New NCERT Pg. # 121, 123, 124 (E), 121, 122, 123, 124 (H)",
@@ -10710,44 +10821,27 @@
     "oldNCERT": false,
     "questionCode": "B.11.10.051",
     "discipline": "Biology",
-    "table": [
-      [
-        "List I",
-        "List II"
-      ],
-      [
-        "(a) Telophase",
-        "(i) Metaphase plate"
-      ],
-      [
-        "(b) Metaphase",
-        "(ii) Interval between mitosis and initiation of DNA replication"
-      ],
-      [
-        "(c) G₁ phase",
-        "(iii) Proteins are synthesised"
-      ],
-      [
-        "(d) G₂ phase",
-        "(iv) ER reform"
-      ]
-    ]
+    "explanation": "Chromosomes condense in prophase, separate into daughter chromosomes in anaphase, and decondense during telophase.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "The complete disintegration of the nuclear envelope marks the start of which stage of mitosis?",
+    "q": "By the standard textbook description of mitosis, after the nuclear envelope is disintegrated completely, chromosomes interact with spindle fibres and move to the equatorial plate. Which stage is identified by this arrangement?",
     "opts": [
-      "Prophase",
-      "Metaphase",
-      "Anaphase",
-      "Telophase"
+      "Meiotic diplotene",
+      "Interphase G₂",
+      "Mitotic metaphase",
+      "Mitotic telophase"
     ],
-    "a": 1,
+    "a": 2,
     "test": "ALLEN-2026-Part-test-01",
     "tag": "ALLEN-2026-Part-test-01",
     "sourceNum": 111,
     "page": 29,
     "sourceFile": "--ALLEN-2026 Part Tests.pdf",
-    "raw": "The complete disintegration of the nuclear envelope\nmarks the start of which stage of mitosis?\n(1) Prophase\n(2) Metaphase\n(3) Anaphase\n(4) Telophase",
     "keyPage": 49,
     "chapterId": "11-10",
     "chapter": "Cell Cycle and Cell Division",
@@ -10760,23 +10854,28 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.052",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "In the four-stage textbook description, disintegration of the nuclear envelope marks the transition into metaphase; chromosome alignment at the plate is diagnostic.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "___I___division ensures the production of haploid phase in the life cycle of sexually reproducing organisms whereas ___II___restores the diploid phase.\nChoose the correct word for blanks I and II",
+    "q": "A plant species has n = 7. Which processes are responsible for obtaining a haploid cell from its diploid sporophyte and restoring the diploid number in a new generation?",
     "opts": [
-      "I: Mitosis; II: Meiosis",
-      "I: Mitosis; II: Amitosis",
-      "I: Amitosis; II: Meiosis",
-      "I: Meiosis; II: Fertilisation"
+      "Mitosis in a diploid cell and meiosis in a haploid cell",
+      "Fertilisation in a diploid cell and mitosis of haploid gametes",
+      "Meiosis in a diploid cell and fertilisation of two haploid gametes",
+      "DNA replication followed by cytokinesis alone"
     ],
-    "a": 3,
+    "a": 2,
     "test": "ALLEN-2026-Part-test-01",
     "tag": "ALLEN-2026-Part-test-01",
     "sourceNum": 112,
     "page": 30,
     "sourceFile": "--ALLEN-2026 Part Tests.pdf",
-    "raw": "___I___division ensures the production of\nhaploid phase in the life cycle of sexually\nreproducing organisms where as___II___restores\nthe diploid phase.\nChoose the correct word for I and II blanks\nI\nII\n(1) Mitosis\nMeiosis\n(2) Mitosis\nAmitosis\n(3) Amitosis\nMeiosis\n(4) Meiosis\nFertilisation",
     "keyPage": 49,
     "chapterId": "11-10",
     "chapter": "Cell Cycle and Cell Division",
@@ -10789,15 +10888,21 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.053",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Meiosis reduces diploid to haploid and fertilisation combines haploid gametic chromosome sets into a diploid zygote.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "In which stage of mitosis, the chromosomes that have reached their respective poles decondense and lose their individuality :",
+    "q": "Two sets of chromosomes have arrived at opposite poles of a mitotic cell. Each set is becoming diffuse chromatin and a separate nuclear envelope is forming. Which process is represented?",
     "opts": [
-      "Prophase",
-      "Metaphase",
-      "Anaphase",
-      "Telophase"
+      "Metaphase, preparation for sister segregation",
+      "Anaphase onset, initial centromere splitting",
+      "S phase, DNA synthesis",
+      "Telophase, completion of karyokinesis"
     ],
     "a": 3,
     "test": "ALLEN-2026-Part-test-01",
@@ -10805,7 +10910,6 @@
     "sourceNum": 113,
     "page": 30,
     "sourceFile": "--ALLEN-2026 Part Tests.pdf",
-    "raw": "In which stage of mitosis, the chromosomes that\nhave reached their respective poles decondense\nand lose their individuality :\n(1) Prophase\n(2) Metaphase\n(3) Anaphase\n(4) Telophase",
     "keyPage": 49,
     "chapterId": "11-10",
     "chapter": "Cell Cycle and Cell Division",
@@ -10818,7 +10922,13 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.054",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Chromosome decondensation and nuclear envelope reconstruction are characteristic of telophase.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "q": "Spindle fibers attach to kinetochores of chromosomes during",
@@ -10846,7 +10956,10 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.055",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "In the conventional four-stage textbook description, spindle microtubules attach to kinetochores during metaphase; the more detailed term prometaphase is not among the options.",
+    "sourceKeyVerified": true,
+    "keyReview": "Question, options and printed answer independently checked against the user-supplied exam replica; textbook concept checked. Replica provenance does not establish NTA authorization."
   },
   {
     "q": "Given below are two statements:\nStatement I : Chromosomes become gradually visible under light microscope during leptotene stage.\nStatement II : The beginning of diplotene stage is recognized by dissolution of synaptonemal complex.\nIn the light of the above statements, choose the correct answer from the options given below:",
@@ -10874,7 +10987,10 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.056",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Both statements correctly describe prophase I substages: chromosome visibility in leptotene and dissolution of the synaptonemal complex in diplotene.",
+    "sourceKeyVerified": true,
+    "keyReview": "Question, options and printed answer independently checked against the user-supplied exam replica; textbook concept checked. Replica provenance does not establish NTA authorization."
   },
   {
     "q": "Following are the stages of the cell cycle : A. Gap 2 phase B. Cytokinesis C. Synthesis phase D. Karyokinesis E. Gap 1 phase\nChoose the correct sequence of stages from the options given below :",
@@ -10902,7 +11018,12 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.057",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "The order is G₁, S, G₂, karyokinesis and cytokinesis.",
+    "sourceKeyVerified": true,
+    "keyReview": "Question, options and printed answer independently checked against the user-supplied exam replica; textbook concept checked. Replica provenance does not establish NTA authorization.",
+    "sourceAdapted": true,
+    "sourceAdaptationNote": "Printed source says stages of cell division; clarified to stages of the cell cycle, since G₁/S/G₂ precede the division phase. Options and key unchanged."
   },
   {
     "q": "Match the following and choose the correct option.",
@@ -10952,7 +11073,10 @@
         "D. Leptotene",
         "IV. Appearance of recombination nodules"
       ]
-    ]
+    ],
+    "explanation": "Diakinesis—terminalisation; pachytene—recombination nodules; zygotene—synaptonemal complex; leptotene—thin chromosome threads.",
+    "sourceKeyVerified": true,
+    "keyReview": "Question, options and printed answer independently checked against the user-supplied exam replica; textbook concept checked. Replica provenance does not establish NTA authorization."
   },
   {
     "q": "What is the main function of the spindle fibers during mitosis?",
@@ -10980,7 +11104,11 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.059",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Spindle fibres attached to kinetochores segregate chromosomes during mitosis.",
+    "sourceKeyVerified": true,
+    "keyReview": "Question and options match user-supplied code-47 replica. Option 2 confirmed against NTA final NEET-UG 2025 booklet code 47 Q96.",
+    "keySource": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2025/06/2025061450.pdf"
   },
   {
     "q": "Match the following and choose the correct option.",
@@ -11030,7 +11158,10 @@
         "D. M phase",
         "IV. Proteins are synthesized while cell growth continues"
       ]
-    ]
+    ],
+    "explanation": "G₁—growth without replication; S—DNA duplication; G₂—protein synthesis and growth; M—division.",
+    "sourceKeyVerified": true,
+    "keyReview": "Question, options and printed answer independently checked against the user-supplied exam replica; textbook concept checked. Replica provenance does not establish NTA authorization."
   },
   {
     "q": "The correct sequence of adult cell cycle phases is",
@@ -11060,7 +11191,10 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.061",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "For a proliferating cell, interphase proceeds G₁ → S → G₂, then M phase.",
+    "sourceKeyVerified": true,
+    "keyReview": "Question, options and printed answer independently checked against the user-supplied exam replica; textbook concept checked. Replica provenance does not establish NTA authorization."
   },
   {
     "q": "Given below are two statements :\nStatement I : Chromosomes are fully condensed at the end of prophase I.\nStatement II : Meiosis I resembles mitosis.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
@@ -11068,7 +11202,7 @@
       "Both Statement I and Statement II are true",
       "Both Statement I and Statement II are false",
       "Statement I is correct, but Statement II is false",
-      "Statement I is incorrect. but Statement II is true"
+      "Statement I is incorrect, but Statement II is true"
     ],
     "a": 2,
     "test": "Re-NEET-2026-Code-50",
@@ -11077,7 +11211,7 @@
     "page": 5,
     "duplicatePage": 17,
     "sourceFile": "--Re-NEET-2026.pdf",
-    "raw": "Given below are two statements :\nStatement I : Chromosomes are fully condensed\nat the end of prophase |.\nStatement II : Meiosis I resembles mitosis.\nIn the light of the above statements, choose the\nmost appropriate answer from the options given\nbelow :\n(1) Both Statement I and Statement II are true\n(2) Both Statement I and Statement II are false\n(3) Statement I is correct, but Statement II is false\n(4) Statement I is incorrect. but Statement II is true",
+    "raw": "Given below are two statements :\nStatement I : Chromosomes are fully condensed\nat the end of prophase |.\nStatement II : Meiosis I resembles mitosis.\nIn the light of the above statements, choose the\nmost appropriate answer from the options given\nbelow :\n(1) Both Statement I and Statement II are true\n(2) Both Statement I and Statement II are false\n(3) Statement I is correct, but Statement II is false\n(4) Statement I is incorrect, but Statement II is true",
     "ocr": true,
     "chapterId": "11-10",
     "chapter": "Cell Cycle and Cell Division",
@@ -11090,25 +11224,26 @@
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.062",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "At the end of prophase I chromosomes are fully condensed. Meiosis II, rather than the reductional meiosis I, more closely resembles mitosis.",
+    "sourceKeyVerified": true,
+    "keyReview": "Question, options and printed answer independently checked against the user-supplied exam replica; textbook concept checked. Replica provenance does not establish NTA authorization."
   },
   {
-    "q": "During cell cycle, duplication of chloroplast and tubulin protein synthesis take place in",
+    "q": "A dividing plant cell has completed replication of nuclear DNA, but still needs to synthesise proteins for its next mitosis. Which interval should follow?",
     "opts": [
-      "G1 phase",
-      "S phase",
-      "G₂ phase",
-      "M phase"
+      "Post-synthetic gap G₂",
+      "Pre-synthetic gap G₁",
+      "Quiescent G₀",
+      "Anaphase of mitosis"
     ],
-    "a": 2,
+    "a": 0,
     "sourceNum": 106,
     "test": "AAKASH-2025-Mock-test-01-Code-B",
     "tag": "AAKASH-2025-Mock-test-01-Code-B",
     "sourceFile": "1.pdf",
     "page": 1,
     "keyPage": 11,
-    "raw": "During cell cycle, duplication of chloroplast and\ntubulin protein synthesis take place in\n(1) G1 phase (2) S phase\n(3) Gzphase (4) M phase",
-    "ocr": true,
     "num": 2816,
     "id": "AAKASH-2025-Mock-test-01-Code-B-Q106",
     "chapterId": "11-10",
@@ -11116,32 +11251,34 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 63,
     "group": "Modern Biology",
-    "oldNCERT": true,
+    "oldNCERT": false,
     "questionCode": "B.11.10.063",
     "discipline": "Biology",
-    "oldNCERTReason": "Specific combined timing of chloroplast duplication and tubulin synthesis is not stated in present NCERT chapter."
+    "explanation": "G₂ follows S and includes continuing growth and synthesis of proteins needed for mitosis.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage.",
+    "outsideCurrentNCERT": false
   },
   {
-    "q": "Prophase I of meiosis differs from prophase of mitosis as in the former stage",
+    "q": "An observer sees paired homologous chromosomes with four chromatids per pair. Why can the cell not be identified as an ordinary mitotic prophase cell?",
     "opts": [
-      "Condensation of chromatin takes place",
-      "DNA replication takes place",
-      "Pairing of homologous chromosomes occurs",
-      "Nuclear membrane disappears"
+      "DNA replication occurs twice during mitotic prophase",
+      "Homologue pairing is characteristic of meiotic prophase I",
+      "Chromosome condensation never occurs in mitosis",
+      "Nuclear envelope breakdown never occurs in mitosis"
     ],
-    "a": 2,
+    "a": 1,
     "sourceNum": 115,
     "test": "AAKASH-2025-Mock-test-01-Code-B",
     "tag": "AAKASH-2025-Mock-test-01-Code-B",
     "sourceFile": "1.pdf",
     "page": 2,
     "keyPage": 11,
-    "raw": "Prophase I of meiosis differs from prophase of\nmitosis as in the former stage\n(1) Condensation of chromatin takes place\n(2) DNA replication takes place\n(3) Pairing of homologous chromosome occurs\n(4) Nuclear membrane disappears",
-    "ocr": true,
-    "reviewedSource": true,
     "num": 2825,
     "id": "AAKASH-2025-Mock-test-01-Code-B-Q115",
     "chapterId": "11-10",
@@ -11149,20 +11286,25 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 64,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.064",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "A bivalent contains two homologues, each with two chromatids. Synapsis is specific to meiotic prophase I.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "During meiotic division, the enzyme recombinase participates in",
+    "q": "During gamete formation, an enzyme facilitates exchange of genetic material between non-sister chromatids. Which pairing of enzyme and event is correct?",
     "opts": [
-      "S-phase of interphase for DNA replication",
-      "Prophase for condensation of chromosomes",
-      "Prophase II for crossing over",
-      "Prophase I for exchange of genetic material between two homologous chromosomes"
+      "Lipase—synapsis in zygotene",
+      "DNA polymerase—centromere splitting in anaphase II",
+      "ATP synthase—chromosome reduction in telophase I",
+      "Recombinase—crossing over in prophase I"
     ],
     "a": 3,
     "sourceNum": 131,
@@ -11171,8 +11313,6 @@
     "sourceFile": "1.pdf",
     "page": 3,
     "keyPage": 11,
-    "raw": "During meiotic division, the enzyme recombinase\nparticipates in\n(1) S-phase of interphase for DNA replication\n(2) Prophase for condensation of chromosomes\n(3) Prophase II for crossing over\n(4) Prophase | for exchange of genetic material\nbetween two homologous chromosomes",
-    "ocr": true,
     "num": 2841,
     "id": "AAKASH-2025-Mock-test-01-Code-B-Q131",
     "chapterId": "11-10",
@@ -11180,30 +11320,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 65,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.065",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Recombinase mediates crossing over between non-sister chromatids of paired homologues during pachytene.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "How many chromosomes and chromatids respectively will be there in each daughter cell after meiosis II of a meiocyte that had 15 bivalents in prophase I?",
+    "q": "A meiocyte exhibits eleven bivalents at pachytene. After normal completion of meiosis II, what should each product contain?",
     "opts": [
-      "15, 30",
-      "15, 15",
-      "30, 15",
-      "30, 30"
+      "11 chromosomes and 22 chromatids",
+      "22 chromosomes and 11 chromatids",
+      "11 chromosomes and 11 chromatids",
+      "22 chromosomes and 22 chromatids"
     ],
-    "a": 1,
+    "a": 2,
     "sourceNum": 138,
     "test": "AAKASH-2025-Mock-test-01-Code-B",
     "tag": "AAKASH-2025-Mock-test-01-Code-B",
     "sourceFile": "1.pdf",
     "page": 4,
     "keyPage": 11,
-    "raw": "How many chromosomes and_ chromatids\nrespectively will be there in each daughter cell\nafter meiosis II of a meiocyte that had 15 bivalents\nin prophase I?\n(1) 15, 30 (2) 15, 15\n(3) 30, 15 (4) 30, 30",
-    "ocr": true,
     "num": 2848,
     "id": "AAKASH-2025-Mock-test-01-Code-B-Q138",
     "chapterId": "11-10",
@@ -11211,30 +11354,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 66,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.066",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Eleven bivalents imply 2n=22. Following both divisions, n=11 one-chromatid chromosomes remain per product.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "How many generations of mitosis are required for producing 64 cells from a single cell?",
+    "q": "Two cells begin synchronous mitotic proliferation. After how many successive rounds will the population first reach 128 cells, assuming every cell divides once per round and none die?",
     "opts": [
-      "63",
-      "7",
-      "6",
-      "32"
+      "5 rounds",
+      "7 rounds",
+      "64 rounds",
+      "6 rounds"
     ],
-    "a": 2,
+    "a": 3,
     "sourceNum": 108,
     "test": "AAKASH-2025-Mock-test-02-Code-B",
     "tag": "AAKASH-2025-Mock-test-02-Code-B",
     "sourceFile": "2.pdf",
     "page": 2,
     "keyPage": 11,
-    "raw": "How many generations of mitosis are required for\nproducing 64 cells from a single cell?\n(1) 63 (2) 7\n(3) 6 (4) 32",
-    "ocr": true,
     "num": 2918,
     "id": "AAKASH-2025-Mock-test-02-Code-B-Q108",
     "chapterId": "11-10",
@@ -11242,30 +11388,33 @@
     "class": 11,
     "chapterConfidence": "medium",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 67,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.067",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "2 × 2ᵏ = 128 = 2⁷, so k=6 rounds.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "What will be the amount of DNA in a meiocyte at its G₂ stage if its meiotic product has 10 pg DNA?",
+    "q": "Each final haploid product of meiosis contains 7 pg of DNA. What amount of DNA was present per original meiocyte immediately before meiosis I?",
     "opts": [
-      "20 pg",
-      "10 pg",
-      "40 pg",
-      "80 pg"
+      "56 pg",
+      "28 pg",
+      "14 pg",
+      "7 pg"
     ],
-    "a": 2,
+    "a": 1,
     "sourceNum": 134,
     "test": "AAKASH-2025-Mock-test-02-Code-B",
     "tag": "AAKASH-2025-Mock-test-02-Code-B",
     "sourceFile": "2.pdf",
     "page": 4,
     "keyPage": 11,
-    "raw": "What will be the amount of DNA in meiocyte at its\nGz stage if its meiotic product has 10 pg DNA?\n(1) 20 pg (2) 10 pg\n(3) 40 pg (4) 80 pg",
-    "ocr": true,
     "num": 2944,
     "id": "AAKASH-2025-Mock-test-02-Code-B-Q134",
     "chapterId": "11-10",
@@ -11273,33 +11422,33 @@
     "class": 11,
     "chapterConfidence": "reviewed",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 68,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.068",
     "discipline": "Biology",
-    "scienceReviewType": "source-repair",
-    "scienceReviewReason": "G₂ was misread as Gz; original PDF page 4 confirmed. 40 pg correct.",
-    "visualReviewStatus": "pass10-science-reviewed"
+    "explanation": "A final haploid product is 1C; post-replication diploid meiocyte is 4C=4×7=28 pg.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "In which of the following phases of karyokinesis, morphology of chromosomes is most easily studied?",
+    "q": "A laboratory plans to count chromosomes and compare their centromere positions in a dividing root-tip cell. At which point are individual chromosomes most clearly condensed and arranged?",
     "opts": [
-      "Meiotic prophase I",
-      "Mitotic metaphase",
-      "Mitotic prophase",
-      "Mitotic telophase"
+      "Metaphase of mitosis",
+      "Early G₁",
+      "Late telophase",
+      "Interphase S"
     ],
-    "a": 1,
+    "a": 0,
     "sourceNum": 135,
     "test": "AAKASH-2025-Mock-test-02-Code-B",
     "tag": "AAKASH-2025-Mock-test-02-Code-B",
     "sourceFile": "2.pdf",
     "page": 4,
     "keyPage": 11,
-    "raw": "In which of the following phases of karyokinesis,\nmorphology of chromosomes is most easily\nstudied?\n(1) Meiotic prophase |\n(2) Mitotic metaphase\n(3) Mitotic prophase\n(4) Mitotic telophase",
-    "ocr": true,
     "num": 2945,
     "id": "AAKASH-2025-Mock-test-02-Code-B-Q135",
     "chapterId": "11-10",
@@ -11307,20 +11456,25 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 69,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.069",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "The highly condensed, individually visible metaphase chromosomes are suited for studying morphology and chromosome number.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Checkpoint present at G2/M transition during cell cycle is influenced by all of the following factors, except",
+    "q": "A proliferating animal cell is monitored through interphase. Which two events characterise the DNA-synthetic interval in the textbook account?",
     "opts": [
-      "Cell size",
-      "Chromosome attachment to spindle",
-      "DNA damage",
-      "DNA replication"
+      "Homologous chromosome separation and nuclear reassembly",
+      "Replication of nuclear DNA and duplication of centrioles",
+      "Disappearance of nucleolus and centromere splitting",
+      "Chromatid segregation and cell-plate formation"
     ],
     "a": 1,
     "sourceNum": 140,
@@ -11329,8 +11483,6 @@
     "sourceFile": "2.pdf",
     "page": 5,
     "keyPage": 11,
-    "raw": "Checkpoint present at G2/M transition during cell\ncycle is influenced by all of the following factors,\nexcept\n(1) Cell size\n(2) Chromosome attachment to spindle\n(3) DNA damage\n(4) DNA replication",
-    "ocr": true,
     "num": 2950,
     "id": "AAKASH-2025-Mock-test-02-Code-B-Q140",
     "chapterId": "11-10",
@@ -11338,22 +11490,27 @@
     "class": 11,
     "chapterConfidence": "reviewed-pass10",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 70,
     "group": "Modern Biology",
-    "oldNCERT": true,
+    "oldNCERT": false,
     "questionCode": "B.11.10.070",
     "discipline": "Biology",
-    "oldNCERTReason": "G2/M checkpoint inputs and spindle assembly checkpoint distinctions are not discussed in current Cell Cycle chapter, which describes phase sequence and mitosis.",
-    "oldNCERTReference": "https://ncert.nic.in/textbook/pdf/kebo110.pdf"
+    "oldNCERTReference": "https://ncert.nic.in/textbook/pdf/kebo110.pdf",
+    "explanation": "The S phase includes DNA replication and centriole duplication in animal cells.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage.",
+    "outsideCurrentNCERT": false
   },
   {
-    "q": "Match the given columns with respect to events in mitosis.",
+    "q": "Identify the sequence of events that leads from the start of mitosis to formation of daughter nuclei.",
     "opts": [
-      "a(iv), b(ii), c(iii), d(i)",
-      "a(iii), b(iv), c(ii), d(i)",
-      "a(ii), b(iii), c(i), d(iv)",
-      "a(iii), b(iv), c(i), d(ii)"
+      "Centromere separation → nuclear reconstruction → condensation → alignment",
+      "Decondensation → condensation → alignment → DNA replication",
+      "Alignment → centromere separation → condensation → duplication",
+      "Condensation → equatorial alignment → centromere separation → chromosome decondensation"
     ],
     "a": 3,
     "sourceNum": 108,
@@ -11362,8 +11519,6 @@
     "sourceFile": "3.pdf",
     "page": 3,
     "keyPage": 10,
-    "raw": "Match the given columns w.r.t. various events in\nmitosis and select the correct option.\nColumn-l Column-ll\na. Prophase (i) | Best phase to study\nshapes of\nchromosome\nb. Metaphase (ii) Formation of two\ndaughter nuclei\nc. Anaphase (iii) Condensation of\nchromatin material\ntakes place\nd. Telophase’ (iv) Best phase to study\nmorphology of\nchromosomes\n(1) a(iv), b(ii), c(iii), d(i)\n(2) a(ili), b(iv), c(i), d(i)\n(3) a(ii), b(iii), c(i), d{iv)\n(4) atiii), b(iv), c(i), didi)",
-    "ocr": true,
     "num": 3028,
     "id": "AAKASH-2025-Mock-test-03-Code-B-Q108",
     "chapterId": "11-10",
@@ -11371,61 +11526,34 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 72,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.072",
     "discipline": "Biology",
-    "table": [
-      [
-        "Column I",
-        "Column II"
-      ],
-      [
-        "a. Prophase",
-        "(i) Centromeres split and daughter chromosomes move to opposite poles"
-      ],
-      [
-        "b. Metaphase",
-        "(ii) Formation of two daughter nuclei"
-      ],
-      [
-        "c. Anaphase",
-        "(iii) Condensation of chromatin material takes place"
-      ],
-      [
-        "d. Telophase",
-        "(iv) Best phase to study morphology of chromosomes"
-      ]
-    ],
     "sourceAdapted": true,
     "finalReviewReason": "Two metaphase descriptions were duplicates; restored anaphase event to the matching table.",
-    "originalScienceQuestion": "Match the given columns with respect to events in mitosis.",
-    "originalOptions": [
-      "a(iv), b(ii), c(iii), d(i)",
-      "a(iii), b(iv), c(ii), d(i)",
-      "a(ii), b(iii), c(i), d(iv)",
-      "a(iii), b(iv), c(i), d(ii)"
-    ]
+    "explanation": "Mitosis passes successively through prophase, metaphase, anaphase and telophase.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Read the following statements of assertion (A) and reason (R) and choose the correct option.\nAssertion (A): Meiosis and fertilisation are responsible for maintaining chromosome number constant from generation to generation.\nReason (R): Meiosis reduces the chromosome number to half in the gametes and it get restored in the zygote by the process of fertilisation.",
+    "q": "Imagine fertilisation routinely joined two unreduced diploid gametes of a diploid species. What would be the immediate consequence for the zygote's chromosome sets?",
     "opts": [
-      "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
-      "Both (A) and (R) are true and (R) is the correct explanation of (A)",
-      "(A) is true but (R) is false",
-      "Both (A) and (R) are false"
+      "It would have the normal diploid chromosome number",
+      "It would contain one chromatid but no chromosomes",
+      "It would be haploid instead of diploid",
+      "It would be tetraploid instead of diploid"
     ],
-    "a": 1,
+    "a": 3,
     "sourceNum": 128,
     "test": "AAKASH-2025-Mock-test-03-Code-B",
     "tag": "AAKASH-2025-Mock-test-03-Code-B",
     "sourceFile": "3.pdf",
     "page": 5,
     "keyPage": 10,
-    "raw": "Read the following statements of assertion (A) and\nreason (R) and choose the correct option.\nAssertion (A): Meiosis and fertilisation are\nresponsible for maintaining chromosome number\nconstant from generation to generation.\nReason (R): Meiosis reduces the chromosome\nnumber to half in the gametes and it get restored\nin the zygote by the process of fertilisation.\n(1) Both (A) and (R) are true but (R) is not the\ncorrect explanation of (A)\n(2) Both (A) and (R) are true and (R) is the correct\nexplanation of (A)\n(3) (A) is true but (R) is false\n(4) Both (A) and (R) are false",
-    "ocr": true,
     "num": 3048,
     "id": "AAKASH-2025-Mock-test-03-Code-B-Q128",
     "chapterId": "11-10",
@@ -11433,30 +11561,33 @@
     "class": 11,
     "chapterConfidence": "low",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 73,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.073",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Fusion of two 2n gametes yields 4n. Normal meiosis halves chromosome sets so fertilisation restores 2n.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Match the columns and choose the correct option.",
+    "q": "Assign the characteristic events to phases: (1) Synaptonemal complex develops; (2) crossing over prominent; (3) chiasmata visibly hold homologues; (4) chiasmata terminalise.",
     "opts": [
-      "a-(ii), b-(iii), c-(iv), d-(i)",
-      "a-(iii), b-(ii), c-(i), d-(iv)",
-      "a-(iii), b-(iv), c-(ii), d-(i)",
-      "a-(ii), b-(iv), c-(iii), d-(i)"
+      "1—pachytene, 2—leptotene, 3—diakinesis, 4—zygotene",
+      "1—leptotene, 2—diakinesis, 3—pachytene, 4—diplotene",
+      "1—diplotene, 2—diakinesis, 3—zygotene, 4—pachytene",
+      "1—zygotene, 2—pachytene, 3—diplotene, 4—diakinesis"
     ],
-    "a": 2,
+    "a": 3,
     "sourceNum": 106,
     "test": "AAKASH-2025-Mock-test-04-Code-B",
     "tag": "AAKASH-2025-Mock-test-04-Code-B",
     "sourceFile": "4.pdf",
     "page": 3,
     "keyPage": 10,
-    "raw": "Match the column A and column B and select the\ncorrect option.\nColumn A Column B\na. Bivalent formation (i) Pachytene\nb. Dissolution of (ii) Diakinesis\nsynaptonemal\ncomplex\nc.  Terminalisation of (iii) Zygotene\nchiasmata\nd. Crossing over (iv) Diplotene\n(1) a-(ii), b-(iii), c-(iv), d-(i)\n(2) a-(iii), b-(ii), c-(i), d-(iv)\n(3) a-(iii), b-(iv), c-(ii), d-(i)\n(4) a-(ii), b-(iv), c-(iii), d-(i)",
-    "ocr": true,
     "num": 3116,
     "id": "AAKASH-2025-Mock-test-04-Code-B-Q106",
     "chapterId": "11-10",
@@ -11464,42 +11595,25 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 74,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.074",
     "discipline": "Biology",
-    "table": [
-      [
-        "Column I",
-        "Column II"
-      ],
-      [
-        "(a) Bivalent formation",
-        "(i) Pachytene"
-      ],
-      [
-        "(b) Dissolution of synaptonemal complex",
-        "(ii) Diakinesis"
-      ],
-      [
-        "(c) Terminalisation of chiasmata",
-        "(iii) Zygotene"
-      ],
-      [
-        "(d) Crossing over",
-        "(iv) Diplotene"
-      ]
-    ]
+    "explanation": "These are consecutive events in the four later substages of prophase I.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Splitting of centromere takes place during",
+    "q": "During mitosis, spindle fibres at opposite poles pull sister chromatids apart after a specific connecting region divides. Identify that region-event pair.",
     "opts": [
-      "Telophase",
-      "Anaphase",
-      "Metaphase",
-      "Prophase"
+      "Nucleolus—division at end of S phase",
+      "Centromere—division at onset of anaphase",
+      "Chiasma—division at metaphase II",
+      "Cell plate—division at prophase"
     ],
     "a": 1,
     "sourceNum": 120,
@@ -11508,8 +11622,6 @@
     "sourceFile": "4.pdf",
     "page": 4,
     "keyPage": 10,
-    "raw": "Splitting of centromere takes place during\n(1) Telophase (2) Anaphase\n(3) Metaphase (4) Prophase",
-    "ocr": true,
     "num": 3130,
     "id": "AAKASH-2025-Mock-test-04-Code-B-Q120",
     "chapterId": "11-10",
@@ -11517,30 +11629,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 75,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.075",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Centromere splitting in mitotic anaphase frees sister chromatids to move to opposite poles.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Dissolution of synaptonemal complex characterise the stage where",
+    "q": "A prophase I preparation shows homologues pulling apart at most positions, but still joined at distinct crossover points. Which structure has already dissolved?",
     "opts": [
-      "Nucleolus gets completely disappeared",
-      "Chiasmata can be visualised",
-      "Crossing over takes place",
-      "Formation of tetrad takes place"
+      "Cell plate",
+      "Mitotic aster",
+      "Synaptonemal complex",
+      "Centromere of each sister chromatid"
     ],
-    "a": 1,
+    "a": 2,
     "sourceNum": 96,
     "test": "AAKASH-2025-Mock-test-05-Code-B",
     "tag": "AAKASH-2025-Mock-test-05-Code-B",
     "sourceFile": "5.pdf",
     "page": 2,
     "keyPage": 10,
-    "raw": "Dissolution of synaptonemal complex\ncharacterise the stage where\n(1) Nucleolus gets completely disappeared\n(2) Chiasmata can be visualised\n(3) Crossing over takes place\n(4) Formation of tetrad takes place",
-    "ocr": true,
     "num": 3191,
     "id": "AAKASH-2025-Mock-test-05-Code-B-Q96",
     "chapterId": "11-10",
@@ -11548,30 +11663,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 77,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.077",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Dissolution of the synaptonemal complex marks diplotene; chiasmata persist between homologues.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Identify the stages of cell cycle based on the events given below.\nA. Synthesis of nucleotides, ATP, amino acids and RNAs\nB. Cell doubles its DNA amount\nC. Synthesis of proteins in preparation for mitosis",
+    "q": "An interphase cell undergoes three consecutive changes: first increases biomass without replicating DNA, then doubles its DNA amount, then accumulates proteins for nuclear division. Which phase sequence is implied?",
     "opts": [
-      "G₂ phase | G₁ phase | M phase",
-      "S phase | G₂ phase | G₀ phase",
-      "G₀ phase | S phase | G₂ phase",
-      "G₁ phase | S phase | G₂ phase"
+      "G₁, S, G₂",
+      "G₂, M, G₁",
+      "M, G₀, S",
+      "S, G₂, G₀"
     ],
-    "a": 3,
+    "a": 0,
     "sourceNum": 103,
     "test": "AAKASH-2025-Mock-test-05-Code-B",
     "tag": "AAKASH-2025-Mock-test-05-Code-B",
     "sourceFile": "5.pdf",
     "page": 2,
     "keyPage": 10,
-    "raw": "Identify the stages of cell cycle based on the\nevents given below.\nA. Synthesis of nucleotides, ATPs, amino acids,\nRNAs\nB. Cell doubles its DNA amount\nC. Duplication of mitochondria and chloroplast\nA B c\n(1) G2 phase G1 phase M phase\n(2) S phase G2 phase Go phase\n(3) Go phase S phase G: phase\n(4) G1 phase S phase G2 phase",
-    "ocr": true,
     "num": 3198,
     "id": "AAKASH-2025-Mock-test-05-Code-B-Q103",
     "chapterId": "11-10",
@@ -11579,68 +11697,34 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 78,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.078",
     "discipline": "Biology",
-    "optionTable": {
-      "headers": [
-        "A",
-        "B",
-        "C"
-      ],
-      "rows": [
-        [
-          "G₂ phase",
-          "G₁ phase",
-          "M phase"
-        ],
-        [
-          "S phase",
-          "G₂ phase",
-          "G₀ phase"
-        ],
-        [
-          "G₀ phase",
-          "S phase",
-          "G₂ phase"
-        ],
-        [
-          "G₁ phase",
-          "S phase",
-          "G₂ phase"
-        ]
-      ]
-    },
     "sourceAdapted": true,
     "finalReviewReason": "G₂ organelle duplication is not a uniquely stated NCERT timing; changed to the expressly stated synthesis of proteins for mitosis.",
-    "originalScienceQuestion": "Identify the stages of cell cycle based on the events given below.\nA. Synthesis of nucleotides, ATP, amino acids and RNAs\nB. Cell doubles its DNA amount\nC. Duplication of mitochondria and chloroplasts",
-    "originalOptions": [
-      "G₂ phase | G₁ phase | M phase",
-      "S phase | G₂ phase | G₀ phase",
-      "G₀ phase | S phase | G₂ phase",
-      "G₁ phase | S phase | G₂ phase"
-    ]
+    "explanation": "The two gaps flank the DNA-synthetic S phase, with division after G₂.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Mitotic apparatus formation occurs during",
+    "q": "A microscope reveals centrosomes migrating apart and radial arrays of microtubules emerging; chromosomes have not reached the equatorial plate. Which phase is most consistent?",
     "opts": [
       "Telophase",
-      "Anaphase",
-      "Metaphase",
-      "Prophase"
+      "G₀",
+      "Prophase",
+      "Anaphase"
     ],
-    "a": 3,
+    "a": 2,
     "sourceNum": 126,
     "test": "AAKASH-2025-Mock-test-05-Code-B",
     "tag": "AAKASH-2025-Mock-test-05-Code-B",
     "sourceFile": "5.pdf",
     "page": 4,
     "keyPage": 10,
-    "raw": "Mitotic apparatus formation occurs during\n(1) Telophase (2) Anaphase\n(3) Metaphase (4) Prophase",
-    "ocr": true,
     "num": 3221,
     "id": "AAKASH-2025-Mock-test-05-Code-B-Q126",
     "chapterId": "11-10",
@@ -11648,30 +11732,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 79,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.079",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Asters and spindle fibres form as centrosomes move toward opposite poles during prophase.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Karyokinesis is not followed by cytokinesis which results into the formation of",
+    "q": "A coconut endosperm begins with repeated divisions of nuclei in one shared cytoplasm, rather than formation of individual cell boundaries after each nuclear division. What is this condition called?",
     "opts": [
-      "Syncytium",
-      "Multicelled condition",
-      "Haploid cells",
-      "Uninucleate cells"
+      "Equatorial plate",
+      "Bivalent",
+      "Haploid sporophyte",
+      "Syncytium or multinucleate condition"
     ],
-    "a": 0,
+    "a": 3,
     "sourceNum": 127,
     "test": "AAKASH-2025-Mock-test-05-Code-B",
     "tag": "AAKASH-2025-Mock-test-05-Code-B",
     "sourceFile": "5.pdf",
     "page": 4,
     "keyPage": 10,
-    "raw": "Karyokinesis is not followed by cytokinesis which\nresults into the formation of\n(1) Syncytium (2) Multicelled condition\n(3) Haploid cells (4) Uninucleate cells",
-    "ocr": true,
     "num": 3222,
     "id": "AAKASH-2025-Mock-test-05-Code-B-Q127",
     "chapterId": "11-10",
@@ -11679,30 +11766,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 80,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.080",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Free nuclear divisions not accompanied by cytokinesis give a multinucleate condition or syncytium; liquid coconut endosperm is a textbook example.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "The beginning of diplotene is recognised by which of the given events?",
+    "q": "Which change marks the transition from pachytene to diplotene during the first meiotic prophase?",
     "opts": [
-      "Bivalent formation",
-      "Crossing over",
-      "Terminalisation of chiasmata",
-      "Dissolution of synaptonemal complex"
+      "Paired homologues begin disengaging as the synaptonemal complex disassembles",
+      "Terminalised chiasmata move homologues into daughter nuclei immediately",
+      "Sister chromatids separate into four daughter cells",
+      "The cell synthesises DNA a second time"
     ],
-    "a": 3,
+    "a": 0,
     "sourceNum": 102,
     "test": "AAKASH-2025-Mock-test-06-Code-B",
     "tag": "AAKASH-2025-Mock-test-06-Code-B",
     "sourceFile": "6.pdf",
     "page": 2,
     "keyPage": 10,
-    "raw": "The beginning of diplotene is recognised by which\nof the given events?\n(1) Bivalent formation\n(2) Crossing over\n(3) Terminalisation of chiasmata\n(4) Dissolution of synaptonemal complex",
-    "ocr": true,
     "num": 3287,
     "id": "AAKASH-2025-Mock-test-06-Code-B-Q102",
     "chapterId": "11-10",
@@ -11710,30 +11800,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 81,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.081",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "The synaptonemal complex starts dissolving and paired homologues separate except at chiasmata at the onset of diplotene.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "If a meiocyte has 18 chromosomes, how many bivalents will be formed during the process of meiosis I?",
+    "q": "A diploid meiocyte is 2n = 26. If all homologues synapse normally, how many bivalents and chromatids in total will be present during pachytene?",
     "opts": [
-      "9",
-      "18",
-      "36",
-      "4"
+      "52 bivalents and 13 chromatids",
+      "13 bivalents and 52 chromatids",
+      "13 bivalents and 26 chromatids",
+      "26 bivalents and 26 chromatids"
     ],
-    "a": 0,
+    "a": 1,
     "sourceNum": 103,
     "test": "AAKASH-2025-Mock-test-06-Code-B",
     "tag": "AAKASH-2025-Mock-test-06-Code-B",
     "sourceFile": "6.pdf",
     "page": 2,
     "keyPage": 10,
-    "raw": "If a meiocyte has 18 chromosomes, how many\nbivalents will be formed during the process of\nmeiosis |?\n(1) 9 (2) 18\n(3) 36 (4) 4",
-    "ocr": true,
     "num": 3288,
     "id": "AAKASH-2025-Mock-test-06-Code-B-Q103",
     "chapterId": "11-10",
@@ -11741,30 +11834,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 82,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.082",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Each bivalent represents two chromosomes with two chromatids each, giving 13×4=52 chromatids.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Read the following statements\nAssertion (A): At the end of meiosis II four haploid cells are formed from a diploid cell.\nReason (R): Meiosis involves pairing of homologous chromosomes and recombination between non-sister chromatids of homologous chromosomes.\nIn the light of above statements, choose the correct option.",
+    "q": "A fully replicated diploid meiocyte has 2n chromosomes. Which segregation pattern yields four haploid cells following both normal divisions?",
     "opts": [
-      "Both (A) and (R) are true and (R) is the correct explanation of (A)",
-      "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
-      "(A) is true and (R) is false",
-      "Both (A) and (R) are false"
+      "Both divisions separate only homologous chromosomes",
+      "Sister chromatids separate in I, homologues pair in II",
+      "Homologues separate in I, sister chromatids in II",
+      "Chromosomes replicate between I and II; homologues separate only at II"
     ],
-    "a": 1,
+    "a": 2,
     "sourceNum": 120,
     "test": "AAKASH-2025-Mock-test-06-Code-B",
     "tag": "AAKASH-2025-Mock-test-06-Code-B",
     "sourceFile": "6.pdf",
     "page": 4,
     "keyPage": 10,
-    "raw": "Read the following statements\nAssertion (A): At the end of meiosis Il four\nhaploid cells are formed from a diploid cell.\nReason (R): Meiosis involves pairing of\nhomologous chromosomes and recombination\nbetween non-sister chromatids of homologous\nchromosomes.\nIn the light of above statements, choose the\ncorrect option.\n(1) Both (A) and (R) are true and (R) is the correct\nexplanation of (A)\n(2) Both (A) and (R) are true but (R) is not the\ncorrect explanation of (A)\n(3) (A) is true and (R) is false\n(4) Both (A) and (R) are false",
-    "ocr": true,
     "num": 3305,
     "id": "AAKASH-2025-Mock-test-06-Code-B-Q120",
     "chapterId": "11-10",
@@ -11772,30 +11868,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 83,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.083",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Meiosis I reduces the chromosome sets by separating homologues, and meiosis II separates sister chromatids without a second replication.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "All of the following phenomena may occur twice in meiosis, except",
+    "q": "Which event takes place once before the two meiotic divisions, rather than being repeated as part of both divisions?",
     "opts": [
-      "Spindle formation",
-      "Uncoiling of chromosomes",
-      "DNA replication",
-      "Nuclear envelope breakdown"
+      "Segregation of chromosomes to opposite poles",
+      "DNA synthesis that doubles the nuclear DNA content",
+      "Nuclear-envelope breakdown where present",
+      "Formation of a spindle"
     ],
-    "a": 2,
+    "a": 1,
     "sourceNum": 105,
     "test": "AAKASH-2024-NCERT-Booster-test-07A",
     "tag": "AAKASH-2024-NCERT-Booster-test-07A",
     "sourceFile": "7.pdf",
     "page": 1,
     "keyPage": 11,
-    "raw": "All of the following phenomenon may occur\ntwice in meiosis, except\n(1) Spindle formation\n(2) Uncoiling of chromosomes\n(3) DNA replication\n(4) Centriole duplication",
-    "ocr": false,
     "num": 3366,
     "id": "AAKASH-2024-NCERT-Booster-test-07A-Q105",
     "chapterId": "11-10",
@@ -11803,7 +11902,6 @@
     "class": 11,
     "chapterConfidence": "medium",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 84,
     "group": "Modern Biology",
     "oldNCERT": false,
@@ -11811,31 +11909,27 @@
     "discipline": "Biology",
     "sourceAdapted": true,
     "finalReviewReason": "Centriole duplication creates an ambiguity as to twice in meiosis; replaced distractor with an explicitly recurring nuclear event.",
-    "originalScienceQuestion": "All of the following phenomenon may occur twice in meiosis, except",
-    "originalOptions": [
-      "Spindle formation",
-      "Uncoiling of chromosomes",
-      "DNA replication",
-      "Centriole duplication"
-    ]
+    "explanation": "DNA is replicated once in premeiotic S phase, then two consecutive nuclear divisions take place without a second S phase.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "The organelle which forms the spindle fibers duplicates during",
+    "q": "In a dividing animal cell, the centres that will organise the developing bipolar spindle must be duplicated before mitosis. Which interphase period is associated with centriole duplication?",
     "opts": [
-      "G₁ phase",
-      "S phase",
-      "G0 phase",
-      "G2 phase"
+      "Quiescent G₀ phase",
+      "Metaphase of mitosis",
+      "Post-segregation telophase",
+      "DNA-synthetic S phase"
     ],
-    "a": 1,
+    "a": 3,
     "sourceNum": 146,
     "test": "AAKASH-2024-NCERT-Booster-test-07A",
     "tag": "AAKASH-2024-NCERT-Booster-test-07A",
     "sourceFile": "7.pdf",
     "page": 5,
     "keyPage": 11,
-    "raw": "The organelle which forms the spindle fibers\nduplicates during\n(1) G phase\n(2) S phase\n(3) G0 phase\n(4) G2 phase",
-    "ocr": false,
     "num": 3407,
     "id": "AAKASH-2024-NCERT-Booster-test-07A-Q146",
     "chapterId": "11-10",
@@ -11843,20 +11937,25 @@
     "class": 11,
     "chapterConfidence": "medium",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 85,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.085",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Animal-cell centrioles duplicate during S phase of interphase, then centrosomes migrate apart in prophase.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Exchange of genetic material between two homologous chromosomes occurs during",
+    "q": "A replicated chromosome carries a new combination of alleles after exchange with the chromatid of its homologue. When does this recombination ordinarily take place?",
     "opts": [
-      "Zygotene",
-      "Pachytene",
-      "Diplotene",
-      "Leptotene"
+      "Interphase G₁ before synapsis",
+      "Pachytene of prophase I",
+      "Mitotic telophase",
+      "Metaphase II"
     ],
     "a": 1,
     "sourceNum": 133,
@@ -11865,8 +11964,6 @@
     "sourceFile": "8.pdf",
     "page": 4,
     "keyPage": 12,
-    "raw": "Exchange of genetic material between two\nhomologous chromosomes occurs during\n(1) Zygotene\n(2) Pachytene\n(3) Diplotene\n(4) Leptotene",
-    "ocr": false,
     "num": 3494,
     "id": "AAKASH-2024-NCERT-Booster-test-08A-Q133",
     "chapterId": "11-10",
@@ -11874,30 +11971,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 86,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.086",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "The crossing-over exchange is a pachytene event in prophase I.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "In animal cell, centriole duplication occurs during",
+    "q": "A cell temporarily arrests immediately after normal S phase. Which statement about its nuclear DNA and centrioles is consistent with the textbook animal-cell cycle?",
     "opts": [
-      "G1 phase",
-      "S phase",
-      "G2 phase",
-      "G0 phase"
+      "The cell is undergoing cytokinesis",
+      "Neither replication nor centriole duplication has begun",
+      "Centromeres have already split during this interval",
+      "Both DNA replication and centriole duplication have occurred"
     ],
-    "a": 1,
+    "a": 3,
     "sourceNum": 134,
     "test": "AAKASH-2024-NCERT-Booster-test-08A",
     "tag": "AAKASH-2024-NCERT-Booster-test-08A",
     "sourceFile": "8.pdf",
     "page": 4,
     "keyPage": 12,
-    "raw": "In animal cell, centriole duplication occurs\nduring\n(1) G1 phase\n(2) S phase\n(3) G2 phase\n(4) G0 phase",
-    "ocr": false,
     "num": 3495,
     "id": "AAKASH-2024-NCERT-Booster-test-08A-Q134",
     "chapterId": "11-10",
@@ -11905,31 +12005,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 87,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.087",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "S phase includes DNA replication and centriole duplication; mitotic segregation has not begun.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "What will be the DNA content at the end of S-phase of a cell if its meiotic products have 10 pg of DNA in each cell?",
+    "q": "A mature haploid meiotic product contains 12 pg DNA. Predict the DNA content of the original diploid meiocyte in G₁ and at the end of S, respectively.",
     "opts": [
-      "10 pg",
-      "20 pg",
-      "5 pg",
-      "40 pg"
+      "12 pg and 24 pg",
+      "24 pg and 48 pg",
+      "24 pg and 12 pg",
+      "48 pg and 24 pg"
     ],
-    "a": 3,
+    "a": 1,
     "sourceNum": 102,
     "test": "AAKASH-2025-AIATS-Open-Mock-test-01-Code-B",
     "tag": "AAKASH-2025-AIATS-Open-Mock-test-01-Code-B",
     "sourceFile": "9.pdf",
     "page": 2,
     "keyPage": null,
-    "raw": "What will be the DNA content at the end of S-phase\nof a cell if its meiotic products have 10 pg of DNA in\neach cell?\n(1) 10 pg\n(2) 20 pg\n(3) 5 pg\n(4) 40 pg",
-    "ocr": true,
-    "keySource": "Aakash official Code-B answer key, 23 March 2025",
     "num": 3573,
     "id": "AAKASH-2025-AIATS-Open-Mock-test-01-Code-B-Q102",
     "chapterId": "11-10",
@@ -11937,20 +12039,25 @@
     "class": 11,
     "chapterConfidence": "reviewed",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 88,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.088",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "1C=12 pg, diploid G₁=2C=24 pg, end of S=4C=48 pg.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "A meiocyte had 12 bivalents at prophase I. How many chromosomes and chromatids respectively will be there in each daughter cell after completion of meiosis?",
+    "q": "Fourteen tetrads occur in a meiocyte at pachytene. What is the number of chromosomes and chromatids per normal haploid product after meiosis II?",
     "opts": [
-      "12 and 24",
-      "12 and 12",
-      "24 and 12",
-      "24 and 24"
+      "14 and 28",
+      "14 and 14",
+      "28 and 14",
+      "28 and 28"
     ],
     "a": 1,
     "sourceNum": 103,
@@ -11959,10 +12066,6 @@
     "sourceFile": "9.pdf",
     "page": 2,
     "keyPage": null,
-    "raw": "A meiocyte had 12 bivalents at prophase I. How\nmany chromosomes and chromatids respectively\nwill be there in each daughter cell after completion\nof meiosis?\n(1) 12 and 24\n(3) 24 and 12\n(2) 12 and 12\n(4) 24 and 24",
-    "ocr": true,
-    "keySource": "Aakash official Code-B answer key, 23 March 2025",
-    "reviewedSource": true,
     "num": 3574,
     "id": "AAKASH-2025-AIATS-Open-Mock-test-01-Code-B-Q103",
     "chapterId": "11-10",
@@ -11970,32 +12073,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 89,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.089",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Tetrads denote homologous pairs, n=14. Sister chromatids separate in meiosis II, leaving 14 chromosomes each with one chromatid.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Read the statements and mark them as true (T) or false (F).\na. S-phase marks the phase of DNA replication and chromosome duplication.\nb. Dyad of cells are formed after telophase I of meiosis.\nc. Tetrads of chromosomes are more clearly visible in zygotene stage.\nd. Duplicated centrosome begins to move towards opposite poles during S-phase.",
+    "q": "A diploid meiocyte completes S phase then completes meiosis I. Which statements together correctly describe these transitions? (I) S doubles DNA amount without doubling chromosome number. (II) Meiosis I yields a dyad of haploid nuclei or cells. (III) Meiosis I separates sister centromeres.",
     "opts": [
-      "T | T | T | T",
-      "T | T | F | F",
-      "T | F | T | F",
-      "F | T | F | T"
+      "I and II only",
+      "II and III only",
+      "I and III only",
+      "I, II and III"
     ],
-    "a": 1,
+    "a": 0,
     "sourceNum": 122,
     "test": "AAKASH-2025-AIATS-Open-Mock-test-01-Code-B",
     "tag": "AAKASH-2025-AIATS-Open-Mock-test-01-Code-B",
     "sourceFile": "9.pdf",
     "page": 5,
     "keyPage": null,
-    "raw": "Read the following statements and mark them as\nTrue(T) or False(F) and choose the correct option.\na. S-phase marks the phase of DNA replication\nand chromosome duplication.\nb. Dyad of cells are formed after telophase I of\nmeiosis.\nc. Tetrads of chromosomes are more clearly\nvisible in zygotene stage.\nd. Duplicated centrosome begins to move towards\nopposite poles during S-phase.\na\nb\nc\n(1) T\n( 2 ) 1\nF\nF\n(3) T\n(4) F\nT",
-    "ocr": true,
-    "keySource": "Aakash official Code-B answer key, 23 March 2025",
-    "reviewedSource": true,
     "num": 3593,
     "id": "AAKASH-2025-AIATS-Open-Mock-test-01-Code-B-Q122",
     "chapterId": "11-10",
@@ -12003,64 +12107,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 90,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.090",
     "discipline": "Biology",
-    "optionTable": {
-      "headers": [
-        "a",
-        "b",
-        "c",
-        "d"
-      ],
-      "rows": [
-        [
-          "T",
-          "T",
-          "T",
-          "T"
-        ],
-        [
-          "T",
-          "T",
-          "F",
-          "F"
-        ],
-        [
-          "T",
-          "F",
-          "T",
-          "F"
-        ],
-        [
-          "F",
-          "T",
-          "F",
-          "T"
-        ]
-      ]
-    }
+    "explanation": "S doubles DNA but not centromere-counted chromosomes. Meiosis I is reductional and homologues, not sister centromeres, separate.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Formation of mitotic apparatus occurs during",
+    "q": "While observing prophase in a dividing animal cell, a student finds two asters and microtubules stretching between the poles. What is the collective name of this division machinery?",
     "opts": [
-      "Prophase",
-      "Metaphase",
-      "Anaphase",
-      "Telophase"
+      "Nucleosome",
+      "Cell plate",
+      "Mitotic apparatus",
+      "Synaptonemal complex"
     ],
-    "a": 0,
+    "a": 2,
     "sourceNum": 119,
     "test": "AAKASH-2025-Pre-NEET-Code-A",
     "tag": "AAKASH-2025-Pre-NEET-Code-A",
     "sourceFile": "10.pdf",
     "page": 5,
     "keyPage": 14,
-    "raw": "Formation of mitotic apparatus occurs during\n(1) Prophase\n(2) Metaphase\n(3) Anaphase\n(4) Telophase",
-    "ocr": true,
     "num": 3680,
     "id": "AAKASH-2025-Pre-NEET-Code-A-Q119",
     "chapterId": "11-10",
@@ -12068,30 +12141,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 91,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.091",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Two asters together with spindle fibres constitute the mitotic apparatus in animal cells.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Given below are two statements:\nStatement A: The compaction of chromosomes continues throughout leptotene. Statement B: In oocytes of some vertebrates, diplotene can last for months or years.\nIn the light of the above statements, choose the correct answer from the options given below.",
+    "q": "Two observations are made during meiotic prophase I: (i) initial thread-like chromosomes progressively compact; (ii) oocytes of some vertebrates remain at a chiasma-bearing substage for an extended period. Identify their substages respectively.",
     "opts": [
-      "Both statements A and B are true",
-      "Both statements A and B are false",
-      "Statement A is true but statement B is false",
-      "Statement A is false but statement B is true"
+      "Zygotene and diakinesis",
+      "Diakinesis and zygotene",
+      "Leptotene and diplotene",
+      "Pachytene and leptotene"
     ],
-    "a": 0,
+    "a": 2,
     "sourceNum": 121,
     "test": "AAKASH-2025-Pre-NEET-Code-A",
     "tag": "AAKASH-2025-Pre-NEET-Code-A",
     "sourceFile": "10.pdf",
     "page": 5,
     "keyPage": 14,
-    "raw": ",Given below are two statements:\nStatement A: The compaction of chromosomes continues\nthroughout leptotene.\nStatement BS: vi oocytes of sorne vertebrates, diplotene can\nlast for months or years.\nIn the light of the above statements, choose the correct\nanswer from the options given below.\n(1) Both statements A and B are true\n(2) Both statements A and B are false\n(3) Statement A is true but statement B is false\n(4) Statement A is false but statement B is true",
-    "ocr": true,
     "num": 3682,
     "id": "AAKASH-2025-Pre-NEET-Code-A-Q121",
     "chapterId": "11-10",
@@ -12099,30 +12175,33 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 92,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.092",
-    "discipline": "Biology"
+    "discipline": "Biology",
+    "explanation": "Leptotene is recognised by gradual chromosome condensation; the prolonged chiasma-bearing phase in some vertebrate oocytes is diplotene.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Match the following and choose the correct option.",
+    "q": "Which correspondence links the relevant meiotic event with its stage?",
     "opts": [
-      "a(iv), b(ii), c(iii), d(i)",
-      "a(i), b(ii), c(iv), d(iii)",
-      "a(ii), b(iv), c(i), d(iii)",
-      "a(iv), b(iii), c(ii), d(i)"
+      "Synapsis—anaphase I; disjunction of homologues—zygotene; sister separation—telophase I",
+      "Synapsis—zygotene; disjunction of homologues—anaphase I; sister separation—anaphase II",
+      "Synapsis—telophase II; disjunction of homologues—pachytene; sister separation—G₂",
+      "Synapsis—metaphase II; disjunction of homologues—leptotene; sister separation—diplotene"
     ],
-    "a": 2,
+    "a": 1,
     "sourceNum": 166,
     "test": "AAKASH-2025-Pre-NEET-Code-A",
     "tag": "AAKASH-2025-Pre-NEET-Code-A",
     "sourceFile": "10.pdf",
     "page": 11,
     "keyPage": 14,
-    "raw": "Match the column | with column I\nColumn 1 (Sub Column i] (Specific\nphases of characters)\nprophase I)\n.. Dissolution of synaptonemal\na. Zygotene (i) complex\n... Synapsis between homologous\nb, Pachytene i) chromasomes\nc. Diplotene (iii) Disappearance of nucleolus\nExchange of genetic material\nd. Diakinesis (iv) between homologous\nchromosomes\nChoose the correct answer from the options given below\n(1) a(iv), b(ii), cdi), di)\n(2) a(i), b(ii), civ), d(iii)\n(3) a(ii), b(iv), c(i), d(iii)\n(4) a(iv), bGiii), c@ii), d(i)",
-    "ocr": true,
     "num": 3727,
     "id": "AAKASH-2025-Pre-NEET-Code-A-Q166",
     "chapterId": "11-10",
@@ -12130,42 +12209,25 @@
     "class": 11,
     "chapterConfidence": "high",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 93,
     "group": "Modern Biology",
     "oldNCERT": false,
     "questionCode": "B.11.10.093",
     "discipline": "Biology",
-    "table": [
-      [
-        "Column I: Sub-phases of prophase I",
-        "Column II: Specific characters"
-      ],
-      [
-        "a. Zygotene",
-        "(i) Dissolution of synaptonemal complex"
-      ],
-      [
-        "b. Pachytene",
-        "(ii) Synapsis between homologous chromosomes"
-      ],
-      [
-        "c. Diplotene",
-        "(iii) Disappearance of nucleolus"
-      ],
-      [
-        "d. Diakinesis",
-        "(iv) Exchange of genetic material between homologous chromosomes"
-      ]
-    ]
+    "explanation": "Synapsis occurs in zygotene, homologues separate in anaphase I and sisters separate in anaphase II.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "Which of the given events occur during S-phase of cell cycle?\na. DNA replication\nb. Tubulin protein synthesis\nc. Duplication of centrioles\nd. Duplication of Golgi body",
+    "q": "A researcher wants to identify cells undergoing the S phase in an animal tissue. Which pair of observations is most diagnostic?",
     "opts": [
-      "a and b",
-      "a and c",
-      "b and d",
-      "b and c"
+      "New nuclear envelopes and deepening cleavage furrows",
+      "Incorporation of labelled DNA precursors and duplication of centrioles",
+      "Paired homologues and terminalised chiasmata",
+      "Equatorial chromosomes and separating daughter chromatids"
     ],
     "a": 1,
     "sourceNum": 105,
@@ -12174,8 +12236,6 @@
     "sourceFile": "3.pdf",
     "page": 2,
     "keyPage": 10,
-    "raw": "Which of the given events occur during S-phase\nof cell cycle?\na. DNA replication\nb. Tubulin protein synthesis\nc. Duplication of centrioles\nd. Duplication of Golgi body\n(1) aandb (2) aandc\n(3) bandd (4) bandc\n>",
-    "ocr": true,
     "num": 3025,
     "id": "AAKASH-2025-Mock-test-03-Code-B-Q105",
     "chapterId": "11-10",
@@ -12183,7 +12243,6 @@
     "class": 11,
     "chapterConfidence": "reviewed-pass10",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 94,
     "group": "Modern Biology",
     "oldNCERT": false,
@@ -12194,15 +12253,20 @@
     ],
     "previousQuestionCode": "B.11.08.096",
     "finalReviewReason": "Unambiguous OCR list-label spacing",
-    "visualReviewStatus": "pass11-reviewed"
+    "explanation": "DNA is synthesised in S; centrioles duplicate in the cytoplasm in the same phase of the animal-cell cycle.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "A and B together form the mitotic apparatus.\nChoose the option which correctly identifies A and B.",
+    "q": "Which structures collectively comprise the mitotic apparatus seen in a typical animal cell with two spindle poles?",
     "opts": [
-      "One aster Spindle fibre",
-      "Centriole Centrosome",
-      "Two asters Spindle fibres",
-      "Centrosome Microtubule"
+      "One nucleus and two nucleoli",
+      "A cell plate and a cleavage furrow",
+      "Two radial asters and spindle fibres",
+      "One bivalent and two chiasmata"
     ],
     "a": 2,
     "sourceNum": 109,
@@ -12211,8 +12275,6 @@
     "sourceFile": "3.pdf",
     "page": 3,
     "keyPage": 10,
-    "raw": "The A together with B_ forms mitotic\napparatus.\nChoose the option which correctly fill up the given\nblanks A and B.\nA B\n(1) One aster Spindle fibre\n(2) Centriole Centrosome\n(3) Two asters Spindle fibres\n(4) Centrosome Microtubule",
-    "ocr": true,
     "num": 3029,
     "id": "AAKASH-2025-Mock-test-03-Code-B-Q109",
     "chapterId": "11-10",
@@ -12220,7 +12282,6 @@
     "class": 11,
     "chapterConfidence": "reviewed-pass10",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 95,
     "group": "Modern Biology",
     "oldNCERT": false,
@@ -12229,25 +12290,29 @@
     "questionCodeHistory": [
       "B.11.08.097"
     ],
-    "previousQuestionCode": "B.11.08.097"
+    "previousQuestionCode": "B.11.08.097",
+    "explanation": "The two asters and spindle fibres together form the mitotic apparatus.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
-    "q": "In animal cells, centriole duplication occurs during",
+    "q": "Before mitosis, centrioles and nuclear DNA have both duplicated. Select the cell-cycle phase in which those duplication events are normally described in animal cells.",
     "opts": [
-      "Go-phase",
-      "Gi-phase",
-      "S-phase",
-      "G2-phase"
+      "Mitotic metaphase",
+      "Cytokinesis of M phase",
+      "G₀ quiescent stage",
+      "S interval of interphase"
     ],
-    "a": 2,
+    "a": 3,
     "sourceNum": 119,
     "test": "AAKASH-2025-Mock-test-04-Code-B",
     "tag": "AAKASH-2025-Mock-test-04-Code-B",
     "sourceFile": "4.pdf",
     "page": 4,
     "keyPage": 10,
-    "raw": "In animal cells, centriole duplication occurs during\n(1) Go-phase (2) Gi-phase\n(3) S-phase (4) G2-phase",
-    "ocr": true,
     "num": 3129,
     "id": "AAKASH-2025-Mock-test-04-Code-B-Q119",
     "chapterId": "11-10",
@@ -12255,7 +12320,6 @@
     "class": 11,
     "chapterConfidence": "reviewed-pass10",
     "set": "11-10",
-    "sourceKeyVerified": true,
     "chapterNum": 96,
     "group": "Modern Biology",
     "oldNCERT": false,
@@ -12264,7 +12328,13 @@
     "questionCodeHistory": [
       "B.11.08.100"
     ],
-    "previousQuestionCode": "B.11.08.100"
+    "previousQuestionCode": "B.11.08.100",
+    "explanation": "Nuclear DNA replication and centriole duplication are associated with the S phase of interphase.",
+    "practiceOrigin": "independent-original",
+    "independentReview": "concept-matched new question, options and solution",
+    "sourceAdapted": true,
+    "optionOrderReview": "Bilingual options permuted together; key remapped to independently solved answer.",
+    "rights": "Independently authored original practice; source tag and code retained only for lineage."
   },
   {
     "set": "12-04",

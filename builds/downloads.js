@@ -36,5 +36,4 @@
     }catch(e){/* Static links and manifest link remain available offline. */}
   }
   load('release-manifest.json');
-  load('release-manifest-v1.3.json', 'legacy-');
 })();

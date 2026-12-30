@@ -129,7 +129,7 @@
       $('song-stat').textContent=data.songs.length+' songs';$('artist-stat').textContent=data.artists.length+' artists';
       for(const a of data.artists){const o=node('option',a.name);o.value=a.id;artist.append(o)}
       for(const a of [{id:'',name:'All artists'},...data.artists]){const b=node('button',a.name,'swara-chip');b.type='button';b.dataset.artist=a.id;b.addEventListener('click',()=>{artist.value=a.id;reset()});$('artist-chips').append(b)}
-      for(const d of data.devotionalLinks||[]){const el=node('article',null,'swara-devotion');el.append(node('strong',d.title),node('span',d.artist));const a=safeLink(d.url,'Open on YouTube');if(a)el.append(a);$('devotional-list').append(el)}
+      for(const d of data.devotionalLinks||[]){const el=node('article',null,'swara-devotion');el.append(node('strong',d.title),node('span',[d.author,d.artist].filter(Boolean).join(' · ')));const a=safeLink(d.url,'Open on YouTube');if(a)el.append(a);$('devotional-list').append(el)}
       document.addEventListener('keydown',e=>{
         if(e.defaultPrevented||e.isComposing||e.ctrlKey||e.metaKey||e.altKey)return;
         const editing=e.target instanceof Element&&e.target.closest('input,textarea,select,[contenteditable="true"]');

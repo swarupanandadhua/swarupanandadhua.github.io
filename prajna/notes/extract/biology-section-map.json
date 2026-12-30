@@ -1765,8 +1765,9 @@
     {
       "id": "AAKASH-2025-Mock-test-06-Code-B-Q108",
       "chapter": "11-12",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-11-12-12-2",
+      "reason": "manual_single_section",
+      "reviewReason": "Independently rewritten current NCERT ATP investment concept replacing pacemaker enzyme detail."
     },
     {
       "id": "AAKASH-2024-NCERT-Booster-test-07A-Q131",
@@ -5652,8 +5653,9 @@
     {
       "id": "ALLEN-2026-Part-test-01-Q117",
       "chapter": "11-11",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-11-11-11-5",
+      "reason": "manual_single_section",
+      "reviewReason": "Replaced out-of-textbook named electron acceptor with in-syllabus primary electron acceptor concept."
     },
     {
       "id": "ALLEN-2026-Part-test-01-Q118",
@@ -6914,8 +6916,11 @@
     {
       "id": "AAKASH-2024-NCERT-Booster-test-07A-Q138",
       "chapter": "11-13",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-11-13-13-1-1",
+      "reason": "manual_single_section",
+      "evidence": [
+        "independently authored current-syllabus question"
+      ]
     },
     {
       "id": "AAKASH-2024-NCERT-Booster-test-08A-Q119",
@@ -7005,8 +7010,11 @@
     {
       "id": "AAKASH-2025-Mock-test-05-Code-B-Q130",
       "chapter": "11-13",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-11-13-13-4-3",
+      "reason": "manual_single_section",
+      "evidence": [
+        "independently authored current-syllabus question"
+      ]
     },
     {
       "id": "AAKASH-2024-NCERT-Booster-test-07A-Q133",
@@ -16196,10 +16204,10 @@
     {
       "id": "AAKASH-2025-Mock-test-05-Code-B-Q171",
       "chapter": "11-15",
-      "section": "old",
-      "reason": "old_ncert",
+      "section": "bio-11-15-15-3-1",
+      "reason": "manual_single_section",
       "evidence": [
-        "Specific AV nodal delay of 0.1 second is not stated in current NCERT chapter 15; useful supplemental physiology."
+        "independent replacement: AV nodal conduction"
       ],
       "reviewReason": "Specific AV nodal delay of 0.1 second is not stated in current NCERT chapter 15; useful supplemental physiology."
     },
@@ -16795,12 +16803,11 @@
     {
       "id": "ALLEN-2026-Unit-test-12-Q56",
       "chapter": "11-16",
-      "section": "old",
-      "reason": "old_ncert",
+      "section": "bio-11-16-16-4",
+      "reason": "manual_single_section",
       "evidence": [
-        "Specific desert mammal adaptation (longer loop relative to other mammals) is not explicitly stated in the current NCERT text."
-      ],
-      "reviewReason": "Specific desert mammal adaptation (longer loop relative to other mammals) is not explicitly stated in the current NCERT text."
+        "independently authored in-syllabus replacement"
+      ]
     },
     {
       "id": "ALLEN-2026-Unit-test-12-Q57",
@@ -16930,21 +16937,19 @@
     {
       "id": "ALLEN-2026-Unit-test-12-Q70",
       "chapter": "11-16",
-      "section": "old",
-      "reason": "old_ncert",
+      "section": "bio-11-16-16-8",
+      "reason": "manual_single_section",
       "evidence": [
-        "NCERT names oxalates as examples of renal calculi but does not rank prevalence of specific salts."
-      ],
-      "reviewReason": "NCERT names oxalates as examples of renal calculi but does not rank prevalence of specific salts."
+        "independently authored in-syllabus replacement"
+      ]
     },
     {
       "id": "ALLEN-2026-Unit-test-12-Q71",
       "chapter": "11-16",
-      "section": "old",
-      "reason": "old_ncert",
-      "reviewReason": "Detailed diagnostic urine constituents for hepatitis/myopathy not covered in current NCERT Chapter 16.",
+      "section": "bio-11-16-16-6",
+      "reason": "manual_single_section",
       "evidence": [
-        "Detailed diagnostic urine constituents for hepatitis/myopathy not covered in current NCERT Chapter 16."
+        "independently authored in-syllabus replacement"
       ]
     },
     {
@@ -17166,8 +17171,11 @@
     {
       "id": "ALLEN-2026-Review-test-14-Q80",
       "chapter": "11-16",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-11-16-16-1",
+      "reason": "manual_single_section",
+      "evidence": [
+        "independently authored in-syllabus replacement"
+      ]
     },
     {
       "id": "ALLEN-2026-Review-test-14-Q81",
@@ -17237,11 +17245,10 @@
     {
       "id": "ALLEN-2026-Part-test-01-Q178",
       "chapter": "11-16",
-      "section": "old",
-      "reason": "old_ncert",
-      "reviewReason": "Net filtration pressure formula and component pressures not stated in current NCERT Chapter 16.",
+      "section": "bio-11-16-16-2",
+      "reason": "manual_single_section",
       "evidence": [
-        "Net filtration pressure formula and component pressures not stated in current NCERT Chapter 16."
+        "independently authored in-syllabus replacement"
       ]
     },
     {
@@ -18965,12 +18972,11 @@
     {
       "id": "ALLEN-2026-Unit-test-03-Q69",
       "chapter": "11-17",
-      "section": "old",
-      "reason": "old_ncert",
+      "section": "bio-11-17-17-4",
+      "reason": "manual_single_section",
       "evidence": [
-        "Odontoid process not named in current NCERT chapter."
-      ],
-      "reviewReason": "Odontoid process not named in current NCERT chapter."
+        "independently authored in-syllabus replacement"
+      ]
     },
     {
       "id": "ALLEN-2026-Unit-test-03-Q70",
@@ -18986,21 +18992,19 @@
     {
       "id": "ALLEN-2026-Unit-test-03-Q71",
       "chapter": "11-17",
-      "section": "old",
-      "reason": "old_ncert",
-      "reviewReason": "Direct alignment with chapter section. First sternocostal joint anatomy is not detailed in current NCERT; revised to avoid overgeneralization. Most sternocostal joints are synovial; only first is cartilaginous. Restrict mock stem.",
+      "section": "bio-11-17-17-4",
+      "reason": "manual_single_section",
       "evidence": [
-        "Direct alignment with chapter section. First sternocostal joint anatomy is not detailed in current NCERT; revised to avoid overgeneralization. Most sternocostal joints are synovial; only first is cartilaginous. Restrict mock stem."
+        "independently authored in-syllabus replacement"
       ]
     },
     {
       "id": "ALLEN-2026-Unit-test-03-Q72",
       "chapter": "11-17",
-      "section": "old",
-      "reason": "old_ncert",
-      "reviewReason": "Direct alignment with chapter section. Neural tissue conductivity and sensitivity as a comparison not explicitly covered in current NCERT; vague original choices.",
+      "section": "bio-11-17-17-2",
+      "reason": "manual_single_section",
       "evidence": [
-        "Direct alignment with chapter section. Neural tissue conductivity and sensitivity as a comparison not explicitly covered in current NCERT; vague original choices."
+        "independently authored in-syllabus replacement"
       ]
     },
     {
@@ -19016,11 +19020,10 @@
     {
       "id": "ALLEN-2026-Unit-test-03-Q74",
       "chapter": "11-17",
-      "section": "old",
-      "reason": "old_ncert",
-      "reviewReason": "Direct alignment with chapter section. Obturator foramen not named in current NCERT chapter figure/text.",
+      "section": "bio-11-17-17-3",
+      "reason": "manual_single_section",
       "evidence": [
-        "Direct alignment with chapter section. Obturator foramen not named in current NCERT chapter figure/text."
+        "independently authored in-syllabus replacement"
       ]
     },
     {
@@ -19562,12 +19565,11 @@
     {
       "id": "AAKASH-2025-Mock-test-02-Code-B-Q195",
       "chapter": "11-17",
-      "section": "old",
-      "reason": "old_ncert",
+      "section": "bio-11-17-17-2-2",
+      "reason": "manual_single_section",
       "evidence": [
-        "Physiological tetanus (as distinct from tetany) is not described in this chapter."
-      ],
-      "reviewReason": "Physiological tetanus (as distinct from tetany) is not described in this chapter."
+        "independently authored current-syllabus motor unit"
+      ]
     },
     {
       "id": "AAKASH-2025-Mock-test-02-Code-B-Q196",
@@ -20139,12 +20141,9 @@
     {
       "id": "ALLEN-2026-Unit-test-13-Q51",
       "chapter": "11-18",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Terminology of fibre bundles as nerves versus CNS tracts is not explicitly taught in this chapter."
-      ],
-      "reviewReason": "Terminology of fibre bundles as nerves versus CNS tracts is not explicitly taught in this chapter."
+      "section": "bio-11-18-18-2",
+      "reason": "manual_single_section",
+      "evidence": "Replacement independently authored for current neural-control chapter concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-13-Q52",
@@ -20158,8 +20157,9 @@
     {
       "id": "ALLEN-2026-Unit-test-13-Q53",
       "chapter": "11-18",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-11-18-18-3",
+      "reason": "manual_single_section",
+      "evidence": "Replacement independently authored for current neural-control chapter concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-13-Q54",
@@ -20174,18 +20174,16 @@
     {
       "id": "ALLEN-2026-Unit-test-13-Q55",
       "chapter": "11-18",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Median longitudinal fissure name not specified in chapter text."
-      ],
-      "reviewReason": "Median longitudinal fissure name not specified in chapter text."
+      "section": "bio-11-18-18-4-1",
+      "reason": "manual_single_section",
+      "evidence": "Replacement independently authored for current neural-control chapter concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-13-Q56",
       "chapter": "11-18",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-11-18-18-3-2",
+      "reason": "manual_single_section",
+      "evidence": "Replacement independently authored for current neural-control chapter concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-13-Q57",
@@ -20307,12 +20305,9 @@
     {
       "id": "ALLEN-2026-Unit-test-13-Q70",
       "chapter": "11-18",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Align with current NCERT section. Grey matter composition extending beyond neuron cell bodies to unmyelinated axons is not explicit."
-      ],
-      "reviewReason": "Align with current NCERT section. Grey matter composition extending beyond neuron cell bodies to unmyelinated axons is not explicit."
+      "section": "bio-11-18-18-4-1",
+      "reason": "manual_single_section",
+      "evidence": "Replacement independently authored for current neural-control chapter concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-13-Q71",
@@ -20381,12 +20376,9 @@
     {
       "id": "ALLEN-2026-Unit-test-13-Q78",
       "chapter": "11-18",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Fine involuntary regulation of voluntary muscles by cerebellum not specified in current chapter. Ambiguous comparative phrasing; cerebellum coordinates movements and balance rather than controlling voluntary muscles involuntarily in isolation."
-      ],
-      "reviewReason": "Fine involuntary regulation of voluntary muscles by cerebellum not specified in current chapter. Ambiguous comparative phrasing; cerebellum coordinates movements and balance rather than controlling voluntary muscles involuntarily in isolation."
+      "section": "bio-11-18-18-4-3",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current neural-control chapter concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-13-Q79",
@@ -20410,12 +20402,9 @@
     {
       "id": "ALLEN-2026-Unit-test-13-Q81",
       "chapter": "11-18",
-      "section": "old",
-      "reason": "old_ncert",
-      "reviewReason": "Align with current NCERT section. Oligodendrocyte myelination is outside current chapter.",
-      "evidence": [
-        "Align with current NCERT section. Oligodendrocyte myelination is outside current chapter."
-      ]
+      "section": "bio-11-18-18-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current neural-control chapter concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-13-Q82",
@@ -20499,12 +20488,9 @@
     {
       "id": "ALLEN-2026-Review-test-14-Q68",
       "chapter": "11-18",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Named neurotransmitters norepinephrine and obsolete sympathetin not provided in current NCERT."
-      ],
-      "reviewReason": "Named neurotransmitters norepinephrine and obsolete sympathetin not provided in current NCERT."
+      "section": "bio-11-18-18-3-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current neural-control chapter concept."
     },
     {
       "id": "ALLEN-2026-Review-test-14-Q69",
@@ -20549,18 +20535,16 @@
     {
       "id": "ALLEN-2026-Review-test-14-Q73",
       "chapter": "11-18",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Ca²⁺-triggered synaptic vesicle exocytosis not explicitly taught in current NCERT."
-      ],
-      "reviewReason": "Ca²⁺-triggered synaptic vesicle exocytosis not explicitly taught in current NCERT."
+      "section": "bio-11-18-18-3-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current neural-control chapter concept."
     },
     {
       "id": "ALLEN-2026-Review-test-14-Q74",
       "chapter": "11-18",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-11-18-18-4-3",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current neural-control chapter concept."
     },
     {
       "id": "ALLEN-2026-Review-test-14-Q75",
@@ -20615,12 +20599,9 @@
     {
       "id": "ALLEN-2026-Part-test-01-Q180",
       "chapter": "11-18",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Comparative cerebellar development and involuntary coordination of voluntary muscles not stated. Comparative claim more developed than unspecified reference; clarify direct function and causality rather than vague comparison."
-      ],
-      "reviewReason": "Comparative cerebellar development and involuntary coordination of voluntary muscles not stated. Comparative claim more developed than unspecified reference; clarify direct function and causality rather than vague comparison."
+      "section": "bio-11-18-18-4-3",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current neural-control chapter concept."
     },
     {
       "id": "NEET-2024-Q170",
@@ -20675,12 +20656,9 @@
     {
       "id": "AAKASH-2025-Mock-test-02-Code-B-Q169",
       "chapter": "11-18",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Distribution of Schwann cells at specific autonomic nerve terminals is outside the text."
-      ],
-      "reviewReason": "Distribution of Schwann cells at specific autonomic nerve terminals is outside the text."
+      "section": "bio-11-18-18-3",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current neural-control chapter concept."
     },
     {
       "id": "AAKASH-2025-Mock-test-02-Code-B-Q170",
@@ -20794,12 +20772,9 @@
     {
       "id": "AAKASH-2025-Mock-test-06-Code-B-Q178",
       "chapter": "11-18",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Specific Ca²⁺ dependence of vesicle exocytosis not stated. OCR ion symbols."
-      ],
-      "reviewReason": "Specific Ca²⁺ dependence of vesicle exocytosis not stated. OCR ion symbols."
+      "section": "bio-11-18-18-3-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current neural-control chapter concept."
     },
     {
       "id": "AAKASH-2024-NCERT-Booster-test-07A-Q168",
@@ -21443,12 +21418,9 @@
     {
       "id": "ALLEN-2026-Unit-test-09-Q64",
       "chapter": "11-19",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Detailed consequences of hyperparathyroidism including renal stone not stated in present chapter."
-      ],
-      "reviewReason": "Detailed consequences of hyperparathyroidism including renal stone not stated in present chapter."
+      "section": "bio-11-19-19-2-5",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current endocrine-system chapter concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-09-Q65",
@@ -21491,12 +21463,9 @@
     {
       "id": "ALLEN-2026-Unit-test-09-Q69",
       "chapter": "11-19",
-      "section": "old",
-      "reason": "old_ncert",
-      "reviewReason": "Cushing syndrome clinical features not discussed in current NCERT.",
-      "evidence": [
-        "Cushing syndrome clinical features not discussed in current NCERT."
-      ]
+      "section": "bio-11-19-19-2-4",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current endocrine-system chapter concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-09-Q70",
@@ -21828,12 +21797,9 @@
     {
       "id": "ALLEN-2026-Review-test-14-Q48",
       "chapter": "11-19",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Myxoedema is not named in current NCERT chapter."
-      ],
-      "reviewReason": "Myxoedema is not named in current NCERT chapter."
+      "section": "bio-11-19-19-2-4",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current endocrine-system chapter concept."
     },
     {
       "id": "ALLEN-2026-Review-test-14-Q49",
@@ -22172,12 +22138,9 @@
     {
       "id": "AAKASH-2024-NCERT-Booster-test-07A-Q159",
       "chapter": "11-19",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Insulin effects on adipose lipogenesis and amino-acid uptake not stated in current chapter."
-      ],
-      "reviewReason": "Insulin effects on adipose lipogenesis and amino-acid uptake not stated in current chapter."
+      "section": "bio-11-19-19-2-8",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current endocrine-system chapter concept."
     },
     {
       "id": "AAKASH-2024-NCERT-Booster-test-07A-Q184",
@@ -28780,12 +28743,9 @@
     {
       "id": "AAKASH-2025-Mock-test-01-Code-B-Q106",
       "chapter": "11-10",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Specific combined timing of chloroplast duplication and tubulin synthesis is not stated in present NCERT chapter."
-      ],
-      "reviewReason": "Specific combined timing of chloroplast duplication and tubulin synthesis is not stated in present NCERT chapter."
+      "section": "bio-11-10-10-1-1",
+      "reason": "manual_single_section",
+      "reviewReason": "Independently authored in-syllabus cell-cycle phase question, replacing old-source item."
     },
     {
       "id": "AAKASH-2025-Mock-test-01-Code-B-Q115",
@@ -28845,8 +28805,9 @@
     {
       "id": "AAKASH-2025-Mock-test-02-Code-B-Q140",
       "chapter": "11-10",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-11-10-10-1-1",
+      "reason": "manual_single_section",
+      "reviewReason": "Independently authored in-syllabus cell-cycle phase question, replacing old-source item."
     },
     {
       "id": "AAKASH-2025-Mock-test-03-Code-B-Q108",
@@ -37855,12 +37816,12 @@
   ],
   "statistics": {
     "manual_multi_section": 183,
-    "manual_single_section": 965,
+    "manual_single_section": 999,
     "multi_section": 168,
     "single_section": 2503,
     "ambiguous": 46,
-    "old_ncert": 71,
     "manual_chapter_move": 71,
+    "old_ncert": 37,
     "old_chapter": 1,
     "manual_section_review": 42,
     "original_topic_review": 217
