@@ -31,3 +31,36 @@
 .swara-empty{padding:15px;color:var(--site-muted)}
 @media(max-width:600px){.swara-filters{grid-template-columns:1fr 1fr}.swara-filters label:first-child{grid-column:1/-1}.swara-song{grid-template-columns:32px minmax(0,1fr);gap:5px 10px}.swara-note-icon{width:32px;height:32px}.swara-actions{grid-column:2;justify-content:flex-start}.swara-chip{padding:7px 9px}}
 @media(max-width:600px){.swara-artist-chips{display:none}.swara-hero{padding:18px}.swara-hero>p:not(.swara-kicker){margin-bottom:10px}.swara-controls{padding:14px}.swara-hero h1{font-size:2rem}}
+/* Curated Bengali artists: one compact, offline-rendered panel. */
+.swara-featured{background:var(--md-surface-container-lowest);border:1px solid var(--md-outline-variant);border-radius:22px;padding:clamp(13px,2.5vw,20px);margin-bottom:16px;scroll-margin-top:90px}
+.swara-feature-heading,.swara-feature-artist{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.swara-feature-heading .swara-kicker{color:var(--md-primary);font-size:.74rem;letter-spacing:0}
+.swara-feature-heading h2,.swara-feature-artist h3{margin:0}
+.swara-feature-heading h2{font-size:1.45rem}
+.swara-outline,.swara-primary,.swara-mini{font:inherit;font-size:.84rem;font-weight:650;border-radius:999px;min-height:36px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;text-decoration:none;padding:7px 13px}
+.swara-outline,.swara-mini{border:1px solid var(--md-outline-variant);color:var(--md-primary);background:transparent}
+.swara-primary{background:var(--md-primary);color:var(--md-on-primary);border:1px solid transparent}
+.swara-feature-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:15px 0}
+.swara-feature-tab{min-width:0;font:inherit;text-align:left;display:flex;align-items:center;gap:10px;border:1px solid var(--md-outline-variant);padding:11px 10px;color:var(--md-on-surface);background:var(--md-surface-container-low);border-radius:15px;cursor:pointer}
+.swara-feature-tab[aria-pressed=true]{background:var(--md-secondary-container);color:var(--md-on-secondary-container);border-color:var(--md-primary)}
+.swara-feature-mark{flex:0 0 36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--md-tertiary-container);color:var(--md-on-tertiary-container);font-size:1rem;font-weight:700}
+.swara-feature-label{min-width:0;overflow-wrap:anywhere}
+.swara-feature-label strong,.swara-feature-label small{display:block}
+.swara-feature-label strong{font-size:.97rem;line-height:1.35}
+.swara-feature-label small{font-size:.75rem;color:var(--md-on-surface-variant);margin-top:4px}
+.swara-feature-artist{padding:13px 0;border-top:1px solid var(--md-outline-variant)}
+.swara-feature-artist h3{font-size:1.1rem}
+.swara-feature-columns{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,3vw,25px)}
+.swara-feature-columns>*{min-width:0}
+.swara-feature-section h3{font-size:.96rem;color:var(--md-primary);margin:8px 0 4px}
+.swara-feature-list{list-style:none;margin:0 0 13px;padding:0}
+.swara-feature-line{display:flex;align-items:center;justify-content:space-between;gap:7px;padding:8px 0;border-top:1px solid var(--md-outline-variant)}
+.swara-feature-line:first-child{border-top:0}
+.swara-feature-name{min-width:0;overflow-wrap:anywhere;font-size:.92rem;font-weight:600;line-height:1.4}
+.swara-feature-name small{font-size:.75rem;font-weight:400;display:block;color:var(--md-on-surface-variant);margin-top:2px}
+.swara-source-note{font-size:.72rem!important}
+.swara-feature-line>.swara-mini,.swara-feature-line>.swara-link{flex-shrink:0;white-space:nowrap;font-size:.75rem;padding:5px 9px}
+.swara-discovery{border-top:1px solid var(--md-outline-variant);padding-top:10px;margin-top:4px}
+.swara-discovery summary{cursor:pointer;font-size:.85rem;color:var(--md-primary);font-weight:600;padding:5px 0}
+#catalogue{scroll-margin-top:90px}
+@media(max-width:690px){.swara-feature-columns{grid-template-columns:1fr}.swara-feature-tab{flex-direction:column;text-align:center;gap:6px;padding:9px 5px}.swara-feature-mark{flex:none;width:32px;height:32px}.swara-feature-label strong{font-size:.82rem}.swara-feature-label small{font-size:.68rem}.swara-feature-tabs{gap:5px}.swara-outline{padding:6px 10px;font-size:.77rem}}

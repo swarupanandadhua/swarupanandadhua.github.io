@@ -4,9 +4,9 @@ APPLICATION PROFILES
 - Medha: medha/notes/ and medha/tests/ (NEET preparation; preserve all question tags and progress).
 - Swara: swara/ (offline song metadata and optional external listening links; no bundled recordings).
 - Sanskriti: sanskriti/veda/, sanskriti/purana/, sanskriti/kavya/ and other Sanskrit content directly in sanskriti/ (Sanskrit literature).
-- Akshar: akshar/ (Bengali literature).
+- Akshara: akshar/ (Bengali literature).
 - Keep one GitHub website and one shared set of styles and scripts at the master root, with exactly four top-level content folders. The website retains its top navigation; the individually packaged apps must suppress that bar and use a hideable app-specific left drawer containing collection and local chapter navigation. Use apps.json and python build-site.py <new-output-directory> --app <medha|swara|sanskriti|akshar> to stage only an app's content. app-manifest.json in each staged bundle supplies the name and proposed package identity. Each app has a different identity; verify old package IDs and signing keys, and plan migration explicitly before replacing an existing combined app. In particular, do not silently lose Medha progress from earlier combined Sanskriti installations.
-- Artifact names (no version in filename): Medha.apk, Medha.dmg, Medha.exe; Swara.apk, Swara.dmg, Swara.exe; Sanskriti.apk, Sanskriti.dmg, Sanskriti.exe; Akshar.apk, Akshar.dmg, Akshar.exe. Store only finished, verified releases in builds/. No builds, commits or pushes for ordinary content edits unless requested.
+- Artifact names (no version in filename): Medha.apk, Medha.dmg, Medha.exe; Swara.apk, Swara.dmg, Swara.exe; Sanskriti.apk, Sanskriti.dmg, Sanskriti.exe; Akshara.apk, Akshara.dmg, Akshara.exe. Store only finished, verified releases in builds/. No builds, commits or pushes for ordinary content edits unless requested.
 
 SOURCE AND CONTENT
 - Use the attached website folder (its HTML, JSON, image assets and required local CSS/JS) as the single source of truth. Preserve the existing questions, answer keys, IDs, chapter names, chapter groups, set divisions, layout and source tags. Do not re-OCR or rewrite the final question bank unless I explicitly ask.

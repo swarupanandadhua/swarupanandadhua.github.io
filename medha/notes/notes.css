@@ -127,3 +127,21 @@ body.ncert-reader{margin:0;--reader-sidebar-width:290px;--reader-main-max:1210px
 .biodiversity-notes tbody tr:last-child td{border-bottom:0}
 .biodiversity-notes figure img{max-height:500px}
 @media(max-width:560px){.bio-fact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bio-fact-grid>div{padding:9px}.biodiversity-notes table{font-size:.86rem}.biodiversity-notes section{padding:16px}}
+
+/* Animal Kingdom: compact local illustrated example cards within phylum rows. */
+.ncert-section .animal-examples-table {table-layout:fixed;width:100%;min-width:0}
+.ncert-section .animal-examples-table th:first-child {width:clamp(88px,22%,180px);overflow-wrap:anywhere}
+.ncert-section .animal-examples-table td {padding:8px;vertical-align:top}
+.animal-example-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));gap:8px}
+.ncert-section .animal-example {margin:0;padding:5px;border:1px solid var(--md-outline-variant);border-radius:12px;background:var(--md-surface-container-lowest);min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center}
+.ncert-section .animal-example img {width:100%;height:90px;max-width:190px;object-fit:contain;display:block;margin:0;border-radius:6px;background:white}
+.ncert-section .animal-example figcaption {font-size:.83rem;line-height:1.3;margin:5px 0 0;overflow-wrap:anywhere}
+.animal-example figcaption span {display:block;font-size:.72rem;color:var(--md-on-surface-variant)}
+.ncert-section th[scope="rowgroup"] {vertical-align:top}
+.animal-image-credits {font-size:.82rem;color:var(--md-on-surface-variant);margin-top:12px}
+.animal-image-credits li {overflow-wrap:anywhere}
+@media(max-width:520px) {
+ .animal-example-grid {grid-template-columns:repeat(auto-fit,minmax(min(100%,90px),1fr));gap:5px}
+ .ncert-section .animal-example img {height:75px}
+ .ncert-section .animal-examples-table th:first-child {width:28%}
+}

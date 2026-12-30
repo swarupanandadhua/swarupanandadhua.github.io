@@ -46,7 +46,7 @@
     },
     {
       "id": "akshar",
-      "name": "Akshar",
+      "name": "Akshara",
       "nativeName": "অক্ষর",
       "mark": "অ",
       "entry": "akshar/index.html",
@@ -54,7 +54,7 @@
         "akshar"
       ],
       "bundleId": "in.swarupanandadhua.akshar",
-      "artifactBase": "Akshar",
+      "artifactBase": "Akshara",
       "folder": "akshar"
     }
   ],

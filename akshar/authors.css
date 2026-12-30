@@ -1,0 +1,35 @@
+@font-face{font-family:AksharaBangla;src:url("fonts/noto-serif-bengali.woff2") format("woff2");font-weight:400 700;font-display:swap}
+.akshara-home{font-family:AksharaBangla,"Noto Serif Bengali",serif}
+.akshara-home .home-intro h1{font-family:system-ui,sans-serif}
+.akshara-home .home-intro{margin-bottom:14px}
+#author-status{margin:.4rem .3rem 0;font-size:.9rem}
+#author-status:empty{display:none}
+.author-collections{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
+.author-collections a{font-size:.9rem;text-decoration:none;display:flex;align-items:center;min-height:42px;padding:8px 14px;border-radius:999px;background:var(--md-surface-container-lowest);border:1px solid var(--md-outline-variant);color:var(--md-primary);font-weight:600}
+.author-collections a:hover,.author-collections a:focus-visible{background:var(--md-primary-container)}
+.author-group{margin:20px 0 26px}
+.author-group h2{font-size:clamp(1.12rem,2vw,1.42rem);margin:0 0 11px;color:var(--site-text);font-weight:700}
+.author-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.author-card{display:flex;flex-direction:column;gap:6px;padding:13px 15px;min-width:0;border-radius:18px;border:1px solid var(--md-outline-variant);background:var(--md-surface-container-lowest)}
+.author-card:hover{border-color:var(--md-outline)}
+.author-name{font-weight:700;text-decoration:none;color:var(--md-on-surface);font-size:1.05rem;line-height:1.6;display:flex;align-items:center;justify-content:space-between;gap:5px;min-height:36px;overflow-wrap:anywhere}
+.author-name:after{content:"›";color:var(--md-primary);font-size:1.25em;flex-shrink:0}
+.author-name:hover,.author-name:focus-visible{color:var(--md-primary)}
+.featured-list{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin:0;padding:0;list-style:none}
+.featured-work{display:inline-flex;align-items:center;gap:5px;font-size:.89rem;line-height:1.55;min-height:35px;padding:6px 9px;border-radius:11px;text-decoration:none;color:var(--md-on-secondary-container);background:var(--md-secondary-container);overflow-wrap:anywhere}
+.featured-work:hover,.featured-work:focus-visible{background:var(--md-primary-container)}
+.featured-work[data-state="offline"],.featured-work[data-state="local"],.featured-work[data-state="series"]{color:var(--md-on-primary-container);background:var(--md-primary-container)}
+.featured-work[data-state="partial"]{border:1px dashed var(--md-primary)}
+.author-group[data-group="contemporary"] .author-card{padding:8px 13px}
+.author-group[data-group="contemporary"] .author-name{font-size:.97rem}
+.author-group[data-group="contemporary"] .author-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.author-prose .passage+p.passage{margin-top:.8em}
+.author-prose .passage{white-space:pre-wrap}
+.author-catalogue-note{color:var(--site-muted);margin:0 0 .8em;font-size:1rem}
+.author-badge{font-size:.73rem;color:inherit;opacity:.8;display:inline-block;margin-left:4px}
+.author-outlink{display:inline-flex;align-items:center;padding:9px 14px;min-height:45px;background:var(--md-primary-container);border-radius:999px;color:var(--md-on-primary-container);font-weight:650;text-decoration:none}
+.author-outlink:hover,.author-outlink:focus-visible{text-decoration:underline}
+.author-license{margin:14px 0 0;font-size:.78rem;color:var(--site-muted)}
+.author-license a{color:inherit}
+@media(max-width:1000px){.author-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.author-group[data-group="contemporary"] .author-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.author-collections{gap:6px;margin-bottom:15px}.author-collections a{font-size:.78rem;padding:6px 9px;min-height:34px}.author-grid{grid-template-columns:1fr;gap:7px}.author-card{padding:8px 13px;gap:3px}.author-group{margin:17px 0 23px}.author-name{font-size:1rem}.featured-work{font-size:.83rem;min-height:32px;padding:5px 8px}.author-group[data-group="contemporary"] .author-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.author-group[data-group="contemporary"] .author-name{font-size:.88rem;line-height:1.45}.author-group[data-group="contemporary"] .author-card{padding:7px 9px}}

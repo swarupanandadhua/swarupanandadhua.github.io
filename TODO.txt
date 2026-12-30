@@ -1,0 +1,42 @@
+AKSHARA — MODERN BENGALI LITERATURE / PUBLICATION RIGHTS
+Reviewed 2026-12-30
+
+[ ] Swapna Bhattacharjee (স্বপ্না ভট্টাচার্য), বাস্তুহীন (2016):
+    11 offline stories; recorded CC BY-SA 4.0 permission.
+    Retain author attribution, source, licence, change notices and ShareAlike
+    terms for the OCR transcription. Verify the exact work's permission
+    record before release (Wikimedia VRT ticket 2025100810002524 recorded
+    in akshar/licenses/BENGALI-MODERN-SOURCES.txt).
+    Licence: https://creativecommons.org/licenses/by-sa/4.0/
+
+[ ] Kisholoy (কিশলয়): 45 offline stories by 18 authors.
+    Recorded CC BY-NC-ND 3.0 Unported: noncommercial, unmodified
+    redistribution only, with attribution and required notices.
+    Confirm individual work permissions and verify these previously
+    OCR-corrected files against the author's originals before republishing:
+      akshar/modern-data/kisholoy-350.json
+      akshar/modern-data/kisholoy-766.json
+      akshar/modern-data/kisholoy-596.json
+    The three edited collections are held privately, with public catalogue
+    entries pointing to the original publication pending permission.
+    Do not distribute an adapted version without separate permission.
+    Licence: https://creativecommons.org/licenses/by-nc-nd/3.0/
+
+[ ] 19 catalogue-only entries by eight contemporary authors (including
+    Debarati Mukhopadhyay and Avik Sarkar): retain author/publisher links,
+    not copied story text. Obtain explicit permission or a suitable licence
+    before including any full text offline.
+
+[ ] Preserve all authors' original literary wording. Correct only
+    demonstrable transcription/OCR or formatting defects, subject to
+    applicable licence restrictions. Keep required attribution and licence
+    notices. Flag unverified rights for the owner's review before publication;
+    do not remove works or contact rights holders without the owner's
+    direction.
+
+
+MEDHA: MTG December 2026 practice content
+- Keep the user-supplied Biology Today and Chemistry Today extracted questions in a separate private study overlay until release clearance.
+- Before any public GitHub/website/app release containing these questions, independently author replacement practice problems at NEET level, independently solve and validate them, redraw diagrams as original SVG where appropriate, preserve useful stable question tags and chapter alignment, and remove copied text/images only when fully replaced.
+- Do not publish or include publisher-restricted materials in public downloads merely by hiding navigation or changing wording. Retain required attribution for any licensed retained material; no public push of private overlay.
+- Review extracted answer-key discrepancies and maintain NEET syllabus boundaries; omit JEE Advanced, Olympiad, and non-NEET formats.

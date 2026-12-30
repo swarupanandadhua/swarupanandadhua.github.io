@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="../../site-theme.css">
 <link rel="stylesheet" href="../../site-header.css">
 <script src="../../site-header.js" defer></script>
+<script src="chapter-reset.js" defer></script>
 <link id="reader-style" rel="stylesheet" href="../../reader-ui.css">
 <script src="../../reader-ui.js" defer></script>
 <link rel="stylesheet" href="practice-layout.css">
@@ -187,6 +188,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         setButton.addEventListener('click',()=>render(c.id,i,true));
         submenu.append(setButton);buttons.push(setButton);
       });
+      window.MedhaChapterReset?.add({submenu, title:c.title, questions:qs, selections, manual, save, toast, resetView:()=>render(c.id,0,false)});
       b.addEventListener('click',()=>render(c.id,0,false));
       section.append(b,submenu);nav.append(section);links.set(c.id,b);setMenus.set(c.id,{submenu,buttons,arrow});chapterNodes.set(c.id,section);
     }
@@ -437,6 +439,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     card.append(feedback);reveal();wrapRichTables(card);math(card);return card;
   }
   function render(chapter,setIndex=0,scroll=true){
+    window.MedhaChapterReset?.cancelPending();
     active=chapter;activeSet=setIndex;const qs=selectedSet();
     for(const [id,b] of links){
       const menu=setMenus.get(id),isOpen=id===chapter;

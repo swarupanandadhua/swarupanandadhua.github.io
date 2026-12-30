@@ -114,3 +114,18 @@ html body.bio-page .bio-sidebar .bio-nav .retry-set {background:var(--md-tertiar
 html body.bio-page .bio-sidebar .bio-nav .done-set {background:var(--md-success-container);color:var(--md-on-success-container)}
 
 .topic-notes{margin:0 0 12px}.topic-notes[hidden]{display:none}.topic-notes a{display:inline-flex;align-items:center;padding:8px 13px;border-radius:999px;background:var(--md-secondary-container,#d1e8df);color:var(--md-on-secondary-container,#172e26);font-weight:650;text-decoration:none;font-size:.9rem}
+
+/* App-only, chapter-local destructive action and inline confirmation. */
+body[data-native-app="medha"] .bio-sidebar .chapter-reset-button {
+    color:var(--md-error); border-color:var(--md-outline-variant); background:transparent;
+    min-height:44px; margin-top:5px;
+}
+body[data-native-app="medha"] .chapter-reset-confirm {
+    padding:8px; border-radius:var(--md-radius-medium); background:var(--md-surface-container);
+    color:var(--md-on-surface); display:grid; gap:6px;
+}
+body[data-native-app="medha"] .chapter-reset-confirm[hidden] {display:none}
+body[data-native-app="medha"] .chapter-reset-confirm p {font-size:.83rem; margin:2px 0; line-height:1.5}
+body[data-native-app="medha"] .bio-sidebar .chapter-reset-confirm-button {
+    color:var(--md-on-error-container); background:var(--md-error-container); min-height:44px;
+}

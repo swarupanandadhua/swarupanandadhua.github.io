@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="বাংলা লেখক ও রচনা: অফলাইন মূল পাঠ, নির্বাচিত গ্রন্থ ও গ্রন্থতথ্য।">
+<title>বাংলা লেখক ও রচনা | Akshara</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../site-theme.css">
+<link rel="stylesheet" href="../site-header.css">
+<link rel="stylesheet" href="../reader-ui.css">
+<link rel="stylesheet" href="rabindranath.css">
+<link rel="stylesheet" href="authors.css">
+<script src="../site-header.js" defer></script>
+<script src="../reader-ui.js" defer></script>
+<script src="authors-reader.js" defer></script>
+</head>
+<body class="reader-page tagore-page akshara-author-page">
+<div data-site-header></div>
+<aside id="chapter-sidebar" class="reader-sidebar tagore-sidebar" aria-labelledby="contents-title">
+  <header class="sidebar-head">
+    <h2 id="contents-title">লেখক ও রচনার সূচি</h2>
+    <input id="book-query" type="search" autocomplete="off" placeholder="লেখক বা রচনা খুঁজুন" aria-label="লেখক বা রচনা খুঁজুন">
+    <p id="books-status" class="nav-status" role="status">সূচি তৈরি হচ্ছে…</p>
+  </header>
+  <nav id="book-list" class="tagore-navigation" aria-label="লেখক, রচনা ও অধ্যায়ের সূচি"></nav>
+</aside>
+<main class="reader-main tagore-main">
+  <button type="button" class="reader-menu-button" id="menu-button" aria-controls="chapter-sidebar" aria-expanded="false">☰ রচনার সূচি</button>
+  <article id="reader" aria-labelledby="work-title">
+    <h1 id="work-title" tabindex="-1">বাংলা লেখক ও রচনা</h1>
+    <h2 id="part-title" hidden></h2>
+    <p id="reading-status" role="status">বাঁ পাশের সূচি থেকে লেখক বা রচনা নির্বাচন করুন।</p>
+    <section id="work-text" class="reading-card author-prose" aria-busy="false" hidden></section>
+  </article>
+  <noscript>রচনা পড়তে জাভাস্ক্রিপ্ট চালু করুন।</noscript>
+</main>
+</body>
+</html>

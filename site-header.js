@@ -11,7 +11,7 @@
     medha:{name:'Medha',mark:'मे',entry:'medha/index.html',modules:['notes','tests']},
     swara:{name:'Swara',mark:'♫',entry:'swara/index.html',modules:['swara']},
     sanskriti:{name:'Sanskriti',mark:'ॐ',entry:'sanskriti/index.html',modules:['veda','purana','kavya','sanskrit']},
-    akshar:{name:'Akshar',mark:'অ',entry:'akshar/index.html',modules:['akshar']}
+    akshar:{name:'Akshara',mark:'অ',entry:'akshar/index.html',modules:['akshar']}
   };
   const app = apps[packagedApp] || null;
   const selectedHome = document.body.dataset.siteApp || packagedApp;
@@ -40,6 +40,7 @@
       ['sanskrit','Agastya stories','sanskriti/stories/agastya.html','Stories in Sanskrit','अगस्त्य'],
     ]},
     {id:'literature',app:'akshar',label:'Bengali',title:'Bengali literature',mark:'অ',description:'A Bengali reading library, with bilingual stories.',items:[
+      ['akshar','বাংলা লেখক ও রচনা','akshar/authors.html','Featured Bengali authors and selected works','বাংলা সাহিত্য বঙ্কিম শরৎচন্দ্র বিভূতিভূষণ সুকুমার'],
       ['akshar','Rabindranath Tagore','akshar/rabindranath.html','Poems, songs, stories, novels, plays and essays','রবীন্দ্রনাথ ঠাকুর রবীন্দ্র পাঠাগার'],
       ['akshar','সমকালীন বাংলা গল্প','akshar/modern.html','Contemporary Bengali fiction and published reading links','আধুনিক দেবারতি অভীক স্মরণজিৎ সায়ক'],
       ['akshar','Bengali & Sanskrit stories','akshar/bengali_stories.html','Bengali stories with Sanskrit translations','বাংলা গল্প संस्कृत'],
@@ -51,7 +52,8 @@
       ['tests','QBank','medha/tests/qbank.html','Chemistry, physics and integrated Biology practice','NEET quiz questions test'],
     ]},
     {id:'music',app:'swara',label:'Music',title:'Music catalogue',mark:'♫',description:'Browse Bengali and Hindi songs offline; listening links need internet.',items:[
-      ['swara','Song catalogue','swara/index.html','Artists, albums, movies and original release years','music গান Hindi Bengali artist songs'],
+      ['swara','Featured Bengali artists','swara/index.html#featured','Subhamita, Shreya and Srikanta albums and songs','বাংলা শুভমিতা শ্রেয়া শ্রীকান্ত'],
+      ['swara','Song catalogue','swara/index.html#catalogue','Artists, albums, movies and original release years','music গান Hindi Bengali artist songs'],
       ['swara','Devotional music','swara/index.html#devotional','Saved links to devotional songs and chants','mantra devotional'],
     ]}
   ];

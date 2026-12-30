@@ -1,7 +1,8 @@
 {
-  "schema": 1,
-  "date": "2026-12-29",
-  "version": "1.1",
+  "schema": 2,
+  "date": "2026-12-30",
+  "version": "1.3",
+  "versionCode": 4,
   "apps": [
     {
       "name": "Medha",
@@ -10,20 +11,20 @@
         {
           "platform": "Android",
           "filename": "Medha.apk",
-          "bytes": 26170362,
-          "sha256": "8222d4bda36920f588d9a9d5fa5b7b556848885faefb660b5bb1490211d94988"
+          "bytes": 27218425,
+          "sha256": "153e42264a0d39daa4db570b423a1868e320df24ca268f7e882279f80c027910"
         },
         {
           "platform": "macOS",
           "filename": "Medha.dmg",
-          "bytes": 31327310,
-          "sha256": "43371674e464e6cc757fbcb70dcd4891e39c42ae7707fed1d46c40bc2175b41c"
+          "bytes": 32963153,
+          "sha256": "5073abbd2d1de00f797c4d6cdc03ec497fb25b61393583c99d02e29984d3a0fd"
         },
         {
           "platform": "Windows",
           "filename": "Medha.exe",
-          "bytes": 32453640,
-          "sha256": "31435424c101c2fb7d910cd4e60a85163d065711a36f8589bcf4ed213bdb7bb5"
+          "bytes": 34057110,
+          "sha256": "40568585ebcc350d0f85787ab161918004794c4afbf56540b870652533b6bcd6"
         }
       ]
     },
@@ -34,20 +35,20 @@
         {
           "platform": "Android",
           "filename": "Swara.apk",
-          "bytes": 116712,
-          "sha256": "67d3046d29310ce0c6de25ed84273cd762024191168a0422b4964face3ca9b01"
+          "bytes": 157738,
+          "sha256": "2625672ce9748c70b246056f68b7dde68ae2d40110af2b2ad17500d422acdd22"
         },
         {
           "platform": "macOS",
           "filename": "Swara.dmg",
-          "bytes": 5473579,
-          "sha256": "26eaca0c6db03ecd024207dad7190274b52adfa44986b06c0ff1bf148bb64155"
+          "bytes": 6025913,
+          "sha256": "4f8eb470c835383954db2c9cba643d20ad5f6ec54836216f3460008b1f912f8e"
         },
         {
           "platform": "Windows",
           "filename": "Swara.exe",
-          "bytes": 6534806,
-          "sha256": "2f7e1fb298f31c5f9fb4c281f650ad5a553d3c08ac8ef046d5281fca250a7a4b"
+          "bytes": 7074629,
+          "sha256": "6877db520b4a36d5647eb777804cad7775ff97710841c78025e6cf1cdebbf77d"
         }
       ]
     },
@@ -58,44 +59,44 @@
         {
           "platform": "Android",
           "filename": "Sanskriti.apk",
-          "bytes": 54191677,
-          "sha256": "0e56af885a4e723ee0f55ebba73966a5a5d7d38bd5a45421859ffb8a7c80f8d6"
+          "bytes": 62103130,
+          "sha256": "2624d880585c5350687938ba4b35a767b7bc646ff8932338795c954addc1720e"
         },
         {
           "platform": "macOS",
           "filename": "Sanskriti.dmg",
-          "bytes": 60778420,
-          "sha256": "898eb282f4a9a17453562ce3bb6c682df8edbd826d8d5bc0dbb05961a690ce93"
+          "bytes": 70352161,
+          "sha256": "f66f455eb7a63bda7dbe6babc52df4a0ce2c48ad4a4dc8452f19fed2d6e688dc"
         },
         {
           "platform": "Windows",
           "filename": "Sanskriti.exe",
-          "bytes": 60570563,
-          "sha256": "cdaca8f5ec91102e877544aa6b092831b5e957b4c09570faa61d32ecc3399a01"
+          "bytes": 70008831,
+          "sha256": "6835fb374fb7236e267a9cb051a26e52dae243dc82ec8882510ebb2f517e3513"
         }
       ]
     },
     {
-      "name": "Akshar",
+      "name": "Akshara",
       "id": "akshar",
       "files": [
         {
           "platform": "Android",
-          "filename": "Akshar.apk",
-          "bytes": 14930484,
-          "sha256": "35f0785bd05fdcb12d669699e13608f5c171b5136212b9119a474eef6edbd85b"
+          "filename": "Akshara.apk",
+          "bytes": 15525810,
+          "sha256": "f32e7c98592555673f9fd14f21f69c6b9f0cf7e0e290f003c445c6b29feaa855"
         },
         {
           "platform": "macOS",
-          "filename": "Akshar.dmg",
-          "bytes": 20213180,
-          "sha256": "c4cd1b4a6299e61e489ab5e8acc45b293e365fb75bb37babc218c65c0c0e19ca"
+          "filename": "Akshara.dmg",
+          "bytes": 22038413,
+          "sha256": "a10495a1c65bc48664f2b4906f1c84c6b802a2b5ec3679ff55a5e4ad7ce399c5"
         },
         {
           "platform": "Windows",
-          "filename": "Akshar.exe",
-          "bytes": 21102715,
-          "sha256": "04f1c7f3c242b05bf437a26e7044b8e8d96d1874ae57e39872ec8af407805ceb"
+          "filename": "Akshara.exe",
+          "bytes": 22905978,
+          "sha256": "add5aa83497472350007bfb5dbb3d140fc4941c87727a3c23cf843b6949eea65"
         }
       ]
     }

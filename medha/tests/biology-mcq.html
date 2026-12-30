@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="../../site-theme.css">
 <link rel="stylesheet" href="../../site-header.css">
 <script src="../../site-header.js" defer></script>
+<script src="chapter-reset.js" defer></script>
 <link id="reader-style" rel="stylesheet" href="../../reader-ui.css">
 <script src="../../reader-ui.js" defer></script>
 <link rel="stylesheet" href="practice-layout.css">
@@ -227,6 +228,13 @@ document.addEventListener('DOMContentLoaded', async () => {
         for(let i=0;i<normal.length;i+=SET_SIZE){const questions=normal.slice(i,i+SET_SIZE);practiceSets.push({label:'প্রশ্ন '+questions[0].sourceNum+'–'+questions[questions.length-1].sourceNum,sectionId:c.id+'-set-'+(i/SET_SIZE+1),questions,kind:'practice'});}
       }else if(concept){
         practiceSets.push({label:'Full chapter',sectionId:concept.id+'-full',kind:'full',sections:concept.sections});
+        if(Array.isArray(concept.practiceGroups)&&concept.practiceGroups.length){
+          const assigned=new Set(concept.practiceGroups.map(g=>g.id));
+          for(const [i,g] of concept.practiceGroups.entries()){
+            const questions=normal.filter(q=>sectionAssignments.get(q.id)?.section===g.id||(i===0&&!assigned.has(sectionAssignments.get(q.id)?.section)));
+            practiceSets.push({label:g.title,sectionId:g.id,questions,kind:'practice'});
+          }
+        }else{
         for(const sec of concept.sections){
           if(!['concept','intro'].includes(sec.kind))continue;
           const questions=normal.filter(q=>sectionAssignments.get(q.id)?.section===sec.id);
@@ -235,6 +243,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
         const chapterEnd=normal.filter(q=>!sectionAssignments.has(q.id)||sectionAssignments.get(q.id).section==='final');
         practiceSets.push({label:'Final exercise',sectionId:concept.id+'-final',questions:chapterEnd,kind:'final',sections:concept.sections.filter(s=>['summary','exercises'].includes(s.kind))});
+        }
       }else{
         for(let i=0;i<normal.length;i+=SET_SIZE)practiceSets.push({label:'Set '+(practiceSets.length+1),questions:normal.slice(i,i+SET_SIZE),kind:'practice'});
       }
@@ -253,6 +262,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         setButton.addEventListener('click',()=>render(c.id,i,true));
         submenu.append(setButton);buttons.push(setButton);
       });
+      if(!pyqMode) window.MedhaChapterReset?.add({submenu, title:c.title, questions:qs, selections, manual, save, toast, resetView:()=>render(c.id,0,false)});
       b.addEventListener('click',()=>render(c.id,0,false));
       section.append(b,submenu);nav.append(section);links.set(c.id,b);setMenus.set(c.id,{submenu,buttons,arrow});chapterNodes.set(c.id,section);
     }
@@ -264,8 +274,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     const matchingSubject=chapterMeta.find(c=>c.subject.toLowerCase()===String(requestedSubject||'').toLowerCase()&&chapterSets.has(c.id));
     const firstBio=chapterMeta.find(c=>c.subject==='Biology'&&chapterSets.has(c.id));
     const initial=chapterSets.has(requestedChapter)?requestedChapter:matchingSubject?matchingSubject.id:resume?restored.chapter:firstBio?firstBio.id:active;
-    const locatedSection=chapterSets.get(initial)?.findIndex(set=>set.sectionId===requestedSection);
-    const savedSection=restored?.section?chapterSets.get(initial)?.findIndex(set=>set.sectionId===restored.section):-1;
+    const locatedSection=chapterSets.get(initial)?.findIndex(set=>set.sectionId===(conceptsByChapter.get(initial)?.sectionAliases?.[requestedSection]||requestedSection));
+    const savedSection=restored?.section?chapterSets.get(initial)?.findIndex(set=>set.sectionId===(conceptsByChapter.get(initial)?.sectionAliases?.[restored.section]||restored.section)):-1;
     render(initial,locatedSection>=0?locatedSection:resume&&initial===restored.chapter?(savedSection>=0?savedSection:(!integrated?restored.set:0)):0,false);
   }
   function filterChapters(){
@@ -555,6 +565,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   async function render(chapter,setIndex=0,scroll=true){
     const version=++renderVersion;
+    window.MedhaChapterReset?.cancelPending();
     active=chapter;activeSet=setIndex;const qs=selectedSet();
     for(const [id,b] of links){
       const menu=setMenus.get(id),isOpen=id===chapter;

@@ -11,7 +11,7 @@
   let data, limit=40, matches=[], artistMap=new Map(), searchIndex=new Map();
   function track(x){
     const item=node('article',null,'swara-song'),icon=node('div','♫','swara-note-icon');icon.setAttribute('aria-hidden','true');
-    const info=node('div',null,'swara-song-info');info.append(node('h3',x.title),node('p',x.artistNames.join(' · '),'swara-artists'),node('p',x.album+' · '+x.year+' · '+(x.language==='bn'?'Bengali':'Hindi'),'swara-meta'));
+    const info=node('div',null,'swara-song-info');info.append(node('h3',x.nativeTitle||x.title),node('p',x.artistNames.join(' · '),'swara-artists'),node('p',x.album+' · '+x.year+' · '+(x.language==='bn'?'Bengali':'Hindi'),'swara-meta'));if(x.nativeTitle&&x.nativeTitle!==x.title)info.append(node('p',x.title,'swara-meta'));
     const actions=node('div',null,'swara-actions');
     for(const [url,label] of [[x.links.youtube||x.links.youtubeSearch,x.links.youtube?'YouTube':'YouTube search'],[x.links.spotify||x.links.spotifySearch,x.links.spotify?'Spotify':'Spotify search'],[x.links.appleMusic,'Apple Music']]){const a=safeLink(url,label);if(a){a.setAttribute('aria-label',label+' for '+x.title);actions.append(a)}}
     item.append(icon,info,actions);return item;
@@ -30,6 +30,78 @@
     for(const b of $('artist-chips').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.artist===artist.value));
   }
   function reset(){limit=40;render()}
+  function browse(id,query=''){
+    artist.value=id;language.value='bn';input.value=query;sort.value='curated';reset();
+    $('catalogue').scrollIntoView({block:'start',behavior:'auto'});
+    input.focus({preventScroll:true});
+  }
+  function renderFeatured(){
+    const tabs=$('featured-artists'),panel=$('featured-panel');
+    const entries=(data.featuredArtists||[]).filter(f=>artistMap.has(f.artistId));
+    if(!entries.length){$('featured').hidden=true;return}
+    const byId=new Map(data.songs.map(s=>[s.id,s]));
+    const marks={subhamita:'শু',shreya:'শ্রে',srikanta:'শ্রী'};
+    const tracks=id=>data.songs.filter(s=>s.language==='bn'&&s.artists.includes(id)).length;
+    const search=(q,id)=>'https://open.spotify.com/search/'+encodeURIComponent(q+' '+artistMap.get(id).name);
+    function songLine(f,row){
+      const line=node('li',null,'swara-feature-line'),song=byId.get(row.trackId);
+      const label=node('span',row.title,'swara-feature-name');line.append(label);
+      if(song){
+        label.append(node('small',song.album+' · '+song.year));
+        const button=node('button','গান দেখুন','swara-mini');button.type='button';button.addEventListener('click',()=>browse(f.artistId,row.title));line.append(button);
+      }else{
+        label.append(node('small','রেকর্ডিং যাচাই করা হয়নি'));
+        const link=safeLink(row.searchUrl||search(row.title,f.artistId),'খুঁজুন ↗');if(link)line.append(link);
+      }
+      return line;
+    }
+    function albumLine(f,row){
+      const li=node('li',null,'swara-feature-line'),name=node('span',row.title,'swara-feature-name');
+      const status=row.verified?String(row.year)+(row.trackIds.length?' · '+row.trackIds.length+' songs':' · release listed'):String(row.requestedYear)+' · বছর যাচাই করা হয়নি';
+      name.append(node('small',status));
+      if(row.note)name.append(node('small',row.note,'swara-source-note'));
+      li.append(name);
+      if(row.trackIds.length){
+        const button=node('button','অ্যালবাম','swara-mini');button.type='button';button.addEventListener('click',()=>browse(f.artistId,row.title));li.append(button);
+      }else{
+        const link=safeLink(row.sourceUrl||row.searchUrl,'অ্যালবাম ↗')||safeLink(search(row.title,f.artistId),'খুঁজুন ↗');if(link)li.append(link)
+      }
+      return li;
+    }
+    function section(name,rows,renderer,f){
+      const section=node('section',null,'swara-feature-section');section.append(node('h3',name));
+      const list=node('ul',null,'swara-feature-list');rows.forEach(r=>list.append(renderer(f,r)));section.append(list);return section;
+    }
+    function select(f){
+      for(const b of tabs.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.artist===f.artistId));
+      const a=artistMap.get(f.artistId),heading=node('div',null,'swara-feature-artist');
+      const title=node('div');title.append(node('h3',a.nativeName),node('p',a.name+' · '+tracks(a.id)+' Bengali songs','swara-meta'));
+      const all=node('button','সব গান →','swara-primary');all.type='button';all.addEventListener('click',()=>browse(a.id));
+      heading.append(title,all);
+      const cols=node('div',null,'swara-feature-columns'),songs=node('div'),albums=node('div');
+      const knownSongs=f.songs.filter(x=>x.verified),unknownSongs=f.songs.filter(x=>!x.verified);
+      songs.append(section('নির্বাচিত গান',knownSongs,songLine,f));
+      const groups=[...new Set(f.albums.map(x=>x.category))];
+      for(const g of groups){
+        const known=f.albums.filter(x=>x.verified&&x.category===g);
+        if(known.length)albums.append(section(g==='Rabindra Sangeet'?'রবীন্দ্রসংগীতের অ্যালবাম':'প্রধান অ্যালবাম',known,albumLine,f));
+      }
+      cols.append(songs,albums);
+      const details=node('details',null,'swara-discovery'),pending=f.albums.filter(x=>!x.verified);
+      details.append(node('summary','আরও খুঁজুন · '+(pending.length+unknownSongs.length)+' unverified leads'),node('p','এই শিরোনামগুলি অনুসন্ধানের জন্য রাখা হয়েছে; প্রকাশনা বা শিল্পীর রেকর্ডিং এখনও যাচাই করা হয়নি।','swara-meta'));
+      if(unknownSongs.length)details.append(section('গান',unknownSongs,songLine,f));
+      if(pending.length)details.append(section('অ্যালবাম',pending,albumLine,f));
+      panel.replaceChildren(heading,cols,details);
+      details.hidden=!pending.length&&!unknownSongs.length;
+    }
+    for(const f of entries){
+      const a=artistMap.get(f.artistId),b=node('button',null,'swara-feature-tab');b.type='button';b.dataset.artist=a.id;
+      const badge=node('span',marks[a.id]||'♪','swara-feature-mark'),label=node('span',null,'swara-feature-label');badge.setAttribute('aria-hidden','true');
+      label.append(node('strong',a.nativeName),node('small',tracks(a.id)+' বাংলা গান'));
+      b.append(badge,label);b.addEventListener('click',()=>select(f));tabs.append(b)
+    }
+    select(entries[0])
+  }
   (async()=>{
     try{
       const res=await fetch('music.json');if(!res.ok)throw Error(res.status);data=await res.json();
@@ -47,7 +119,7 @@
         if(e.key==='Escape'&&document.activeElement===input&&input.value){e.preventDefault();input.value='';reset()}
       });
       input.addEventListener('input',reset);for(const el of [artist,language,sort])el.addEventListener('change',reset);
-      next.addEventListener('click',()=>{limit+=40;render()});render();
+      next.addEventListener('click',()=>{limit+=40;render()});renderFeatured();render();
     }catch(e){status.textContent='Could not load the catalogue. Use the website or installed app rather than opening the HTML file directly.';console.warn(e)}
   })();
 })();
