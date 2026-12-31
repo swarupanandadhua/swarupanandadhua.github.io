@@ -8353,12 +8353,9 @@
     {
       "id": "PW-2024-AITS-07-Q189",
       "chapter": "12-06",
-      "section": "bio-12-06-6-8",
-      "reason": "manual_chapter_move",
-      "evidence": [
-        "Pouched mammals and continental drift are discussed in the account of evolution."
-      ],
-      "reviewReason": "Pouched mammals and continental drift are discussed in the account of evolution."
+      "section": "bio-12-06-6-4",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current evolution evidence and adaptive radiation concepts."
     },
     {
       "id": "PW-2024-AITS-08-Q127",
@@ -9054,12 +9051,9 @@
     {
       "id": "ALLEN-2026-Part-test-02-Q97",
       "chapter": "12-11",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Critical-link species and synecology are not covered in the current NCERT chapter; the keyed count is not independently established by this chapter."
-      ],
-      "reviewReason": "Critical-link species and synecology are not covered in the current NCERT chapter; the keyed count is not independently established by this chapter."
+      "section": "bio-12-11-11-1-4",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus population ecology concept."
     },
     {
       "id": "ALLEN-2026-Part-test-02-Q98",
@@ -9089,12 +9083,9 @@
     {
       "id": "ALLEN-2026-Part-test-02-Q128",
       "chapter": "12-11",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Termite–Trichonympha and lianas are not examples given in current NCERT 11.1.4."
-      ],
-      "reviewReason": "Termite–Trichonympha and lianas are not examples given in current NCERT 11.1.4."
+      "section": "bio-12-11-11-1-4",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus population ecology concept."
     },
     {
       "id": "ALLEN-2026-Part-test-02-Q129",
@@ -9248,12 +9239,9 @@
     {
       "id": "AAKASH-2025-Mock-test-03-Code-B-Q110",
       "chapter": "12-11",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Protocooperation is not in the current NCERT interaction table."
-      ],
-      "reviewReason": "Protocooperation is not in the current NCERT interaction table."
+      "section": "bio-12-11-11-1-4",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus population ecology concept."
     },
     {
       "id": "AAKASH-2025-Mock-test-04-Code-B-Q109",
@@ -9287,8 +9275,9 @@
     {
       "id": "AAKASH-2025-Mock-test-05-Code-B-Q118",
       "chapter": "12-11",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-12-11-11-1-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus population ecology concept."
     },
     {
       "id": "AAKASH-2025-Mock-test-06-Code-B-Q118",
@@ -9300,14 +9289,16 @@
     {
       "id": "AAKASH-2025-Mock-test-06-Code-B-Q134",
       "chapter": "12-11",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-12-11-11-1-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus population ecology concept."
     },
     {
       "id": "AAKASH-2024-NCERT-Booster-test-07A-Q129",
       "chapter": "12-11",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-12-11-11-1-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus population ecology concept."
     },
     {
       "id": "AAKASH-2024-NCERT-Booster-test-08A-Q111",
@@ -9384,14 +9375,16 @@
     {
       "id": "AAKASH-2025-Mock-test-01-Code-B-Q126",
       "chapter": "12-11",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-12-11-11-1-1",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus population ecology concept."
     },
     {
       "id": "AAKASH-2024-NCERT-Booster-test-07A-Q120",
       "chapter": "12-11",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-12-11-11-1-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus population ecology concept."
     },
     {
       "id": "ALLEN-2026-Review-test-11-Q44",
@@ -9902,8 +9895,9 @@
     {
       "id": "ALLEN-2026-Review-test-11-Q20",
       "chapter": "12-12",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-12-12-12-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus productivity concept."
     },
     {
       "id": "ALLEN-2026-Review-test-11-Q21",
@@ -10207,8 +10201,9 @@
     {
       "id": "AAKASH-2025-Mock-test-06-Code-B-Q122",
       "chapter": "12-12",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-12-12-12-1",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus ecosystem structure concept."
     },
     {
       "id": "AAKASH-2025-Mock-test-06-Code-B-Q130",
@@ -10823,11 +10818,9 @@
     {
       "id": "ALLEN-2026-Review-test-14-Q43",
       "chapter": "12-13",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Availability of fruit throughout the year as a specific explanation for frugivorous bird abundance is not stated in the current NCERT chapter."
-      ]
+      "section": "bio-12-13-13-1-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus biodiversity pattern concept."
     },
     {
       "id": "ALLEN-2026-Review-test-14-Q44",
@@ -11072,11 +11065,9 @@
     {
       "id": "AAKASH-2025-Mock-test-06-Code-B-Q117",
       "chapter": "12-13",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Khecheopalri Lake’s location is not part of the current NCERT sacred grove list."
-      ]
+      "section": "bio-12-13-13-2-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus in situ conservation concept."
     },
     {
       "id": "AAKASH-2025-Mock-test-06-Code-B-Q123",
@@ -19669,12 +19660,9 @@
     {
       "id": "AAKASH-2025-Mock-test-05-Code-B-Q146",
       "chapter": "12-06",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Dinosaur identification not related to human locomotion. Triceratops is pictured/named in evolution but specific three-horned/quadrupedal characterization is supplementary."
-      ],
-      "reviewReason": "Dinosaur identification not related to human locomotion. Triceratops is pictured/named in evolution but specific three-horned/quadrupedal characterization is supplementary."
+      "section": "bio-12-06-6-3",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current evolution evidence and adaptive radiation concepts."
     },
     {
       "id": "AAKASH-2025-Mock-test-05-Code-B-Q149",
@@ -19796,12 +19784,9 @@
     {
       "id": "AAKASH-2025-Pre-NEET-Code-A-Q138",
       "chapter": "12-07",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Classification of autoimmune vs other disorders, including systemic conditions. Vitiligo and SLE are not described in current NCERT as autoimmune examples."
-      ],
-      "reviewReason": "Classification of autoimmune vs other disorders, including systemic conditions. Vitiligo and SLE are not described in current NCERT as autoimmune examples."
+      "section": "bio-12-07-7-2-6",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus autoimmunity or active/passive immunity practice."
     },
     {
       "id": "AAKASH-2025-Pre-NEET-Code-A-Q154",
@@ -22756,12 +22741,9 @@
     {
       "id": "ALLEN-2026-Unit-test-02-Q55",
       "chapter": "12-02",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Definition of ectopic pregnancy not explicitly explained in current chapter 2."
-      ],
-      "reviewReason": "Definition of ectopic pregnancy not explicitly explained in current chapter 2."
+      "section": "bio-12-02-2-5",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current human reproduction chapter concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-02-Q56",
@@ -22924,12 +22906,9 @@
     {
       "id": "ALLEN-2026-Unit-test-02-Q86",
       "chapter": "12-02",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Surgical removal terminology not taught in current chapter."
-      ],
-      "reviewReason": "Surgical removal terminology not taught in current chapter."
+      "section": "bio-12-02-2-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current human reproduction chapter concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-02-Q87",
@@ -22953,12 +22932,9 @@
     {
       "id": "ALLEN-2026-Unit-test-02-Q89",
       "chapter": "12-02",
-      "section": "old",
-      "reason": "old_ncert",
-      "reviewReason": "Specific relaxin effect on pubic symphysis not in current chapter.",
-      "evidence": [
-        "Specific relaxin effect on pubic symphysis not in current chapter."
-      ]
+      "section": "bio-12-02-2-4",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current human reproduction chapter concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-02-Q90",
@@ -23042,12 +23018,9 @@
     {
       "id": "ALLEN-2026-Review-test-04-Q54",
       "chapter": "12-02",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Capacitation and specific fundal implantation location extend beyond current chapter."
-      ],
-      "reviewReason": "Capacitation and specific fundal implantation location extend beyond current chapter."
+      "section": "bio-12-02-2-5",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current human reproduction chapter concept."
     },
     {
       "id": "ALLEN-2026-Review-test-07-Q46",
@@ -23978,12 +23951,9 @@
     {
       "id": "PW-2024-AITS-13-Q198",
       "chapter": "12-03",
-      "section": "old",
-      "reason": "old_ncert",
-      "reviewReason": "Specific prolactin–gonadotropin mechanism of lactational amenorrhoea is not explained in current NCERT Reproductive Health.",
-      "evidence": [
-        "Specific prolactin–gonadotropin mechanism of lactational amenorrhoea is not explained in current NCERT Reproductive Health."
-      ]
+      "section": "bio-12-03-3-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current reproductive health chapter concept."
     },
     {
       "id": "PW-2024-Replica-01-Q168",
@@ -24177,8 +24147,9 @@
     {
       "id": "ALLEN-2026-Unit-test-02-Q73",
       "chapter": "12-03",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-12-03-3-1",
+      "reason": "manual_single_section",
+      "evidence": "Independent replacement with current reproductive health chapter concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-02-Q74",
@@ -24890,12 +24861,9 @@
     {
       "id": "PW-2024-Replica-01-Q160",
       "chapter": "12-07",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Complement proteins and first/second lines of defence not explicitly classified in this NCERT chapter."
-      ],
-      "reviewReason": "Complement proteins and first/second lines of defence not explicitly classified in this NCERT chapter."
+      "section": "bio-12-07-7-2-4",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus autoimmunity or active/passive immunity practice."
     },
     {
       "id": "PW-2024-Replica-01-Q188",
@@ -25294,8 +25262,9 @@
     {
       "id": "ALLEN-2026-Unit-test-08-Q78",
       "chapter": "12-07",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-12-07-7-2-3",
+      "reason": "manual_single_section",
+      "evidence": "Independent current syllabus replacement for former old-NCERT content."
     },
     {
       "id": "ALLEN-2026-Unit-test-08-Q79",
@@ -25348,8 +25317,9 @@
     {
       "id": "ALLEN-2026-Unit-test-08-Q84",
       "chapter": "12-07",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-12-07-7-2-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent current syllabus replacement for former old-NCERT content."
     },
     {
       "id": "ALLEN-2026-Unit-test-08-Q85",
@@ -25361,32 +25331,23 @@
     {
       "id": "ALLEN-2026-Unit-test-08-Q86",
       "chapter": "12-07",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "HBV genome type is not specified in current NCERT Human Health and Disease."
-      ],
-      "reviewReason": "HBV genome type is not specified in current NCERT Human Health and Disease."
+      "section": "bio-12-07-7-2-4",
+      "reason": "manual_single_section",
+      "evidence": "Independent current syllabus replacement for former old-NCERT content."
     },
     {
       "id": "ALLEN-2026-Unit-test-08-Q87",
       "chapter": "12-07",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "BCG vaccine details not given in current NCERT section on vaccination."
-      ],
-      "reviewReason": "BCG vaccine details not given in current NCERT section on vaccination."
+      "section": "bio-12-07-7-2-4",
+      "reason": "manual_single_section",
+      "evidence": "Independent current syllabus replacement for former old-NCERT content."
     },
     {
       "id": "ALLEN-2026-Unit-test-08-Q88",
       "chapter": "12-07",
-      "section": "old",
-      "reason": "old_ncert",
-      "reviewReason": "LSD is not discussed and the statement about medicinal uses of cannabis is overly broad; supplementary question retained with source key.",
-      "evidence": [
-        "LSD is not discussed and the statement about medicinal uses of cannabis is overly broad; supplementary question retained with source key."
-      ]
+      "section": "bio-12-07-7-5-4",
+      "reason": "manual_single_section",
+      "evidence": "Independent current syllabus replacement for former old-NCERT content."
     },
     {
       "id": "ALLEN-2026-Unit-test-08-Q89",
@@ -25774,8 +25735,9 @@
     {
       "id": "AAKASH-2025-Mock-test-01-Code-B-Q156",
       "chapter": "12-07",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-12-07-7-2-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus antibody structure concept."
     },
     {
       "id": "AAKASH-2025-Mock-test-01-Code-B-Q166",
@@ -25871,8 +25833,9 @@
     {
       "id": "AAKASH-2025-Mock-test-05-Code-B-Q155",
       "chapter": "12-07",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-12-07-7-2-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus antibody structure concept."
     },
     {
       "id": "AAKASH-2025-Mock-test-05-Code-B-Q161",
@@ -25906,8 +25869,9 @@
     {
       "id": "AAKASH-2025-Mock-test-06-Code-B-Q159",
       "chapter": "12-07",
-      "section": "old",
-      "reason": "old_ncert"
+      "section": "bio-12-07-7-2-2",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus antibody structure concept."
     },
     {
       "id": "AAKASH-2025-Mock-test-06-Code-B-Q162",
@@ -29809,12 +29773,13 @@
     {
       "id": "ALLEN-2026-Review-test-07-Q17",
       "chapter": "12-04",
-      "section": "old",
-      "reason": "old_ncert",
+      "section": "bio-12-04-4-8-1",
+      "reason": "manual_single_section",
       "candidate": [
         "bio-12-04-4-2-1",
         "bio-12-04-4-8-2"
-      ]
+      ],
+      "evidence": "Independent replacement with current inheritance chapter concept."
     },
     {
       "id": "ALLEN-2026-Part-test-02-Q116",
@@ -30262,12 +30227,13 @@
     {
       "id": "AAKASH-2025-Mock-test-06-Code-B-Q121",
       "chapter": "12-04",
-      "section": "old",
-      "reason": "old_ncert",
+      "section": "bio-12-04-4-8-3",
+      "reason": "manual_single_section",
       "candidate": [
         "bio-12-04-4-6",
         "bio-12-04-4-3-1"
-      ]
+      ],
+      "evidence": "Independent replacement with current inheritance chapter concept."
     },
     {
       "id": "AAKASH-2024-NCERT-Booster-test-07A-Q114",
@@ -34470,12 +34436,9 @@
     {
       "id": "ALLEN-2026-Unit-test-05-Q50",
       "chapter": "12-09",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "EcoRV as a specific blunt-end restriction-enzyme example is supplementary, not specified in current NCERT."
-      ],
-      "reviewReason": "EcoRV as a specific blunt-end restriction-enzyme example is supplementary, not specified in current NCERT."
+      "section": "bio-12-09-9-2-1",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus restriction cleavage concept."
     },
     {
       "id": "ALLEN-2026-Unit-test-05-Q51",
@@ -35024,12 +34987,9 @@
     {
       "id": "ALLEN-2026-Part-test-02-Q172",
       "chapter": "12-10",
-      "section": "old",
-      "reason": "old_ncert",
-      "reviewReason": "Antisense technology is not specified as such in current NCERT; supplementary question.",
-      "evidence": [
-        "Antisense technology is not specified as such in current NCERT; supplementary question."
-      ]
+      "section": "bio-12-10-10-1",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus RNA regulation or transgenic research ethics concept."
     },
     {
       "id": "ALLEN-2026-Part-test-02-Q174",
@@ -35635,12 +35595,9 @@
     {
       "id": "AAKASH-2024-NCERT-Booster-test-07A-Q200",
       "chapter": "12-10",
-      "section": "old",
-      "reason": "old_ncert",
-      "evidence": [
-        "Pseudomonas putida oil-spill bioremediation claim is not a specific example in the current NCERT chapter; source-key answer retained only as supplementary."
-      ],
-      "reviewReason": "Pseudomonas putida oil-spill bioremediation claim is not a specific example in the current NCERT chapter; source-key answer retained only as supplementary."
+      "section": "bio-12-10-10-3",
+      "reason": "manual_single_section",
+      "evidence": "Independent current-syllabus RNA regulation or transgenic research ethics concept."
     },
     {
       "id": "AAKASH-2024-NCERT-Booster-test-08A-Q168",
@@ -37816,13 +37773,13 @@
   ],
   "statistics": {
     "manual_multi_section": 183,
-    "manual_single_section": 999,
+    "manual_single_section": 1034,
     "multi_section": 168,
     "single_section": 2503,
     "ambiguous": 46,
-    "manual_chapter_move": 71,
-    "old_ncert": 37,
+    "manual_chapter_move": 70,
     "old_chapter": 1,
+    "old_ncert": 3,
     "manual_section_review": 42,
     "original_topic_review": 217
   },
