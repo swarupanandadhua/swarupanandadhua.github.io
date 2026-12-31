@@ -22,7 +22,7 @@ WEB_MODULES={a['id']:a for a in CONFIG.get('webModules',[])}
 # External CLI name, with the old internal ID retained for migration-safe packaging.
 APP_ALIASES={'prajna':'medha','akshara':'sanskriti'}
 MODULES=CONFIG['modulePaths']
-ALIASES={'music':'swara','bengali':'akshar','epics':'kavya'}
+ALIASES={'jigyasa-college':'chetana-college','music':'swara','bengali':'akshar','epics':'kavya'}
 COMMON=('index.html','apps.json','favicon.svg','home.css','site-theme.css','site-header.css','site-header.js',
         'reader-ui.css','reader-ui.js','verse-reader.css','verse-reader.js','story-reader.css','story-reader.js')
 MATH=('math-render.css','math-render.js')
@@ -46,7 +46,7 @@ def stage(target, modules, web, app=None):
     for f in COMMON:shutil.copy2(ROOT/f,target/f)
     if flags & {'notes','tests'}:
         for f in MATH:shutil.copy2(ROOT/f,target/f)
-    if flags & {'smriti-school','medha-school','jigyasa-college'}:
+    if flags & {'smriti-school','medha-school','chetana-college'}:
         for f in EDUCATION:shutil.copy2(ROOT/f,target/f)
     for a in [*APPS.values(),*WEB_MODULES.values()]:
         selected=flags & set(a['modules'])

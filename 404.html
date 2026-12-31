@@ -20,7 +20,7 @@
       <a class="app-launcher-link" href="/smriti/index.html">Smriti</a>
       <a class="app-launcher-link" href="/medha/index.html">Medha</a>
       <a class="app-launcher-link" href="/prajna/index.html">Prajna</a>
-      <a class="app-launcher-link" href="/jigyasa/index.html">Jigyasa</a>
+      <a class="app-launcher-link" href="/chetana/index.html">Chetana</a>
       <a class="app-launcher-link" href="/swara/index.html">Swara</a>
       <a class="app-launcher-link" href="/akshara/index.html">Akshara</a>
     </nav>
@@ -29,7 +29,7 @@
 (() => {
   // Preserve legacy GitHub Pages bookmarks without retaining duplicate folders.
   const exact={'/apps/medha.html':'/prajna/index.html','/apps/akshar.html':'/akshara/bengali/index.html','/apps/sanskriti.html':'/akshara/index.html','/apps/swara.html':'/swara/index.html','/music/music.html':'/swara/index.html','/swara/music.html':'/swara/index.html','/sangeet/music.html':'/swara/index.html'};
-  const prefixes={tests:'prajna/tests',notes:'prajna/notes',music:'swara',sangeet:'swara',bengali:'akshara/bengali',akshar:'akshara/bengali',sanskrit:'akshara',veda:'akshara/veda',purana:'akshara/purana',epics:'akshara/kavya',sanskriti:'akshara'};
+  const prefixes={jigyasa:'chetana',tests:'prajna/tests',notes:'prajna/notes',music:'swara',sangeet:'swara',bengali:'akshara/bengali',akshar:'akshara/bengali',sanskrit:'akshara',veda:'akshara/veda',purana:'akshara/purana',epics:'akshara/kavya',sanskriti:'akshara'};
   let path=location.pathname, next=exact[path];
   if(!next&&/^\/(?:medha|jigyasa)\/(notes|tests)(\/.*)?$/.test(path))next='/prajna/'+path.replace(/^\/(?:medha|jigyasa)\//,'');
   // Deep Bengali bookmarks from either interim folder; bare Swara is now music.

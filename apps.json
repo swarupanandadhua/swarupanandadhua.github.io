@@ -58,7 +58,7 @@
     "sanskrit": "akshara",
     "smriti-school": "smriti",
     "medha-school": "medha",
-    "jigyasa-college": "jigyasa"
+    "chetana-college": "chetana"
   },
   "webModules": [
     {
@@ -88,15 +88,15 @@
       "status": "starter"
     },
     {
-      "id": "jigyasa",
-      "name": "Jigyasa",
-      "nativeName": "जिज्ञासा",
-      "mark": "जि",
-      "entry": "jigyasa/index.html",
+      "id": "chetana",
+      "name": "Chetana",
+      "nativeName": "चेतना",
+      "mark": "चे",
+      "entry": "chetana/index.html",
       "modules": [
-        "jigyasa-college"
+        "chetana-college"
       ],
-      "folder": "jigyasa",
+      "folder": "chetana",
       "audience": "Bachelor’s degree",
       "status": "starter"
     }
@@ -105,7 +105,7 @@
     "smriti",
     "medha-school",
     "medha",
-    "jigyasa",
+    "chetana",
     "swara",
     "sanskriti"
   ]

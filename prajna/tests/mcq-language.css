@@ -1,0 +1,14 @@
+/* All subjects use one local Bengali font and the same language control. */
+@font-face{font-family:Sanskriti Bengali;src:url("fonts/noto-serif-bengali.woff2") format("woff2");font-display:swap}
+.bio-page [lang=bn]{font-family:Sanskriti Bengali,"Noto Serif Bengali",system-ui,serif}
+.bio-language-toggle{margin-inline-start:auto;padding:7px 13px;border:1px solid var(--site-border,#d4dde5);background:#fff;color:var(--site-navy,#172a40);border-radius:7px;font:600 .9rem system-ui;white-space:nowrap;cursor:pointer;flex-shrink:0}
+.bio-page .bio-language-toggle[lang=bn]{font-family:Sanskriti Bengali,"Noto Serif Bengali",serif}
+.bio-page .bio-translation-info{font-size:.92rem;margin:0 0 10px;padding:8px 12px;color:var(--site-muted,#5b6c82)}
+.bio-page .bio-translation-pending{font-size:.8rem;color:var(--site-muted,#5b6c82);margin:.35em 0}
+.bio-page .bio-question[lang=bn] :is(.pw-stem,.bio-option,.pw-box,table){font-family:Sanskriti Bengali,"Noto Serif Bengali",serif;line-height:1.65}
+.bio-page .bio-question[lang=bn] .pw-stem{font-size:1.05rem}
+.bio-page .bio-question[lang=bn] .bio-option{overflow-wrap:anywhere}
+.bio-page .bio-translation-info[hidden]{display:none!important}
+html body.bio-page .bio-main .app-toolbar{display:flex}
+
+.bio-question .question-source-attribution{font-size:.7rem;color:var(--site-muted,#64748b);margin:.5rem 0 0;text-align:right;}

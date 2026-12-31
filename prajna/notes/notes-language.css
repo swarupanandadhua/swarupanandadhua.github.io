@@ -1,0 +1,7 @@
+@font-face{font-family:Prajna Notes Bengali;src:url("../tests/fonts/noto-serif-bengali.woff2") format("woff2");font-display:swap}
+.notes-language-toolbar{display:flex;justify-content:flex-end;margin:0 0 8px}
+.notes-language-toggle{min-height:44px;padding:9px 15px;border:0;border-radius:30px;font:650 .93rem system-ui;cursor:pointer;background:var(--md-secondary-container,#cde8e0);color:var(--md-on-secondary-container,#173d33)}
+.notes-language-toggle[lang=bn],.notes-translation-notice,.ncert-main [lang=bn],.cheat-main [lang=bn],.concept-body[lang=bn]{font-family:Prajna Notes Bengali,"Noto Serif Bengali",system-ui,serif}
+.notes-translation-notice{font-size:.9rem;color:var(--site-muted,#4c635c);margin:0 0 12px;padding:8px 12px;border:1px solid var(--site-border,#d1dce7);border-radius:8px}
+.notes-translation-notice[hidden]{display:none!important}
+@media print{.notes-language-toolbar,.notes-translation-notice{display:none!important}}

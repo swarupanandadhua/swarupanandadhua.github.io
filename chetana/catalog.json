@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "id": "chetana",
+  "name": "Chetana",
+  "audience": "Bachelor’s degree",
+  "description": "A foundation-first undergraduate library, organized by discipline, with study skills and independently authored practice.",
+  "scope": "General bachelor’s-level subject blueprint; university, degree, programme, semester and credit structure are not yet specified.",
+  "stages": [
+    {
+      "id": "mathematics",
+      "label": "Mathematics & statistics",
+      "subjects": [
+        {
+          "id": "foundations",
+          "label": "Foundations",
+          "outline": "Sets, functions, vectors, calculus, probability and inference",
+          "status": "starter",
+          "resourceIds": [
+            "weighted-mean"
+          ]
+        },
+        {
+          "id": "advanced",
+          "label": "Further study",
+          "outline": "Linear algebra, differential equations, numerical methods and statistical modelling",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "label": "Natural sciences",
+      "subjects": [
+        {
+          "id": "foundations",
+          "label": "Foundations",
+          "outline": "Physics, chemistry, biology, laboratory observation and measurement",
+          "status": "starter",
+          "resourceIds": [
+            "controlled-experiment"
+          ]
+        },
+        {
+          "id": "advanced",
+          "label": "Further study",
+          "outline": "Discipline-specific theory, laboratory methods and applications",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "computing",
+      "label": "Computing & data",
+      "subjects": [
+        {
+          "id": "foundations",
+          "label": "Foundations",
+          "outline": "Programming, algorithms, data structures and computer systems",
+          "status": "starter",
+          "resourceIds": [
+            "algorithm-invariant"
+          ]
+        },
+        {
+          "id": "advanced",
+          "label": "Further study",
+          "outline": "Databases, networks, software engineering, data science and AI",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "humanities",
+      "label": "Humanities & languages",
+      "subjects": [
+        {
+          "id": "foundations",
+          "label": "Foundations",
+          "outline": "Reading, writing, literary interpretation, history and cultural studies",
+          "status": "starter",
+          "resourceIds": [
+            "close-reading"
+          ]
+        },
+        {
+          "id": "advanced",
+          "label": "Further study",
+          "outline": "Critical theory, languages and disciplinary research",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "label": "Social sciences",
+      "subjects": [
+        {
+          "id": "foundations",
+          "label": "Foundations",
+          "outline": "Society, economics, political institutions, geography and psychology",
+          "status": "starter",
+          "resourceIds": [
+            "opportunity-cost"
+          ]
+        },
+        {
+          "id": "advanced",
+          "label": "Further study",
+          "outline": "Research methods, evidence, theory and applied analysis",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "Commerce & management",
+      "subjects": [
+        {
+          "id": "foundations",
+          "label": "Foundations",
+          "outline": "Accounting, economics, business administration and financial mathematics",
+          "status": "starter",
+          "resourceIds": [
+            "accounting-equation"
+          ]
+        },
+        {
+          "id": "advanced",
+          "label": "Further study",
+          "outline": "Finance, marketing, operations and business analysis",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "label": "Research & study skills",
+      "subjects": [
+        {
+          "id": "foundations",
+          "label": "Foundations",
+          "outline": "Notes, academic writing, source evaluation and information literacy",
+          "status": "starter",
+          "resourceIds": [
+            "evaluate-a-source"
+          ]
+        },
+        {
+          "id": "advanced",
+          "label": "Further study",
+          "outline": "Research design, reproducibility, projects and presentation",
+          "status": "planned",
+          "resourceIds": []
+        }
+      ]
+    }
+  ]
+}

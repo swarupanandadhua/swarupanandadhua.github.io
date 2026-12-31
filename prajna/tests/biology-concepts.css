@@ -9,17 +9,8 @@
 .question-sets .concept-level-2{padding-left:25px}.question-sets .concept-level-3{padding-left:35px}
 .question-sets .set-button{text-align:left;white-space:normal;line-height:1.35}
 
-/* Bengali practice uses the same question cards, identifiers and progress store. */
-@font-face{font-family:Sanskriti Bengali;src:url("fonts/noto-serif-bengali.woff2") format("woff2");font-display:swap}
+/* Biology-only exam navigation; question-language styles are shared. */
 .bio-mode-links{display:flex;gap:5px;margin:6px 0 9px;flex-wrap:wrap}
 .bio-mode-links a{flex:1;text-align:center;padding:7px 4px;border:1px solid #75879d;border-radius:6px;color:#f4faff;text-decoration:none;font-size:.85rem}
 .bio-mode-links a[aria-current=page]{background:#0e1b2b;border-color:#a2b6d0;font-weight:650}
-.bio-mode-links a[lang=bn],.pyq-mode .bio-nav,.pyq-mode .bio-sidebar h2,.bio-page [lang=bn]{font-family:Sanskriti Bengali,"Noto Serif Bengali",system-ui,serif}
-.bio-language-toggle{margin-inline-start:auto;padding:7px 13px;border:1px solid var(--site-border,#d4dde5);background:#fff;color:var(--site-navy,#172a40);border-radius:7px;font:600 .9rem system-ui;white-space:nowrap;cursor:pointer}
-.bio-language-toggle[lang=bn]{font-family:Sanskriti Bengali,"Noto Serif Bengali",serif}
-.bio-page .bio-translation-info{font-size:.92rem;margin:0 0 10px;padding:8px 12px;color:var(--site-muted,#5b6c82)}
-.bio-page .bio-translation-pending{font-size:.8rem;color:var(--site-muted,#5b6c82);margin:.35em 0}
-.bio-page .bio-question[lang=bn] .pw-stem,.bio-page .bio-question[lang=bn] .bio-option,.bio-page .bio-question[lang=bn] .pw-box,.bio-page .bio-question[lang=bn] table{font-family:Sanskriti Bengali,"Noto Serif Bengali",serif;line-height:1.65}
-.bio-page .bio-question[lang=bn] .pw-stem{font-size:1.05rem}
-.bio-page .bio-question[lang=bn] .bio-option{overflow-wrap:anywhere}
-.bio-page .bio-translation-info[hidden]{display:none!important}
+.bio-mode-links a[lang=bn],.pyq-mode .bio-nav,.pyq-mode .bio-sidebar h2{font-family:Sanskriti Bengali,"Noto Serif Bengali",system-ui,serif}

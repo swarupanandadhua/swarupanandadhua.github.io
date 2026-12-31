@@ -1,0 +1,239 @@
+# Sanskriti · संस्कृति · সংস্কৃতি
+
+A single, lightweight digital library for learning, literature and music. The website and the installable applications share their content and user interface rather than maintaining separate copies.
+
+- [Open the website](https://swarupanandadhua.github.io/)
+- [Download the applications](https://swarupanandadhua.github.io/builds/)
+
+This README is the project handover document and development roadmap. It records the owner's design decisions and content policies, how the library is organized, how to develop and verify it, and which work remains. Follow the latest explicit decision rather than reviving an older, superseded approach. Ask before changing the product scope.
+
+## Contents
+
+- [Modules](#modules)
+- [Product philosophy](#product-philosophy)
+- [Architecture and navigation](#architecture-and-navigation)
+- [Prajna: school and NEET](#prajna-school-and-neet)
+- [Akshara: literature](#akshara-literature)
+- [Swara: music](#swara-music)
+- [Copyright and source integrity](#copyright-and-source-integrity)
+- [Developer workflow](#developer-workflow)
+- [Application packaging and updates](#application-packaging-and-updates)
+- [Quality gates](#quality-gates)
+- [Current status and outstanding work](#current-status-and-outstanding-work)
+
+## Modules
+
+The public navigation order is intentional: **Smriti → Medha → Prajna → Chetana → Swara → Akshara**.
+
+| Module | Audience / purpose | Entry point | State |
+|---|---|---|---|
+| [Smriti](smriti/index.html) (स्मृति) | Classes 1–4 | `smriti/` | Starter lessons and curriculum outline |
+| [Medha](medha/index.html) (मेधा) | Classes 5–10 | `medha/` | Starter lessons and curriculum outline |
+| [Prajna](prajna/index.html) (प्रज्ञा) | Classes 11–12; NEET Physics, Chemistry and Biology | `prajna/` | Full three-subject study and practice library; ongoing review |
+| [Chetana](chetana/index.html) (चेतना) | Bachelor's degree | `chetana/` | Undergraduate starter lessons and discipline outline |
+| [Swara](swara/index.html) (स्वर) | Music and audio catalogue | `swara/` | Catalogue and listening links |
+| [Akshara](akshara/index.html) (अक्षरा) | Sanskrit and Bengali literature | `akshara/` | Classical library, stories, Bengali literature and catalogues |
+
+Chetana was formerly called Jigyasa. The old `jigyasa/index.html` is a redirect, not a second library. Earlier Medha (NEET) and Sanskriti (literature) names survive only where an existing native package identity or progress migration requires them. The standalone Bengali app has been consolidated into Akshara. Do not create duplicate folders or duplicate content to accommodate an old name; use compatibility routes.
+
+Smriti, Medha and Chetana have starter resources, not complete curricula. Full curriculum expansion is explicitly deferred; the owner will revisit these modules later. Do not represent an outline as a completed textbook, examination syllabus or university programme.
+
+## Product philosophy
+
+1. **One source of truth.** Maintain one repository and one shared HTML/CSS/JavaScript/JSON codebase for web, Android, macOS and Windows. Native wrappers handle system-specific storage, installation and updates; they do not independently implement the learning content.
+2. **Offline first.** Bundle all content, renderers, required styles, fonts and images locally. Installed reading and practice apps must work without Internet, account registration, advertising or a CDN. Internet is needed only for deliberately opened external content and explicitly requested online features (for example a verified app-update check). Do not claim the website itself can load on an entirely disconnected device without locally supplied files or a working offline cache.
+3. **Accuracy and completeness before speed.** Preserve correct source material and independently validate answers, explanations, definitions, equations, figures and translations. A programmatic schema check is a safety net, not a replacement for reviewing what a learner actually sees.
+4. **Small, fast and legible.** Prefer concise, useful presentation, compact JSON, scalable SVG and local mathematical notation to repeated raster images and duplicate content. Use local fonts only where needed, optimize legitimate images and avoid unnecessary dependencies; do not bundle PDFs or obsolete source files in an application.
+5. **Consistent visual language.** Use the existing Material 3-inspired appearance, typography, spacing, accessible feedback and shared navigation. Design for phone, tablet and desktop instead of separate per-platform UIs. Retain readable text and prevent horizontal overflow.
+6. **Stable identities.** Chapter identifiers, verse numbers, question codes and resource IDs support links and saved progress. Do not renumber or regenerate them merely to clean up the display. Preserve app package and bundle identifiers and signing identities across updates.
+7. **Meaningful bilingual access.** The educational notes and question bank share the English/Bengali renderer with a persistent language toggle, retaining the same question identity, order, answer key, formula and diagram. Sanskrit literature retains original Sanskrit with contextual Bengali meanings; Hindi is a fallback only where Bengali is unavailable. Avoid unnecessary English or IAST transliteration in Veda/Upanishad displays.
+8. **Rights and integrity.** Provide independently authored educational practice, authorized material, openly licensed/public-domain texts and legitimate catalogue links. Preserve authorship and required source notices. A URL being publicly accessible does not establish permission to redistribute its contents.
+
+## Architecture and navigation
+
+Key files and folders (all paths relative to this repository):
+
+| Path | Responsibility |
+|---|---|
+| [`index.html`](index.html) | Master home page and library search |
+| [`apps.json`](apps.json) | Canonical module names, order, entries, module paths, application profiles and stable native IDs |
+| [`site-header.js`](site-header.js), `site-header.css`, `home.css`, `site-theme.css` | Shared site header, catalogue, navigation and design |
+| `reader-ui.js`, `reader-ui.css`, `verse-reader.*`, `story-reader.*` | Common reading UI and content helpers |
+| `education.js`, `education.css` | Shared starter lesson renderer |
+| `math-render.js`, `math-render.css` | Shared mathematical presentation |
+| `smriti/`, `medha/`, `chetana/` | Each module's `index.html`, `catalog.json` and `resources.json` |
+| `prajna/notes/`, `prajna/tests/` | Study chapters and MCQ bank |
+| `akshara/`, `akshara/bengali/`, `swara/` | Literature and music |
+| [`build-site.py`](build-site.py), [`validate-site.py`](validate-site.py) | Offline staging and static integrity checks |
+| [`web2app-prompt.txt`](web2app-prompt.txt) | Detailed native-app requirements; read with this README |
+| [`404.html`](404.html), `jigyasa/index.html` | Compatibility redirects and moved-page navigation |
+| `builds/` | Published, verified standalone installers, separate from primary source |
+
+Website top navigation links directly to the six module homepages. Individual readers use a left sidebar; navigation and chapter selection belong in the sidebar, not duplicative dropdowns or in the reading area. Keep the sidebar hideable (and automatically hide on content interaction where that behavior is already implemented). Installed apps suppress the master website header and use their own content/navigation drawer.
+
+The deliberate exception to avoiding previous/next controls is the epic story reader: preserve its bottom-left Previous and bottom-right Next controls, disabled correctly at each collection's boundaries. Do not cross from one epic or reading level into another.
+
+### Adding new educational content
+
+Use stable, human-readable identifiers. Each starter module has a catalogue of stages/subjects, resource IDs and status, plus a resource JSON document containing concept, example, activity and practice items. The catalogue and resource document IDs must agree. Label starter resources accurately and distinguish planned topics from published content. Maintain the shared renderer. Avoid creating new bespoke layout/quiz logic for each module.
+
+## Prajna: school and NEET
+
+### Organization and scope
+
+- Offer **NCERT-Extract / Study Notes** and **QBank** as entry points under Prajna. Biology discovery groups related topics (Botany, Human Physiology, Ecology, etc.), even when textbook chapters are in different classes. Chemistry was developed organic first, then inorganic and physical; Physics follows conceptual chapter ordering.
+- Preserve the original chapter/section hierarchy and relevant official syllabus boundaries. Align the current syllabus with an authoritative NMC/NTA edition; verify changes rather than guessing. Older excluded material can be classified as Old NCERT instead of silently mixing it into current practice. Older tags can remain stable after a question is moved to its scientifically correct chapter.
+- Preserve the full information of authorized textbook extracts, headings, examples, diagrams and factual details; do not silently turn an extract into a summary. Independently authored study notes should be clearly differentiated from source text. Include approved syllabus-relevant material beyond the primary NCERT text where necessary; do not include JEE Advanced, Olympiad or other out-of-scope material.
+- Topic-wise practice belongs near the related notes section, with a chapter-level end exercise as appropriate. Use stable anchors and concept mappings between notes and the question bank. The user wants compact learning notes, not oversimplified summaries that omit material.
+- For Plant Kingdom and Animal Kingdom, organize comparable features together in compact tables. Start with authoritative examples (scientific names where present in the source). Include classification criteria, distinctive anatomical features, reproduction, fertilization, development and larval stages where relevant. Provide a small, legible image for each NCERT animal example, with original or properly licensed assets. Keep organism examples and terminology aligned with the intended edition.
+- Private handwritten Physics revision cheatsheets are excluded from the public source, site and future builds. Never create a Bengali overlay or publish any of the private study material. Ordinary Physics notes are part of the 80-chapter bilingual library. General print output, when requested, should separate readable single-column screen display from compact two-column A4 print formatting, preserving every distinct formula and diagram while eliminating exact duplicates.
+
+### Files, rendering and bilingual content
+
+- `prajna/notes/chapters/catalog.json` lists 80 ordinary chapters (32 Biology, 20 Chemistry, 28 Physics). Source chapters are HTML; sibling `*.bn.json` overlays hold reviewed Bengali text, with the same anchors and exact matching source text / math-token fingerprints. `notes-language.js` is the shared text-overlay engine; do not duplicate page geometry, SVG or equations.
+- `prajna/tests/biology-mcq.html`, `chemistry-mcq.html`, `physics-mcq.html` load grouped subject JSON datasets. `*-bengali.json` overlay translations keyed by immutable question ID. `mcq-language.js` uses the shared preference key `prajna-question-language`, also used by notes. Preserve legacy language preference migration.
+- Every question must retain its stable internal `id` and public `questionCode` (e.g. C.11.12.751). Keep primary chapter mapping, option order between English and Bengali, and zero-based correct answer indices (or reviewed multi-answer structures). Preserve the existing JSON schema and current UI; study source files before altering them. If intentionally changing options, remap the answer and Bengali option order together.
+- Translate stems, options, explanation text, matching tables, and meaningful diagram labels where necessary; keep the same shared figure/molecule/formula source. Retain readable standard West Bengal Bengali terminology, with familiar scientific English terms in parentheses as appropriate. Prefer official Bengali exam text where authorized and available; mark a translation from English as a translation, not an official Bengali paper. English fallback on untranslated records is only a fallback, not verified Bengali coverage.
+- For math, use proper LaTeX such as `\frac{a}{b}` rather than informal a/b in a displayed expression; render radicals, exponents, subscripts, vectors, matrices and chemistry notation correctly. Use scalable SVG for geometric figures, circuits, graphs and chemical structures, and local equation/molecule renderers. Prefer independently drawn diagrams over copied protected graphics, retain required attribution for authorized source illustrations, and inspect actual small-screen rendering.
+- Keep matching-list tables, statement numbering, diagrams and option-only diagrams readable and properly aligned. Do not substitute bare molecule names for structural formulas in questions that require the structure.
+
+### Question-bank integrity and practice flow
+
+1. Independently author concept-equivalent NEET-level practice questions instead of performing superficial word substitutions or answer shuffles on coaching material. Independently solve each problem, use one correct option unless an explicit multi-select is needed, and create distinct plausible distractors. Correct mathematical/scientific and OCR errors.
+2. Preserve immutable IDs/codes and audit provenance during replacement. A genuinely independent original should not show redundant coaching brand names. Source-protected, licensed/adapted or official questions must retain necessary attribution; distinguish official PYQs, independent practice, unofficial replicas and scientifically adapted items. Never remove required attribution or make a paraphrase appear rights-cleared.
+3. Check authentic exam-source answer keys against the final official booklet/key rather than an unofficial provisional answer. Clearly disclose cancellations, dropped items, ambiguous or adapted questions, and uncertain source/answers. Do not invent a key. The May 2026 canceled attempt is not a final scored paper.
+4. The card header must show the owner's stable code and copy icon, not a redundant "Question N" label or a coaching-source label for independent practice. Retry is top-right and Done is bottom-right, both accessible icon-only controls. Correctness is indicated by color rather than extra correctness text. Preserve four options, choice order and accessible interaction.
+5. A wrong latest answer moves the question to Retry; a correct latest answer moves it to Done, removing it from other practice sets. Manual Retry/Done works even when a key is unverified. Progress should be automatically persisted locally and survive closing/reopening and compatible signed updates. No manual backup/restore file-picker UI on the website; do not erase progress silently or claim persistence after uninstall/clear app data. Provide an app-only chapter-scoped reset with confirmation, never reset unrelated chapters. The website must not expose the app-only reset.
+6. Verify in both languages on phone-size and desktop-size actual practice cards. Check question counts, unique IDs/codes, nonempty translated options, answer-index and chapter alignment, diagrams/tables math, correct clicks, Retry/Done and chapter navigation.
+
+## Akshara: literature
+
+### Sanskrit collections
+
+Akshara combines the Sanskrit and Bengali libraries. Its homepage prominently highlights the **Ramayana, Mahabharata and Śrīmad Bhāgavata Purāṇa**, with other literature groups available in the sidebar.
+
+- `akshara/veda/` includes the four Vedas and Muktika Upanishad collection. Preserve original mantras and verse numbering. Sanskrit is the primary text; prefer contextual Bengali meanings, Hindi only when Bengali is not available. Do not display redundant English/IAST or duplicate verses simply to hold a second meaning. Retain sound word divisions where warranted by the edition.
+- `akshara/purana/` has one shared reader (`purana.html`), a catalogue and per-Purana indexes/data. Organize by Khanda/Skandha/chapter according to the source. Preserve chapter/verse sequences, merge unnecessary splitting where appropriate, and group speaker lines with the correct following verses. Clearly identify gaps or uncertain readings, do not invent missing chapters or variant material.
+- `akshara/kavya/` holds original Ramayana and Mahabharata texts and independently written source-grounded prose (`गद्यकथाः`) and simpler Sanskrit stories (`सरलकथाः`). Keep each in source kāṇḍa/parva order, with reciprocal pointers between originals and stories. Convert verse to natural prose only in the derived story collection, not in the original works. Use concise natural Sanskrit titles, avoid repetitive "कथा" suffixes and redundant labels such as "(पूर्वसंग्रहः)". Savitri belongs in Āraṇyaka Parva. Treat appendices distinctly.
+- The Bhagavata simple stories cover all twelve Skandhas and link to source chapters. Keep story ID, source links and Bengali meanings intact.
+- Classical Sanskrit, Gita, grammar (including Aṣṭādhyāyī, Dhātupāṭha, Laghu Siddhānta Kaumudī, Amarakośa), yoga and stotra resources use the same library and shared reader conventions.
+
+**Proofreading method:** compare original printed or authoritative editions, preferably more than one when readings differ. Adjudicate and keep one best-supported reading, record significant uncertainty without inventing text, and correct only demonstrable transcription errors. Preserve original Sanskrit wording. Independently compose contextual Bengali word meanings/connected meanings for every recoverable word/phrase where possible; do not mistake incomplete generic particle glosses for a complete translation. Avoid redundant padaccheda/pathantara metadata display: keep useful original verse/anvaya context and clear word meanings. For split/merged data preserve chapter links and verse identities.
+
+### Bengali collections
+
+- `akshara/bengali/` contains Tagore, other authors, classical/modern story readers and their dataset directories. Preserve author-specific collections, literary titles, paragraphs and exact original wording.
+- Compare OCR and broken paragraphs against authoritative printed editions; repair verified OCR/punctuation/paragraph errors only. Do not paraphrase or modernize an original story/poem; keep derived translations/summary separately identified. Remove actual duplicates, not intentional variants or unique works.
+- Never assume modern authors' works (including Debarati Mukhopadhyaya and Avik Sarkar) are public domain. A catalogue entry and a link are preferable to copying a work without permission.
+- Consult `akshara/bengali/licenses/BENGALI-MODERN-SOURCES.txt` and other licence files. Keep required attribution, appropriate licence and change notices with licensed works. The CC BY-SA 4.0 Swapna Bhattacharjee collection (11 stories) needs its exact permission verification and licence compliance. The recorded Kisholoy CC BY-NC-ND 3.0 collection (45 stories, 18 authors) permits qualifying noncommercial unmodified redistribution only; three separately OCR-corrected files must not be republished as modified texts without authorization. Keep unresolved items catalogue-only where needed. Verify permissions/attribution for other contemporary authors before incorporating full texts. Do not consider a noncommercial site a blanket licence.
+
+The targeted Akshara proofreading backlog is a future staged task, not a claim that all literary texts are already word-perfect. Completed work includes the earlier Upanishad checks, initial Brahmanda Purana chapters, some Bengali stories and epic expansion. The complete source and remaining glosses require further individual comparative review.
+
+## Swara: music
+
+- `swara/music.json` contains the local catalogue of selected Bengali and Hindi singers, song titles, performer, album/movie, original release year where verified, and listening links. Keep titles clean (remove uploader boilerplate and duplicate artist/year tags), retain stable track IDs and distinct performer/album/year/link fields. Deduplicate only genuinely duplicate entries; distinguish different renditions.
+- Metadata, discovery and sorting should work offline. The catalogue does not store downloaded audio, videos or lyrics. Open intentional YouTube/Spotify/JioSaavn or other verified listening links in the appropriate external player/browser. Do not make media availability essential to loading the catalogue; a search link is not the same as a confirmed recording.
+- Keep collection-year fallback distinct from known original track release year. Preserve user-provided individual links and playlist recording IDs (including Bengali and Hindi Gita recordings); Marathi Gita is excluded by owner preference. Do not confuse playlist links with individual recordings. If a separate direct streaming feature is later requested, use only authorized media, verify links, proper range/stream behavior and access; never make the website depend on a private Google Drive folder.
+- The music catalogue is distinct from a native offline audio player. Future native player changes require an explicit task: local scanning, play/pause, shuffle/repeat, playlists, history, metadata and audio tooling should not silently add protected music to the repository.
+
+## Copyright and source integrity
+
+- Keep originals, source permissions, notices and user-provided private study/reference material appropriately separated. Do not add original copyrighted PDFs or restricted publisher assets to the public repo, app package or downloadable source. Merely hiding a link does not make a public repository private.
+- For Prajna, independent original practice and verified translations are the target. Existing supplied PW/ALLEN/Aakash/MTG questions need a genuine independent replacement process, not superficial rewriting. The 286 practice replacements for the December 2026 MTG material were independently authored; restricted source extraction remains private. NCERT text, figures, official NTA exams, third-party fonts/illustrations and source archives have their own rights requirements. Review them separately before public/commercial release; no blanket copyright clearance is claimed.
+- A licence may require attribution, a source link, noncommercial use, no derivatives, or ShareAlike. Retain required notices even if the reader interface avoids clutter. Do not remove external references before authorized offline material is actually copied. For unlicensed modern literature or music use catalogue metadata and authorized links rather than content reproduction.
+- Original classical literature should be drawn from verified public-domain or authorized editions; a modern translation, editing, commentary or recording can still be protected. Do not synthesize missing protected text or source graphics.
+- Never commit credentials, signing keys, auth sessions, personal information, private source files, private PDFs, or user study overlays. Do not publish an unchecked archive simply because it exists in the working folder.
+
+## Developer workflow
+
+The website is static and does not require a production backend or package installation for ordinary content browsing. Start a local HTTP server from the repository root (opening HTML as `file://` may block local JSON fetches):
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+# Open http://127.0.0.1:8000/
+# Run source validation
+python3 validate-site.py
+```
+
+The validator parses JSON, optionally checks JavaScript syntax with Node, and checks local links and catalogue destinations. A full source checkout with the release directory available is necessary when checking the download link; a source-only archive may omit the existing builds intentionally. Treat broken references or malformed JSON as errors, not merely cosmetic.
+
+### Making and releasing changes
+
+1. Work on the existing repository/working source, not a newly reconstructed divergent copy. Understand the latest configuration, source/rights rules and relevant data shape first.
+2. Make reversible edits in the working source and retain a verified checkpoint. Preserve current working features, IDs, compatible paths and uncommitted work.
+3. Use targeted actual rendering/interaction tests in addition to static validation; inspect mobile and desktop, English and Bengali, with representative diagrams and text.
+4. Do not frequently commit, build or push ordinary changes. Accumulate verified changes; commit and push **only when the owner authorizes the release**. A source-only push must not modify existing published installers. Do not pull/merge automatically into a divergent checkout, rewrite Git history, logout, or erase someone else's work. If remote changes conflict, inspect and surface the issue.
+5. Before pushing, inspect the actual diff and exclude private/restricted source material, obsolete copies and accidental large files. Preserve required notices.
+6. After pushing verify GitHub's remote commit and Pages deployment, check key live routes and redirects, and report total repository size, compressed source-only size excluding `builds/`, and the size of each installer (identify which are unchanged). Report precise progress and verified results; don't claim final completion for partially translated questions.
+7. Maintain this README as a short current handover reference rather than an ever-growing per-batch transaction log. Track meaningful remaining work, and update the progress snapshot as coverage changes.
+
+## Application packaging and updates
+
+The content-bearing packaged profiles currently are Prajna, Akshara and Swara (three Android APK, three macOS DMG, three Windows EXE: nine installers). Smriti, Medha and Chetana are web starter modules; new native packages may be made only when requested.
+
+```sh
+python3 build-site.py /tmp/prajna-stage --app prajna
+python3 build-site.py /tmp/akshara-stage --app akshara
+python3 build-site.py /tmp/swara-stage --app swara
+python3 build-site.py /tmp/chetana-stage --modules chetana-college
+python3 validate-site.py --stage
+```
+
+Use a **new output directory outside the source tree** for staging. The native wrappers load stage assets locally. Staging is not the same as compiling/signing native installers.
+
+- Stable native identities: Prajna retains `in.swarupanandadhua.medha`; Akshara retains `in.swarupanandadhua.sanskriti`; Swara retains `in.swarupanandadhua.swara`. Maintain existing compatible signing identity, version code increment, local progress keys and profile paths.
+- Finished installers in `builds/` use stable, unversioned filenames: `Prajna.apk`, `Prajna.dmg`, `Prajna.exe`; `Akshara.apk`, `Akshara.dmg`, `Akshara.exe`; `Swara.apk`, `Swara.dmg`, `Swara.exe`. Do not replace any release file unless a build release is requested.
+- Android: deliver a signed installable APK (not AAB only), verify package/version/signature, include offline local assets and only explicitly required internet access for updates/listening. Do not expose private signing keys.
+- macOS: deliver mountable DMG holding an app bundle, ideally universal arm64/x86_64 for supported macOS. Use WKWebView or bundled offline runtime; no separately installed Node/Python/web server. A private temporary local server, if used, must bind loopback. Be accurate about signing/notarization and tested architectures; never instruct users to disable Gatekeeper.
+- Windows: deliver self-contained EXE for the supported architecture; verify packaging and clearly distinguish untested physical installs. Preserve SmartScreen safeguards.
+- Native update process is explicit, not silent: a signed manifest plus SHA-256 check, Android package/signing-certificate match before launching installer, verified DMG on Mac or EXE on Windows. Installation and signature checks remain necessary. Never bypass security protections. Compatible updates must preserve progress and local settings. Older unsupported packages may require a one-time manual compatible update.
+- Future mobile verification/backend work is not a dependency for offline learning. If implemented, use the selected Firebase/mobile-number verification requirement (not email), keep the core library usable offline, and review privacy/access before release. Do not claim it is live until implemented and tested.
+
+## Quality gates
+
+Before marking a feature complete or releasing:
+
+- [ ] The entry point loads; all reference paths resolve; JSON and JS parse; no obsolete/duplicate content or private/restricted assets in the intended release.
+- [ ] The website works responsively, with correct sidebar, routes, search and legacy redirects; package profile has no website master top bar.
+- [ ] Language toggle persists, notes and questions share it and use the same rendering mechanism, no untranslated fallback presented as completed.
+- [ ] For practice, stable IDs and question codes are unique and preserved, options and keys match across languages, independent answers solved, source adaptations and attribution honest, Retry/Done/reset and progress preserved.
+- [ ] Math and chemical formulas, SVG figures, tables, diagrams, images and accessibility actually render clearly on phone and desktop; no overflow.
+- [ ] Original literary text preserved, OCR/translation verified, source links/verse navigation retained; copyright/licence audit not bypassed.
+- [ ] Offline staging succeeds; real offline native run, signature/package/version, bundle/DMG/EXE format, update behavior and persistence tested where possible. Report explicitly if physical OS installation/notarization could not be tested.
+- [ ] The owner authorized the scope of the release. Verify deployment, provide exact sizes and report any remaining work.
+
+## Current status and outstanding work
+
+<!-- PRAJNA_PROGRESS_START -->
+**Working snapshot (31 December 2026):** 8,928 of 8,928 MCQs independently reviewed and bilingual (Biology 4,267/4,267; Chemistry 2,786/2,786; Physics 1,875/1,875). All questions in the current bank are bilingual. All 80 ordinary study chapters have reviewed Bengali overlays. The working snapshot may be ahead of the live release and existing installer version.
+<!-- PRAJNA_PROGRESS_END -->
+
+- [x] Complete and verify the bilingual QBank: all 8,928 question IDs have English and Bengali stems/options. Remove unused legacy question images from distributed content. Release only after all nine installer variants are verified; rights audit remains separate.
+- [x] Implement the common English/Bengali toggle and all 80 ordinary chapter overlays; preserve math, anchors and diagrams.
+- [x] Standardize custom question tags, copy, Retry (top-right), Done (bottom-right), correct answer colors and shared renderer.
+- [x] Rename undergraduate Jigyasa to Chetana, retain old bookmark redirect.
+- [x] Exclude the private handwritten Physics revision page from public working source. Verify the live deletion after deployment. Existing installer archives and repository history are distinct from working source.
+- [x] Create topic-grouped study notes for Biology/Chemistry and all 28 Physics chapters; connect concept practice and restore source-related figures/keys. Continue auditing syllabus classification and rights as needed.
+- [ ] After the complete Prajna bank is verified, rebuild and validate all nine existing installable artifacts and publish them together with the verified source (rough first-pass estimate: 30–90 min of active work, subject to signing, test environment and platform validation). Do not make an interim push. After this release, continue targeted Sanskrit and Bengali proofreading in the working source; a later final release requires the owner’s further request.
+- [ ] Akshara targeted Sanskrit proofreading: select a major text and continue individual verified glosses and corrections (4–12 h per selected major text for a targeted pass; large Puranas may take much longer; full coverage is not implied).
+- [ ] Akshara Bengali literature targeted proofreading: 8–20 h for an initial pass, with original wording and publication rights retained. Continue only within the agreed text scope.
+- [ ] Review rights of all material for public/commercial distribution: official exams, NCERT extracts/figures, original/third-party assets, modern literature notices and permissions. Retain restricted material privately; do not deploy it merely by hiding navigation.
+
+### Deferred curriculum work — owner will revisit later
+
+Do not automatically start these tasks. Existing starter content is retained and should keep working. The estimates below describe initial usable passes, not exhaustive curriculum completion or commitments to deadlines.
+
+| Module | Deferred task | Indicative active working time |
+|---|---|---|
+| Chetana | Undergraduate course and discipline material; select degree/subject first and verify relevant course outline | **4–8 h per selected subject** |
+| Smriti | Classes 1–4: class-wise, child-friendly learning and practice; align with the selected board and editions | **8–16 h** |
+| Medha | Classes 5–10: class-wise and subject-wise notes, exercises, diagrams and MCQs; verify board and syllabus | **16–30 h** |
+
+### Prior development milestones
+
+- Consolidated separate Sanskrit/Bengali literature into Akshara and reorganized all six modules into their current routes. Preserved compatibility and independent application IDs.
+- Preserved the original epics and extended independently authored source-grounded stories at simple and detailed prose reading levels, with correct chronological order and linked verse/chapter pointers. Story navigation and title cleanup were tested.
+- Puranas were consolidated under a shared reader, expanded to the eighteen Mahapuranas catalogue, and structured according to their original divisions. Remaining uncertain source readings and missing or incomplete meanings require further source verification.
+- Extended Veda and Upanishad availability, corrected contextual word meanings in selected works, and performed source-aware Bengali OCR cleanup on selected stories. Preserve all of this work during further review.
+- Swara metadata was normalized, including Gita links, selected artists and user-provided individual recording links. Catalogue contains metadata and links only; no bundled music.
+- The NEET practice bank has 8,928 stable question identities. Original practice replacements, prior original practice and supplied official/exam-replica items are tracked distinctly. Always verify the latest counts from the data rather than relying on an older release or historical checkpoint.

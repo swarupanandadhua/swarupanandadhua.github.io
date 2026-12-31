@@ -52,12 +52,21 @@
     }reading.replaceChildren(wrap);
   }
   query.addEventListener('input',filter);
+  function syncTranslatedNav(){
+    for(const a of nav.querySelectorAll('.section-link')){
+      const id=decodeURIComponent(a.hash.slice(1));const heading=document.getElementById(id)?.querySelector('h2,h3,h4,h5');
+      if(heading)a.textContent=heading.textContent.trim().replace(/\s+/g,' ');
+    }
+    const current=nav.querySelector('a[aria-current=page]'),title=$('chapter-title');
+    if(current&&title)current.textContent=title.textContent;
+  }
+  if(chapterId)window.PrajnaNotesLanguage?.mount('chapter',{onChange:syncTranslatedNav});
   (async()=>{
     try{
       const r=await fetch(new URL('chapters/catalog.json',notesRoot));if(!r.ok)throw Error(r.status);const catalog=await r.json();if(!Array.isArray(catalog.subjects))throw Error('Chapter catalogue is invalid');
-      build(catalog);
+      build(catalog);if(chapterId)syncTranslatedNav();
       if(!chapterId){showIndex();window.addEventListener('hashchange',showIndex);}
-      else {
+      else if(!window.PrajnaNotesLanguage){
         window.renderMathInElement?.(reading,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true},{left:'$$',right:'$$',display:true}],throwOnError:false,strict:false,trust:false});
       }
     }catch(e){if(!chapterId)ui.renderStatus(reading,'Could not load the chapter catalogue. '+e.message,{error:true});else console.warn(e);}

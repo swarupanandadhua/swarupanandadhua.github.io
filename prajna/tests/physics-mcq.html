@@ -17,6 +17,8 @@
 <link rel="stylesheet" href="practice-layout.css">
 <link rel="stylesheet" href="../../math-render.css"><script src="../../math-render.js"></script><!-- See ../math-render.js for distributed library notices. -->
 <link rel="stylesheet" href="practice-polish.css">
+<link rel="stylesheet" href="mcq-language.css">
+<script src="mcq-language.js" defer></script>
 </head>
 <body class="reader-page bio-page" data-questions="electromagnetism-physics.json,mechanics-physics.json,modern-physics.json">
 
@@ -38,10 +40,11 @@
   <header class="app-toolbar">
     <button id="menu-button" class="reader-menu-button menu-button" type="button" aria-controls="chapter-sidebar" aria-label="Open chapters" aria-expanded="false">Chapters</button>
     <div class="app-toolbar-text"><div class="app-title">NEET Practice</div><div id="app-location" class="app-location">Choose a chapter</div></div>
+    <button id="language-toggle" class="bio-language-toggle" type="button" aria-pressed="false" lang="bn">বাংলা</button>
   </header>
   <h1 class="visually-hidden" id="chapter-heading">NEET Question Bank</h1>
   <p id="topic-notes" class="topic-notes" hidden><a id="topic-notes-link">← Back to study notes</a></p>
-  <div id="storage-warning" role="alert" hidden></div><div id="move-toast" role="status" aria-live="polite" hidden></div><div id="file-loader" hidden><p>Use the site through GitHub Pages or a local web server. For direct file use, select the JSON files in the tests folder.</p><input id="local-json" type="file" accept=".json,application/json" multiple><p id="local-progress"></p></div><div id="bio-questions">Loading questions…</div>
+  <div id="storage-warning" role="alert" hidden></div><div id="move-toast" role="status" aria-live="polite" hidden></div><div id="file-loader" hidden><p>Use the site through GitHub Pages or a local web server. For direct file use, select the question JSON files in the tests folder, including physics-bengali.json for Bengali.</p><input id="local-json" type="file" accept=".json,application/json" multiple><p id="local-progress"></p></div><div id="bio-questions">Loading questions…</div>
 </main>
 <script>
 'use strict';
@@ -134,6 +137,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const aliases = {"ALLEN-2026-Review-test-07-Q35":{"id":"ALLEN-2026-Unit-test-03-Q44","indexMap":[0,1,2,3]},"ALLEN-2026-Review-test-07-Q36":{"id":"ALLEN-2026-Unit-test-03-Q40","indexMap":[0,1,2,3]},"AAKASH-2025-Mock-test-06-Code-B-Q127":{"id":"AAKASH-2025-Mock-test-03-Code-B-Q97","indexMap":[0,1,2,3]},"ALLEN-2026-Review-test-14-Q33":{"id":"ALLEN-2026-Unit-test-13-Q1","indexMap":[0,1,2,3]},"ALLEN-2026-Review-test-14-Q34":{"id":"ALLEN-2026-Unit-test-13-Q7","indexMap":[0,2,1,3]},"ALLEN-2026-Review-test-14-Q36":{"id":"ALLEN-2026-Unit-test-13-Q18","indexMap":[0,1,2,3]},"ALLEN-2026-Review-test-14-Q37":{"id":"ALLEN-2026-Unit-test-13-Q21","indexMap":[0,1,2,3]},"ALLEN-2026-Review-test-11-Q31":{"id":"ALLEN-2026-Unit-test-09-Q28","indexMap":[0,1,2,3]},"PW-2024-Replica-03-Q170":{"id":"PW-2024-AITS-11-Q166","indexMap":[0,1,2,3]},"AAKASH-2024-NCERT-Booster-test-08A-Q115":{"id":"AAKASH-2024-NCERT-Booster-test-07A-Q139","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q121":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q101","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q122":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q102","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q123":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q103","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q124":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q104","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q125":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q105","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q126":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q106","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q127":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q107","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q128":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q108","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q129":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q109","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q130":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q110","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q131":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q111","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q132":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q112","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q133":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q113","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q134":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q114","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q135":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q115","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q136":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q116","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q137":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q117","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q138":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q118","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q139":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q119","indexMap":[0,1,2,3]},"ANIMAL-KINGDOM-PRACTICE-S7-Q140":{"id":"ANIMAL-KINGDOM-PRACTICE-S6-Q120","indexMap":[0,1,2,3]}};
   let data=[], groups=new Map(), links=new Map(), setMenus=new Map(), sets=[], active, activeSet=0, activeSubject="Physics";
   const SET_SIZE=10;
+  const questionLanguage=window.PrajnaQuestionLanguage.create("physics");
   let selections=new Map(), manual=new Map();
   try{
     const saved=JSON.parse(localStorage.getItem('neet-physics-2026-v2')||'null');
@@ -235,6 +239,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const files=document.body.dataset.questions.split(',');
     if(!offline){
       const results=await Promise.all(files.map(async f=>{const response=await fetch(f);if(!response.ok)throw Error(response.status);return response.json();}));
+      await questionLanguage.load();
       return results.flat();
     }
     throw Error('Local file');
@@ -244,13 +249,17 @@ document.addEventListener('DOMContentLoaded', async () => {
   if(picker)picker.addEventListener('change',async()=>{
     try{
       const required=document.body.dataset.questions.split(',').map(f=>f.split('/').pop());
-      for(const f of picker.files)if(required.includes(f.name))fileMap.set(f.name,JSON.parse(await f.text()));
+      let addedQuestionFile=false;
+      for(const f of picker.files){
+        if(required.includes(f.name)){fileMap.set(f.name,JSON.parse(await f.text()));addedQuestionFile=true;}
+        else if(f.name===questionLanguage.filename)questionLanguage.setTranslations(JSON.parse(await f.text()));
+      }
       byId('local-progress').textContent=fileMap.size+' of '+required.length+' data files selected';
-      if(required.every(n=>fileMap.has(n)))install(required.flatMap(n=>fileMap.get(n)));
+      if(required.every(n=>fileMap.has(n))){if(addedQuestionFile||!active)install(required.flatMap(n=>fileMap.get(n)));else{questionLanguage.refreshCards(host);requestAnimationFrame(fitSVG);}}
     }catch(e){byId('local-progress').textContent='Invalid JSON file.';}
   });
   for(const b of document.querySelectorAll('.subject-switch button'))b.addEventListener('click',()=>{
-    const subject=b.dataset.subject;if(subject.toLowerCase()!=="physics"){location.href=subject.toLowerCase()+'-mcq.html';return;}const c=chapterMeta.find(c=>c.subject===subject&&chapterSets.has(c.id));if(!c)return;
+    const subject=b.dataset.subject;if(subject.toLowerCase()!=="physics"){location.href=subject.toLowerCase()+'-mcq.html?lang='+questionLanguage.language;return;}const c=chapterMeta.find(c=>c.subject===subject&&chapterSets.has(c.id));if(!c)return;
     search.value='';render(c.id,0,false);
   });
   function math(node){try{if(window.renderMathInElement)renderMathInElement(node,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true},{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,trust:false,ignoredClasses:['katex'],strict:'ignore'});}catch(e){console.warn('Math rendering:',e);}}
@@ -390,9 +399,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
   }
 
-  function question(q,index){
-    const card=make('article','bio-question');card.id='q'+q.num;card.tabIndex=-1;
-    const title=make('div','bio-qnum','Question '+q.chapterNum);
+  function question(original,index,state){
+    const {q,translated}=questionLanguage.localize(original);
+    const card=make('article','bio-question');card.lang=translated?'bn':'en';card.id='q'+q.num;card.tabIndex=-1;
+    const title=make('div','bio-qnum');
     if(q.questionCode){const tag=make('span','question-tag-wrap');tag.append(make('span','question-code',q.questionCode),copyCodeButton(q.questionCode));title.append(tag);}
     const tools=make('span','question-actions');
     function move(kind){
@@ -402,7 +412,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         card.remove();
         if(!host.querySelector('.bio-question'))host.replaceChildren(emptyMessage(chapterSets.get(active)[activeSet]));
       }else{
-        card.replaceWith(question(q,index));requestAnimationFrame(fitSVG);
+        card.replaceWith(question(original,index));requestAnimationFrame(fitSVG);
       }
       toast((kind==='retry'?'Moved to Retry':'Moved to Done')+(saved?'':' — not saved'));
     }
@@ -411,13 +421,14 @@ document.addEventListener('DOMContentLoaded', async () => {
       retryButton.setAttribute('aria-pressed',String(isRetry(q)));
       doneButton.setAttribute('aria-pressed',String(isDone(q)));
     }
-    tools.append(retryButton,doneButton);title.append(tools);showState();
-    title.append(make('span','pw-section',q.practiceOrigin==='independent-original'?'Original practice · independently reviewed':(q.tag||'Source')+' · Q'+(q.sourceNum??q.chapterNum)+(q.sourceAdapted?' · Adapted':'')));card.append(title);
+    tools.append(retryButton);title.append(tools);showState();
+    card.append(title);
+    questionLanguage.missing(card,make,translated);
     stem(card,q);
     const options=make('div','bio-options'),feedback=make('div','bio-feedback');feedback.setAttribute('aria-live','polite');
     const viewDone=chapterSets.get(active)[activeSet].kind==='done';
-    let attempt=viewDone?selections.get(q.id):undefined;
-    let pendingMulti=new Set();const multi=isMulti(q);const submitMulti=make('button','multi-submit','Check selected answers');submitMulti.type='button';submitMulti.disabled=true;
+    let attempt=state?state.attempt:(viewDone?selections.get(q.id):undefined);
+    let pendingMulti=new Set(state?.pendingMulti||[]);const multi=isMulti(q);const submitMulti=make('button','multi-submit','Check selected answers');submitMulti.type='button';submitMulti.disabled=attempt!==undefined||!pendingMulti.size;
     const tabular=q.optionTable&&Array.isArray(q.optionTable.headers)&&Array.isArray(q.optionTable.rows)&&q.optionTable.rows.length===q.opts.length;
     let optionBody=null;
     if(tabular){
@@ -440,6 +451,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         tr.addEventListener('click',e=>{if(!b.contains(e.target)&&!b.disabled)b.click();});}
       else options.append(b);return b;
     });
+    buttons.forEach((b,i)=>{if(multi&&pendingMulti.has(i)&&attempt===undefined){b.setAttribute('aria-pressed','true');b.closest('tr')?.classList.add('pending');}});
     function reveal(){
       const chosen=attempt;
       if(chosen===undefined){if(viewDone)buttons.forEach(b=>b.disabled=true);return;}
@@ -453,7 +465,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     card.append(options);
     if(multi&&!viewDone){card.append(make('p','pw-source-note','Multiple correct options: select all that apply.'),submitMulti);
       submitMulti.addEventListener('click',()=>{if(attempt!==undefined||pendingMulti.size===0)return;attempt=[...pendingMulti].sort((a,b)=>a-b);selections.set(q.id,attempt);manual.delete(q.id);save();submitMulti.disabled=true;reveal();showState();update();});}
-    card.append(feedback);reveal();wrapRichTables(card);math(card);return card;
+    card.append(feedback);questionLanguage.sourceAttribution(card,make,original);const actionsFooter=make('div','question-actions-footer');const doneTools=make('span','question-actions');doneTools.append(doneButton);actionsFooter.append(doneTools);card.append(actionsFooter);reveal();wrapRichTables(card);math(card);
+    questionLanguage.rememberCard(card,()=>question(original,index,{attempt,pendingMulti:[...pendingMulti]}));return card;
   }
   function render(chapter,setIndex=0,scroll=true){
     window.MedhaChapterReset?.cancelPending();
@@ -468,7 +481,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const c=chapterMeta.find(c=>c.id===chapter),set=chapterSets.get(chapter)[setIndex];activeSubject=c.subject;filterChapters();
     const noteLink=byId('topic-notes');noteLink.hidden=!set.notes;
     if(set.notes)byId('topic-notes-link').href=set.notes;
-    try{history.replaceState(null,'',location.pathname+'?subject='+c.subject.toLowerCase()+'&chapter='+encodeURIComponent(chapter)+(set.topic?'&topic='+encodeURIComponent(set.topic):''));}catch{}
+    try{history.replaceState(null,'',location.pathname+'?subject='+c.subject.toLowerCase()+'&chapter='+encodeURIComponent(chapter)+(set.topic?'&topic='+encodeURIComponent(set.topic):'')+'&lang='+questionLanguage.language);}catch{}
     byId('chapter-heading').textContent=c.title+' · '+set.label;
     document.title=c.title+' | NEET Practice';
     byId('app-location').textContent=c.subject+' · '+c.title+' · '+set.label;
@@ -479,6 +492,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     window.scrollTo(0,0);document.querySelector('main').scrollTop=0;
     if(scroll)sidebarUI?.close?.();
   }
+  questionLanguage.button.addEventListener('click',()=>questionLanguage.switchLanguage(host,()=>requestAnimationFrame(fitSVG)));
   search.addEventListener('input',filterChapters);
 
 });

@@ -4,10 +4,10 @@ APPLICATION PROFILES
 - Smriti: smriti/ (classes 1–4, starter curriculum).
 - Medha: medha/ (classes 5–10, starter curriculum).
 - Prajna: prajna/notes/ and prajna/tests/ (classes 11–12, including NEET; retain existing medha package ID, progress keys and question tags).
-- Jigyasa: jigyasa/ (undergraduate starter resources).
+- Chetana: chetana/ (undergraduate starter resources).
 - Swara: swara/ (music and audio metadata with individual listening links, no bundled recordings; retain swara package ID).
 - Akshara: akshara/ (Sanskrit literature and Bengali literature under akshara/bengali/; retain sanskriti package ID).
-- Navigation order: Smriti, Medha, Prajna, Jigyasa, Swara, Akshara. Shared styles/scripts at master root. Website top navigation links directly to homepages; private native apps suppress it and use a hideable left drawer.
+- Navigation order: Smriti, Medha, Prajna, Chetana, Swara, Akshara. Shared styles/scripts at master root. Website top navigation links directly to homepages; private native apps suppress it and use a hideable left drawer.
 - Existing content-bearing packaged apps: Prajna, Swara, Akshara. Starter module packages can be built when requested. Use apps.json and python build-site.py <new-output-directory> --app <medha|swara|sanskriti> to stage the content-bearing app profiles. Verify package and signing identity and preserve existing data. Former standalone Bengali akshar app is retired; its reading history does not automatically move to the merged Akshara. Do not uninstall it if local data is needed.
 - Installer filenames without version suffix: Prajna.apk/.dmg/.exe, Swara.apk/.dmg/.exe, Akshara.apk/.dmg/.exe. Store only finished and verified release artifacts in builds/. No commit, push, or build for ordinary content edits unless requested. Report raw repository size, compressed source-only size and individual build sizes with each push.
 

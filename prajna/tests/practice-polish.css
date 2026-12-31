@@ -2,9 +2,9 @@
 .move-note{display:block;color:var(--site-muted);font-size:.8rem;margin-top:5px}.empty-set{background:white;padding:22px 16px;border:1px solid var(--site-border);border-radius:11px;color:var(--site-muted)}
 #storage-warning{margin:8px 0;padding:10px;background:#fff3cf;color:#614409;border-radius:7px;font-size:.85rem}#storage-warning[hidden],#file-loader[hidden]{display:none}
 .question-actions{display:inline-flex;align-items:center;gap:6px;margin-left:auto;flex-shrink:0}
-.bio-qnum .move-icon{display:inline-grid;place-items:center;box-sizing:border-box;width:40px;height:40px;padding:7px;border:1px solid var(--site-border);border-radius:9px;background:var(--site-surface,#fff);color:var(--site-muted);cursor:pointer;touch-action:manipulation}
+.question-actions .move-icon{display:inline-grid;place-items:center;box-sizing:border-box;width:40px;height:40px;padding:7px;border:1px solid var(--site-border);border-radius:9px;background:var(--site-surface,#fff);color:var(--site-muted);cursor:pointer;touch-action:manipulation}
 .move-icon svg{width:22px;height:22px;display:block;pointer-events:none}
-.bio-qnum .move-retry[aria-pressed="true"]{background:#fff2d5;color:#9a5800;border-color:#e6b75e}.bio-qnum .move-done[aria-pressed="true"]{background:#dcf8e5;color:#1d7643;border-color:#8bd09f}
+.question-actions .move-retry[aria-pressed="true"]{background:#fff2d5;color:#9a5800;border-color:#e6b75e}.question-actions .move-done[aria-pressed="true"]{background:#dcf8e5;color:#1d7643;border-color:#8bd09f}
 #move-toast{position:fixed;bottom:13px;left:50%;transform:translateX(-50%);z-index:110;padding:8px 14px;box-shadow:0 3px 12px #0003;border-radius:20px;background:#24433b;color:white;font-size:.85rem;pointer-events:none;white-space:nowrap}#move-toast[hidden]{display:none}
 .app-toolbar{display:flex;align-items:center;gap:10px;margin-bottom:8px}.app-toolbar-text{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}
 @media(min-width:851px){.app-toolbar{display:none}}
@@ -92,10 +92,10 @@ html body.bio-page .bio-question .bio-option:hover:not(:disabled) {background:va
 html body.bio-page .bio-question .bio-option[aria-pressed=true] {background:var(--md-primary-container);border-color:var(--md-primary)}
 html body.bio-page .bio-question .bio-option.correct {background:var(--md-success-container);color:var(--md-on-success-container);border-color:#4b8a5c}
 html body.bio-page .bio-question .bio-option.wrong {background:var(--md-error-container);color:var(--md-on-error-container);border-color:var(--md-error)}
-html body.bio-page .bio-qnum .move-icon {width:44px;height:44px;border-radius:50%;border-color:transparent;background:var(--md-surface-container);color:var(--md-on-surface-variant)}
-html body.bio-page .bio-qnum .move-icon:hover {background:var(--md-secondary-container)}
-html body.bio-page .bio-qnum .move-retry[aria-pressed=true] {background:var(--md-tertiary-container);color:var(--md-on-tertiary-container)}
-html body.bio-page .bio-qnum .move-done[aria-pressed=true] {background:var(--md-success-container);color:var(--md-on-success-container)}
+html body.bio-page .question-actions .move-icon {width:44px;height:44px;border-radius:50%;border-color:transparent;background:var(--md-surface-container);color:var(--md-on-surface-variant)}
+html body.bio-page .question-actions .move-icon:hover {background:var(--md-secondary-container)}
+html body.bio-page .question-actions .move-retry[aria-pressed=true] {background:var(--md-tertiary-container);color:var(--md-on-tertiary-container)}
+html body.bio-page .question-actions .move-done[aria-pressed=true] {background:var(--md-success-container);color:var(--md-on-success-container)}
 html body.bio-page .copy-question-code {width:32px;height:32px;border-radius:50%;color:var(--md-primary)}
 html body.bio-page .option-table .bio-option,html body.bio-page .option-table .bio-option:is(.correct,.wrong) {
     background:transparent;min-height:40px;border-color:transparent;color:inherit;padding:4px;box-shadow:none
@@ -129,3 +129,5 @@ body[data-native-app="medha"] .chapter-reset-confirm p {font-size:.83rem; margin
 body[data-native-app="medha"] .bio-sidebar .chapter-reset-confirm-button {
     color:var(--md-on-error-container); background:var(--md-error-container); min-height:44px;
 }
+
+.question-actions-footer{display:flex;justify-content:flex-end;align-items:center;margin-top:0.6rem}.question-actions-footer .question-actions{margin-left:auto}

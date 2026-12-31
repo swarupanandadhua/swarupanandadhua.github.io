@@ -17,6 +17,9 @@
 <link rel="stylesheet" href="practice-layout.css">
 <link rel="stylesheet" href="../../math-render.css"><script src="../../math-render.js"></script><!-- See ../math-render.js for distributed library notices. -->
 <link rel="stylesheet" href="practice-polish.css">
+<link rel="stylesheet" href="mcq-language.css">
+<script src="mcq-language.js" defer></script>
+<link rel="stylesheet" href="../notes/notes-language.css"><script src="../notes/notes-language.js" defer></script>
 <link rel="stylesheet" href="biology-concepts.css">
 </head>
 <body class="reader-page bio-page" data-questions="botany.json,human-physiology.json,modern-biology.json">
@@ -44,7 +47,7 @@
   </header>
   <h1 class="visually-hidden" id="chapter-heading">NEET Question Bank</h1>
   <p id="translation-info" class="bio-translation-info" lang="bn" hidden>প্রশ্নগুলি মূল ইংরেজি প্রশ্নব্যাঙ্ক থেকে বাংলায় অনূদিত; সরকারি বাংলা প্রশ্নপত্রের হুবহু পাঠ নয়। উত্তরসূচি ও চিত্র অপরিবর্তিত।</p>
-  <div id="storage-warning" role="alert" hidden></div><div id="move-toast" role="status" aria-live="polite" hidden></div><div id="file-loader" hidden><p>Use the site through GitHub Pages or a local web server. For direct file use, select the JSON files in the tests folder.</p><input id="local-json" type="file" accept=".json,application/json" multiple><p id="local-progress"></p></div><div id="bio-questions">Loading questions…</div>
+  <div id="storage-warning" role="alert" hidden></div><div id="move-toast" role="status" aria-live="polite" hidden></div><div id="file-loader" hidden><p>Use the site through GitHub Pages or a local web server. For direct file use, select the question JSON files in the tests folder, including biology-bengali.json for Bengali.</p><input id="local-json" type="file" accept=".json,application/json" multiple><p id="local-progress"></p></div><div id="bio-questions">Loading questions…</div>
 </main>
 <script>
 'use strict';
@@ -146,19 +149,12 @@ document.addEventListener('DOMContentLoaded', async () => {
   ];
   const paperByTag=new Map(pyqPapers.map(p=>[p.tag,p]));
   const locationKey=pyqMode?'biology-pyq-last-location':'biology-last-location';
-  let translations={}, language=initialParams.get('lang')==='bn'||(pyqMode&&initialParams.get('lang')!=='en')?'bn':'en';
+  const questionLanguage=window.PrajnaQuestionLanguage.create('biology',{defaultLanguage:pyqMode?'bn':'en',preferDefault:pyqMode});
   let selections=new Map(), manual=new Map();
   const memoryProgress=new Map();
-  const progress={getItem:key=>window.AppProgress?.getItem?.(key)??memoryProgress.get(key)??null,setItem:(key,val)=>{memoryProgress.set(key,val);if(window.AppProgress?.setItem)window.AppProgress.setItem(key,val);}};
-  if(!initialParams.has('lang')&&!pyqMode&&progress.getItem('biology-question-language')==='bn')language='bn';
-  const langButton=byId('language-toggle');
+  const progress={getItem:key=>{try{const v=window.AppProgress?.getItem?.(key);if(v!=null)return v;}catch{}try{return localStorage.getItem(key)??memoryProgress.get(key)??null;}catch{return memoryProgress.get(key)??null;}},setItem:(key,val)=>{memoryProgress.set(key,val);if(window.AppProgress?.setItem)window.AppProgress.setItem(key,val);else localStorage.setItem(key,val);}};
   function paintLanguage(){
-    langButton.textContent=language==='bn'?'English':'বাংলা';
-    langButton.lang=language==='bn'?'en':'bn';
-    langButton.setAttribute('aria-pressed',String(language==='bn'));
-    langButton.setAttribute('aria-label',language==='bn'?'Show English questions':'বাংলায় প্রশ্ন দেখাও');
-    document.body.classList.toggle('bengali-questions',language==='bn');
-    byId('translation-info').hidden=!(pyqMode&&language==='bn');
+    byId('translation-info').hidden=!(pyqMode&&questionLanguage.language==='bn');
   }
   paintLanguage();
   byId(pyqMode?'pyq-mode-link':'chapter-mode-link').setAttribute('aria-current','page');
@@ -294,7 +290,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const files=document.body.dataset.questions.split(',');
     if(!offline){
       const results=await Promise.all(files.map(async f=>{const response=await fetch(f);if(!response.ok)throw Error(response.status);return response.json();}));
-      try{const t=await fetch('biology-bengali.json');if(t.ok){const val=await t.json();translations=val.questions||{};}}catch(e){console.info('Bengali translations unavailable');}
+      await questionLanguage.load();
       if(pyqMode)return results.flat();
       try{
         if(Array.isArray(window.SanskritiContentModules)&&!window.SanskritiContentModules.includes('notes'))return results.flat();
@@ -312,13 +308,17 @@ document.addEventListener('DOMContentLoaded', async () => {
   if(picker)picker.addEventListener('change',async()=>{
     try{
       const required=document.body.dataset.questions.split(',').map(f=>f.split('/').pop());
-      for(const f of picker.files){if(required.includes(f.name))fileMap.set(f.name,JSON.parse(await f.text()));else if(f.name==='biology-bengali.json'){translations=JSON.parse(await f.text()).questions||{};}}
+      let addedQuestionFile=false;
+      for(const f of picker.files){
+        if(required.includes(f.name)){fileMap.set(f.name,JSON.parse(await f.text()));addedQuestionFile=true;}
+        else if(f.name===questionLanguage.filename)questionLanguage.setTranslations(JSON.parse(await f.text()));
+      }
       byId('local-progress').textContent=fileMap.size+' of '+required.length+' data files selected';
-      if(required.every(n=>fileMap.has(n)))install(required.flatMap(n=>fileMap.get(n)));
+      if(required.every(n=>fileMap.has(n))){if(addedQuestionFile||!active)install(required.flatMap(n=>fileMap.get(n)));else{questionLanguage.refreshCards(host);requestAnimationFrame(fitSVG);}}
     }catch(e){byId('local-progress').textContent='Invalid JSON file.';}
   });
   for(const b of document.querySelectorAll('.subject-switch button'))b.addEventListener('click',()=>{
-    const subject=b.dataset.subject;if(subject.toLowerCase()!=="biology"){location.href=subject.toLowerCase()+'-mcq.html';return;}if(pyqMode){location.href='biology-mcq.html'+(language==='bn'?'?lang=bn':'');return;}const c=chapterMeta.find(c=>c.subject===subject&&chapterSets.has(c.id));if(!c)return;
+    const subject=b.dataset.subject;if(subject.toLowerCase()!=="biology"){location.href=subject.toLowerCase()+'-mcq.html?lang='+questionLanguage.language;return;}if(pyqMode){location.href='biology-mcq.html?lang='+questionLanguage.language;return;}const c=chapterMeta.find(c=>c.subject===subject&&chapterSets.has(c.id));if(!c)return;
     search.value='';render(c.id,0,false);
   });
   function math(node){try{if(window.renderMathInElement)renderMathInElement(node,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true},{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,trust:false,ignoredClasses:['katex'],strict:'ignore'});}catch(e){console.warn('Math rendering:',e);}}
@@ -458,12 +458,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
   }
 
-  function question(q,index){
-    const t=language==='bn'?translations[q.id]:null;
-    const translated=t&&typeof t.q==='string'&&Array.isArray(t.opts)&&t.opts.length===q.opts.length;
-    if(translated){const displayed={...q};for(const k of ['q','opts','stem','table','optionTable','boxed'])if(Object.prototype.hasOwnProperty.call(t,k))displayed[k]=t[k];q=displayed;}
+  function question(original,index,state){
+    const {q,translated}=questionLanguage.localize(original);
     const card=make('article','bio-question');card.lang=translated?'bn':'en';card.id='q-'+(q.questionCode||q.id).replace(/[^a-zA-Z0-9_.-]/g,'-');card.tabIndex=-1;
-    const title=make('div','bio-qnum',(language==='bn'?'প্রশ্ন ':'Question ')+(pyqMode?q.sourceNum:q.chapterNum));
+    const title=make('div','bio-qnum');
     if(q.questionCode){const tag=make('span','question-tag-wrap');tag.append(make('span','question-code',q.questionCode),copyCodeButton(q.questionCode));title.append(tag);}
     const tools=make('span','question-actions');
     function move(kind){
@@ -473,7 +471,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         card.remove();
         if(!host.querySelector('.bio-question')){const ex=host.querySelector('.concept-practice');if(ex)ex.append(emptyMessage(chapterSets.get(active)[activeSet]));else host.replaceChildren(emptyMessage(chapterSets.get(active)[activeSet]));}
       }else{
-        card.replaceWith(question(q,index));requestAnimationFrame(fitSVG);
+        card.replaceWith(question(original,index));requestAnimationFrame(fitSVG);
       }
       toast((kind==='retry'?'Moved to Retry':'Moved to Done')+(saved?'':' — not saved'));
     }
@@ -482,14 +480,14 @@ document.addEventListener('DOMContentLoaded', async () => {
       retryButton.setAttribute('aria-pressed',String(isRetry(q)));
       doneButton.setAttribute('aria-pressed',String(isDone(q)));
     }
-    tools.append(retryButton,doneButton);title.append(tools);showState();
-    title.append(make('span','pw-section',q.practiceOrigin==='independent-original'?'Original practice · independently reviewed':(q.tag||'Source')+' · Q'+(q.sourceNum??q.chapterNum)+(q.sourceAdapted?' · Adapted':'')));card.append(title);
-    if(language==='bn'&&!translated)card.append(make('p','bio-translation-pending','বাংলা অনুবাদ এখনও যোগ করা হয়নি।'));
+    tools.append(retryButton);title.append(tools);showState();
+    card.append(title);
+    questionLanguage.missing(card,make,translated);
     stem(card,q);
     const options=make('div','bio-options'),feedback=make('div','bio-feedback');feedback.setAttribute('aria-live','polite');
     const viewDone=chapterSets.get(active)[activeSet].kind==='done';
-    let attempt=viewDone?selections.get(q.id):undefined;
-    let pendingMulti=new Set();const multi=isMulti(q);const submitMulti=make('button','multi-submit','Check selected answers');submitMulti.type='button';submitMulti.disabled=true;
+    let attempt=state?state.attempt:(viewDone?selections.get(q.id):undefined);
+    let pendingMulti=new Set(state?.pendingMulti||[]);const multi=isMulti(q);const submitMulti=make('button','multi-submit','Check selected answers');submitMulti.type='button';submitMulti.disabled=attempt!==undefined||!pendingMulti.size;
     const tabular=q.optionTable&&Array.isArray(q.optionTable.headers)&&Array.isArray(q.optionTable.rows)&&q.optionTable.rows.length===q.opts.length;
     let optionBody=null;
     if(tabular){
@@ -512,6 +510,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         tr.addEventListener('click',e=>{if(!b.contains(e.target)&&!b.disabled)b.click();});}
       else options.append(b);return b;
     });
+    buttons.forEach((b,i)=>{if(multi&&pendingMulti.has(i)&&attempt===undefined){b.setAttribute('aria-pressed','true');b.closest('tr')?.classList.add('pending');}});
     function reveal(){
       const chosen=attempt;
       if(chosen===undefined){if(viewDone)buttons.forEach(b=>b.disabled=true);return;}
@@ -525,14 +524,15 @@ document.addEventListener('DOMContentLoaded', async () => {
     card.append(options);
     if(multi&&!viewDone){card.append(make('p','pw-source-note','Multiple correct options: select all that apply.'),submitMulti);
       submitMulti.addEventListener('click',()=>{if(attempt!==undefined||pendingMulti.size===0)return;attempt=[...pendingMulti].sort((a,b)=>a-b);selections.set(q.id,attempt);manual.delete(q.id);save();submitMulti.disabled=true;reveal();showState();update();});}
-    card.append(feedback);reveal();wrapRichTables(card);math(card);return card;
+    card.append(feedback);questionLanguage.sourceAttribution(card,make,original);const actionsFooter=make('div','question-actions-footer');const doneTools=make('span','question-actions');doneTools.append(doneButton);actionsFooter.append(doneTools);card.append(actionsFooter);reveal();wrapRichTables(card);math(card);
+    questionLanguage.rememberCard(card,()=>question(original,index,{attempt,pendingMulti:[...pendingMulti]}));return card;
   }
 
   function getChapterDocument(chapter){
     const c=conceptsByChapter.get(chapter);if(!c||!/^chapters\/bio-\d+-\d+\.html$/.test(c.file))return Promise.reject(Error('Chapter not found'));
     if(!chapterDocuments.has(chapter)){
       const url=new URL('../notes/'+c.file,location.href);
-      const req=fetch(url).then(async r=>{if(!r.ok)throw Error(r.status);const doc=new DOMParser().parseFromString(await r.text(),'text/html');const body=doc.querySelector('#notes-text');if(!body)throw Error('Chapter content missing');return {body,url};});
+      const req=fetch(url).then(async r=>{if(!r.ok)throw Error(r.status);const doc=new DOMParser().parseFromString(await r.text(),'text/html');const body=doc.querySelector('#notes-text');if(!body)throw Error('Chapter content missing');return {body,url,doc};});
       chapterDocuments.set(chapter,req);
       req.catch(()=>chapterDocuments.delete(chapter));
     }
@@ -545,11 +545,22 @@ document.addEventListener('DOMContentLoaded', async () => {
       if(i>=0)a.addEventListener('click',e=>{e.preventDefault();render(chapter,i,true)});
     }
   }
+  async function conceptSource(source,language){
+    if(language!=='bn'||!window.PrajnaNotesLanguage)return {...source,translated:false};
+    source.translationRequest??=window.PrajnaNotesLanguage.load(source.url);
+    const data=await source.translationRequest,copy=source.doc.cloneNode(true);
+    const translated=window.PrajnaNotesLanguage.apply(copy,data,'chapter');
+    return {...source,body:translated?copy.querySelector('#notes-text'):source.body,translated};
+  }
+  function conceptNotice(){
+    const n=make('p','notes-translation-notice',window.PrajnaNotesLanguage?.missingMessage||'বাংলা অধ্যায়ের পাঠ এখনও প্রস্তুত নয়।');
+    n.lang='bn';return n;
+  }
   function conceptBody(section,source,chapter,full){
     const original=source.body.querySelector('#'+CSS.escape(section.id));
     if(!original)return null;
     const wrapper=document.importNode(original,true);
-    wrapper.classList.add('concept-body');
+    wrapper.classList.add('concept-body');wrapper.lang=source.translated?'bn':'en';wrapper.dataset.conceptSection=section.id;wrapper.dataset.conceptFull=String(full);
     for(const el of wrapper.querySelectorAll('[src],[href]')){
       for(const attr of ['src','href'])if(el.hasAttribute(attr)){
         const raw=el.getAttribute(attr);if(raw.startsWith('#'))continue;
@@ -563,6 +574,26 @@ document.addEventListener('DOMContentLoaded', async () => {
     math(wrapper);return wrapper;
   }
 
+  function finalConceptLink(source,chapter){
+    const final=source.body.querySelector(':scope > .chapter-practice-link');
+    if(!final)return null;
+    const link=document.importNode(final,true);link.dataset.conceptFinalLink='true';link.lang=source.translated?'bn':'en';
+    for(const a of link.querySelectorAll('a[href]'))a.href=new URL(a.getAttribute('href'),source.url).href;
+    bindExerciseLinks(link,chapter);return link;
+  }
+  async function refreshConceptLanguage(){
+    const chapter=active,version=renderVersion,language=questionLanguage.language;
+    const wrappers=[...host.querySelectorAll('[data-concept-section]')];if(!wrappers.length)return;
+    try{
+      const source=await conceptSource(await getChapterDocument(chapter),language);
+      if(version!==renderVersion||language!==questionLanguage.language)return;
+      host.querySelectorAll('.notes-translation-notice').forEach(n=>n.remove());
+      for(const old of wrappers){const replacement=conceptBody({id:old.dataset.conceptSection},source,chapter,old.dataset.conceptFull==='true');if(replacement)old.replaceWith(replacement);}
+      const previous=host.querySelector('[data-concept-final-link]'),next=finalConceptLink(source,chapter);
+      if(previous&&next)previous.replaceWith(next);
+      if(language==='bn'&&!source.translated)host.prepend(conceptNotice());
+    }catch(e){console.warn(e);}
+  }
   async function render(chapter,setIndex=0,scroll=true){
     const version=++renderVersion;
     window.MedhaChapterReset?.cancelPending();
@@ -574,7 +605,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       if(isOpen)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');
       menu.buttons.forEach((btn,i)=>{if(isOpen&&i===setIndex)btn.setAttribute('aria-current','page');else btn.removeAttribute('aria-current');});
     }
-    const c=chapterMeta.find(c=>c.id===chapter),set=chapterSets.get(chapter)[setIndex];activeSubject=c.subject;filterChapters();try{const url=new URL(location.href);url.search='';if(pyqMode)url.searchParams.set('mode','pyq');url.searchParams.set('subject',c.subject.toLowerCase());url.searchParams.set('chapter',chapter);if(set.sectionId)url.searchParams.set('section',set.sectionId);url.searchParams.set('lang',language);history.replaceState(null,'',url.pathname+url.search);}catch{}
+    const c=chapterMeta.find(c=>c.id===chapter),set=chapterSets.get(chapter)[setIndex];activeSubject=c.subject;filterChapters();try{const url=new URL(location.href);url.search='';if(pyqMode)url.searchParams.set('mode','pyq');url.searchParams.set('subject',c.subject.toLowerCase());url.searchParams.set('chapter',chapter);if(set.sectionId)url.searchParams.set('section',set.sectionId);url.searchParams.set('lang',questionLanguage.language);history.replaceState(null,'',url.pathname+url.search);}catch{}
     byId('chapter-heading').textContent=c.title+' · '+set.label;
     document.title=c.title+' | NEET Practice';
     byId('app-location').textContent=c.subject+' · '+c.title+' · '+set.label;
@@ -585,13 +616,14 @@ document.addEventListener('DOMContentLoaded', async () => {
       const full=set.kind==='full';
       host.textContent='Loading chapter…';
       try{
-        const source=await getChapterDocument(chapter);
+        const original=await getChapterDocument(chapter);
+        let requestedLanguage=questionLanguage.language,source=await conceptSource(original,requestedLanguage);
+        if(requestedLanguage!==questionLanguage.language)source=await conceptSource(original,questionLanguage.language);
         if(version!==renderVersion)return;
+        if(questionLanguage.language==='bn'&&!source.translated)frag.append(conceptNotice());
         for(const sec of sections){const section=conceptBody(sec,source,chapter,full);if(section)frag.append(section);}
-        if(full){
-          const final=source.body.querySelector(':scope > .chapter-practice-link');
-          if(final){const link=document.importNode(final,true);for(const a of link.querySelectorAll('a[href]'))a.href=new URL(a.getAttribute('href'),source.url).href;bindExerciseLinks(link,chapter);frag.append(link);}
-        }
+        if(full){const final=finalConceptLink(source,chapter);if(final)frag.append(final);}
+
       }catch(e){if(version!==renderVersion)return;frag.append(make('p','concept-empty','Chapter notes could not load. Practice questions are still available.'));console.warn(e);}
       if(!full){
         const ex=make('section','concept-practice');
@@ -608,7 +640,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     window.scrollTo(0,0);document.querySelector('main').scrollTop=0;
     if(scroll)sidebarUI?.close?.();
   }
-  langButton.addEventListener('click',()=>{language=language==='bn'?'en':'bn';if(!pyqMode)progress.setItem('biology-question-language',language);paintLanguage();if(active&&chapterSets.has(active))render(active,activeSet,false);});
+  questionLanguage.button.addEventListener('click',()=>questionLanguage.switchLanguage(host,()=>{paintLanguage();refreshConceptLanguage();requestAnimationFrame(fitSVG);}));
   search.addEventListener('input',filterChapters);
 
 });
