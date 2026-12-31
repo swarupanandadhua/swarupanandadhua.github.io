@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "yearConvention": "Original album, soundtrack or single release year where known; named screen release year when soundtrack date is unavailable. No recordings or lyrics are stored. Search links open the service, not a guaranteed track. For the Shreya Ghoshal archive expansion, the collection year is used as a fallback and retained separately in collectionYear; album details are cross-referenced with a matching numbered discography. Featured Bengali albums use verified release catalogue dates; unresolved user-supplied titles are shown only as discovery leads. MusicBrainz release metadata is CC0; Apple Music links reference its catalogue. User-supplied direct YouTube links use the original song or album release year where verified; video upload year is not substituted.",
+  "yearConvention": "Original album, soundtrack or single release year where known; named screen release year when soundtrack date is unavailable. External catalogue recordings are not stored; original recordings supplied by their composer are hosted locally with embedded lyrics. Search links open the service, not a guaranteed track. For the Shreya Ghoshal archive expansion, the collection year is used as a fallback and retained separately in collectionYear; album details are cross-referenced with a matching numbered discography. Featured Bengali albums use verified release catalogue dates; unresolved user-supplied titles are shown only as discovery leads. MusicBrainz release metadata is CC0; Apple Music links reference its catalogue. User-supplied direct YouTube links use the original song or album release year where verified; video upload year is not substituted.",
   "artists": [
     {
       "id": "shreya",
@@ -55,9 +55,40 @@
       "name": "Rupankar Bagchi",
       "nativeName": "রূপঙ্কর বাগচী",
       "source": "https://open.spotify.com/album/40ziZYOnHx7kFKCg0ln68i"
+    },
+    {
+      "id": "swarupananda-dhua",
+      "name": "Swarupananda Dhua",
+      "nativeName": "স্বরূপানন্দ ধুয়া",
+      "role": "Composer"
     }
   ],
   "songs": [
+    {
+      "id": "swarupananda-ushasi-jagrati-2026",
+      "title": "उषसि जाग्रति",
+      "album": "Original compositions",
+      "year": 2026,
+      "kind": "original",
+      "language": "sa",
+      "artists": [
+        "swarupananda-dhua"
+      ],
+      "artistNames": [
+        "Swarupananda Dhua"
+      ],
+      "composer": "Swarupananda Dhua",
+      "sources": [],
+      "links": {},
+      "audio": "audio/उषसि जाग्रति.mp3",
+      "durationSeconds": 271.44,
+      "aliases": [
+        "Ushasi Jagrati",
+        "Uṣasi Jāgrati",
+        "Shanti Deepah",
+        "lotusBrush"
+      ]
+    },
     {
       "id": "13540bf52e2bc5d2",
       "title": "Bairi Piya",

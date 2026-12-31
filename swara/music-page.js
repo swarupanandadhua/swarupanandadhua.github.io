@@ -9,12 +9,21 @@
   };
   const norm=s=>String(s||'').normalize('NFKC').toLocaleLowerCase().trim();
   let data, limit=40, matches=[], artistMap=new Map(), searchIndex=new Map();
+  const languageName=code=>({bn:"Bengali",hi:"Hindi",sa:"Sanskrit"}[code]||code);
   function track(x){
     const item=node('article',null,'swara-song'),icon=node('div','♫','swara-note-icon');icon.setAttribute('aria-hidden','true');
-    const info=node('div',null,'swara-song-info');info.append(node('h3',x.nativeTitle||x.title),node('p',x.artistNames.join(' · '),'swara-artists'),node('p',x.album+' · '+x.year+' · '+(x.language==='bn'?'Bengali':'Hindi'),'swara-meta'));if(x.nativeTitle&&x.nativeTitle!==x.title)info.append(node('p',x.title,'swara-meta'));
+    const info=node('div',null,'swara-song-info');info.append(node('h3',x.nativeTitle||x.title),node('p',x.artistNames.join(' · '),'swara-artists'),node('p',x.album+' · '+x.year+' · '+languageName(x.language),'swara-meta'));if(x.nativeTitle&&x.nativeTitle!==x.title)info.append(node('p',x.title,'swara-meta'));
     const actions=node('div',null,'swara-actions');
     for(const [url,label] of [[x.links.youtube||x.links.youtubeSearch,x.links.youtube?'YouTube':'YouTube search'],[x.links.spotify||x.links.spotifySearch,x.links.spotify?'Spotify':'Spotify search'],[x.links.appleMusic,'Apple Music']]){const a=safeLink(url,label);if(a){a.setAttribute('aria-label',label+' for '+x.title);actions.append(a)}}
-    item.append(icon,info,actions);return item;
+    item.append(icon,info,actions);
+    if(x.audio&&/^audio\/[^/]+\.mp3$/u.test(x.audio)){
+      const player=node('audio',null,'swara-audio'); player.controls=true;player.preload='none';player.src=x.audio;
+      player.setAttribute('aria-label','Play '+x.title);
+      player.addEventListener('play',()=>document.querySelectorAll('.swara-audio').forEach(a=>{if(a!==player)a.pause()}));
+      const download=node('a','Download MP3','swara-link');download.href=x.audio;download.download=x.title+'.mp3';actions.append(download);
+      item.append(player);
+    }
+    return item;
   }
   function render(){
     const terms=norm(input.value).split(/\s+/).filter(Boolean);
@@ -137,7 +146,10 @@
         if(e.key==='Escape'&&document.activeElement===input&&input.value){e.preventDefault();input.value='';reset()}
       });
       input.addEventListener('input',reset);for(const el of [artist,language,sort])el.addEventListener('change',reset);
-      next.addEventListener('click',()=>{limit+=40;render()});renderPlaylists();renderFeatured();render();
+      next.addEventListener('click',()=>{limit+=40;render()});
+      const originals=data.songs.filter(x=>x.kind==='original'&&x.audio);
+      if(originals.length){$('originals').hidden=false;for(const x of originals)$('original-list').append(track(x))}
+      renderPlaylists();renderFeatured();render();
     }catch(e){status.textContent='Could not load the catalogue. Use the website or installed app rather than opening the HTML file directly.';console.warn(e)}
   })();
 })();

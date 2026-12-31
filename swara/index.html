@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Swara: Bengali and Hindi music, with saved audio and Bhagavad Gita playlist links.">
+<meta name="description" content="Swara: Bengali, Hindi and Sanskrit music, including original compositions and Bhagavad Gita playlist links.">
 <title>Swara · Music catalogue</title>
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="stylesheet" href="../site-theme.css"><link rel="stylesheet" href="../site-header.css"><link rel="stylesheet" href="music-page.css">
@@ -11,7 +11,8 @@
 </head><body class="swara-page">
 <div data-site-header></div>
 <main id="music">
-<header class="swara-hero"><p class="swara-kicker">स्वर · সুর</p><h1>Swara</h1><p>Discover Bengali and Hindi songs by your favourite artists. Browse offline, then listen on your preferred music service.</p><div class="swara-stats"><strong id="song-stat">— songs</strong><span id="artist-stat">— artists</span><span>বাংলা · हिन्दी</span></div></header>
+<header class="swara-hero"><p class="swara-kicker">स्वर · সুর</p><h1>Swara</h1><p>Discover Bengali and Hindi songs and original Sanskrit compositions. Play original recordings here, or listen to catalogue tracks on your preferred music service.</p><div class="swara-stats"><strong id="song-stat">— songs</strong><span id="artist-stat">— artists</span><span>বাংলা · हिन्दी · संस्कृतम्</span></div></header>
+<section class="swara-playlists" id="originals" aria-labelledby="originals-title" hidden><div class="swara-feature-heading"><div><p class="swara-kicker">स्वरचितगीतम्</p><h2 id="originals-title">Original compositions</h2></div></div><div id="original-list"></div></section>
 <section class="swara-featured" id="featured" aria-labelledby="featured-title">
 <div class="swara-feature-heading"><div><p class="swara-kicker">বাংলা গানের আসর</p><h2 id="featured-title">প্রিয় শিল্পী</h2></div><a class="swara-outline" href="#catalogue">সব গান দেখুন ↓</a></div>
 <div id="featured-artists" class="swara-feature-tabs" role="group" aria-label="Featured Bengali artists"></div>
@@ -20,11 +21,11 @@
 <section class="swara-playlists" id="playlists" aria-labelledby="playlists-title"><div class="swara-feature-heading"><div><p class="swara-kicker">श्रवणम् · শ্রবণ</p><h2 id="playlists-title">Saved playlists</h2></div><span class="swara-meta" id="playlist-count"></span></div><p class="swara-meta">Every recording has its own YouTube video link, independent of the original playlist.</p><div id="playlist-list"></div></section>
 <section class="swara-controls" id="catalogue" aria-label="Search and filter catalogue">
 <label for="song-search">Find a song, movie, album or artist</label><input id="song-search" type="search" placeholder="Search songs, e.g. Piku or অনুপম" autocomplete="off">
-<div class="swara-filters"><label>Artist<select id="artist-filter"><option value="">All artists</option></select></label><label>Language<select id="language-filter"><option value="">All languages</option><option value="bn">Bengali</option><option value="hi">Hindi</option></select></label><label>Sort<select id="sort-filter"><option value="curated">Curated order</option><option value="title">Song title</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label></div>
+<div class="swara-filters"><label>Artist<select id="artist-filter"><option value="">All artists</option></select></label><label>Language<select id="language-filter"><option value="">All languages</option><option value="bn">Bengali</option><option value="hi">Hindi</option><option value="sa">Sanskrit</option></select></label><label>Sort<select id="sort-filter"><option value="curated">Curated order</option><option value="title">Song title</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label></div>
 <div class="swara-artist-chips" id="artist-chips" aria-label="Quick artist filters"></div>
 </section>
 <section aria-label="Song catalogue" class="swara-results"><div class="swara-results-heading"><h2>Song catalogue</h2><p id="song-status" role="status" aria-live="polite">Loading…</p></div><div id="song-list" class="swara-song-list"></div><button id="show-more" type="button" hidden>Show more songs</button></section>
 <section id="devotional" class="swara-devotional"><h2>Devotional music</h2><div id="devotional-list"></div></section>
-<p class="swara-note">Song and audio titles, release information and individual listening links only. No audio or lyrics are stored; external listening requires an internet connection. Release years refer to the original soundtrack, album or named release where available. Unverified discovery leads are kept separate from the verified catalogue.</p>
+<p class="swara-note">Original recordings supplied by their composer play directly in Swara; lyrics are embedded in the MP3. Other catalogue items contain titles, release information and individual listening links; external listening requires an internet connection. Release years refer to the original soundtrack, album or named release where available. Unverified discovery leads are kept separate from the verified catalogue.</p>
 </main>
 </body></html>

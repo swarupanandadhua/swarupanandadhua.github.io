@@ -76,3 +76,7 @@
 .swara-playlist-track>div{display:inline-block;width:calc(100% - 85px);vertical-align:middle;overflow-wrap:anywhere;line-height:1.45;padding-right:8px}
 .swara-playlist-track small{display:block;margin-top:3px}.swara-playlist-track>a{vertical-align:middle;white-space:nowrap}
 @media(max-width:440px){.swara-playlist-track>div{width:calc(100% - 70px)}.swara-playlist-track>a{padding:5px 8px;font-size:.74rem}}
+
+/* Original user-supplied recordings use native audio controls. */
+.swara-audio{grid-column:2/-1;width:100%;min-width:0;max-width:100%;height:44px}
+@media(max-width:600px){.swara-audio{grid-column:1/-1}}
