@@ -407,14 +407,16 @@ document.addEventListener('DOMContentLoaded', async () => {
     if(q.questionCode){const tag=make('span','question-tag-wrap');tag.append(make('span','question-code',q.questionCode),copyCodeButton(q.questionCode));title.append(tag);}
     const tools=make('span','question-actions');
     function move(kind){
+      const focusState=window.PrajnaQuestionLanguage.captureEditedCardFocus(card,host);let replacement=null;
       manual.set(q.id,kind);const saved=save();update();
       const stillThere=selectedSet().some(item=>item.id===q.id);
       if(!stillThere){
         card.remove();
         if(!host.querySelector('.bio-question'))host.replaceChildren(emptyMessage(chapterSets.get(active)[activeSet]));
       }else{
-        card.replaceWith(question(original,index));requestAnimationFrame(fitSVG);
+        replacement=question(original,index);card.replaceWith(replacement);requestAnimationFrame(fitSVG);
       }
+      window.PrajnaQuestionLanguage.restoreEditedCardFocus(focusState,replacement,host);
       toast((kind==='retry'?'Moved to Retry':'Moved to Done')+(saved?'':' — not saved'));
     }
     const retryButton=iconButton('retry',()=>move('retry')),doneButton=iconButton('done',()=>move('done'));

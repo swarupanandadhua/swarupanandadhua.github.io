@@ -271,3 +271,395 @@ Batch 24 verified: 354 bilingual lessons / 780 paired MCQs. Six further original
 | [DuPont accounting identity](index.html#acct-dupont-roe-decomposition) | [Cash conversion cycle](index.html#acct-cash-conversion-cycle), basic financial statements | Alternative operating return numerators and capital structure interpretation |
 
 Batch 25 verified: 360 bilingual lessons / 792 paired MCQs. Six disciplines previously at thirteen units now have fourteen. Each new lesson includes original worked reasoning, exercise, two matched four-option questions and independently written Bengali equivalent. Balanced correct-option positions (three each), independent arithmetic and discrete voting-coalition enumeration passed; previous 354 resource records exact and catalog append-only. Actual reader 390px/1280px across EN/BN: 96 wrong/correct feedback cases passed with exact lesson and explanation text, zero fallback, horizontal overflow, page errors or outbound requests. Cumulative distinct feedback checks since v1.7: 2,880. References are stored in resources.json; all examples hypothetical, no real political forecasts, archaeological claims, site-selection advice or financial recommendations. Selected undergraduate learning pathway, not accreditation.
+
+### Balanced intermediate extension, batch 26
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Operant reinforcement schedules](index.html#psych-operant-schedule-analysis) | [Associative learning](index.html#psychology-learning-conditioning), [experimental control](index.html#psychology-random-assignment-experiment) | Response patterns, extinction and controlled experiments |
+| [Testimonial justification](index.html#philosophy-testimony-defeaters) | [Induction](index.html#philosophy-induction-underdetermination), [epistemic luck](index.html#philosophy-epistemology-gettier) | Collective epistemic responsibility |
+| [Distributional lexical categories](index.html#linguistics-lexical-category-distribution) | [Morphemes](index.html#linguistics-phoneme-morpheme), [constituency](index.html#linguistics-syntax-constituents) | Cross-linguistic categories and syntactic diagnostics |
+| [Make-or-buy costs](index.html#mgmt-make-buy-relevant-cost) | [Contribution margin](index.html#management-break-even), [expected value](index.html#management-expected-value-decisions) | Capacity constraints and multi-period sourcing |
+| [Historical map interpretation](index.html#history-cartographic-source-purpose) | [Primary-source criticism](index.html#history-primary-source-criticism), [archive selection](index.html#history-archives-selection) | Survey accuracy and changing map conventions |
+| [Dasymetric population allocation](index.html#geo-dasymetric-population-allocation) | [GIS representations](index.html#geography-gis-raster-vector), [area-weighted interpolation](index.html#geo-areal-interpolation-counts) | Weighted land-cover classes and estimation uncertainty |
+
+Batch 26 verified: 366 bilingual lessons / 804 paired MCQs, six new lessons and twelve original matched four-option questions beyond v1.8. All 24 disciplines now have at least fourteen units. Correct-option positions evenly balanced (three each), independent arithmetic checked; previous 360 resource records retained exactly and catalog append-only. Actual reader at 390px/1280px EN/BN: 96 wrong/correct feedback cases, exact lesson and explanation text, zero fallback, horizontal overflow, page error or outbound requests. Official and academic references in resources.json; all examples hypothetical. Selected undergraduate learning pathway, not full accredited degree coverage.
+
+### Balanced intermediate extension, batch 27
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Double-slit missing orders](index.html#physics-double-slit-missing-orders) | [Single-slit width](index.html#physics-single-slit-width), [superposition](index.html#physics-wave-superposition-beats) | Diffraction gratings and resolving power |
+| [Common-ion solubility](index.html#chem-ksp-common-ion-model) | [Activity](index.html#chem-activity-equilibrium), [reaction quotient](index.html#chem-equilibrium-reaction-quotient) | Coupled dissolution and complexation |
+| [Apical dominance controls](index.html#botany-apical-dominance-controls) | [Secondary growth](index.html#botany-secondary-growth-cambium), treatment controls | Hormonal interactions and development |
+| [Conditional cohort mortality](index.html#zoology-conditional-mortality-survival) | [Cohort life tables](index.html#zoology-life-table-net-reproduction) | Censored survival analysis |
+| [Purification summary](index.html#biochem-purification-specific-activity) | [Enzyme kinetics](index.html#biochemistry-michaelis-menten), [protein structure](index.html#biochemistry-protein-structure-denaturation) | Separation principles and assay validity |
+| [Bray–Curtis abundance dissimilarity](index.html#env-bray-curtis-abundance) | [Jaccard similarity](index.html#env-jaccard-community-turnover), [richness and evenness](index.html#environment-diversity-evenness) | Community ordination and uncertainty |
+
+Batch 27 verified: 372 bilingual lessons / 816 paired MCQs, with six new units in science subjects previously at fourteen lessons. Twelve matched four-option original questions, three correct answers per position, independently checked arithmetic; prior 366 resources exact and catalog append-only. Actual reader at 390px and 1280px for English and Bengali: all 96 new wrong/correct feedback instances, exact lesson and explanation text, zero fallback, horizontal overflow, page errors or outbound requests. Cumulative distinct feedback checks since v1.8: 192. Concept verification sources recorded in resources.json, original hypothetical and paper activities, selected undergraduate pathways rather than full degree accreditation.
+
+### Balanced intermediate extension, batch 28
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Bragg mineral spacing](index.html#geology-bragg-mineral-spacing) | [Mineral identification](index.html#geology-mineral-identification), wave interference | Multi-peak pattern matching and mineral mixtures |
+| [Ideal DAC code steps](index.html#electronics-ideal-dac-code-step) | [ADC quantization](index.html#electronics-adc-quantization-model), [binary logic](index.html#boolean-logic-circuits) | Static conversion errors and calibration models |
+| [Line loss at fixed delivered power](index.html#ee-line-loss-delivered-power) | [AC power factor](index.html#electrical-ac-power-factor), [transformers](index.html#electrical-ideal-transformer-ratios) | Reactive power and constrained transmission models |
+| [Equivalent spring stiffness](index.html#mech-equivalent-spring-stiffness) | [Uniaxial stress](index.html#mechanical-uniaxial-stress), [rigid-body equilibrium](index.html#mechanical-rigid-body-equilibrium) | Coupled mass-spring eigenmodes |
+| [Hydrostatic plane resultant](index.html#civil-hydrostatic-plane-resultant) | Fluid statics and moment balance, [section properties](index.html#civil-bending-stress-section) | Layered fluids and inclined surfaces |
+| [Effective number of parties](index.html#polis-effective-number-parties) | [Electoral rules](index.html#politics-election-rule-model), [disproportionality](index.html#polis-proportionality-index) | Concentration sensitivity and mixed electoral systems |
+
+Batch 28 verified: 378 bilingual lessons / 828 paired MCQs, six further original intermediate units, twelve matched four-option questions (three correct positions each), independent numerical checks, prior 372 resources preserved exactly and catalog append-only. All 96 new wrong/correct feedback cases in actual 390px and 1280px reader EN/BN passed, exact lesson and feedback text, zero fallback, horizontal overflow, page errors or outbound requests. Cumulative distinct feedback checks since v1.8: 288. Sources listed in resources.json; hypothetical paper exercises rather than real engineering design, equipment operation or political forecasts. Selected undergraduate learning pathways, not complete accredited degrees.
+
+### Balanced intermediate extension, batch 29
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Pure Nash best responses](index.html#econ-pure-nash-best-response) | [Adverse selection](index.html#econ-adverse-selection-pooling), incentive models | Mixed strategies and sequential games |
+| [Survey poststratification](index.html#soc-poststratification-estimate) | [Survey selection](index.html#sociology-sampling-selection), [operationalization](index.html#soc-operationalization) | Weight variability and nonresponse uncertainty |
+| [Equivalent production units](index.html#acct-equivalent-production-units) | [Inventory cost allocation](index.html#acct-inventory-cost-flow) | FIFO process costing and spoilage |
+| [Within-participant order effects](index.html#psych-within-order-counterbalance) | [Experimental control](index.html#psychology-random-assignment-experiment), [interactions](index.html#psych-factorial-interaction) | Carryover modeling and balanced Latin squares |
+| [Resultant moral luck](index.html#philosophy-resultant-moral-luck) | [Normative claims](index.html#philosophy-normative-descriptive), [duty and consequences](index.html#philosophy-utilitarian-deontological-reasons) | Constitutive luck and responsibility theories |
+| [PERT duration model](index.html#mgmt-pert-three-point-duration) | [Critical path](index.html#management-critical-path-scheduling), [expected values](index.html#management-expected-value-decisions) | Correlated project durations and stochastic paths |
+
+Batch 29 verified: 384 bilingual lessons / 840 paired MCQs; six previously fourteen-unit disciplines advanced, original matched twelve questions with balanced answer positions, exact previous 378 resources and append-only catalog. Independent arithmetic checked. Actual 390px/1280px EN/BN reader: all 96 wrong/correct feedback cases passed, exact lessons and explanation text, no fallback, overflow, errors or outbound requests. Cumulative distinct feedback checks since v1.8: 384. Concept references stored in resources.json; hypothetical examples, not professional procurement, financial, or moral decisions.
+
+### Balanced intermediate extension, batch 30
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Deictic centre](index.html#linguistics-deictic-centre) | [Pragmatic inference](index.html#linguistics-semantics-pragmatics) | Discourse and social deixis |
+| [Oral history corroboration](index.html#history-oral-memory-corroboration) | [Source criticism](index.html#history-primary-source-criticism), [source dependence](index.html#history-corroboration-independent-witnesses) | Interview interpretation and archival ethics |
+| [Nearest-neighbour pattern ratio](index.html#geo-nearest-neighbour-ratio) | [Map projections](index.html#geography-projection-distortion), [spatial autocorrelation](index.html#geo-spatial-autocorrelation) | Edge correction, simulation and point-process inference |
+| [Largest remainder quota](index.html#polis-largest-remainder-allocation) | [Electoral rule models](index.html#politics-election-rule-model), [proportionality](index.html#polis-proportionality-index) | Divisor methods and allocation paradoxes |
+| [Linear Cournot duopoly](index.html#econ-cournot-linear-duopoly) | [Monopoly optimal quantity](index.html#econ-monopoly-linear-demand), [Nash equilibrium](index.html#econ-pure-nash-best-response) | Asymmetric costs and alternative competition |
+| [Personal identity branching cases](index.html#philosophy-personal-identity-branching) | [Necessary and sufficient conditions](index.html#philosophy-necessary-sufficient), [thought experiments](index.html#philosophy-thought-experiments-counterexamples) | Persistence theories and identity ethics |
+
+Batch 30 verified: 390 bilingual lessons / 852 paired MCQs. All 24 disciplines have at least fifteen units; six new intermediate units with twelve matched original four-option questions, correct positions balanced. All 384 earlier resource records exact; catalog append-only, arithmetic verified. Actual reader at 390px/1280px EN/BN passed 96 new wrong/correct feedback cases including exact lesson and explanation text, no fallback, overflow, browser error or outbound request. Cumulative distinct feedback checks since v1.8: 480. Source references in resources.json; hypothetical examples not operational election, financial or legal advice. Selected undergraduate learning pathways, not full accredited degrees.
+
+### Balanced intermediate extension, batch 31
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Grating resolving power](index.html#physics-grating-resolving-power) | [Finite double slits](index.html#physics-double-slit-missing-orders) | Spectrometer dispersion and practical resolution |
+| [Van’t Hoff equilibrium temperatures](index.html#chem-vant-hoff-equilibrium-temperature) | [Gibbs and equilibrium](index.html#chem-gibbs-equilibrium), [Arrhenius kinetics](index.html#chem-arrhenius-two-temperatures) | Heat-capacity correction |
+| [Germination timing](index.html#botany-germination-timing-metrics) | [Plant growth controls](index.html#botany-apical-dominance-controls) | Dormancy and censored germination times |
+| [Osmotic tonicity](index.html#zoology-osmotic-tonicity-model) | [Membrane gradients](index.html#zoology-membrane-potential-action), [diffusion](index.html#zoology-fick-diffusion) | Organism-level osmotic regulation |
+| [Amino acid isoelectric point](index.html#biochem-amino-acid-isoelectric-point) | [Protein structure](index.html#biochemistry-protein-structure-denaturation), acid–base equilibrium | Peptide charge and electrophoretic separation |
+| [CO₂e horizon](index.html#env-gwp-horizon-co2e) | [Carbon accounting](index.html#environment-carbon-budget-boundary), [emission factors](index.html#env-emission-activity-factors) | Metric sensitivity and climate inventory consistency |
+
+Batch 31 verified: 396 bilingual lessons / 864 paired MCQs. Six original prerequisite-linked intermediate units with twelve matched four-option questions, three correct answers per position. Prior 390 resource records exact and catalog append-only. Numerical checks and actual 390px/1280px EN/BN reader: all 96 wrong/correct feedback cases, exact text, zero fallback, overflow, page errors and outward requests. Cumulative since v1.8: 576 distinct feedback checks. Source references recorded; hypothetical models, no practical medical, engineering or inventory reporting advice. Selected undergraduate learning pathways, not accredited degrees.
+
+### Balanced intermediate extension, batch 32
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Seafloor spreading rates](index.html#geology-seafloor-spreading-rate) | [Plate boundaries](index.html#geology-plate-boundaries), [radiometric ages](index.html#geology-radioactive-age) | Reconstruction uncertainties and plate rotations |
+| [RC high-pass transfer](index.html#electronics-rc-highpass-response) | [RC low-pass](index.html#electronics-first-order-filter-response) | Loaded and cascaded filters |
+| [Reactive-power compensation](index.html#ee-reactive-power-compensation-model) | [Power factor](index.html#electrical-ac-power-factor), [line loss](index.html#ee-line-loss-delivered-power) | Harmonics and network constraints |
+| [Log mean temperature difference](index.html#mech-heat-exchanger-lmtd) | [Steady conduction](index.html#mechanical-steady-conduction), energy balance | Heat exchanger effectiveness and capacity rates |
+| [Parallel soil-layer conductivity](index.html#civil-layered-parallel-conductivity) | [Series seepage](index.html#civil-seepage-series-layers), [Darcy flow](index.html#geology-darcy-groundwater) | Heterogeneity and tensor conductivity |
+| [Cluster survey design effect](index.html#soc-cluster-design-effect) | [Sampling](index.html#sociology-sampling-selection), [poststratification](index.html#soc-poststratification-estimate) | Complex surveys with unequal cluster sizes |
+
+Batch 32 verified: 402 bilingual lessons / 876 paired MCQs. Six original intermediate units, twelve matched four-option questions and balanced position distribution; exact prior 396 resources, append-only catalog and independent arithmetic checks. Actual reader 390px/1280px EN/BN: 96 feedback cases passed with exact lesson and explanations, no fallback, horizontal overflow, page errors or outbound requests. Cumulative distinct cases since v1.8: 672. Source references recorded in resources.json. Hypothetical models only, no real-world engineering installation, site or survey operational advice.
+
+### Balanced intermediate extension, batch 33
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Memory interference directions](index.html#psych-proactive-retroactive-interference) | [Retrieval practice](index.html#psych-memory-retrieval), [experiment controls](index.html#psychology-random-assignment-experiment) | Cue competition and retention measurements |
+| [Narrative time order](index.html#literature-narrative-order-analepsis) | [Narrative focalization](index.html#linguistics-narrative-focalization) | Narrative frequency and duration |
+| [Receivable aging adjustment](index.html#acct-aged-receivables-allowance) | [Accrual concepts](index.html#accounting-accrual-cash), [double-entry](index.html#accounting-double-entry-trial-balance) | Estimate revision and write-off reconciliation |
+| [M/M/1 queues](index.html#mgmt-mm1-queue-utilization) | [Little’s law](index.html#management-littles-law), [process capacity](index.html#management-process-bottlenecks) | Nonexponential service and multiple servers |
+| [Age heaping](index.html#history-age-heaping-whipple-index) | [Historical quantitative sources](index.html#history-quantitative-source-series) | Alternative digit preferences and source comparability |
+| [Stream order and density](index.html#geo-strahler-stream-order) | [GIS network representations](index.html#geography-gis-raster-vector) | Network extraction sensitivity and basin morphology |
+
+Batch 33 verified: 408 bilingual lessons / 888 paired MCQs; all 24 disciplines have at least sixteen lessons, six original intermediate units, twelve matched four-option questions with balanced positions. Previous 402 records exact and catalog append-only; independent arithmetic checks passed. Actual reader at 390px/1280px English/Bengali: 96 new wrong/correct feedback checks passed, exact text and no fallback, overflow, errors or outbound requests. Cumulative distinct feedback checks since v1.8: 768. Sources in resources.json; examples hypothetical, not financial or clinical advice and no claims of complete accredited curriculum.
+
+### Balanced intermediate extension, batch 34
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Matter-wave scaling](index.html#physics-debroglie-energy-scaling) | [Photoelectric effect](index.html#physics-photoelectric-quantum), [grating diffraction](index.html#physics-grating-resolving-power) | Wavepackets and uncertainty |
+| [Gibbs phase rule](index.html#chem-gibbs-phase-rule) | [Reaction Gibbs energy](index.html#chem-gibbs-equilibrium) | Binary phase diagrams and lever rule |
+| [Canopy light attenuation](index.html#botany-canopy-light-extinction) | [Photosynthesis light response](index.html#botany-light-response) | Canopy structure and productivity |
+| [Metabolic Q₁₀](index.html#zoology-metabolic-q10-temperature) | [Allometric scaling](index.html#zoology-allometric-scaling) | Thermal performance and acclimation |
+| [Turnover catalytic efficiency](index.html#biochem-turnover-catalytic-efficiency) | [Michaelis–Menten](index.html#biochemistry-michaelis-menten), [specific activity](index.html#biochem-purification-specific-activity) | Multi-substrate kinetics |
+| [Primary productivity](index.html#env-primary-productivity-carbon-flows) | [Carbon accounting](index.html#environment-carbon-budget-boundary), [stock-flow balance](index.html#environmental-stock-flow) | Ecosystem exchange and disturbance losses |
+
+Batch 34 verified: 414 bilingual lessons / 900 paired MCQs. Six further science units, twelve matched original four-option questions and balanced correct-option distribution. Exact previous 408 resources preserved and catalog append-only; numerical checks and actual reader 390px/1280px EN/BN passed all 96 feedback cases with exact text and no fallback, horizontal overflow, page error or outbound request. Cumulative distinct checks since v1.8: 864. Concept references in resources.json, paper models only and no claim of complete degree coverage.
+
+### Balanced intermediate extension, batch 35
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Sediment phi scale](index.html#geology-sediment-phi-grain-size) | [Rock texture](index.html#geology-rock-texture-cooling), logarithms | Sorting and cumulative grain distributions |
+| [Buffered filter cascade](index.html#electronics-buffered-filter-cascade) | [RC high-pass](index.html#electronics-rc-highpass-response), [RC low-pass](index.html#electronics-first-order-filter-response) | Pole-zero interpretation |
+| [Balanced delta/wye](index.html#ee-balanced-delta-wye-comparison) | [Balanced three-phase wye](index.html#electrical-balanced-three-phase) | Phasor-angle relations and unbalanced models |
+| [Heat exchanger effectiveness](index.html#mech-heat-exchanger-effectiveness) | [Heat exchanger LMTD](index.html#mech-heat-exchanger-lmtd) | Effectiveness–NTU models |
+| [Hydrograph runoff volume](index.html#civil-hydrograph-volume-trapezoids) | [Watershed budget](index.html#civil-watershed-water-budget), [discharge](index.html#civil-streamflow-section) | Baseflow separation and uncertainty |
+| [House monotonicity](index.html#polis-hamilton-house-monotonicity) | [Largest remainder quota](index.html#polis-largest-remainder-allocation) | Divisor methods and quota tradeoffs |
+
+Batch 35 verified: 420 bilingual lessons / 912 paired MCQs. Six further original intermediate units, twelve matched four-option questions with balanced positions. Exact prior 414 records, append-only catalog and independent arithmetic checks. Lazy-aware actual reader at 390px/1280px EN/BN passed 96 new wrong/correct feedback cases, exact hydrated content and explanation, zero fallback, horizontal overflow, browser errors or outbound requests. Cumulative distinct reader checks since v1.8: 960. References in resources.json; abstract exercises are not operational engineering or election advice.
+
+### Balanced intermediate extension, batch 36
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Mixed Nash indifference](index.html#econ-mixed-nash-indifference) | [Pure Nash](index.html#econ-pure-nash-best-response), expected values | General mixed games and sequential strategies |
+| [Betweenness centrality](index.html#soc-betweenness-centrality-paths) | [Network ties and bridges](index.html#sociology-social-network-bridges), [centralization](index.html#soc-network-density-centralization) | Weighted and directed networks |
+| [Measurement standard error](index.html#psych-standard-error-measurement) | [Reliability and validity](index.html#psychology-measurement-reliability-validity), [split-half reliability](index.html#psych-split-half-spearman-brown) | Conditional measurement precision |
+| [Epistemic peer disagreement](index.html#philosophy-epistemic-peer-disagreement) | [Testimonial justification](index.html#philosophy-testimony-defeaters), [Bayesian confirmation](index.html#philosophy-bayesian-confirmation) | Higher-order evidence and group inquiry |
+| [Nonce-word productivity](index.html#linguistics-nonce-word-productivity) | [Morphological types](index.html#linguistics-morphological-types), [distributional tests](index.html#linguistics-lexical-category-distribution) | Phonological and morphological conditioning |
+| [Bank reconciliation](index.html#acct-bank-reconciliation-timing) | [Double entry](index.html#accounting-double-entry-trial-balance), [cash-flow classification](index.html#accounting-cash-flow-classification) | Error investigation and internal controls |
+
+Batch 36 verified: 426 bilingual lessons / 924 paired MCQs, six further original intermediate units. Twelve matched four-option questions, three correct positions each, exact previous 420 records, append-only catalog, independent arithmetic checks. Lazy-aware actual reader at 390px/1280px English/Bengali passed all 96 new feedback cases, exact hydrated content, no fallback, horizontal overflow, page errors or outbound requests. Cumulative distinct checks since v1.8: 1,056. Sources in resources.json; hypothetical examples, not wagering, clinical or personal-financial advice.
+
+### Balanced intermediate extension, batch 37
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Expected value of perfect information](index.html#mgmt-expected-value-perfect-information) | [Decision trees](index.html#management-expected-value-decisions), [newsvendor](index.html#mgmt-newsvendor-critical-fractile) | Imperfect sample information and cost |
+| [Backward induction](index.html#econ-sequential-backward-induction) | [Pure Nash equilibrium](index.html#econ-pure-nash-best-response) | Imperfect information and credible commitment |
+| [D’Hondt allocation](index.html#polis-dhondt-highest-averages) | [Largest remainder](index.html#polis-largest-remainder-allocation), [house monotonicity](index.html#polis-hamilton-house-monotonicity) | Alternative divisor schedules and quota |
+| [Cohort-component projection](index.html#geo-cohort-component-projection) | [Demographic rates](index.html#geography-demographic-transition-rates) | Age-specific fertility, mortality and scenario sensitivity |
+| [Network clustering and transitivity](index.html#soc-network-clustering-transitivity) | [Density](index.html#soc-network-density-centralization), [betweenness](index.html#soc-betweenness-centrality-paths) | Clustering baselines and community structure |
+| [Narrative duration](index.html#literature-narrative-duration-pace) | [Narrative order](index.html#literature-narrative-order-analepsis) | Narrative frequency and discourse time |
+
+Batch 37 verified: 432 bilingual lessons / 936 paired MCQs; every discipline has at least seventeen units. Six substantive linked intermediate lessons, twelve original matched four-option questions and balanced correct-position distribution. Earlier 426 resources exactly retained; catalog append-only; independent arithmetic and allocation checks passed. Lazy-aware actual reader at 390px/1280px EN/BN verified 96 new wrong/correct feedback cases, exact hydrated content, no fallback, horizontal overflow, browser errors or outward requests. Cumulative distinct checks since v1.8: 1,152. References in resources.json; fictional examples, no real forecasting or financial recommendations.
+
+### Balanced intermediate extension, batch 38
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Position–momentum uncertainty](index.html#physics-position-momentum-uncertainty) | [Matter wave scaling](index.html#physics-debroglie-energy-scaling) | Wavefunctions and confinement |
+| [Binary lever rule](index.html#chem-binary-phase-lever-rule) | [Gibbs phase rule](index.html#chem-gibbs-phase-rule) | Eutectic phase diagrams |
+| [Gametophytic incompatibility](index.html#botany-gametophytic-incompatibility-cross) | [Alternation of generations](index.html#botany-sporic-meiosis-generations) | Sporophytic self-incompatibility and population allele dynamics |
+| [Oxygen saturation and delivery](index.html#zoology-oxygen-saturation-capacity) | [Fick diffusion](index.html#zoology-fick-diffusion), [circulation](index.html#zoology-circulation-flow-distribution) | Gas exchange and physiological adaptations |
+| [Peptide fractional charge](index.html#biochem-peptide-fractional-charge) | [Isoelectric point](index.html#biochem-amino-acid-isoelectric-point), acid–base equilibrium | Protein titration curves |
+| [Trophic transfer efficiency](index.html#env-trophic-transfer-production) | [Primary productivity](index.html#env-primary-productivity-carbon-flows) | Food webs and detrital pathways |
+
+Batch 38 verified: 438 bilingual lessons / 948 paired MCQs. Six original intermediate science follow-ups, twelve matched questions with balanced answer positions, exact earlier 432 resources and append-only catalog. Arithmetic checks and lazy-aware actual reader 390px/1280px EN/BN passed all 96 feedback cases, exact hydrated content and no fallback, overflow, errors or outbound network. Cumulative distinct feedback checks since v1.8: 1,248. Source references in resources.json; paper models, no medical, experimental, or real-world implementation advice. Selected undergraduate learning pathways, not full accredited degree.
+
+### Balanced intermediate extension, batch 39
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Sediment sorting](index.html#geology-sediment-sorting-phi) | [Phi grain scale](index.html#geology-sediment-phi-grain-size) | Skewness and distribution mixtures |
+| [Parity and Hamming distance](index.html#electronics-parity-hamming-distance) | [Boolean circuits](index.html#boolean-logic-circuits) | Structured error-correcting codes |
+| [Parallel AC admittance](index.html#ee-parallel-ac-admittance) | [AC impedance](index.html#electrical-ac-impedance), [reactive power](index.html#ee-reactive-power-compensation-model) | Parallel resonance and frequency response |
+| [Coupled normal modes](index.html#mech-two-coupled-normal-modes) | [Equivalent spring stiffness](index.html#mech-equivalent-spring-stiffness), oscillation basics | Matrix eigenmodes and damping |
+| [Unit hydrograph superposition](index.html#civil-unit-hydrograph-superposition) | [Hydrograph volume](index.html#civil-hydrograph-volume-trapezoids) | Effective rainfall assumptions and calibration |
+| [Historical age-standardized rates](index.html#history-age-standardized-rates) | [Age heaping](index.html#history-age-heaping-whipple-index), [quantitative sources](index.html#history-quantitative-source-series) | Missing data and standard choice sensitivity |
+
+Batch 39 verified: 444 bilingual lessons / 960 paired MCQs; six further original linked units and twelve matched four-option questions, correct positions evenly distributed. Previous 438 resources exact and catalog append-only, arithmetic independently verified. Actual lazy-aware reader at 390px/1280px EN/BN passed all 96 feedback cases, exact content, no fallback, horizontal overflow, browser errors or outward requests. Cumulative distinct feedback since v1.8: 1,344. Concept references recorded; paper models only, not operational engineering, hydrologic prediction or individual-risk assessment.
+
+### Balanced intermediate extension, batch 40
+
+| New topic | Prerequisites | Next gap |
+|---|---|---|
+| [Value of sample information](index.html#mgmt-expected-value-sample-information) | [Perfect information value](index.html#mgmt-expected-value-perfect-information) | Asymmetric forecast quality, information cost |
+| [ROC criterion trade-offs](index.html#psych-roc-criterion-tradeoffs) | [Signal detection sensitivity](index.html#psych-signal-detection-dprime) | ROC estimation and decision utility |
+| [Distributive justice criteria](index.html#philosophy-distributive-justice-criteria) | [Duty and consequences](index.html#philosophy-utilitarian-deontological-reasons), [reflective equilibrium](index.html#philosophy-reflective-equilibrium) | Opportunity, rights and plural justice principles |
+| [Indirect operating cash flow](index.html#acct-indirect-operating-cash-flow) | [Cash flow classification](index.html#accounting-cash-flow-classification), [depreciation](index.html#accounting-straight-line-depreciation) | Cash-flow statement completeness |
+| [Infinite well energy](index.html#physics-infinite-well-energy-levels) | [Matter waves](index.html#physics-debroglie-energy-scaling), [uncertainty](index.html#physics-position-momentum-uncertainty) | Finite wells and stationary-state probability |
+| [Eutectic phase behavior](index.html#chem-eutectic-solidification-path) | [Binary lever rule](index.html#chem-binary-phase-lever-rule), [phase rule](index.html#chem-gibbs-phase-rule) | Nonideal solid solutions and phase-diagram interpretation |
+
+Batch 40 verified: 450 bilingual lessons / 972 paired MCQs; all 24 disciplines now contain at least eighteen lessons. Six further original linked units with twelve matched four-option questions, correct positions balanced. All previous 444 resource records exactly retained, catalog append-only and arithmetic checks passed. Lazy-aware actual reader at 390px/1280px EN/BN verified all 96 new wrong/correct feedback cases, exact hydrated content and no fallback, horizontal overflow, browser errors or outbound requests. Cumulative distinct feedback checks since v1.8: 1,440. References stored in resources.json; hypothetical activities, no operational or financial guidance, selected undergraduate pathways not full accredited degrees.
+
+### B41 — reproductive, physiological, ecosystem and information pathways
+456 lessons / 984 paired MCQs; six new original bilingual intermediate lessons and twelve paired questions. Exact previously verified records preserved; all four actual reader layouts passed all content, wrong/correct feedback, network and overflow checks (96 cases, cumulative 1,536 since v1.8).
+
+| Resource | Prerequisite → forward pathway |
+| --- | --- |
+| botany-pollen-limitation-controls | Gametophytic incompatibility → reproductive limitation field evidence |
+| zoology-countercurrent-gill-gradients | Fick exchange and oxygen saturation → gill exchange gradients |
+| biochem-size-exclusion-partition | Protein purification/structure → pore exclusion and calibrated size estimates |
+| env-ecosystem-carbon-respiration-budget | Primary productivity → ecosystem carbon accounts including respiration/export |
+| geology-facies-walther-continuity | Unconformity and grain sorting → depositional facies association and succession |
+| electronics-min-distance-error-correction | Parity/Hamming distance → guaranteed bounded-error correction |
+
+Worked examples and questions are hypothetical, not reproduced source text. Prerequisite paths are starter-to-intermediate, not full degree coverage.
+
+### B42 — engineering and social-science intermediate pathways
+462 lessons / 996 paired MCQs; six new original bilingual intermediate lessons and twelve paired questions. Exact prior records preserved; all four actual reader layouts passed (96 cases, cumulative 1,632 since v1.8).
+
+| Resource | Prerequisite → forward pathway |
+| --- | --- |
+| ee-ac-conjugate-load-power | DC maximum load power and complex impedance → abstract sinusoidal power optimization |
+| mech-damping-logarithmic-decrement | Spring and free modes → inference of linear damping from decaying peaks |
+| civil-granular-relative-density | Soil phase volumes → relative density of identical granular material |
+| geo-cumulative-accessibility-threshold | Spatial interaction → cumulative opportunities and threshold sensitivity |
+| polis-shapley-shubik-pivotal-order | Winning coalitions and Banzhaf index → probability of pivotal ordering |
+| econ-binding-price-ceiling-surplus | Supply/demand and surplus → shortage versus trade and idealized welfare loss |
+
+All are hypothetical paper models; prerequisites lead to further advanced study without claiming full undergraduate degree coverage.
+
+### B43 — deeper humanities, social science and commerce paths
+468 bilingual lessons / 1,008 paired MCQs; six original bilingual units and twelve paired questions, exact previous data preserved. All four reader configurations passed 96 real-rendered feedback checks (cumulative 1,728 since v1.8).
+
+| Resource | Prerequisite → forward pathway |
+| --- | --- |
+| history-demographic-balance-residual | Source series and omissions → migration residual uncertainty |
+| soc-network-structural-equivalence | Network ties and degree → structural role/profile comparison |
+| psych-encoding-specificity-cue-match | Retrieval and factorial contrasts → encoding/retrieval cue-matching evidence |
+| philosophy-sorites-tolerance | Validity and counterexamples → vague predicates and tolerance premises |
+| linguistics-implicature-cancellation-test | Semantics/pragmatics → contextual cancellation diagnostics |
+| acct-inventory-net-realisable-value | Inventory cost and accrual → conceptual IAS 2 valuation |
+
+All examples are invented learning cases; reporting standards are presented educationally and not as individualized accounting advice.
+
+### B44 — analytical science and management pathways
+474 bilingual lessons / 1,020 paired MCQs; all 24 disciplines now have at least 19 substantive units (plus seven cross-field foundations). Six original bilingual units and twelve paired questions, exact prior records preserved. 96 actual reader feedback cases passed across 390/1280 EN/BN, cumulative 1,824 since v1.8.
+
+| Resource | Prerequisite → forward pathway |
+| --- | --- |
+| mgmt-forecast-bias-mae-rmse | Absolute error and smoothing → comparative loss and directional bias |
+| physics-tunnelling-barrier-decay | Quantum well/matter waves → exponential transmission sensitivity |
+| chem-vibrational-isotope-reduced-mass | Atomic masses and harmonic motion → vibrational isotope shifts |
+| botany-seed-bank-balance | Germination timing → seasonal viable-seed stock balance |
+| zoology-mutation-selection-balance | Hardy–Weinberg and selection → rare-recessive equilibrium |
+| biochem-coupled-reaction-gibbs-budget | ATP and Gibbs energy → stoichiometric thermodynamic coupling |
+
+All activities use fictional or abstract paper models. Units remain foundational/intermediate building blocks, not comprehensive degree syllabuses.
+
+## Current pathway audit: B44 (474 lessons / 1,020 paired questions)
+
+The reader has two independently ordered data paths: the lesson cards follow `resources.json`; the linked learning blueprint follows the subject `resourceIds` arrays in `catalog.json`. The original append order grouped content chronologically rather than pedagogically; some prerequisites, such as determinants before eigenvalues, could appear later. Both arrays are now synchronized to a reviewed foundations-to-intermediate sequence, grouped by discipline within each stage. Within a discipline, distinct strands can be read in parallel after their prerequisites; there is no compulsory lock or renumbering. The 474 per-ID resource objects, every bilingual question/answer/explanation and all reference metadata are unchanged, as are the catalog fields and ID membership. Stable route hashes and radio group identifiers are retained. Seven empty advanced groups remain explicitly planned.
+
+### How to use the library
+
+Start with the relevant cross-cutting foundations: [weighted means](index.html#weighted-mean), [controlled comparison](index.html#controlled-experiment), [loop invariants](index.html#algorithm-invariant), [close reading](index.html#close-reading), [opportunity cost](index.html#opportunity-cost), [accounting equation](index.html#accounting-equation) or [claim and evidence evaluation](index.html#evaluate-a-source). In the Chetana reader choose a stage and follow the ordered blueprint links or grouped lesson cards. The links below are examples of important transitions, not an exclusive path. Later lessons remain standalone and can be opened directly in either language. Concepts assumed from prior schooling (basic algebra, calculus preparation, chemical symbols/stoichiometry, elementary biology, introductory academic reading) are not necessarily taught in the Chetana catalog itself.
+
+| Discipline (current units) | Recommended connected pathways (selected entry/review links) | Specific remaining coverage gaps |
+|---|---|---|
+| Mathematics (22) | [Sets and functions](index.html#sets-functions-inverse) → proof; systems → [determinants](index.html#matrix-determinant-invertibility) → bases/inner products → eigenvalues → [Jordan recurrences](index.html#math-jordan-defective-recurrences); limits/series → differentiation/Taylor/integrals → gradient/Jacobian/Hessian/constraints → ODE/integrating factors/numerical roots. | Rigorous continuity/analysis, differential systems, complex analysis, abstract algebra. |
+| Statistics (20) | Descriptives → conditional probability → [random variables](index.html#random-variables-expectation) → covariance/distributions → sampling/likelihood → intervals/tests → Welch/proportion/chi-square → [ANOVA](index.html#stats-oneway-anova)/Holm; weighted sampling and regression → prediction. | Explicit distribution theory and degrees of freedom, residual diagnostics, multivariable regression, nonparametric methods, research design. |
+| Physics (20) | Momentum → rigid rotation → SHM/damping; thermodynamics; electric flux → RC/induction → waves → dispersion/EM intensity/polarization → diffraction/grating → [matter waves](index.html#physics-debroglie-energy-scaling) → uncertainty → square well → [tunnelling](index.html#physics-tunnelling-barrier-decay). | Magnetostatics and Lorentz force, geometric optics, thermal/statistical mechanics, quantum wave-function and boundary-condition formalism; supervised experiments. |
+| Chemistry (20) | Reaction quotient/Gibbs, bonding/stereochemistry; kinetics → second order/Arrhenius → mechanism; solution equilibrium/colligative/activity → temperature, buffer/titration/Ksp/Nernst; [phase rule](index.html#chem-gibbs-phase-rule) → lever rule → eutectic; spectroscopy/isotope shifts. | Introductory atomic electronic structure and periodicity, fuller acid-base/redox stoichiometry, coordination chemistry, organic transformations and spectral interpretation. |
+| Botany (20) | Alternation of generations → vascular transport/cambium → water potential/stomata → hydraulic models/vulnerability → phloem; mineral/light response → C₃/C₄ and spectra/canopy; development/germination → incompatibility → [pollen-limitation controls](index.html#botany-pollen-limitation-controls) and seed-bank balance. | Comparative plant anatomy, taxonomy/systematics, tissue development, hormone signalling, reproduction and field/lab observation. |
+| Zoology (20) | Surface/size → Fick/circulation/oxygen capacity → [countercurrent exchange](index.html#zoology-countercurrent-gill-gradients), tonicity/neural gradients; phylogeny/development; Hardy–Weinberg → selection/drift/mutation; growth → population sampling → survival/life table/stage projection. | Broad animal diversity and anatomy, endocrine, immunological and behavioral physiology, quantitative genetics. |
+| Biochemistry/biotechnology (20) | Protein structure → enzyme kinetics/inhibition/binding; charge/pI → fractional charge → purification/turnover/[size exclusion](index.html#biochem-size-exclusion-partition); glycolysis/ATP transport → coupled Gibbs; transcription → amplification → reporter → qPCR relative/efficiency. | Basic amino acid/nucleotide structure, metabolic network regulation, membrane transport, sequence analysis, experimental controls and responsible biotechnology. |
+| Environmental science (19) | Stocks/flows → reservoir/eutrophication/BOD → risk/detection; diversity → similarity/dissimilarity; carbon budget → productivity/trophic transfer/[net ecosystem balance](index.html#env-ecosystem-carbon-respiration-budget); climate → functional unit/emissions/covariance/GWP/co-product accounting. | Ecosystem succession and services, conservation design, water/air quality monitoring, environmental governance, field methods. |
+| Geology/Earth science (19) | Minerals → igneous/metamorphic textures → dating/unconformities → grain-size/sorting/[facies](index.html#geology-facies-walther-continuity), diffraction; plate boundaries/spreading → seismic travel/refraction/isostasy/geothermal; groundwater conductivity → storage. | Sedimentary rock identification, structural geology and field mapping, geochemistry, geomorphology, stratigraphic correlation practice. |
+| Computer science (21) | Arrays/stacks/recursion → complexity/search/sort/recurrences → hash/heaps; BFS/DFS/weighted paths → DP → [DAG paths](index.html#cs-dag-shortest-path)/union-find; database keys → BCNF/joins/transactions; virtual memory/network delay. | Programming projects and unit tests, graph representation basics beyond model examples, computer architecture, OS scheduling/concurrency, secure software principles. |
+| Electronics (19) | Boolean logic/adders → sequential storage/timing → FSM/minimization → parity/[error correction](index.html#electronics-min-distance-error-correction); ideal diode → BJT/MOSFET → op-amp/integrator; sampling → RC low/high-pass → cascades → ADC/DAC. | Semiconductor physical foundations, small-signal amplification, feedback stability, instrumentation and HDL/embedded practice. |
+| Electrical engineering (19) | Kirchhoff/loading → [Thévenin/Norton](index.html#ee-thevenin-norton-equivalence) → DC load power/RL; AC impedance/admittance → power/harmonics/resonance/conjugate matching; transformer/three-phase/delta-wye → line losses/compensation → induction slip/power → feedback. | Magnetic circuits, machines and power conversion in depth, power-system studies, feedback stability, real supervised safety/lab competency. |
+| Mechanical engineering (19) | Static equilibrium → stress/torsion/fatigue/rotation → spring networks/coupled vibration/[decay](index.html#mech-damping-logarithmic-decrement); Carnot/isentropic/entropy/Rankine; conduction → parallel/lumped/exchangers; Bernoulli/Reynolds. | Dynamics and kinematics in depth, strength/strain-energy methods, compressible and viscous flow, mechanisms, CAD and manufacturing practice. |
+| Civil engineering (19) | Survey → support reactions/shear/bending → influence/deflection; soil phases/relative density/effective stress → consolidation/drainage/seepage; hydrostatic forces → discharge/open-channel → watershed/hydrograph/[unit hydrograph](index.html#civil-unit-hydrograph-superposition). | Material properties, structural systems, construction/project methods, water/wastewater processes, survey and lab practice; professional design separately. |
+| History (19) | Source criticism/context/archives → corroboration/material dating/maps/oral memory; chronology/quantitative series/multiple causes → microhistory/counterfactuals; classification/archival silence → prices, age patterns and [demographic residual](index.html#history-demographic-balance-residual). | Substantive regional and global historical periods; historiography, language/archival skills and essay projects with source citations. |
+| Philosophy (19) | Validity/conditions → truth tables/quantifiers/modality → induction/counterexamples/vagueness/explanation; Gettier/Bayes/testimony/peer disagreement; normative reasoning → consequentialist/duty/reflection/luck/[justice](index.html#philosophy-distributive-justice-criteria), identity. | Major philosophical traditions with original-text study, argument reconstruction, metaphysics, aesthetics, social/political thought and sustained essays. |
+| Linguistics/literature (19) | Phonemes/features/allophones → morphology/comparative method → syntax/categories/productivity; semantics/scope/presupposition/deixis/[implicature](index.html#linguistics-implicature-cancellation-test)/argument roles; register, focalization/order/duration and metre. | Core phonology and syntax analysis, sociolinguistics, discourse/corpus methods, Bengali and other literary histories, textual interpretation and original writing projects. |
+| Geography (19) | Maps/projections/GIS/rates → classification/area weighting/interpolation/dasymetric estimates → spatial centres, Moran/nearest neighbor; regional quotient/gravity/[accessibility](index.html#geo-cumulative-accessibility-threshold); demography/cohort projections; climate/hydrology/heat islands. | Geomorphology, regional and human geography, cartographic/GIS practicals, climate dynamics and field investigation. |
+| Political science (19) | Institutions/collective choice/veto → accountability/delegation; cases/process tracing/DiD; elections/disproportionality/effective parties → allocation rules → coalitions/Banzhaf/[pivotal order](index.html#polis-shapley-shubik-pivotal-order); public goods/federal grants. | Political theory, comparative institutions with real cases, public law, international relations, policy implementation and normative debates. |
+| Economics (19) | Consumer constraints/elasticity → equilibrium/surplus/ceilings → firm costs/monopoly/externalities/public goods/hidden quality; comparative advantage; Nash/Cournot/mixed/sequential games; labor/national accounts/multiplier. | Consumer utility formalism, production/cost functions, macro monetary/fiscal models, growth, international and development economics, econometrics. |
+| Sociology (19) | Norms/socialization/stratification → selection/coding/operationalization → mobility/sample weighting/panels/aggregation/intersections/coder agreement; network ties/density/homophily/betweenness/clustering/[structural equivalence](index.html#soc-network-structural-equivalence). | Classical and contemporary social theory, community/institution case studies, qualitative methods, ethics and mixed-method empirical projects. |
+| Psychology (19) | Experimental designs/development/factorial/counterbalancing → reliability/SEM/effect sizes; classical/operant learning → working memory/retrieval/interference/[cue specificity](index.html#psych-encoding-specificity-cue-match); attention/signal detection/d′/ROC/speed-accuracy. | Biological and developmental foundations, psychosocial and personality theory, research ethics, cognition breadth; no clinical diagnosis claims. |
+| Accounting/finance (19) | Accrual/bookkeeping/depreciation → inventory/NRV → cash classification/allowance/bank reconciliation/indirect flow → liquidity/CCC/DuPont; contribution/budget/material/equivalent units; PV/NPV/[bond duration](index.html#finance-bond-duration). | Integrated financial statements, manufacturing costing, equity/financing/risk concepts, jurisdiction/standards and full case exercises. |
+| Business/management (19) | Capacity/Little/queues; break-even/expected value/make-buy; EOQ/forecast error/smoothing/[bias](index.html#mgmt-forecast-bias-mae-rmse)/bullwhip/service/newsvendor; quality/Pareto/capability; project paths/PERT; EVPI/EVSI. | Organizational behavior, strategy, marketing, HR, entrepreneurship, ethics, group decision and integrated operational projects. |
+
+### Cross-discipline bridges and overlap
+
+Do not count these as extra lessons: the physics RC transient is a time-domain foundation before electronics RC transfer functions; physics damping supplies the equation before mechanical logarithmic-decrement inference from peak data; geology Darcy flow supports civil layered-seepage models; chemistry Gibbs equilibrium and acid-base buffers support biochemistry coupled energy and fractional charge; statistics covariance/probability support psychology reliability/signal detection and sociological sampling; geography cohort projection complements historical residuals (prospective projection versus retrospective source inference); environmental primary production, trophic transfer and ecosystem carbon respiration use distinct stock/flow boundaries; Banzhaf and Shapley–Shubik share weighted coalition models but count different pivotal opportunities. These are deliberately complementary educational applications, not duplicate records. None were deleted or reworded.
+
+### Audit safeguards and next priorities
+
+All 474 IDs occur exactly once in the available resource list and exactly once in their matching stage/subject blueprint; every ordered array is a permutation of its previous membership. A reproducible check of 181 clear within-discipline prerequisite edges passes (examples: determinants → eigenvalues, density/CDF → normal, life-cycle functional unit → emission factors, probability-related methodological chains, effective stress → consolidation, source series → microhistory). Cross-discipline prerequisites remain optional bridges rather than enforced route locks. The deterministic sorted-by-ID data fingerprint (canonical UTF-8 JSON) is `3bb2740b1919371f8243adb7e696018050b84fb975b5556a078323be80fcdd9f`.
+
+There is no credible case for a further blanket count floor. Next content work should prioritize a bounded coherent pathway on genuinely missing foundations identified above, then integrated original exercises/projects and separate disciplinary syllabus comparison. A missing concept mentioned in a lesson is not evidence it is covered elsewhere; prerequisite references to prior schooling or other disciplines are not silently counted as published lessons. Never create superficial duplicate titles, pretend a collection is a full degree, or interpret mathematical examples as permission to perform real engineering, clinical, financial or regulatory work.
+
+Actual reader acceptance: each 390px/1280px × EN/BN combination displayed all 474 card titles and 474 blueprint link titles in the audited sequence (3,792 exact title/order comparisons total), all 31 nonempty groups, seven actual stage filters, and 31 actual blueprint route clicks per configuration (124 total). Each clicked lesson's first question accepted a wrong then correct answer (248 feedback cases). Stable quiz radio identity, choice and feedback persisted during in-page route and language changes; route and language preference persisted across reload. No horizontal overflow, untranslated fallback, page errors or outbound network requests. This audit did not introduce new persistence behavior; quizzes are in-page state. Prior B44 content QA remains valid and all resource fingerprints are unchanged.
+
+## B45: two specific missing prerequisite bridges (476 / 1,024)
+
+The B44 pathway audit identified two concrete conceptual omissions rather than a need for more arbitrary discipline counts:
+
+- **Physics:** [ideal magnetic field of a steady current and force](index.html#physics-steady-current-magnetic-field-force). Inserted directly before Faraday induction, following electric flux and RC transients. It develops the source/direction of B by Ampère symmetry, distinguishes that field from the test-charge force, and explains why the magnetic contribution does no instantaneous work. This also supports electromagnetic-field reasoning and the separate electrical engineering machine/induction units. All examples are abstract paper calculations.
+- **Chemistry:** [weak-acid ionization, pH and approximation check](index.html#chem-weak-acid-ionization-quadratic). Inserted directly before buffer equilibria, after reaction quotient/Gibbs/activity and solution properties. It establishes the analytic dissociation quadratic, concentration/activity convention, pH and the fractional ionization test before Henderson–Hasselbalch and titration applications, also supporting biochemistry amino-acid charge. The two worked numerical cases are fictional, not laboratory procedures.
+
+Both units have original matched EN/BN concepts, worked examples, activities, two independently checked questions per unit and original explanations. The complete prior 474 per-ID records and their relative sequence, catalog metadata/list membership, original reference metadata and answer indices are unchanged (old canonical fingerprint matches the audited B44). All 476 available IDs occur once in the card array and once in their ordered subject lists; no new unnamed prerequisite or planned course is claimed. Physics and Chemistry now have 21 units each.
+
+Actual QA in each of 390px and 1280px in English and Bengali passed all 476 card and 476 blueprint link titles/orders, 31 group orders, 7 actual stage filters, 31 quick routes, 62 wrong/correct feedback cases, stable in-page answer and feedback across navigation/language, and route/locale persistence on reload. Both new bridges additionally passed exact title/concept/example/activity, all four prompts/options and eight wrong/correct feedback cases per configuration. No page errors, untranslated fallback, horizontal overflow or external network requests. The two bridges are targeted prerequisites, not evidence of comprehensive physics or chemistry degree coverage.
+
+## B46: distribution reference bridge (477 lessons / 1,026 paired MCQs)
+
+The B44 audit flagged an explicit missing distribution foundation. Existing confidence intervals mention Student t, Welch's test requires it, chi-square independence tests use chi-square critical regions, regression predictions use t with residual degrees of freedom, and ANOVA requires an F reference. The new [normal sampling pivot, chi-square, Student t and F](index.html#stats-normal-sampling-t-chi-square-f) lesson closes that conceptual prerequisite at the correct point: after normal distributions, sample standard error and likelihood, immediately before confidence intervals. It derives the normal-sample t pivot from independent standardized mean and chi-square residual variance, explains residual degrees of freedom, heavy tails and the relation t²→F(1,ν), and distinguishes exact normal-sampling inference from approximate settings. The original worked example and paper activity explicitly compare reference cutoffs rather than duplicating confidence interval formula exercises.
+
+Two original MCQs per language verify the reference degrees of freedom and squared t/F relationship. All previous 476 per-ID records, optional reference metadata, question IDs, options, keys and relative sequence are unchanged, and only one new ID is inserted in both synchronized arrays. Statistics now has 21 units. A comprehensive probability theory and inference course is still not claimed.
+
+Actual reader QA across EN/BN 390/1280 passed all 477 card and 477 quick-link titles/order, 31 group orders, 7 filters, 31 clicks and 62 wrong/correct feedback interactions per configuration; previous in-page answer/feedback state and reload route/language behavior were verified. The new prerequisite separately passed exact localized lesson fields, both options/prompts/explanations and four wrong/correct feedback interactions per configuration. No untranslated fallback, overflow, browser errors or external requests.
+
+## B46 accuracy audit A1: 16 selected technical models
+
+This bounded verification sampled four mathematics, four statistics and eight physical/life/Earth-science units. Each worked example was independently recalculated from its stated model, the two four-option questions independently solved, and Bengali counterparts checked against English outcomes and assumptions. This is a targeted audit, not a completeness claim about the whole collection.
+
+| Lesson | Independent check result |
+|---|---|
+| math-diagonal-recurrence | Direct repeated multiplication gives (4,2), (10,8), (28,26); independent eigenvectors required. |
+| math-jordan-defective-recurrences | J³=[[8,12],[0,8]]; for λ=3, J² upper entry=6; Nx₀=0 removes polynomial term. Clarified English stem to say upper off-diagonal, as the existing Bengali stem and explanation already do. |
+| math-jacobian-polar | Disk integral = 8π; diagonal scaling = 6; sector area = 3π/2. |
+| math-hessian-stationary-points | Hessian determinant 3 in example; question determinant −5 gives saddle; zero leaves inconclusive classification. |
+| stats-normal-sampling-t-chi-square-f | t=2 (8 df), t=3.333 (24 df); t² follows F(1,ν) under model. Clarified both stems to require unknown σ estimated by S, matching model and [NIST reference](https://www.itl.nist.gov/div898/handbook/prc/section2/prc22.htm). |
+| stats-oneway-anova | SSB=16, SSW=6, SST=22, F=4; rejection concerns not-all-means-equal. |
+| stats-regression-prediction | Mean SE=1, predictive SE≈5.099; mean interval [37.93,42.07], predictive [29.445,50.555] before rounding; existing rounded estimate acceptable. |
+| stats-holm-multiplicity | Ordered thresholds .0125, .01667, .025, .05; first two rejected, third failure stops; 5-test first threshold .01. |
+| physics-steady-current-magnetic-field-force | Field 6 μT then 3 μT; force magnitude 6×10⁻¹³ N; z×y=−x, y×y=0. |
+| physics-tunnelling-barrier-decay | exp(−2)=0.135335 relative transmission for unchanged height and energy in approximation. |
+| chem-weak-acid-ionization-quadratic | Both physical roots .001 M, pH=3; percentages 9.0909 and .9901; square-root approximation gives 9.5346%. |
+| chem-vibrational-isotope-reduced-mass | Reduced mass 12/7 u, frequency ratio .733799, shifted wavenumber 1467.5988 cm⁻¹. |
+| zoology-countercurrent-gill-gradients | All adjacent gradients 20 mmHg; opposite outlet values do not reverse local gradients. |
+| biochem-peptide-fractional-charge | At pH 3,6,9: +.499, −.5, −1.499; at pH 4 and 5 sign changes; ensemble interpretation confirmed. |
+| env-ecosystem-carbon-respiration-budget | A NPP=500, A accumulation=50, B accumulation=100, B after harvest=60. |
+| geology-seismic-refraction-intercept | Critical angle 30°, inferred thickness .499985 km, crossover 1.732 km; intercept proportional to thickness. |
+
+Only the two demonstrably ambiguous stems were clarified (three localized prompt fields in two records). No answer options, keys, explanations, references, IDs or lesson sequence were altered. All 16 audited units/32 question pairs rendered the exact EN/BN content, options and explanations in each mobile/desktop width (390 and 1280 px); each question's wrong/correct feedback invoked the actual reader controls, 256 interactions total. No untranslated fallback, horizontal overflow, page errors or outbound requests. Corpus remains 477 lessons / 1,026 paired MCQs.
+
+## B46 accuracy audit A2: 16 selected case-based models
+
+Reviewed 16 humanities, social-science, economics and engineering lessons for model assumptions, calculation, limits and Bengali equivalence. The examples use fictional data; no real historical dates or regulated technical decisions were inferred from them. The thirty-two paired keyed answers and options passed direct reasoning and calculations.
+
+| Lesson | Independent calculation or evidence |
+|---|---|
+| history-age-heaping-whipple-index | 800-age sample with 240 target digit endings gives 150; 160 gives 100. Eight of 40 ages 23–62 have 0/5 endings. [UN definition](https://unstats.un.org/unsd/demographic/products/dyb/DYBcensus/V1_Notes1c.pdf). Index does not establish why ages cluster. |
+| history-age-standardized-rates | Crude 5.6 then 11; standard-weighted 9.2 in both; revised later standard 7.8. [CDC definition](https://www.cdc.gov/nchs/hus/sources-definitions/age-adjustment.htm). Same weighted index does not establish same counts. |
+| history-demographic-balance-residual | First recorded residual 300; revised 200. Missing vital events can mimic migration. |
+| soc-cluster-design-effect | DEFF 2.9 and 1.9; effective n≈138 and 211. With n=600, DEFF=2, n_eff=300. [WHO model](https://www.who.int/docs/default-source/ncds/ncd-surveillance/gats/17_gats_qualityassurance_final_19nov2020.pdf#page=67). Assumes modeled equal-weight comparable precision, not freedom from selection bias. |
+| soc-network-structural-equivalence | A/B identical tie profiles; A/E differ at D and F. Relation-specific, not full social identity. |
+| psych-roc-criterion-tradeoffs | Operating points (.05,.40), (.25,.80), (.25,.90); matched FPR comparison only. Criterion changes do not establish higher discrimination. |
+| psych-encoding-specificity-cue-match | Matched 15.5 versus mismatched 10.5, contrast 5; test-cue averages 13.5 and 12.5. Equal-weight cell comparison does not establish real causal inference without design/uncertainty. |
+| philosophy-sorites-tolerance | P0 plus universal forward conditional entails P1000 by repeated modus ponens; rejecting universal does not require locating exact boundary. |
+| philosophy-distributive-justice-criteria | Minima 4,5,3 rank B first; per-group sums 8,14,17 rank C first only as total utility representative when groups equally sized. Explicit equal-group-size and comparable per-person-value assumptions added to EN/BN example and activity. Unequal weights (10 and 1) would change ranking to B. [Equal individual weights](https://scholar.harvard.edu/files/stantcheva/files/lecture2_1.pdf#page=34); Rawls's prior liberties and equal opportunity already stated. |
+| linguistics-implicature-cancellation-test | Existential some is logically compatible with all, whereas all and not third chapter conflict given chapter in set; contextual cancellation is evidence, not decisive for every conversational use. |
+| econ-mixed-nash-indifference | q=1/3, p=1/2, all pure deviations equal payoff zero. Abstract model only. |
+| econ-cournot-linear-duopoly | Each quantity 20, total 40, price 50, profit 400; deviation to 25 yields 375; revised quantity 15. Simultaneous output and constant marginal cost stipulated. |
+| econ-binding-price-ceiling-surplus | At ceiling 6: shortage 8, trade 6, modeled DWL 16; at 8: DWL 4. Efficient rationing and no extra costs necessary. |
+| ee-ac-conjugate-load-power | Matched load 12 W, real-only 8.3077 W, alternative load 10.6667 W. Explicit passive load RL≥0 added to EN/BN concept, as the optimization is passive power absorption and active negative-resistance cancellation could make denominator singular. [University impedance matching](https://web.ece.ucsb.edu/Faculty/rodwell/Classes/ECE218a/notes/impedance_matching.pdf#page=6). |
+| mech-damping-logarithmic-decrement | δ=.2231436, ζ=.035492, next same-sign peak 6.4 mm; linear underdamped free-motion model. |
+| civil-granular-relative-density | Relative density 62.5%, porosity 37.5%, revised relative density 37.5%, porosity .411765. Reference values belong to same sample material; not a design assessment. |
+
+Only two missing model assumptions were made explicit; no lesson or question was added, removed or reordered; all answer options, keys, prompts, explanations, reference metadata and IDs remain exactly as in A1. Corpus remains 477 lessons / 1,026 paired MCQs.
+
+Every audited lesson and all 32 question pairs passed exact localized title/concept/example/activity/prompts/options/explanation checks with actual wrong/correct feedback controls in English and Bengali at both 390 and 1280 pixels (256 interactions total). No untranslated fallback, horizontal overflow, page errors or outbound requests.
+
+## B46 accuracy audit A3: 12 quantitative biomedical, accounting and management case models
+
+This bounded pass focused on technical topics where a missing input, support condition, accounting policy distinction or sample assumption can be misleading. All worked examples and 24 bilingual paired MCQ answers were independently recalculated/solved; source checks include the original efficiency-aware qPCR paper, IFRS model definitions and university queue/inventory theory. These are academic hypothetical paper models, not laboratory protocols, real reporting guidance or investment/procurement advice.
+
+| Lesson | Independent check and limit |
+|---|---|
+| biochem-hill-binding-interpretation | Occupancies .8, 2/3 and .5 at midpoint; exponent is effective slope, not literal fractional site count. |
+| biochem-purification-specific-activity | 20,60,200 U/mg; enrichment 1,3,10; yields 60%/30%; 40 U/mg and 33.3% question values. Matched assays and target activity required; not direct proof of purity. |
+| biochem-qpcr-relative-quantification | ΔΔCt=−2 gives 4, +2 gives .25. Near doubling and appropriate stable reference required. |
+| biochem-qpcr-efficiency | 1.8³/2=2.916; 1.8²=3.24; ideal comparison 4. [Original efficiency-aware model](https://pubmed.ncbi.nlm.nih.gov/11328886/). Assay-specific thresholds/factors and control limitations are already stated. |
+| acct-inventory-net-realisable-value | NRV A=110 and B=90; carrying total 190, write-down 10. [IAS 2](https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/). Distinct hypothetical items; no current individual reporting advice. |
+| acct-indirect-operating-cash-flow | 37,000 and revised 33,000. Original exercise expressly stipulates starting net income and simplified classifications; current IFRS-specific reporting requires checking applicable requirements, including IFRS 18/IAS 7 starting subtotal and classification changes. [IAS 7 overview](https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows.html/). |
+| acct-material-price-usage-variance | −170 price, +50 usage, −120 net; AQ=100 question +100. Purchases equal usage and actual-output flexible standard retained. |
+| acct-equivalent-production-units | 20 and 15 per equivalent unit, completed 31,500 and ending 5,500, total 37,000; questions 640 and 4,000. Separate cost pools and weighted-average model. |
+| finance-bond-duration | PV=200, Macaulay=1.5, modified=1.363636; 1-percentage-point yield increase first-order −1.364%; question −1% at Dmod=2, Δy=.005. [FINRA distinction](https://syndication.finra.org/content/duration-what-interest-rate-hike-could-do-your-bond-portfolio). Not an investment recommendation. |
+| mgmt-mm1-queue-utilization | For λ6, μ10: time 15 min, wait 9 min; λ8, μ12: time 15 min, wait 10 min. Second MCQ now explicitly states λ8/μ12, eliminating ambiguity with the lesson example. [MIT M/M/1](https://ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016/927056a1af54772a587fd84ad4951e71_MIT2_854F16_Mm1Queue.pdf). |
+| mgmt-newsvendor-critical-fractile | Costs Q10=66, Q20=26, Q30=36. The question gives CDF at 10,20,30 only; without discrete-support assumption, an earlier intermediate quantity could satisfy the fractile. Now explicitly limits possible demands to 10,20,30 units, so 20 is uniquely the smallest eligible integer. [MIT critical ratio](https://live.ocw.mit.edu/courses/15-760b-introduction-to-operations-management-spring-2004/a6608e17a8ec8957ab797240629d9d6a_lec6_invntry.pdf#page=20). |
+| mgmt-expected-value-sample-information | Best prior 40, conditional large-batch EVs 76 and 4, optimized signal EV 58, EVSI 18 and EVPI 30. Uninformative signal leaves prior optimum unchanged. |
+
+Only two standalone question stems (four EN/BN prompt fields) changed; all options, keys, explanations, references, resource IDs, counts and sequence preserved. Corpus remains 477 bilingual lessons / 1,026 paired MCQs. No further count increase.
+
+Actual reader acceptance: all 12 lessons, all 24 full question pairs and all localized content fields passed in EN/BN at both 390 and 1280 pixels. Actual check controls exercised 48 correct/incorrect feedback interactions per configuration, 192 total. No untranslated fallback, horizontal overflow, page errors or outbound requests. Across A1–A3, 44 distinct case/model lessons and 88 paired keys were audited; question options and correct indices are unchanged. This is not a full-corpus correctness claim.

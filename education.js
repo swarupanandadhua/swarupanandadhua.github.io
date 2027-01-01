@@ -11,7 +11,7 @@
   };
   const search = $('education-search'), status = $('education-status');
   const stageNav = $('education-stages'), library = $('education-resources'), blueprint = $('education-blueprint');
-  const norm = text => String(text ?? '').normalize('NFKC').toLocaleLowerCase();
+  const norm = window.SiteSearchNormalize ?? (text => String(text ?? '').normalize('NFKC').toLocaleLowerCase().trim());
   const local = new URL('.', location.href);
   // One preference for all three educational libraries. Never store answers in the
   // content files or create a separate page/reader for a translated lesson.
@@ -19,6 +19,9 @@
   const locales = window.SiteLanguages;
   const module = root.closest('[data-site-app]')?.dataset.siteApp;
   const enabled = locales.list(module);
+  // Smriti decorates its lesson quiz steps during initial setup. Keep that
+  // existing contract; secondary and undergraduate libraries hydrate on open.
+  const lazyLessonBodies = module==='medha-school' || module==='chetana';
   let language = 'en';
   try { language = locales.choose(localStorage.getItem(LANGUAGE_KEY),module); } catch (_) { /* private mode */ }
   const localized = [];
@@ -211,7 +214,7 @@
     const resources = data.resources.filter(r => r.status === 'available');
     const byId = new Map(resources.map(r => [r.id,r]));
     const byStage = new Map(catalog.stages.map(s=>[s.id,s]));
-    const resourceItems = [], stageItems = [], navItems = [];
+    const resourceItems = [], stageItems = [], navItems = [], modelBuilders = new Map();
     stageNav.replaceChildren(); library.replaceChildren(); blueprint.replaceChildren();
     function addNav(id, label, bnLabel) {
       const a = anchor(id,'education-chip'); bind(a,label,bnLabel);
@@ -234,16 +237,29 @@
         subtitle.append(document.createTextNode(' · '+resource.minutes+translate(' min',' মিনিট')));
       });
       summary.append(subtitle,uiNode('h3',resource.title,content(resource,'title')));
-      const model = node('div',null,'education-model');
-      model.append(uiNode('h4','Understand','বুঝে নিন'),uiNode('p',resource.concept,content(resource,'concept')));
-      const ex = node('div',null,'education-example');
-      ex.append(uiNode('h4','Worked example','সমাধানসহ উদাহরণ'),uiNode('p',resource.example,content(resource,'example')));
-      const activity = node('div',null,'education-activity');
-      activity.append(uiNode('h4','Try it','নিজে করে দেখুন'),uiNode('p',resource.activity,content(resource,'activity')));
-      model.append(ex,activity);
-      const translated = alignedQuestions(resource);
-      resource.questions.forEach((q,i)=>addQuiz(model,q,Object.fromEntries(Object.entries(translated).map(([code,qs])=>[code,qs[i]])),i,resource.id));
-      item.append(summary,model);
+      item.append(summary);
+      let hydrated=false;
+      function ensureModel(renderNow=true) {
+        if (hydrated) return;
+        const firstBinding=localized.length;
+        const model = node('div',null,'education-model');
+        model.append(uiNode('h4','Understand','বুঝে নিন'),uiNode('p',resource.concept,content(resource,'concept')));
+        const ex = node('div',null,'education-example');
+        ex.append(uiNode('h4','Worked example','সমাধানসহ উদাহরণ'),uiNode('p',resource.example,content(resource,'example')));
+        const activity = node('div',null,'education-activity');
+        activity.append(uiNode('h4','Try it','নিজে করে দেখুন'),uiNode('p',resource.activity,content(resource,'activity')));
+        model.append(ex,activity);
+        const translated = alignedQuestions(resource);
+        resource.questions.forEach((q,i)=>addQuiz(model,q,Object.fromEntries(Object.entries(translated).map(([code,qs])=>[code,qs[i]])),i,resource.id));
+        item.append(model); hydrated=true;
+        // New bindings must use the current locale, including when this is
+        // the first lesson opened after a language switch.
+        if(renderNow) localized.slice(firstBinding).forEach(update=>update());
+      }
+      modelBuilders.set(resource.id,ensureModel);
+      if(lazyLessonBodies){
+        item.addEventListener('toggle',()=>{if(item.open)ensureModel();});
+      }else ensureModel(false);
       library.append(item);
       resourceItems.push({item,resource,text:norm([...resourceText(resource),...allText(stage,'label','bnLabel'),...allText(subject,'label','bnLabel'),...allText(subject,'outline','bnOutline')].join(' '))});
     }
@@ -307,11 +323,18 @@
       search.value='';filter();
       const id=hashId();
       if(byId.has(id)){
-        const item=document.getElementById(id);if(item){item.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+        const item=document.getElementById(id);if(item){modelBuilders.get(id)?.();item.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
       }
     }
     search.addEventListener('input',filter);
     window.addEventListener('hashchange',route);
+    if(lazyLessonBodies){
+      // Preserve printing of expanded lessons even if a disclosure was opened
+      // immediately before print. Closed lessons remain closed as before.
+      window.addEventListener('beforeprint',()=>{
+        for(const {item,resource} of resourceItems)if(item.open)modelBuilders.get(resource.id)?.();
+      });
+    }
     document.addEventListener('keydown',e=>{
       if(e.defaultPrevented||e.isComposing||e.ctrlKey||e.metaKey||e.altKey)return;
       if(e.key==='/'&&!(e.target instanceof Element&&e.target.closest('input,textarea,select,[contenteditable="true"]'))){e.preventDefault();search.focus()}
@@ -321,8 +344,13 @@
     setLanguage(language,false);
     route();
   }).catch(error => {
-    const alert=uiNode('p','The local learning catalog could not be loaded. Open the website through its server or the packaged app.','স্থানীয় পাঠতালিকা খোলা যায়নি। ওয়েবসাইটটি সার্ভার বা প্যাকেজ করা অ্যাপের মাধ্যমে খুলুন।','education-blank');alert.setAttribute('role','alert');
-    blueprint.replaceChildren(alert);
+    const alert=uiNode('p','The local learning catalog could not be loaded.','স্থানীয় পাঠতালিকা খোলা যায়নি।','education-blank');alert.setAttribute('role','alert');
+    const retry=uiNode('button','Retry','আবার চেষ্টা করুন','education-check');
+    retry.type='button';
+    // A local/network read can occasionally fail. Reload the same document to
+    // retry with a clean renderer, retaining the route hash and saved locale.
+    retry.addEventListener('click',()=>location.reload());
+    blueprint.replaceChildren(alert,retry);
     localized.push(()=>{status.textContent=translate('Catalog unavailable','পাঠতালিকা উপলব্ধ নয়');});
     setLanguage(language,false);console.error(error);
   });

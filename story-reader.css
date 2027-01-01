@@ -200,3 +200,12 @@
         }
 
 .para-bengali .para-bengali-text { margin: 0; }
+
+
+/* Stable reading navigation; no pagination for an empty corpus. */
+.story-pagination:not([hidden]) {display:flex;justify-content:space-between;align-items:center;gap:12px;margin:24px 0 36px}
+.story-pagination a {display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border-radius:var(--md-shape-full);background:var(--md-primary-container);color:var(--md-on-primary-container);text-decoration:none;font:600 .92rem var(--site-font)}
+.story-pagination a[href]:hover {background:var(--md-primary);color:var(--md-on-primary)}
+.story-pagination a[aria-disabled=true] {opacity:.45;pointer-events:none}
+.story-pagination[hidden] {display:none}
+@media print {.story-pagination{display:none!important}}

@@ -53,7 +53,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior:smooth; scroll-padding-top:76px }
+html { scroll-behavior:smooth; scroll-padding-top:calc(var(--site-header-height,64px) + 12px) }
 body { margin:0; background:var(--site-bg);color:var(--site-text);font-family:var(--site-font);line-height:1.55 }
 body:lang(sa) {font-family:"Noto Serif Devanagari","Nirmala UI","Kohinoor Devanagari",serif}
 h1,h2,h3 {color:var(--site-navy)}

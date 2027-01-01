@@ -72,6 +72,14 @@ def stage(target, modules, web, app=None):
         shutil.copytree(source,dest,ignore=ignore)
         for f in dest.rglob('*'):
             if f.is_file() and f.suffix.lower()=='.pdf':raise ValueError(f'PDF should not be bundled: {f.relative_to(target)}')
+    # The legacy notes-only profile still uses the shared QBank Bengali font.
+    # Keep the licensed font at its historical relative URL without bundling
+    # question-bank data or exposing a tests module that was not selected.
+    if 'notes' in flags and 'tests' not in flags:
+        font_dir=target/'prajna/tests/fonts'
+        font_dir.mkdir(parents=True,exist_ok=True)
+        for name in ('noto-serif-bengali.woff2','OFL.txt'):
+            shutil.copy2(ROOT/'prajna/tests/fonts'/name,font_dir/name)
     if 'akshar' in flags and not web:
         p=target/'akshara/bengali/modern-data/catalog.json'
         if p.is_file():
@@ -116,7 +124,7 @@ def stage(target, modules, web, app=None):
         text=text.replace(marker,'const packagedApp = '+json.dumps(app)+'; // @app-selection')
     js.write_text(text)
     # The standalone Android player is source-only in this repository.
-    if (target/'player').exists():raise ValueError('Repository-only player source must never be staged.')
+    if any((target/name).exists() for name in ('player','spandana')):raise ValueError('Repository-only Spandana source must never be staged.')
     print('Staged:',', '.join(modules))
     print('Files:',sum(p.is_file() for p in target.rglob('*')))
 

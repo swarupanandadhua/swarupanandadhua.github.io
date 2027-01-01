@@ -1,5 +1,0 @@
-Sangeet includes the unmodified FFmpegKit Audio 8.1.9 Android libraries distributed under GNU LGPL v3.0. They are used as dynamically linked shared libraries for audio conversion, merging, and trimming.
-Source and build scripts: https://github.com/ffmpegkit-maintained/ffmpeg
-Exact artifact: https://repo.maven.apache.org/maven2/dev/ffmpegkit-maintained/ffmpeg-kit-audio/8.1.9/
-Upstream FFmpeg source: https://ffmpeg.org/download.html
-You may modify or replace the LGPL components and reverse engineer this application for debugging such modifications. Native libraries are contained separately under lib/<architecture>/ in the APK.

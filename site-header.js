@@ -2,6 +2,16 @@
   'use strict';
   const root = new URL('.', document.currentScript.src);
   const url = p => new URL(p, root).href;
+  // Search keys only: ignore invisible formatting differences and accept
+  // Bengali/Devanagari digits as equivalents of ASCII decimal digits.
+  // Content, labels, IDs and URLs are never changed.
+  const normalizeSearch = value => String(value ?? '')
+    .replace(/[\u200B-\u200D\u2060\uFEFF]/g,'')
+    .normalize('NFKC')
+    .replace(/[\u09E6-\u09EF]/g,c=>String(c.charCodeAt(0)-0x09E6))
+    .replace(/[\u0966-\u096F]/g,c=>String(c.charCodeAt(0)-0x0966))
+    .toLocaleLowerCase().trim();
+  window.SiteSearchNormalize=normalizeSearch;
   if(!document.querySelector('link[rel~=icon]')){const icon=document.createElement('link');icon.rel='icon';icon.type='image/svg+xml';icon.href=url('favicon.svg');document.head.append(icon)}
   // Package builder sets this array to the selected offline modules. null = complete website.
   const included = null; // @module-selection
@@ -150,10 +160,25 @@
       if(!catalog.some(g=>g.app===id))continue;
       const li=el('li'),a=link(info.name,info.entry);
       const appRoot=new URL('.',a.href);
-      if(location.pathname.startsWith(appRoot.pathname))a.classList.add('site-current-app');
+      if(location.pathname.startsWith(appRoot.pathname)){
+        a.classList.add('site-current-app');
+        // The module is current even on descendant reader pages; preserve
+        // aria-current=page, and expose the module landing directory as a page.
+        if(location.pathname===appRoot.pathname)a.setAttribute('aria-current','page');
+        else if(!a.hasAttribute('aria-current'))a.setAttribute('aria-current','location');
+      }
       li.append(a);list.append(li);
     }
     header.append(nav);mount.replaceWith(header);
+    const main=document.querySelector('main');
+    if(main){
+      // Do not modify the hash: reader routes store book/chapter state there.
+      if(!main.id){let id='library-main';while(document.getElementById(id))id+='-content';main.id=id;}
+      if(!main.hasAttribute('tabindex'))main.tabIndex=-1;
+      const skip=el('a','Skip to content','site-skip-link');skip.href='#'+encodeURIComponent(main.id);
+      skip.addEventListener('click',e=>{e.preventDefault();main.focus({preventScroll:true});main.scrollIntoView({block:'start',behavior:'instant'});});
+      header.before(skip);
+    }
   }
   const launcher=document.querySelector('[data-app-launcher]');
   if(launcher && !selectedHome){
@@ -166,8 +191,6 @@
   const library=document.querySelector('[data-site-library]');
   if(!library)return;
   const search=document.querySelector('#library-search'),status=document.querySelector('#library-status');
-  const revisionHighlight=document.querySelector('#final-revision-highlight');
-  if(revisionHighlight){const sync=()=>{revisionHighlight.hidden=(included!==null&&!included.includes('notes'))||!!search?.value.trim()};search?.addEventListener('input',sync);document.addEventListener('keydown',e=>{if(e.key==='Escape')requestAnimationFrame(sync)});sync()}
   const sections=[];
   const homeGroups = selectedHome ? catalog.filter(g=>g.app===selectedHome) : Object.entries(apps).map(([id,info])=>{
     const parts=catalog.filter(g=>g.app===id);
@@ -184,14 +207,13 @@
       const li=el('li'),a=link(label,path,'library-link');
       const title=a.firstChild;a.replaceChildren(el('strong',title.textContent),el('span',desc,'library-link-description'),el('span','›','library-arrow'));
 
-      li.append(a);list.append(li);rows.push({li,text:[g.title,g.label,label,desc,keywords].join(' ').toLocaleLowerCase()});
+      li.append(a);list.append(li);rows.push({li,text:normalizeSearch([g.title,g.label,label,desc,keywords].join(' '))});
     }
     section.append(list);library.append(section);sections.push({section,rows});
   }
-  const normalize=v=>v.normalize('NFKC').toLocaleLowerCase().trim();
   function filter(){
-    const words=normalize(search.value).split(/\s+/).filter(Boolean);let count=0;
-    for(const {section,rows} of sections){let n=0;for(const {li,text} of rows){li.hidden=!words.every(w=>normalize(text).includes(w));if(!li.hidden)n++}section.hidden=n===0;count+=n}
+    const words=normalizeSearch(search.value).split(/\s+/).filter(Boolean);let count=0;
+    for(const {section,rows} of sections){let n=0;for(const {li,text} of rows){li.hidden=!words.every(w=>text.includes(w));if(!li.hidden)n++}section.hidden=n===0;count+=n}
     status.textContent=count?words.length?count+' matching collection'+(count===1?'':'s'):'':'No matching collections.';
   }
   search?.addEventListener('input',filter);

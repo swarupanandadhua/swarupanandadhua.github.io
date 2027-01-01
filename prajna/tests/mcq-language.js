@@ -135,5 +135,26 @@
     return {get filename(){return filenameFor(subject,language==='en'?'bn':language);},get language(){return language;},load,setTranslations,localize,missing,sourceAttribution,rememberCard,
       refreshCards,changeAddress,selectLanguage,switchLanguage,button};
   }
-  window.PrajnaQuestionLanguage={create,sourceFingerprint};
+  // Cards are replaced when a question is manually moved to Retry/Done.
+  // Keep keyboard context without changing the stored question state.
+  function captureEditedCardFocus(card,host){
+    const focused=document.activeElement;if(!card.contains(focused))return null;
+    const cards=[...host.querySelectorAll('.bio-question')],i=cards.indexOf(card);
+    return {focused,label:focused.getAttribute('aria-label'),following:cards.slice(i+1),preceding:cards.slice(0,i).reverse()};
+  }
+  function restoreEditedCardFocus(state,replacement,host){
+    if(!state)return;
+    const active=document.activeElement;
+    // Preserve focus that another control has already acquired.
+    if(active!==document.body&&active!==document.documentElement&&active!==state.focused&&active?.isConnected)return;
+    if(replacement){
+      const equivalent=[...replacement.querySelectorAll('button')].find(b=>!b.disabled&&b.getAttribute('aria-label')===state.label);
+      (equivalent||replacement).focus({preventScroll:true});return;
+    }
+    const nearby=[...state.following,...state.preceding].find(card=>card.isConnected&&!card.hidden&&card.getClientRects().length);
+    const target=nearby||host.querySelector('.empty-set')||host;
+    if(!target.hasAttribute('tabindex'))target.tabIndex=-1;
+    target.focus();
+  }
+  window.PrajnaQuestionLanguage={create,sourceFingerprint,captureEditedCardFocus,restoreEditedCardFocus};
 })();

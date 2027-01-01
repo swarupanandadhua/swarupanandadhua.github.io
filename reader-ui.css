@@ -225,3 +225,34 @@ html body.reader-page .reader-floating-menu::before {
 html body.reader-page .reader-floating-menu:hover { background: var(--md-primary-container); }
 html body.reader-page .reader-floating-menu[hidden] { display: none!important; }
 @media print { html body.reader-page .reader-floating-menu { display: none!important; } }
+
+/* A website sidebar is nonmodal: leave a real, independently scrollable
+   reading column available on phones and never lock or dim the document. */
+@media(max-width:760px) {
+    html body.reader-page.reader-persistent-sidebar.reader-menu-open {
+        --web-reader-sidebar-width:min(40vw, var(--reader-sidebar-mobile-width,320px));
+        overflow-x:clip;overflow-y:visible;
+    }
+    html body.reader-page.reader-persistent-sidebar.reader-menu-open .reader-sidebar {
+        width:var(--web-reader-sidebar-width);
+        padding:12px 7px 20px;
+        border-radius:0;
+        box-shadow:none;
+        overflow-wrap:anywhere;
+    }
+    html body.reader-page.reader-persistent-sidebar.reader-menu-open .reader-main {
+        width:calc(100% - var(--web-reader-sidebar-width));
+        max-width:none;
+        margin-left:var(--web-reader-sidebar-width);
+        margin-right:0;
+        padding-inline:9px;
+        overflow-wrap:anywhere;
+        min-width:0;
+    }
+    html body.reader-page.reader-persistent-sidebar.reader-menu-open .reader-sidebar-backdrop {display:none}
+    html body.reader-page.reader-persistent-sidebar.reader-menu-open .reader-main :is(.reader-menu-button,.bio-language-toggle,button,a) {max-width:100%}
+    html body.reader-page.reader-persistent-sidebar.reader-menu-open .reader-main .reader-menu-button {white-space:normal}
+    html body.reader-page.reader-persistent-sidebar.reader-menu-open .reader-main :is(.app-toolbar,.pw-controls,.question-actions,.bio-qnum) {flex-wrap:wrap}
+    html body.reader-page.reader-persistent-sidebar.reader-menu-open .reader-main :is(img,svg,video) {max-width:100%}
+    html body.reader-page.reader-persistent-sidebar.reader-menu-open .reader-sidebar :is(input,select,button,summary) {min-width:0;max-width:100%;overflow-wrap:anywhere}
+}

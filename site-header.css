@@ -1,5 +1,10 @@
 /* Material 3 small top app bar with direct application links. */
 :root {--site-header-height:64px}
+.site-skip-link {position:fixed;top:10px;left:12px;z-index:1000;transform:translateY(-160%);
+    padding:10px 16px;border-radius:var(--md-shape-full);font-weight:650;
+    background:var(--md-primary-container);color:var(--md-on-primary-container);text-decoration:none}
+.site-skip-link:focus {transform:none;outline:2px solid var(--md-primary);outline-offset:2px}
+@media print {.site-skip-link {display:none!important}}
 .site-header {
     position:sticky;top:0;z-index:40;display:flex;min-height:var(--site-header-height);
     align-items:center;justify-content:space-between;gap:12px;padding:7px clamp(12px,3vw,32px);
@@ -29,14 +34,6 @@
     color:var(--md-on-secondary-container);background:var(--md-secondary-container)
 }
 .site-header a:focus-visible {outline:2px solid var(--md-primary);outline-offset:2px}
-@media(max-width:600px) {
-    .site-header {padding-inline:10px;gap:5px}
-    .site-header .site-brand-name {display:none}
-    .site-brand-mark {width:34px;height:34px;flex-basis:34px;border-radius:12px;font-size:1.4rem}
-    .site-header .site-nav {margin-left:auto}
-    .site-header .site-nav > ul {gap:0}
-    .site-header .site-nav a {padding:8px clamp(5px,1.5vw,10px);font-size:clamp(.79rem,3.4vw,.91rem)}
-}
 @media print {.site-header {display:none!important}}
 
 /* Installed applications: one left navigation drawer, no web top bar. */
@@ -66,14 +63,14 @@ body.native-app .native-swara-artists .swara-artist-chips{display:grid!important
 body.native-app .native-swara-artists .swara-chip{text-align:left;min-height:42px}
 @media(max-width:760px){html body.native-app-standalone main.reader-main{width:100%;margin-left:0;padding:var(--reader-main-mobile-padding)!important}}
 
-/* Seven public modules; keep every destination directly reachable on phones. */
+/* Six public modules; keep every destination directly reachable on phones. */
 @media(max-width:760px) {
   :root {--site-header-height:102px}
   .site-header {padding:6px 9px;gap:6px}
   .site-header .site-brand-name {display:none}
   .site-header .site-brand-mark {width:34px;height:34px;flex-basis:34px}
   .site-header .site-nav {flex:1;min-width:0}
-  .site-header .site-nav > ul {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+  .site-header .site-nav > ul {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
   .site-header .site-nav a {font-size:clamp(.72rem,3.2vw,.86rem);padding:8px 3px;min-height:44px}
 }
 @media(min-width:761px) and (max-width:1000px) {

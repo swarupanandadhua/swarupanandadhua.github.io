@@ -128,3 +128,59 @@
 [data-site-app="smriti"] .kids-practicing .kids-quick{margin-top:6px;padding:12px}
 [data-site-app="smriti"] .kids-hist-count{line-height:1.1}
 [data-site-app="smriti"] .kids-hist-values{gap:4px;margin-bottom:6px}
+
+/* Mixed-practice matching and sliding boards; original lightweight figures. */
+[data-site-app="smriti"] .kids-match-help{font-size:.82rem;text-align:center;margin:0 0 5px;color:var(--md-on-surface-variant)}
+[data-site-app="smriti"] .kids-match-board{display:grid;grid-template-columns:42% 16% 42%;max-width:430px;margin:auto;position:relative;min-width:0}
+[data-site-app="smriti"] .kids-match-side{display:grid;grid-template-rows:repeat(3,78px);gap:0;min-width:0;z-index:1}
+[data-site-app="smriti"] .kids-match-side:first-child{grid-column:1;grid-row:1}
+[data-site-app="smriti"] .kids-match-side:last-child{grid-column:3;grid-row:1}
+[data-site-app="smriti"] .kids-match-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+[data-site-app="smriti"] .kids-match-word,[data-site-app="smriti"] .kids-match-picture,[data-site-app="smriti"] .kids-slide-tile{display:flex;align-items:center;justify-content:center;min-width:0;font:inherit;font-weight:750;color:#24505b;background:#f2f7f7;border:2px solid #becfd1;border-radius:12px;cursor:pointer;padding:4px;margin:3px}
+[data-site-app="smriti"] .kids-match-word{touch-action:none;user-select:none;overflow-wrap:anywhere;font-size:.95rem}
+[data-site-app="smriti"] .kids-match-picture .kids-art{width:77px;height:64px}
+[data-site-app="smriti"] .kids-match-picture{touch-action:manipulation}
+[data-site-app="smriti"] .kids-match-board button.kids-linked{background:#d6eee7;border-color:#347e69}
+[data-site-app="smriti"] .kids-match-board button[aria-pressed=true]{outline:3px solid #286773;outline-offset:-3px}
+[data-site-app="smriti"] .kids-match-board button:focus-visible,[data-site-app="smriti"] .kids-slide-board button:focus-visible{outline:3px solid #286773;outline-offset:-3px}
+[data-site-app="smriti"] .kids-slide-goal,[data-site-app="smriti"] .kids-slide-board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:6px auto 12px}
+[data-site-app="smriti"] .kids-slide-goal{max-width:114px;grid-template-rows:repeat(2,28px);font-size:.85rem}
+[data-site-app="smriti"] .kids-slide-goal span{background:#d6eee7;border:1px solid #347e69;border-radius:4px;text-align:center;padding:4px}
+[data-site-app="smriti"] .kids-slide-board{max-width:280px;grid-template-rows:repeat(2,77px);background:#e1eaea;border:2px solid #becfd1;padding:3px;border-radius:14px}
+[data-site-app="smriti"] .kids-slide-board .kids-slide-tile{margin:0;font-size:1.6rem;touch-action:none;user-select:none}
+[data-site-app="smriti"] .kids-slide-empty{background:#fff!important;border:1px dashed #8faca9!important;border-radius:8px}
+
+/* Move each animal card into a category, using pointer drag or accessible tap. */
+[data-site-app="smriti"] .kids-sort-tray{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;min-height:83px;max-width:430px;margin:8px auto;border:1px dashed #8faca9;border-radius:12px;padding:4px}
+[data-site-app="smriti"] .kids-sort-animal{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;width:70px;min-height:72px;padding:2px;font:inherit;font-size:.78rem;font-weight:700;background:#f2f7f7;border:2px solid #becfd1;border-radius:10px;color:#24505b;cursor:pointer;touch-action:none;user-select:none;overflow-wrap:anywhere}
+[data-site-app="smriti"] .kids-sort-animal .kids-art{width:55px;height:47px}
+[data-site-app="smriti"] .kids-sort-animal[aria-pressed=true],[data-site-app="smriti"] .kids-sort-animal:focus-visible{outline:3px solid #286773;outline-offset:-3px}
+[data-site-app="smriti"] .kids-sort-animal.kids-dragging{position:relative;z-index:5;pointer-events:none}
+[data-site-app="smriti"] .kids-sort-bins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;max-width:430px;margin:auto}
+[data-site-app="smriti"] .kids-sort-column{min-width:0;min-height:147px;border:2px solid #a7c6bf;border-radius:12px;background:#f2f7f7;padding:3px}
+[data-site-app="smriti"] .kids-sort-heading{width:100%;min-height:44px;padding:4px;font:inherit;font-size:.85rem;font-weight:750;color:#24505b;background:#d6eee7;border:1px solid #a7c6bf;border-radius:8px;cursor:pointer}
+[data-site-app="smriti"] .kids-sort-heading:focus-visible{outline:3px solid #286773;outline-offset:-3px}
+[data-site-app="smriti"] .kids-sort-contents{display:flex;flex-wrap:wrap;gap:3px;justify-content:center;min-height:90px;padding:3px 0}
+
+/* Reusable ordering manipulative, with the same pointerup/keyboard separation. */
+[data-site-app="smriti"] .kids-order-scene{display:flex;justify-content:center;margin:4px auto}
+[data-site-app="smriti"] .kids-order-scene .kids-art{width:125px;height:110px}
+[data-site-app="smriti"] .kids-order-tray,[data-site-app="smriti"] .kids-order-slots{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;max-width:430px;margin:8px auto;padding:4px}
+[data-site-app="smriti"] .kids-order-token,[data-site-app="smriti"] .kids-order-slot{display:flex;position:relative;align-items:center;justify-content:center;min-width:42px;min-height:54px;font:inherit;font-size:1.25rem;font-weight:750;color:#24505b;background:#f2f7f7;border:2px solid #becfd1;border-radius:10px;padding:4px;cursor:pointer;touch-action:none;user-select:none}
+[data-site-app="smriti"] .kids-order-token .kids-art,[data-site-app="smriti"] .kids-order-slot .kids-art{width:50px;height:44px}
+[data-site-app="smriti"] .kids-fraction-order .kids-order-token .kids-art,[data-site-app="smriti"] .kids-fraction-order .kids-order-slot .kids-art{width:78px;height:66px}
+[data-site-app="smriti"] .kids-order-slot{min-width:50px;min-height:66px;border-style:dashed;padding-top:14px;touch-action:manipulation}
+[data-site-app="smriti"] .kids-slot-number{position:absolute;top:1px;left:4px;font-size:.65rem;color:#416965}
+[data-site-app="smriti"] .kids-order-token.kids-linked,[data-site-app="smriti"] .kids-order-slot.kids-linked{background:#d6eee7;border-color:#347e69}
+[data-site-app="smriti"] .kids-order-token[aria-pressed=true],[data-site-app="smriti"] .kids-order-token:focus-visible,[data-site-app="smriti"] .kids-order-slot:focus-visible{outline:3px solid #286773;outline-offset:-3px}
+[data-site-app="smriti"] .kids-order-token.kids-dragging{z-index:5;pointer-events:none}
+
+/* Compact event cards on the same accessible ordering board. */
+[data-site-app="smriti"] .kids-timeline-order .kids-order-token,[data-site-app="smriti"] .kids-timeline-order .kids-order-slot{min-width:70px;width:23%;max-width:95px;min-height:92px;padding:3px}
+[data-site-app="smriti"] .kids-timeline-order .kids-order-slot{padding-top:14px}
+[data-site-app="smriti"] .kids-timeline-card{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;gap:2px;text-align:center;font-size:.68rem;line-height:1.2;overflow-wrap:anywhere}
+[data-site-app="smriti"] .kids-timeline-card .kids-art{width:40px;height:34px}
+[data-site-app="smriti"] .kids-timeline-card strong{font-size:.72rem}
+
+/* Incorrect connected pairs are distinguishable by shape as well as colour. */
+[data-site-app="smriti"] .kids-match-board button.kids-needs-retry{border-style:dashed;border-color:#b35c24;background:#fff0df;color:#74421b}

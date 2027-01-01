@@ -6,6 +6,39 @@
   const nav=sidebar.querySelector('[data-books]'),body=root.querySelector('[data-entries]'),title=root.querySelector('[data-title]'),subtitle=root.querySelector('[data-subtitle]'),search=document.getElementById('text-query');
   const configs=new Map(),categories=[],cache=new Map();let ticket=0;
   const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=String(text);if(cls)n.className=cls;return n};
+  const pagination=el('nav',null,'sv-pagination'),previous=el('a','‹ Previous'),next=el('a','Next ›');
+  pagination.setAttribute('aria-label','Previous and next reading');pagination.hidden=true;
+  pagination.append(previous,next);body.after(pagination);
+  const readingHash=(book,group)=>'#'+new URLSearchParams({book,group});
+  function availableGroup(groups,index,direction){
+    for(let i=index+direction;i>=0&&i<groups.length;i+=direction){
+      if(groups[i].entries.some(e=>e.text.trim()))return groups[i];
+    }
+    return null;
+  }
+  function pageLink(link,book,group){
+    if(group){
+      link.href=readingHash(book.id,group.id);link.dataset.book=book.id;link.dataset.group=group.id;
+      link.removeAttribute('aria-disabled');
+    }else{
+      link.removeAttribute('href');delete link.dataset.book;delete link.dataset.group;
+      link.setAttribute('aria-disabled','true');
+    }
+  }
+  function updatePagination(book,groups,group){
+    const i=groups.indexOf(group),before=availableGroup(groups,i,-1),after=availableGroup(groups,i,1);
+    pageLink(previous,book,before);pageLink(next,book,after);pagination.hidden=!before&&!after;
+  }
+  for(const link of [previous,next]){
+    link.addEventListener('click',event=>{
+      if(!link.hasAttribute('href')){event.preventDefault();return;}
+      if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+      event.preventDefault();
+      const book=configs.get(link.dataset.book)?.book;
+      if(book)open(book,link.dataset.group,{update:true,focus:true});
+    });
+  }
+
   const asText=v=>typeof v==='string'?v:Array.isArray(v)?v.join('\n'):'';
   const valid=d=>Array.isArray(d?.groups)&&d.groups.length>0&&d.groups.every(g=>typeof g.id==='string'&&typeof g.title==='string'&&Array.isArray(g.entries)&&g.entries.every(e=>typeof e.text==='string'));
   const devanagari=v=>String(v).replace(/[0-9]/g,x=>'०१२३४५६७८९'[Number(x)]);
@@ -49,11 +82,11 @@
     return article;
   }
   function setHash(book,group){
-    const h='#'+new URLSearchParams({book,group});
+    const h=readingHash(book,group);
     if(location.hash!==h)history.pushState(null,'',h);
   }
   async function open(book,id,{update=false,focus=false}={}){
-    const request=++ticket,config=configs.get(book.id);body.setAttribute('aria-busy','true');title.textContent=book.label;subtitle.textContent='';ui.renderStatus(body,'Loading text…');
+    const request=++ticket,config=configs.get(book.id);pagination.hidden=true;body.setAttribute('aria-busy','true');title.textContent=book.label;subtitle.textContent='';ui.renderStatus(body,'Loading text…');
     try{
       if(!cache.has(book.id))cache.set(book.id,ui.loadJson(book.file,valid).catch(e=>{cache.delete(book.id);throw e}));
       const data=await cache.get(book.id);if(ticket!==request)return;
@@ -78,6 +111,7 @@
       const fragment=document.createDocumentFragment();
       for(const e of group.entries)if(e.text.trim())fragment.append(card(e));
       body.replaceChildren(fragment);body.dataset.current=book.id+'/'+group.id;body.setAttribute('aria-busy','false');if(!group.entries.length)ui.renderStatus(body,'Text unavailable in this section.');
+      updatePagination(book,data.groups,group);
       if(update)setHash(book.id,group.id);
       if(focus){drawer.close();title.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'})}
     }catch(e){if(ticket===request){body.setAttribute('aria-busy','false');ui.renderStatus(body,'Could not load this text. '+e.message,{error:true})}}

@@ -7,7 +7,7 @@
     if(u.protocol!=='https:'||u.hostname!=='www.youtube.com')return null;
     const a=node('a',label,'swara-link');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';return a;
   };
-  const norm=s=>String(s||'').normalize('NFKC').toLocaleLowerCase().trim();
+  const norm=window.SiteSearchNormalize??(s=>String(s||'').normalize('NFKC').toLocaleLowerCase().trim());
   let data, limit=40, matches=[], artistMap=new Map(), searchIndex=new Map();
   // Recording-language availability is catalogue-derived: a disabled interface
   // locale (e.g. Hindi) does not remove existing Hindi recordings.
@@ -44,7 +44,7 @@
     return new URL(path, streamOnly ? streamBase : new URL('.', location.href)).href;
   }
   function track(x){
-    const item=node('article',null,'swara-song'),icon=node('div','♫','swara-note-icon');icon.setAttribute('aria-hidden','true');
+    const item=node('article',null,'swara-song'),icon=node('div','♫','swara-note-icon');icon.setAttribute('aria-hidden','true');item.dataset.songId=x.id;
     const info=node('div',null,'swara-song-info');info.append(node('h3',x.nativeTitle||x.title),node('p',x.artistNames.join(' · '),'swara-artists'),node('p',x.album+' · '+x.year+' · '+languageName(x.language),'swara-meta'));if(x.nativeTitle&&x.nativeTitle!==x.title)info.append(node('p',x.title,'swara-meta'));
     const actions=node('div',null,'swara-actions');
     for(const [url,label] of [[x.links.youtube||x.links.youtubeSearch,x.links.youtube?'YouTube':'YouTube search']]){const a=safeLink(url,label);if(a){a.setAttribute('aria-label',label+' for '+x.title);actions.append(a)}}
@@ -58,18 +58,37 @@
       player.setAttribute('aria-label','Play '+x.title);
       const play=node('button','Play online','swara-link swara-play-online');play.type='button';
       const feedback=node('p',null,'swara-stream-feedback');feedback.setAttribute('role','status');
-      const fail=()=>{feedback.textContent='Could not stream this recording. Check your internet connection and try again.';play.disabled=false;play.hidden=false;play.textContent='Retry playback';player.pause();player.removeAttribute('src');player.load();player.hidden=true;};
+      let focusFromPlay=false;
+      // Disabling/hiding the initiating button can move keyboard focus to
+      // BODY. Restore it only if the listener still owns that lost focus;
+      // users who have moved to another control must not be interrupted.
+      const ownsFocus=()=>focusFromPlay&&item.isConnected&&[document.body,play,player].includes(document.activeElement);
+      const fail=()=>{
+        const restore=ownsFocus()||(item.isConnected&&document.activeElement===player);
+        feedback.textContent='Could not stream this recording. Check your internet connection and try again.';
+        play.disabled=false;play.hidden=false;play.textContent='Retry playback';
+        player.pause();player.removeAttribute('src');player.load();player.hidden=true;
+        if(restore)play.focus({preventScroll:true});
+        focusFromPlay=false;
+      };
+      const playing=()=>{
+        const restore=ownsFocus();
+        feedback.textContent='';play.hidden=true;
+        if(restore)player.focus({preventScroll:true});
+        focusFromPlay=false;
+      };
       player.addEventListener('play',()=>document.querySelectorAll('.swara-audio').forEach(a=>{if(a!==player)a.pause()}));
       player.addEventListener('error',()=>{if(player.hasAttribute('src'))fail()});
-      player.addEventListener('playing',()=>{feedback.textContent='';play.hidden=true});
+      player.addEventListener('playing',playing);
       play.addEventListener('click',async()=>{
+        focusFromPlay=document.activeElement===play;
         play.disabled=true;play.hidden=false;
         feedback.textContent='Connecting to online recording…';
         try{
           player.hidden=false;
           if(!player.hasAttribute('src'))player.src=url;
-          await player.play();play.hidden=true;
-        }catch(_){fail()}finally{play.disabled=false}
+          await player.play();playing();
+        }catch(_){if(item.isConnected)fail()}finally{play.disabled=false}
       });
       actions.append(play);
       if(!streamOnly){const download=node('a','Download MP3','swara-link');download.href=url;download.download=x.title+'.mp3';actions.append(download);}
@@ -83,9 +102,25 @@
     if(sort.value==='title')matches.sort((a,b)=>a.title.localeCompare(b.title,'en'));
     if(sort.value==='newest')matches.sort((a,b)=>b.year-a.year);
     if(sort.value==='oldest')matches.sort((a,b)=>a.year-b.year);
-    const fragment=document.createDocumentFragment();for(const x of matches.slice(0,limit))fragment.append(track(x));
-    if(!matches.length)fragment.append(node('p','No matching songs. Try another artist or search term.','swara-empty'));
-    host.replaceChildren(fragment);
+    // Keep the actual audio controls and their playback state when a song
+    // remains visible after a filter, sort or Show more. Only stop players
+    // whose cards leave the catalogue results; the separate original-
+    // recordings section is not touched.
+    const visible=matches.slice(0,limit),wanted=new Set(visible.map(x=>x.id));
+    const existing=new Map(Array.from(host.children).filter(el=>el.dataset.songId).map(el=>[el.dataset.songId,el]));
+    for(const item of Array.from(host.children)){
+      if(wanted.has(item.dataset.songId))continue;
+      for(const player of item.querySelectorAll('audio')){
+        player.pause();
+        if(player.hasAttribute('src')){player.removeAttribute('src');player.load()}
+      }
+      item.remove();
+    }
+    visible.forEach((song,i)=>{
+      const item=existing.get(song.id)||track(song);
+      if(host.children[i]!==item)host.insertBefore(item,host.children[i]||null);
+    });
+    if(!matches.length)host.append(node('p','No matching songs. Try another artist or search term.','swara-empty'));
     status.textContent=matches.length?Math.min(limit,matches.length)+' of '+matches.length+' songs':'No matching songs';
     next.hidden=matches.length<=limit;
     for(const b of $('artist-chips').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.artist===artist.value));
@@ -228,7 +263,7 @@
         const on=toggle.getAttribute('aria-pressed')!=='true';toggle.setAttribute('aria-pressed',String(on));
         host.querySelectorAll('.swara-lyric-meaning').forEach(p=>p.hidden=!on);
       });
-      const openHash=()=>{const name=location.hash.slice(1);if(!name.startsWith('lyrics-'))return;const card=$(name);if(card instanceof HTMLDetailsElement){card.open=true;card.scrollIntoView({block:'start'})}};
+      const openHash=()=>{let name;try{name=decodeURIComponent(location.hash.slice(1))}catch{return}if(!name.startsWith('lyrics-'))return;const card=$(name);if(card instanceof HTMLDetailsElement){card.open=true;card.scrollIntoView({block:'start'})}};
       window.addEventListener('hashchange',openHash);openHash();
     }catch(e){host.replaceChildren(node('p','Lyrics could not be loaded.','swara-meta'));console.warn(e)}
   }

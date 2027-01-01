@@ -18,6 +18,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v6
+      - name: Validate repository links and release size
+        run: python3 validate-site.py
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Stage only public website modules and existing installers
@@ -37,6 +39,7 @@ jobs:
             test -f "$stage/$module/index.html"
           done
           test ! -e "$stage/player"
+          test ! -e "$stage/spandana"
           test ! -e "$stage/.git"
       - name: Upload staged website only
         uses: actions/upload-pages-artifact@v4
