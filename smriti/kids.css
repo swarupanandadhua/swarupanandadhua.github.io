@@ -1,0 +1,130 @@
+/* Smriti-specific child view; no shared module CSS overrides. */
+[data-site-app="smriti"] .kids-ready .home-intro{padding:clamp(18px,3vw,30px);gap:4px;margin:0 0 12px}
+[data-site-app="smriti"] .kids-ready .home-intro>p:not(.home-kicker){font-size:1.1rem;margin:4px 0}
+[data-site-app="smriti"] .kids-ready .education-language{padding:8px 12px;margin:0 0 14px}
+[data-site-app="smriti"] .kids-ready .education-language-note:not(.play-heading *){display:none}
+[data-site-app="smriti"] .kids-ready #education-status:not(:empty){font-size:.78rem}
+[data-site-app="smriti"] .kids-ready:not(:has(#education-search:not(:placeholder-shown))) #education-status{display:none}
+[data-site-app="smriti"] .kids-modes,[data-site-app="smriti"] .kids-subjects,[data-site-app="smriti"] .kids-ready .education-stages{display:grid;gap:10px;grid-template-columns:repeat(4,minmax(0,1fr));margin:12px 0}
+[data-site-app="smriti"] .kids-modes{grid-template-columns:repeat(3,minmax(0,1fr))}
+[data-site-app="smriti"] .kids-mode,[data-site-app="smriti"] .kids-subject,[data-site-app="smriti"] .kids-grade{min-width:0;min-height:112px;padding:10px 6px;border-radius:19px;border:2px solid var(--md-outline-variant);background:#e2f1f1;color:#24505b;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;cursor:pointer;line-height:1.3;font:inherit;font-weight:760;font-size:1rem;text-align:center;text-decoration:none;overflow-wrap:anywhere}
+[data-site-app="smriti"] .kids-modes>*:nth-child(2),[data-site-app="smriti"] .kids-subjects>*:nth-child(2),[data-site-app="smriti"] .kids-grade:nth-of-type(3){background:#fff0ce;color:#624a22;border-color:#e3c98e}
+[data-site-app="smriti"] .kids-modes>*:nth-child(3),[data-site-app="smriti"] .kids-subjects>*:nth-child(3),[data-site-app="smriti"] .kids-grade:nth-of-type(4){background:#e7f4de;color:#385d39;border-color:#abc796}
+[data-site-app="smriti"] .kids-subjects>*:nth-child(4),[data-site-app="smriti"] .kids-grade:nth-of-type(5){background:#f8e6ec;color:#6a4155;border-color:#dcb9ca}
+[data-site-app="smriti"] .kids-mode[aria-pressed=true],[data-site-app="smriti"] .kids-subject[aria-pressed=true],[data-site-app="smriti"] .kids-grade[aria-current=true]{border-color:#285d67;box-shadow:inset 0 0 0 2px #285d67}
+[data-site-app="smriti"] .kids-mode:focus-visible,[data-site-app="smriti"] .kids-subject:focus-visible,[data-site-app="smriti"] .kids-grade:focus-visible,[data-site-app="smriti"] .kids-option:focus-visible,[data-site-app="smriti"] .kids-tap:focus-visible,[data-site-app="smriti"] .kids-icon-button:focus-visible,[data-site-app="smriti"] .kids-submit:focus-visible{outline:3px solid #286773;outline-offset:3px}
+[data-site-app="smriti"] .kids-art{display:block;width:76px;height:70px;max-width:100%;flex-shrink:0}
+[data-site-app="smriti"] .kids-quick{padding:16px;border:1px solid #b8d9d4;border-radius:24px;background:var(--md-surface-container-lowest);overflow-wrap:anywhere}
+[data-site-app="smriti"] .kids-quick h2{font-size:1.35rem;margin:0 0 4px;color:var(--md-primary)}
+[data-site-app="smriti"] .kids-question{font-weight:750;font-size:clamp(1.15rem,3vw,1.6rem);margin:4px 0 10px}
+[data-site-app="smriti"] .kids-scene{display:flex;justify-content:center;background:#eaf5f3;border-radius:16px;margin:0 0 10px}
+[data-site-app="smriti"] .kids-scene .kids-art{width:180px;height:160px}
+[data-site-app="smriti"] .kids-choice-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+[data-site-app="smriti"] .kids-option,[data-site-app="smriti"] .kids-tap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-width:0;min-height:110px;padding:10px 4px;border:2px solid #becfd1;border-radius:18px;background:#f2f7f7;color:#24505b;font:inherit;font-weight:700;cursor:pointer;overflow-wrap:anywhere;text-align:center}
+[data-site-app="smriti"] .kids-option .kids-art{width:105px;height:95px}
+[data-site-app="smriti"] .kids-option[aria-pressed=true],[data-site-app="smriti"] .kids-tap[aria-pressed=true]{background:#c3e8db;border-color:#347e69;box-shadow:inset 0 0 0 1px #347e69}
+[data-site-app="smriti"] .kids-touch-grid{grid-template-columns:repeat(5,minmax(0,1fr));max-width:500px}
+[data-site-app="smriti"] .kids-touch-grid.kids-coordinates{grid-template-columns:repeat(3,minmax(0,1fr));max-width:340px}
+[data-site-app="smriti"] .kids-tap{min-height:54px;padding:3px;gap:0}
+[data-site-app="smriti"] .kids-tap .kids-art{width:48px;height:42px;opacity:.24}
+[data-site-app="smriti"] .kids-tap[aria-pressed=true] .kids-art{opacity:1}
+[data-site-app="smriti"] .kids-quick-controls,.kids-steps{display:flex;align-items:center;justify-content:flex-start;gap:10px;margin:10px 0}
+[data-site-app="smriti"] .kids-submit,[data-site-app="smriti"] .kids-ready .education-check{font:inherit;font-weight:760;min-height:48px;padding:10px 24px;border-radius:999px;background:#276c76;color:white;border:0;cursor:pointer}
+[data-site-app="smriti"] .kids-icon-button,[data-site-app="smriti"] .play-icon-button{min-height:48px;min-width:48px;display:inline-flex;align-items:center;justify-content:center;border:2px solid #b8cdd0;background:#eff6f6;color:#24505b;border-radius:16px;cursor:pointer;padding:8px}
+[data-site-app="smriti"] .kids-icon-button:disabled{opacity:.4;cursor:default}
+[data-site-app="smriti"] .kids-action-icon,[data-site-app="smriti"] .play-control-icon{width:24px;height:24px;flex-shrink:0}
+[data-site-app="smriti"] .kids-result{margin:8px 0;font-weight:700;padding:10px;border-radius:14px;min-height:2em;color:#24505b;background:#f2f7f7}
+[data-site-app="smriti"] .kids-result:empty{padding:0;min-height:0}
+[data-site-app="smriti"] .kids-result[data-correct=true]{background:#d8efda;color:#27673c}
+[data-site-app="smriti"] .kids-result[data-correct=false]{background:#fff1d0;color:#785a20}
+[data-site-app="smriti"] .kids-visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+[data-site-app="smriti"] .kids-ready .education-resource>summary{display:grid;grid-template-columns:56px minmax(0,1fr);grid-template-rows:auto auto;column-gap:8px;align-items:center;padding:6px 32px 6px 4px;min-height:68px}
+[data-site-app="smriti"] .kids-ready .education-resource>summary>.kids-art{width:54px;height:52px;grid-row:1/3}
+[data-site-app="smriti"] .kids-ready .education-resource>summary .education-subtitle{font-size:.72rem;margin:0}
+[data-site-app="smriti"] .kids-ready .education-resource>summary h3{font-size:1.05rem;margin:0}
+[data-site-app="smriti"] .kids-ready .education-resource{padding:10px 14px}
+[data-site-app="smriti"] .kids-ready .education-resource .education-question{font-size:1.06rem}
+[data-site-app="smriti"] .kids-ready .education-resource .education-answer{font-size:1rem;min-height:48px;padding:10px}
+[data-site-app="smriti"] .kids-ready .education-resource .education-quiz legend{display:none}
+[data-site-app="smriti"] .kids-ready .kids-steps{justify-content:space-between;font-weight:700;margin-bottom:3px}
+[data-site-app="smriti"] .kids-detail,[data-site-app="smriti"] .kids-grownups{border:1px solid var(--md-outline-variant);border-radius:14px;padding:10px;margin-top:14px;background:var(--md-surface-container-lowest);overflow-wrap:anywhere}
+[data-site-app="smriti"] .kids-detail>summary,[data-site-app="smriti"] .kids-grownups>summary{min-height:36px;padding:5px;cursor:pointer;font-weight:650;color:var(--md-primary)}
+[data-site-app="smriti"] .kids-grownups>section{margin-top:12px}
+[data-site-app="smriti"] .kids-ready .library-grid[data-kids-subject=language] .education-resource:not([data-kids-subject=language]),[data-site-app="smriti"] .kids-ready .library-grid[data-kids-subject=mathematics] .education-resource:not([data-kids-subject=mathematics]),[data-site-app="smriti"] .kids-ready .library-grid[data-kids-subject=world] .education-resource:not([data-kids-subject=world]),[data-site-app="smriti"] .kids-ready .library-grid[data-kids-subject=creative] .education-resource:not([data-kids-subject=creative]){display:none!important}
+[data-site-app="smriti"] .kids-ready .play-heading>.play-methods,[data-site-app="smriti"] .kids-ready .play-heading>p:not(.education-language-note),[data-site-app="smriti"] .kids-ready .play-game-skill,[data-site-app="smriti"] .kids-ready .play-board-header>p{display:none}
+[data-site-app="smriti"] .kids-ready .play-game-card{grid-template-columns:56px minmax(0,1fr);grid-template-rows:auto auto;min-height:84px;gap:3px 8px}
+[data-site-app="smriti"] .kids-ready .play-game-card>.play-icon{width:54px;height:54px}
+[data-site-app="smriti"] .kids-ready .play-instruction{font-weight:700;font-size:1.05rem}
+[data-site-app="smriti"] .kids-ready .play-at-home summary{min-height:36px;cursor:pointer;padding:4px;color:var(--md-primary);font-weight:650}
+@media(max-width:600px){[data-site-app="smriti"] .kids-ready .education-stages,[data-site-app="smriti"] .kids-subjects{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}[data-site-app="smriti"] .kids-modes{gap:6px}[data-site-app="smriti"] .kids-mode{min-height:90px;padding:7px 3px}[data-site-app="smriti"] .kids-mode .kids-art{width:58px;height:54px}[data-site-app="smriti"] .kids-option .kids-art{width:72px;height:66px}[data-site-app="smriti"] .kids-choice-grid{gap:6px}[data-site-app="smriti"] .kids-option{min-height:100px;padding:8px 3px;font-size:.85rem}}
+[data-site-app="smriti"] .kids-touch-grid.kids-fraction-grid{grid-template-columns:repeat(4,minmax(0,1fr));max-width:420px}
+[data-site-app="smriti"] .kids-compact-feedback:empty{display:none}
+[data-site-app="smriti"] .kids-compact-feedback{font-weight:750;border-radius:12px;padding:10px;margin:10px 0 0}
+[data-site-app="smriti"] .kids-compact-feedback[data-correct=true]{background:#d8efda;color:#27673c}
+[data-site-app="smriti"] .kids-compact-feedback[data-correct=false]{background:#fff1d0;color:#785a20}
+/* The default child route is class-only continuous practice. The old free-choice
+   lesson/player library is reached from Grown-ups or a saved lesson deep link. */
+[data-site-app="smriti"] .kids-session-view .kids-subjects,[data-site-app="smriti"] .kids-session-view .kids-modes{display:none!important}
+[data-site-app="smriti"] .kids-session-view .home-intro{grid-template-columns:minmax(0,1fr)}
+[data-site-app="smriti"] .kids-session-bar{padding:10px 14px;border:1px solid var(--md-outline-variant);border-radius:18px;background:var(--md-surface-container-lowest);margin:14px 0 0}
+[data-site-app="smriti"] .kids-session-bar .kids-session-skill{font-size:1.12rem;margin:0;color:var(--md-primary)}
+[data-site-app="smriti"] .kids-session-status{margin:5px 0;font-weight:750;color:var(--md-primary)}
+[data-site-app="smriti"] .kids-session-status:empty{display:none}
+[data-site-app="smriti"] .kids-retry{min-height:48px;font:inherit;font-weight:750;border-radius:14px;border:1px solid #b4c9cc;padding:8px 16px;color:#24505b;background:#e2f1f1;cursor:pointer}
+[data-site-app="smriti"] .kids-progress{border-top:1px solid var(--md-outline-variant);padding-top:6px;margin-top:8px}
+[data-site-app="smriti"] .kids-progress summary{min-height:35px;cursor:pointer;font-size:.9rem;font-weight:650;color:var(--md-primary)}
+[data-site-app="smriti"] .kids-progress-row{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,minmax(31px,.4fr));gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--md-outline-variant);font-size:.88rem;overflow-wrap:anywhere}
+[data-site-app="smriti"] .kids-progress-row span:nth-child(2){color:var(--md-success)}
+[data-site-app="smriti"] .kids-progress-row span:nth-child(3){color:var(--md-error)}
+[data-site-app="smriti"] .kids-session-view .smriti-managed-play{padding:0;border:0;background:none}
+[data-site-app="smriti"] .kids-session-view .smriti-managed-play .play-heading,[data-site-app="smriti"] .kids-session-view .smriti-managed-play .play-filters,[data-site-app="smriti"] .kids-session-view .smriti-managed-play .play-game-list,[data-site-app="smriti"] .kids-session-view .smriti-managed-play .play-round,[data-site-app="smriti"] .kids-session-view .smriti-managed-play [data-control=next]{display:none!important}
+[data-site-app="smriti"] .kids-session-view .smriti-managed-play .play-game-panel{margin-top:8px}
+[data-site-app="smriti"] .kids-session-view .kids-quick-heading{display:none}
+[data-site-app="smriti"] .kids-session-view .kids-result[data-correct=true],[data-site-app="smriti"] .kids-session-view .play-feedback[data-result=success]{display:none}
+
+[data-site-app="smriti"] .kids-progress-legend{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,minmax(31px,.4fr));gap:8px;margin:8px 0;color:var(--md-on-surface-variant);font-size:.75rem;text-align:center;overflow-wrap:anywhere}
+[data-site-app="smriti"] .kids-progress-legend span:nth-child(2){color:#28664e}
+[data-site-app="smriti"] .kids-progress-legend span:nth-child(3){color:#af4137}
+[data-site-app="smriti"] .kids-progress-row [data-count]{text-align:center;font-weight:750}
+[data-site-app="smriti"] .kids-progress-row [data-count=correct]{color:#28664e}
+[data-site-app="smriti"] .kids-progress-row [data-count=incorrect]{color:#af4137}
+
+[data-site-app="smriti"] .kids-grownups:not([open])>:not(summary){display:none!important}
+[data-site-app="smriti"] .kids-practicing .home-intro,[data-site-app="smriti"] .kids-practicing .education-stages{display:none!important}
+[data-site-app="smriti"] .kids-current-grade{display:flex;align-items:center;gap:8px;margin:3px 0 8px;font-size:1.06rem;color:var(--md-primary)}
+[data-site-app="smriti"] .kids-current-grade[hidden]{display:none!important}
+[data-site-app="smriti"] .kids-practicing .kids-session-bar{margin:4px 0 0;padding:8px 10px}
+[data-site-app="smriti"] .kids-practicing .education-language{margin:0 0 6px;padding:4px 8px}
+[data-site-app="smriti"] .kids-practicing .kids-progress{margin:4px 0 0;padding-top:4px}
+[data-site-app="smriti"] .kids-practicing .kids-grownups{margin-top:8px;padding:5px}
+[data-site-app="smriti"] .kids-practicing .kids-grownups:not([open]){background:transparent;border:0}
+
+/* Equal-width, touching histogram bins; each cell sets its column height. */
+[data-site-app="smriti"] .kids-hist-values{display:flex;align-items:center;flex-wrap:wrap;gap:5px;margin:5px 0 12px}
+[data-site-app="smriti"] .kids-hist-values strong{width:100%;font-size:.88rem}
+[data-site-app="smriti"] .kids-hist-values span{min-width:30px;text-align:center;padding:5px 7px;background:#e2f1f1;color:#24505b;border-radius:8px;font-weight:700}
+[data-site-app="smriti"] .kids-histogram{display:grid;grid-template-columns:27px minmax(0,1fr);max-width:390px;gap:3px;margin:0 auto}
+[data-site-app="smriti"] .kids-hist-axis{display:grid;grid-template-rows:repeat(5,36px);font-size:.85rem;text-align:right;align-items:center}
+[data-site-app="smriti"] .kids-hist-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+[data-site-app="smriti"] .kids-hist-column{min-width:0;text-align:center}
+[data-site-app="smriti"] .kids-hist-bar{display:grid;grid-template-rows:repeat(5,36px);border-bottom:2px solid #24505b}
+[data-site-app="smriti"] .kids-hist-cell{min-width:0;height:36px;border:1px solid #8faca9;border-radius:0;background:#f2f7f7;cursor:pointer;touch-action:manipulation}
+[data-site-app="smriti"] .kids-hist-cell[aria-pressed=true]{background:#78c7af;border-color:#397660}
+[data-site-app="smriti"] .kids-hist-cell:focus-visible{outline:3px solid #24505b;outline-offset:-4px}
+[data-site-app="smriti"] .kids-hist-range{display:block;font-size:.9rem;margin-top:5px}
+[data-site-app="smriti"] .kids-hist-count{display:block;color:#28664e;font-size:.85rem}
+[data-site-app="smriti"] .kids-hist-x-label{text-align:center;font-size:.8rem;margin:0}
+@media(pointer:coarse){[data-site-app="smriti"] .kids-hist-axis,[data-site-app="smriti"] .kids-hist-bar{grid-template-rows:repeat(5,44px)}[data-site-app="smriti"] .kids-hist-cell{height:44px}}
+[data-site-app="smriti"] .kids-hist-y-label{max-width:390px;margin:0 auto 1px;font-size:.8rem;text-align:left}
+[data-site-app="smriti"] .kids-wide-scene .kids-art{width:290px;height:136px;max-width:100%}
+/* Keep the active skill and closed progress disclosure on one compact line. */
+[data-site-app="smriti"] .kids-practicing .kids-session-bar{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 8px;padding:6px 10px;margin-bottom:6px}
+[data-site-app="smriti"] .kids-practicing .kids-session-skill{grid-column:1;grid-row:1}
+[data-site-app="smriti"] .kids-practicing .kids-session-status{grid-column:1/-1;grid-row:2;margin:0}
+[data-site-app="smriti"] .kids-practicing .kids-retry{grid-column:1/-1;grid-row:3}
+[data-site-app="smriti"] .kids-practicing .kids-progress{grid-column:2;grid-row:1;border:0;margin:0;padding:0}
+[data-site-app="smriti"] .kids-practicing .kids-progress summary{min-height:35px;padding:5px 0}
+[data-site-app="smriti"] .kids-practicing .kids-progress[open]{grid-column:1/-1;grid-row:4;border-top:1px solid var(--md-outline-variant)}
+[data-site-app="smriti"] .kids-practicing .kids-quick{margin-top:6px;padding:12px}
+[data-site-app="smriti"] .kids-hist-count{line-height:1.1}
+[data-site-app="smriti"] .kids-hist-values{gap:4px;margin-bottom:6px}

@@ -32,7 +32,17 @@
             "cl1-letters-m-n-p",
             "cl1-blend-read-small-words",
             "cl1-print-direction-words",
-            "cl1-write-picture-labels"
+            "cl1-write-picture-labels",
+            "cl1-letter-sounds-s-a-t",
+            "cl1-read-short-rhyming-poem",
+            "cl1-letter-forms-distinguish",
+            "cl1-read-repeated-sentence-pattern",
+            "cl1-read-rhyming-word-families",
+            "cl1-read-five-sentence-story",
+            "cl1-animal-corner-read-plan",
+            "cl1-letter-sounds-f-k-l",
+            "cl1-read-vowel-contrast-short-e-i",
+            "cl1-cumulative-picture-story-and-label"
           ],
           "bnLabel": "ভাষা ও পাঠ",
           "bnOutline": "বর্ণ ও ধ্বনি, দৈনন্দিন শব্দ, ছবি-গল্প, শ্রবণ ও কথন"
@@ -56,7 +66,17 @@
             "cl1-shape-corners",
             "cl1-ordinal-place",
             "cl1-count-pairs",
-            "cl1-tens-ones-to-99"
+            "cl1-tens-ones-to-99",
+            "cl1-measure-length-with-equal-blocks",
+            "cl1-make-small-rupee-amounts",
+            "cl1-compare-two-digit-tens-first",
+            "cl1-find-missing-part",
+            "cl1-add-tens-without-exchange",
+            "cl1-subtract-tens-no-exchange",
+            "cl1-animal-corner-count-compare-model",
+            "cl1-hop-ten-number-chart",
+            "cl1-count-groups-with-mark-record",
+            "cl1-cumulative-count-compare-missing-part"
           ],
           "bnLabel": "গণিত",
           "bnOutline": "গোনা, সংখ্যাক্রম, আকার, সহজ যোগ-বিয়োগ"
@@ -80,7 +100,14 @@
             "cl1-objects-materials",
             "cl1-sort-clean-waste",
             "cl1-feelings-calming-choices",
-            "cl1-cross-with-adult"
+            "cl1-cross-with-adult",
+            "cl1-water-choices-at-home",
+            "cl1-sun-and-shade-safety",
+            "cl1-notice-leaf-shapes",
+            "cl1-cover-cough-kindly",
+            "cl1-watch-animal-movement-pictures",
+            "cl1-notice-wind-by-moving-paper",
+            "cl1-animal-corner-needs-picture"
           ],
           "bnLabel": "আমাদের জগৎ",
           "bnOutline": "বাড়ি, পরিবার, গাছপালা, প্রাণী ও স্বাস্থ্যকর অভ্যাস"
@@ -103,7 +130,14 @@
             "cl1-nature-pattern-sketch",
             "cl1-lines-movement",
             "cl1-bookmark-reminder",
-            "cl1-gesture-story-sequence"
+            "cl1-gesture-story-sequence",
+            "cl1-soft-loud-voice-pattern",
+            "cl1-shapes-make-an-imaginary-place",
+            "cl1-draw-feeling-lines",
+            "cl1-draw-object-two-views",
+            "cl1-make-paper-fan",
+            "cl1-stand-up-place-card",
+            "cl1-animal-corner-build-display"
           ],
           "bnLabel": "সৃজনশীল কাজ",
           "bnOutline": "অঙ্কন, নকশা ও পর্যবেক্ষণ"
@@ -136,7 +170,17 @@
             "cl2-read-an-original-poem",
             "cl2-write-small-message",
             "cl2-build-spelling-with-vowels",
-            "cl2-write-picture-text-story"
+            "cl2-write-picture-text-story",
+            "cl2-read-story-plan-and-result",
+            "cl2-join-ideas-with-and-because",
+            "cl2-read-follow-draw-directions",
+            "cl2-use-specific-words-in-description",
+            "cl2-read-nonfiction-with-labels",
+            "cl2-read-feelings-with-clues",
+            "cl2-reuse-station-read-write-instruction",
+            "cl2-words-quantity-and-counting-forms",
+            "cl2-read-definition-example-short-text",
+            "cl2-cumulative-instructions-message"
           ],
           "bnLabel": "ভাষা ও পাঠ",
           "bnOutline": "ছোট বাক্য, সহজ গল্প, পরিচিত শব্দ ও কথন"
@@ -161,7 +205,17 @@
             "cl2-read-calendar",
             "cl2-near-doubles",
             "cl2-halves-quarters-fold",
-            "cl2-choose-add-or-subtract"
+            "cl2-choose-add-or-subtract",
+            "cl2-subtract-exchange-ten",
+            "cl2-fractions-of-equal-collections",
+            "cl2-estimate-compare-mass-grams-kg",
+            "cl2-clock-quarter-hours",
+            "cl2-compare-order-hundreds",
+            "cl2-make-one-hundred-complements",
+            "cl2-reuse-station-track-paper-counts",
+            "cl2-add-three-digit-parts-no-exchange",
+            "cl2-double-and-halve-two-digit",
+            "cl2-cumulative-money-and-equal-sharing"
           ],
           "bnLabel": "গণিত",
           "bnOutline": "স্থানীয় মান, যোগ, বিয়োগ, দৈর্ঘ্য ও সময়"
@@ -185,7 +239,14 @@
             "cl2-community-quiet-care",
             "cl2-homes-weather",
             "cl2-butterfly-life-stages",
-            "cl2-neighbourhood-care-observe"
+            "cl2-neighbourhood-care-observe",
+            "cl2-observe-weather-across-days",
+            "cl2-familiar-place-pretend-route",
+            "cl2-rolling-sliding-safe-observation",
+            "cl2-keep-food-clean-and-covered",
+            "cl2-compare-water-absorption-materials",
+            "cl2-sort-clean-waste-pictures",
+            "cl2-reuse-station-paper-material-care"
           ],
           "bnLabel": "আমাদের জগৎ",
           "bnOutline": "প্রতিবেশ, সজীব-জড়, জল ও খাদ্য"
@@ -208,7 +269,14 @@
             "cl2-foreground-background",
             "cl2-texture-through-rubbing",
             "cl2-picture-timetable",
-            "cl2-cooperative-rhythm-echo"
+            "cl2-cooperative-rhythm-echo",
+            "cl2-paper-puppet-short-scene",
+            "cl2-movement-pattern-with-choices",
+            "cl2-paper-fold-accordion-story",
+            "cl2-design-and-test-paper-maze",
+            "cl2-design-flap-reveal-card",
+            "cl2-fold-paper-pocket",
+            "cl2-reuse-station-build-test-tray-model"
           ],
           "bnLabel": "সৃজনশীল কাজ",
           "bnOutline": "পর্যবেক্ষণ, অঙ্কন ও হাতে-কলমে কাজ"
@@ -239,7 +307,17 @@
             "cl3-action-detail-adverbs",
             "cl3-commas-in-a-list",
             "cl3-read-story-find-clues",
-            "cl3-poem-pictures-meaning"
+            "cl3-poem-pictures-meaning",
+            "cl3-read-information-find-details",
+            "cl3-retell-events-with-time-clues",
+            "cl3-use-heading-and-keywords",
+            "cl3-distinguish-instruction-report",
+            "cl3-read-compare-two-explanations",
+            "cl3-build-paragraph-with-details",
+            "cl3-seed-display-compare-source-captions",
+            "cl3-build-meaning-with-word-beginnings",
+            "cl3-read-two-speakers-reasons",
+            "cl3-cumulative-evidence-caption-and-notice"
           ],
           "bnLabel": "ভাষা ও পাঠ",
           "bnOutline": "গল্প বুঝে পড়া, বানান, বাক্য গঠন ও মৌখিক প্রকাশ"
@@ -265,7 +343,17 @@
             "cl3-read-temperature-scale",
             "cl3-thousands-place-value",
             "cl3-regroup-three-digit",
-            "cl3-estimate-and-check-sum"
+            "cl3-estimate-and-check-sum",
+            "cl3-convert-length-and-compare",
+            "cl3-solve-two-step-word-problem",
+            "cl3-pictograph-key-multiple",
+            "cl3-divide-by-partitioning",
+            "cl3-area-count-unit-squares",
+            "cl3-estimate-product-with-nearby-tens",
+            "cl3-seed-display-compare-model-test-data",
+            "cl3-multiply-three-digit-by-one-digit",
+            "cl3-compare-perimeters-on-grid",
+            "cl3-cumulative-picture-key-and-multi-step"
           ],
           "bnLabel": "গণিত",
           "bnOutline": "গুণ, ভাগ, আকার, পরিমাপ ও টাকা-পয়সা"
@@ -289,7 +377,14 @@
             "cl3-air-occupies-space",
             "cl3-float-sink-observe",
             "cl3-magnetic-materials",
-            "cl3-community-work-roles"
+            "cl3-community-work-roles",
+            "cl3-how-work-reaches-our-homes",
+            "cl3-choose-message-method-and-privacy",
+            "cl3-flower-fruit-seed",
+            "cl3-share-chores-fairly",
+            "cl3-observe-dissolving-not-disappearing",
+            "cl3-natural-resources-and-responsible-use",
+            "cl3-seed-display-dispersal-model-evidence"
           ],
           "bnLabel": "পরিবেশ পরিচিতি",
           "bnOutline": "গাছপালা, প্রাণী, পরিবেশ, নিরাপত্তা ও সমাজ"
@@ -313,7 +408,14 @@
             "cl3-grid-map-location",
             "cl3-paper-corner-checker",
             "cl3-coordinate-safe-movement",
-            "cl3-local-art-alpana-pattern"
+            "cl3-local-art-alpana-pattern",
+            "cl3-compose-a-four-beat-pattern",
+            "cl3-explain-art-choice-and-feedback",
+            "cl3-flip-animation-sequence",
+            "cl3-create-repeating-tessellation",
+            "cl3-create-picture-identification-key",
+            "cl3-make-raised-line-route-model",
+            "cl3-seed-display-model-experiment-poster"
           ],
           "bnLabel": "সৃজনশীল কাজ",
           "bnOutline": "নকশা, হাতের কাজ ও সহজ অনুসন্ধান"
@@ -345,7 +447,17 @@
             "cl4-check-information-source",
             "cl4-cause-and-sequence",
             "cl4-read-information-passage",
-            "cl4-two-connected-paragraphs"
+            "cl4-two-connected-paragraphs",
+            "cl4-compare-poem-and-information",
+            "cl4-write-revise-dialogue-scene",
+            "cl4-read-character-change-evidence",
+            "cl4-write-purposeful-letter",
+            "cl4-read-longer-article-explain-evidence",
+            "cl4-read-poetry-simile-and-image",
+            "cl4-garden-plan-read-compare-proposals",
+            "cl4-compare-firsthand-and-secondhand",
+            "cl4-revise-reference-and-time-consistency",
+            "cl4-cumulative-compare-claims-and-revise"
           ],
           "bnLabel": "ভাষা ও পাঠ",
           "bnOutline": "বড় অনুচ্ছেদ পাঠ, সারাংশ, শব্দভাণ্ডার ও লেখার দক্ষতা"
@@ -371,7 +483,17 @@
             "cl4-plan-elapsed-time",
             "cl4-indian-place-value-lakh",
             "cl4-large-number-add-sub",
-            "cl4-add-unlike-fraction-strips"
+            "cl4-add-unlike-fraction-strips",
+            "cl4-divide-and-interpret-remainder",
+            "cl4-cube-faces-edges-vertices",
+            "cl4-add-subtract-decimal-money",
+            "cl4-subtract-unlike-fractions",
+            "cl4-connect-fractions-decimal-grid",
+            "cl4-divide-by-two-digit-group-size",
+            "cl4-garden-plan-allocate-area-path",
+            "cl4-fraction-of-quantity-multi-step",
+            "cl4-mean-as-equal-share",
+            "cl4-cumulative-fraction-area-and-budget"
           ],
           "bnLabel": "গণিত",
           "bnOutline": "বহু অঙ্কের হিসাব, ভগ্নাংশ, সময় ও পরিমাপ"
@@ -394,7 +516,14 @@
             "cl4-friction-surfaces",
             "cl4-push-pull-motion",
             "cl4-earth-rotation-daynight",
-            "cl4-community-civic-care"
+            "cl4-community-civic-care",
+            "cl4-local-history-evidence-model",
+            "cl4-plan-balanced-safe-day",
+            "cl4-evaporation-damp-paper",
+            "cl4-water-runoff-surface-model",
+            "cl4-reflection-rough-smooth-surfaces",
+            "cl4-energy-forms-everyday-devices",
+            "cl4-garden-plan-evaluate-plant-needs"
           ],
           "bnLabel": "পরিবেশ পরিচিতি",
           "bnOutline": "খাদ্য, জল, যাতায়াত, আবাস ও স্থানীয় পরিবেশ"
@@ -418,7 +547,14 @@
             "cl4-accessible-matching-game",
             "cl4-line-chart-time",
             "cl4-accessible-coop-movement-challenge",
-            "cl4-integrated-learning-exhibition"
+            "cl4-integrated-learning-exhibition",
+            "cl4-create-a-cooperative-mini-play",
+            "cl4-create-respectful-geometric-decoration",
+            "cl4-observation-diagram-labels",
+            "cl4-build-evidence-timeline-display",
+            "cl4-design-step-by-step-diagram",
+            "cl4-plan-anonymous-preference-survey",
+            "cl4-garden-plan-design-revise-model"
           ],
           "bnLabel": "সৃজনশীল কাজ",
           "bnOutline": "প্রকল্প, মানচিত্র, চিত্র ও সৃজনশীল প্রকাশ"

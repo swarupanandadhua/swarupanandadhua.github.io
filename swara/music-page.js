@@ -4,7 +4,7 @@
   const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
   const safeLink=(url,label)=>{
     let u;try{u=new URL(url)}catch{return null}
-    if(u.protocol!=='https:'||!['www.youtube.com','open.spotify.com','music.apple.com'].includes(u.hostname))return null;
+    if(u.protocol!=='https:'||u.hostname!=='www.youtube.com')return null;
     const a=node('a',label,'swara-link');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';return a;
   };
   const norm=s=>String(s||'').normalize('NFKC').toLocaleLowerCase().trim();
@@ -47,8 +47,11 @@
     const item=node('article',null,'swara-song'),icon=node('div','♫','swara-note-icon');icon.setAttribute('aria-hidden','true');
     const info=node('div',null,'swara-song-info');info.append(node('h3',x.nativeTitle||x.title),node('p',x.artistNames.join(' · '),'swara-artists'),node('p',x.album+' · '+x.year+' · '+languageName(x.language),'swara-meta'));if(x.nativeTitle&&x.nativeTitle!==x.title)info.append(node('p',x.title,'swara-meta'));
     const actions=node('div',null,'swara-actions');
-    for(const [url,label] of [[x.links.youtube||x.links.youtubeSearch,x.links.youtube?'YouTube':'YouTube search'],[x.links.spotify||x.links.spotifySearch,x.links.spotify?'Spotify':'Spotify search'],[x.links.appleMusic,'Apple Music']]){const a=safeLink(url,label);if(a){a.setAttribute('aria-label',label+' for '+x.title);actions.append(a)}}
+    for(const [url,label] of [[x.links.youtube||x.links.youtubeSearch,x.links.youtube?'YouTube':'YouTube search']]){const a=safeLink(url,label);if(a){a.setAttribute('aria-label',label+' for '+x.title);actions.append(a)}}
     item.append(icon,info,actions);
+    if(x.kind==='original'&&x.id==='swarupananda-ushasi-jagrati-2026'){
+      const lyrics=node('a','Lyrics','swara-link');lyrics.href='#lyrics-ushasi-jagarti';lyrics.addEventListener('click',()=>{const target=$('lyrics-ushasi-jagarti');if(target)target.open=true});actions.append(lyrics);
+    }
     const url=mediaURL(x.audio);
     if(url){
       const player=node('audio',null,'swara-audio');player.controls=true;player.preload='none';player.hidden=true;
@@ -58,7 +61,7 @@
       const fail=()=>{feedback.textContent='Could not stream this recording. Check your internet connection and try again.';play.disabled=false;play.hidden=false;play.textContent='Retry playback';player.pause();player.removeAttribute('src');player.load();player.hidden=true;};
       player.addEventListener('play',()=>document.querySelectorAll('.swara-audio').forEach(a=>{if(a!==player)a.pause()}));
       player.addEventListener('error',()=>{if(player.hasAttribute('src'))fail()});
-      player.addEventListener('playing',()=>{feedback.textContent='Streaming online';play.hidden=true});
+      player.addEventListener('playing',()=>{feedback.textContent='';play.hidden=true});
       play.addEventListener('click',async()=>{
         play.disabled=true;play.hidden=false;
         feedback.textContent='Connecting to online recording…';
@@ -70,7 +73,6 @@
       });
       actions.append(play);
       if(!streamOnly){const download=node('a','Download MP3','swara-link');download.href=url;download.download=x.title+'.mp3';actions.append(download);}
-      feedback.textContent='Internet required for playback.';
       item.append(player,feedback);
     }
     return item;
@@ -119,7 +121,7 @@
     const byId=new Map(data.songs.map(s=>[s.id,s]));
     const marks={subhamita:'শু',shreya:'শ্রে',srikanta:'শ্রী'};
     const tracks=id=>data.songs.filter(s=>s.language==='bn'&&s.artists.includes(id)).length;
-    const search=(q,id)=>'https://open.spotify.com/search/'+encodeURIComponent(q+' '+artistMap.get(id).name);
+    const search=(q,id)=>'https://www.youtube.com/results?search_query='+encodeURIComponent(q+' '+artistMap.get(id).name);
     function songLine(f,row){
       const line=node('li',null,'swara-feature-line'),song=byId.get(row.trackId);
       const label=node('span',row.title,'swara-feature-name');line.append(label);
@@ -128,7 +130,7 @@
         const button=node('button','গান দেখুন','swara-mini');button.type='button';button.addEventListener('click',()=>browse(f.artistId,row.title));line.append(button);
       }else{
         label.append(node('small','রেকর্ডিং যাচাই করা হয়নি'));
-        const link=safeLink(row.searchUrl||search(row.title,f.artistId),'খুঁজুন ↗');if(link)line.append(link);
+        const link=safeLink(row.searchUrl,'খুঁজুন ↗')||safeLink(search(row.title,f.artistId),'খুঁজুন ↗');if(link)line.append(link);
       }
       return line;
     }
@@ -141,7 +143,7 @@
       if(row.trackIds.length){
         const button=node('button','অ্যালবাম','swara-mini');button.type='button';button.addEventListener('click',()=>browse(f.artistId,row.title));li.append(button);
       }else{
-        const link=safeLink(row.sourceUrl||row.searchUrl,'অ্যালবাম ↗')||safeLink(search(row.title,f.artistId),'খুঁজুন ↗');if(link)li.append(link)
+        const link=safeLink(row.sourceUrl,'অ্যালবাম ↗')||safeLink(row.searchUrl,'খুঁজুন ↗')||safeLink(search(row.title,f.artistId),'খুঁজুন ↗');if(link)li.append(link)
       }
       return li;
     }
@@ -179,6 +181,58 @@
     }
     select(entries[0])
   }
+  async function renderLyrics(){
+    const host=$('lyrics-list'), toggle=$('lyrics-meaning-toggle');
+    try{
+      const res=await fetch('lyrics.json');if(!res.ok)throw Error(res.status);
+      const catalogue=await res.json();if(!Array.isArray(catalogue.songs))throw Error('Invalid lyrics catalogue');
+      const fragment=document.createDocumentFragment();
+      for(const song of catalogue.songs){
+        const card=node('details',null,'swara-lyric-card');card.id='lyrics-'+song.id;
+        const summary=node('summary',null,'swara-playlist-summary'),name=node('span',null,'swara-lyric-name');
+        const title=node('strong',song.title);title.lang='sa';
+        name.append(title);
+        if(song.subtitle){const subtitle=node('small',song.subtitle);subtitle.lang='bn';name.append(subtitle)}
+        summary.append(name);card.append(summary);
+        const body=node('div',null,'swara-lyric-body');
+        if(song.trackId){
+          const listen=node('a','Listen','swara-link');listen.href='#originals';body.append(listen);
+        }else if(song.kind==='Rigvedic-inspired original lyrics'){
+          body.append(node('p','Rigvedic-inspired new lyrics, not a traditional hymn.','swara-meta'));
+        }
+        for(const verse of song.verses){
+          const section=node('section',null,'swara-lyric-verse');
+          const label=node('h3',verse.label,'swara-meta');
+          section.append(label);
+          const hasMeaning=typeof verse.bn==='string'&&verse.bn.trim().length>0;
+          const lines=verse.text.split('\n'), meanings=hasMeaning?verse.bn.split('\n'):[];
+          if(hasMeaning&&song.meaningLayout==='line'&&lines.length===meanings.length){
+            for(const [i,text] of lines.entries()){
+              const pair=node('div',null,'swara-lyric-pair');
+              const lyrics=node('p',text,'swara-lyric-text');lyrics.lang='sa';
+              const meaning=node('p',meanings[i],'swara-lyric-meaning');meaning.lang='bn';meaning.hidden=true;
+              pair.append(lyrics,meaning);section.append(pair);
+            }
+          }else{
+            const lyrics=node('p',verse.text,'swara-lyric-text');lyrics.lang='sa';
+            section.append(lyrics);
+            if(hasMeaning){const meaning=node('p',verse.bn,'swara-lyric-meaning');meaning.lang='bn';meaning.hidden=true;section.append(meaning)}
+          }
+          body.append(section);
+        }
+        card.append(body);fragment.append(card);
+      }
+      host.replaceChildren(fragment);
+      toggle.disabled=false;
+      toggle.addEventListener('click',()=>{
+        const on=toggle.getAttribute('aria-pressed')!=='true';toggle.setAttribute('aria-pressed',String(on));
+        host.querySelectorAll('.swara-lyric-meaning').forEach(p=>p.hidden=!on);
+      });
+      const openHash=()=>{const name=location.hash.slice(1);if(!name.startsWith('lyrics-'))return;const card=$(name);if(card instanceof HTMLDetailsElement){card.open=true;card.scrollIntoView({block:'start'})}};
+      window.addEventListener('hashchange',openHash);openHash();
+    }catch(e){host.replaceChildren(node('p','Lyrics could not be loaded.','swara-meta'));console.warn(e)}
+  }
+  renderLyrics();
   (async()=>{
     try{
       const res=await fetch('music.json');if(!res.ok)throw Error(res.status);data=await res.json();

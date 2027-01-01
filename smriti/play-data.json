@@ -1411,6 +1411,632 @@
           "cols": 4
         }
       ]
+    },
+    {
+      "id": "number-bond-board",
+      "grade": 1,
+      "kind": "numberbond",
+      "icon": "blocks",
+      "title": {
+        "en": "Find the missing part",
+        "bn": "বাকি অংশ খুঁজে নাও"
+      },
+      "skill": {
+        "en": "Complete a number bond",
+        "bn": "মোটের অজানা অংশ পূরণ"
+      },
+      "instruction": {
+        "en": "The first part is already in the frame. Add or remove counters to fill just the empty squares.",
+        "bn": "প্রথম অংশ ঘরে রাখা আছে। শুধু খালি ঘর ভরতে গুটি যোগ বা সরাও।"
+      },
+      "hint": {
+        "en": "Count the empty squares; the two parts must make the whole.",
+        "bn": "খালি ঘর গোনো; দুই অংশে মোট হবে।"
+      },
+      "success": {
+        "en": "Both parts fill the whole exactly!",
+        "bn": "দুই অংশে পুরো ঘর ঠিক ভরেছে!"
+      },
+      "home": {
+        "en": "Draw eight boxes, shade three, then shade the rest in a different colour.",
+        "bn": "আটটি ঘর এঁকে তিনটি রং করো, বাকি ঘর অন্য রঙে ভরো।"
+      },
+      "rounds": [
+        {
+          "whole": 10,
+          "fixed": 6
+        },
+        {
+          "whole": 8,
+          "fixed": 3
+        }
+      ]
+    },
+    {
+      "id": "word-workshop",
+      "grade": 1,
+      "kind": "wordbuild",
+      "icon": "book",
+      "title": {
+        "en": "Build a picture word",
+        "bn": "ছবির শব্দ বানাও"
+      },
+      "skill": {
+        "en": "Join written word parts",
+        "bn": "লেখা শব্দের অংশ জোড়া"
+      },
+      "instruction": {
+        "en": "Look at the picture. Choose a beginning and an ending, then read the whole word.",
+        "bn": "ছবি দেখো। শুরুর অংশ ও শেষের অংশ বেছে পুরো শব্দ পড়ো।"
+      },
+      "hint": {
+        "en": "Look at the picture again and compare the joined letters with a familiar word.",
+        "bn": "আবার ছবি দেখো ও মিলিত অক্ষর পরিচিত শব্দের সঙ্গে মেলাও।"
+      },
+      "success": {
+        "en": "You joined both parts to make the pictured word!",
+        "bn": "দুই অংশ জুড়ে ছবির শব্দ বানিয়েছ!"
+      },
+      "home": {
+        "en": "With an adult, copy a familiar short word, draw a line between two written parts and read it.",
+        "bn": "বড়দের সঙ্গে পরিচিত ছোট শব্দ লেখো, দুটি লেখা অংশের মাঝে দাগ দিয়ে পড়ো।"
+      },
+      "rounds": [
+        {
+          "icon": "cup",
+          "starts": [
+            {
+              "en": "s",
+              "bn": "ফু"
+            },
+            {
+              "en": "c",
+              "bn": "কা"
+            },
+            {
+              "en": "b",
+              "bn": "বো"
+            }
+          ],
+          "ends": [
+            {
+              "en": "un",
+              "bn": "ই"
+            },
+            {
+              "en": "ook",
+              "bn": "ল"
+            },
+            {
+              "en": "up",
+              "bn": "প"
+            }
+          ],
+          "answer": [
+            1,
+            2
+          ]
+        },
+        {
+          "icon": "flower",
+          "starts": [
+            {
+              "en": "fl",
+              "bn": "ফু"
+            },
+            {
+              "en": "b",
+              "bn": "বো"
+            },
+            {
+              "en": "c",
+              "bn": "কা"
+            }
+          ],
+          "ends": [
+            {
+              "en": "up",
+              "bn": "প"
+            },
+            {
+              "en": "ower",
+              "bn": "ল"
+            },
+            {
+              "en": "ook",
+              "bn": "ই"
+            }
+          ],
+          "answer": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fair-share-baskets",
+      "grade": 2,
+      "kind": "share",
+      "icon": "fruit",
+      "title": {
+        "en": "Share fruit equally",
+        "bn": "সমান ভাগে ফল দাও"
+      },
+      "skill": {
+        "en": "Distribute a total into equal groups",
+        "bn": "মোটকে সমান দলে ভাগ"
+      },
+      "instruction": {
+        "en": "Move one fruit at a time into any basket. Use every fruit and give each basket the same number.",
+        "bn": "একটি করে ফল যেকোনো ঝুড়িতে দাও। সব ফল ব্যবহার করে প্রতিটি ঝুড়িতে সমান সংখ্যা রাখো।"
+      },
+      "hint": {
+        "en": "Count the fruit remaining and compare the totals in all baskets. Undo the last move if needed.",
+        "bn": "বাকি ফল গুনে ঝুড়ির সংখ্যা তুলনা করো। দরকারে শেষ কাজ ফিরিয়ে নাও।"
+      },
+      "success": {
+        "en": "Every fruit is shared, and all baskets have an equal share.",
+        "bn": "সব ফল ভাগ হয়েছে, সব ঝুড়িতে সমান ভাগ।"
+      },
+      "home": {
+        "en": "Draw twelve dots and divide them between three drawn circles equally.",
+        "bn": "বারোটি বিন্দু এঁকে তিনটি আঁকা বৃত্তে সমান ভাগ করো।"
+      },
+      "rounds": [
+        {
+          "total": 12,
+          "groups": 3
+        },
+        {
+          "total": 10,
+          "groups": 2
+        }
+      ]
+    },
+    {
+      "id": "instruction-picture-grid",
+      "grade": 2,
+      "kind": "pictureplan",
+      "icon": "pencil",
+      "title": {
+        "en": "Follow the picture plan",
+        "bn": "নির্দেশ মতো ছবি সাজাও"
+      },
+      "skill": {
+        "en": "Read and apply position words",
+        "bn": "অবস্থানের শব্দ পড়ে কাজে লাগানো"
+      },
+      "instruction": {
+        "en": "Choose a picture, then choose a square on the grid. Move pictures again to change your plan.",
+        "bn": "ছবি বেছে ছকের ঘর বেছে নাও। পরিকল্পনা বদলাতে আবার ছবি সরাও।"
+      },
+      "hint": {
+        "en": "Read each instruction separately; compare centre, above, below, left and right.",
+        "bn": "প্রতিটি নির্দেশ আলাদা করে পড়ো; মাঝ, উপর, নিচ, বাঁ ও ডান মেলাও।"
+      },
+      "success": {
+        "en": "Your picture plan follows all the position instructions.",
+        "bn": "তোমার ছবি সব অবস্থানের নির্দেশ মেনেছে।"
+      },
+      "home": {
+        "en": "Draw a three-by-three grid, place three paper pictures and give a partner position instructions.",
+        "bn": "তিন-সারি তিন-স্তম্ভ ছক আঁকো, তিনটি কাগজের ছবি রাখো এবং সঙ্গীকে অবস্থানের নির্দেশ দাও।"
+      },
+      "rounds": [
+        {
+          "clue": {
+            "en": "Book in the centre. Cup directly above it. Leaf directly below it.",
+            "bn": "মাঝের ঘরে বই। তার ঠিক উপরে কাপ। ঠিক নিচে পাতা।"
+          },
+          "items": [
+            {
+              "icon": "book",
+              "cell": 4
+            },
+            {
+              "icon": "cup",
+              "cell": 1
+            },
+            {
+              "icon": "leaf",
+              "cell": 7
+            }
+          ]
+        },
+        {
+          "clue": {
+            "en": "Star at top left. Circle directly right of the star. Square directly below the star.",
+            "bn": "উপরের বাঁ কোণে তারা। তারার ঠিক ডানে বৃত্ত। তারার ঠিক নিচে বর্গ।"
+          },
+          "items": [
+            {
+              "icon": "star",
+              "cell": 0
+            },
+            {
+              "icon": "circle",
+              "cell": 1
+            },
+            {
+              "icon": "square",
+              "cell": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "absorption-model-test",
+      "grade": 3,
+      "kind": "absorb",
+      "icon": "paper",
+      "title": {
+        "en": "Compare material tests",
+        "bn": "উপাদানের পরীক্ষা তুলনা করো"
+      },
+      "skill": {
+        "en": "Use equal conditions and compare model data",
+        "bn": "সমান অবস্থা ও মডেলের তথ্য তুলনা"
+      },
+      "instruction": {
+        "en": "This is an imaginary model, not a real measurement. Set the requested number of drops, test all three materials, then choose the one that meets the goal.",
+        "bn": "এটি কাল্পনিক মডেল, আসল পরিমাপ নয়। চাওয়া ফোঁটার সংখ্যা বসিয়ে তিনটি উপাদান পরীক্ষা করো, তারপর লক্ষ্য অনুযায়ী বাছো।"
+      },
+      "hint": {
+        "en": "All recorded tests must use the same requested drops. Compare the recorded absorbed amounts; repeat any test made with a different amount.",
+        "bn": "সব নথিভুক্ত পরীক্ষায় চাওয়া একই ফোঁটা লাগবে। শোষিত ফোঁটার সংখ্যা তুলনা করো; ভুল পরিমাণে করা পরীক্ষা আবার করো।"
+      },
+      "success": {
+        "en": "You compared all materials under equal model conditions and used the evidence.",
+        "bn": "সমান মডেল অবস্থায় সব উপাদান তুলনা করে প্রমাণ কাজে লাগিয়েছ।"
+      },
+      "home": {
+        "en": "Ask a grown-up to compare tiny equal water drops on two familiar surfaces away from sockets; record what you see rather than assuming the model is exact.",
+        "bn": "বড়দের সঙ্গে সকেট থেকে দূরে পরিচিত দুই পৃষ্ঠে সমান ছোট জলের ফোঁটা তুলনা করো; মডেল হুবহু সত্য ধরে না নিয়ে যা দেখো লেখো।"
+      },
+      "rounds": [
+        {
+          "drops": 4,
+          "goal": "most",
+          "items": [
+            {
+              "name": {
+                "en": "Paper towel",
+                "bn": "জলশোষক কাগজ"
+              },
+              "rate": 1
+            },
+            {
+              "name": {
+                "en": "Smooth tray",
+                "bn": "মসৃণ থালা"
+              },
+              "rate": 0
+            },
+            {
+              "name": {
+                "en": "Thick paper",
+                "bn": "মোটা কাগজ"
+              },
+              "rate": 0.5
+            }
+          ]
+        },
+        {
+          "drops": 6,
+          "goal": "least",
+          "items": [
+            {
+              "name": {
+                "en": "Cloth sample",
+                "bn": "কাপড়ের নমুনা"
+              },
+              "rate": 1
+            },
+            {
+              "name": {
+                "en": "Cardboard",
+                "bn": "কার্ডবোর্ড"
+              },
+              "rate": 0.5
+            },
+            {
+              "name": {
+                "en": "Waterproof sheet",
+                "bn": "জল আটকানো পাত"
+              },
+              "rate": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pictograph-key-counter",
+      "grade": 3,
+      "kind": "scalegraph",
+      "icon": "chart",
+      "title": {
+        "en": "Decode the picture key",
+        "bn": "চিত্রলেখের সূচক বোঝো"
+      },
+      "skill": {
+        "en": "Multiply symbol counts by a key",
+        "bn": "ছবির সংখ্যাকে সূচক দিয়ে গুণ"
+      },
+      "instruction": {
+        "en": "Read what one picture stands for. Add or remove number counters to record the total represented in each row.",
+        "bn": "একটি ছবি কী বোঝায় পড়ো। প্রতিটি সারির মোট সংখ্যা বসাতে গুটি যোগ বা সরাও।"
+      },
+      "hint": {
+        "en": "Multiply the number of pictures by the key value, not just count the pictures.",
+        "bn": "শুধু ছবি গুনবে না; ছবির সংখ্যাকে সূচকের মান দিয়ে গুণ করো।"
+      },
+      "success": {
+        "en": "Both recorded totals match the picture key.",
+        "bn": "দুটি মোটই চিত্রলেখের সূচকের সঙ্গে মিলে গেছে।"
+      },
+      "home": {
+        "en": "Make two rows of circles on paper; let each circle mean two objects. Calculate the totals.",
+        "bn": "কাগজে দুই সারি বৃত্ত এঁকে প্রতিটি বৃত্তকে দুটি বস্তু ধরো। মোট হিসাব করো।"
+      },
+      "rounds": [
+        {
+          "key": 2,
+          "rows": [
+            {
+              "icon": "book",
+              "count": 4
+            },
+            {
+              "icon": "leaf",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "key": 3,
+          "rows": [
+            {
+              "icon": "fruit",
+              "count": 3
+            },
+            {
+              "icon": "flower",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hundred-grid-decimals",
+      "grade": 4,
+      "kind": "decimalgrid",
+      "icon": "fraction",
+      "title": {
+        "en": "Build a hundred-grid decimal",
+        "bn": "শতক-ছকে দশমিক তৈরি"
+      },
+      "skill": {
+        "en": "Connect tenths, hundredths and decimals",
+        "bn": "দশমাংশ, শতকাংশ ও দশমিকের যোগসূত্র"
+      },
+      "instruction": {
+        "en": "Shade full rows of ten and separate cells to make the requested fraction of a hundred. Read the decimal shown.",
+        "bn": "চাওয়া ১০০ ভাগের ভগ্নাংশ বানাতে দশের পুরো সারি ও আলাদা ঘরে রং করো। দেখানো দশমিক পড়ো।"
+      },
+      "hint": {
+        "en": "One full row means ten hundredths; one separate cell means one hundredth.",
+        "bn": "একটি পুরো সারি দশ শতকাংশ; একটি আলাদা ঘর এক শতকাংশ।"
+      },
+      "success": {
+        "en": "The shaded cells and decimal represent the requested fraction.",
+        "bn": "রঙিন ঘর ও দশমিক চাওয়া ভগ্নাংশ বোঝায়।"
+      },
+      "home": {
+        "en": "On graph paper shade 42 out of 100 squares and write the equivalent decimal.",
+        "bn": "ছককাটা কাগজে ১০০টির ৪২টি ঘরে রং করে সমান দশমিক লেখো।"
+      },
+      "rounds": [
+        {
+          "hundredths": 37
+        },
+        {
+          "hundredths": 60
+        }
+      ]
+    },
+    {
+      "id": "plan-with-a-budget",
+      "grade": 4,
+      "kind": "budget",
+      "icon": "coin",
+      "title": {
+        "en": "Plan a pretend purchase",
+        "bn": "কল্পিত কেনাকাটা পরিকল্পনা"
+      },
+      "skill": {
+        "en": "Meet conditions within a fixed budget",
+        "bn": "নির্দিষ্ট বাজেটে শর্ত মেনে চলা"
+      },
+      "instruction": {
+        "en": "Select different items. Your plan must include every required group, choose the requested number of items, and stay within the budget. There can be several correct plans.",
+        "bn": "ভিন্ন জিনিস বেছে নাও। পরিকল্পনায় সব চাওয়া দল, চাওয়া সংখ্যক জিনিস এবং বাজেটের মধ্যে দাম রাখতে হবে। একাধিক সঠিক পরিকল্পনা হতে পারে।"
+      },
+      "hint": {
+        "en": "Check the selected count, required groups and remaining money. Remove an expensive item if needed.",
+        "bn": "বাছা সংখ্যা, চাওয়া দল ও বাকি টাকা দেখো। দরকারে দামি জিনিস সরাও।"
+      },
+      "success": {
+        "en": "Your purchase plan meets every condition and stays within the limit!",
+        "bn": "কেনাকাটার পরিকল্পনা সব শর্ত ও বাজেট মেনেছে!"
+      },
+      "home": {
+        "en": "Draft a pretend list of four classroom supplies, assign imaginary prices and plan a purchase within an imaginary budget.",
+        "bn": "চারটি কাল্পনিক শ্রেণিসামগ্রীর তালিকা, কল্পিত দাম ও বাজেট দিয়ে কেনার পরিকল্পনা করো।"
+      },
+      "rounds": [
+        {
+          "budget": 20,
+          "count": 3,
+          "required": [
+            "reading",
+            "writing"
+          ],
+          "goal": {
+            "en": "Choose 3 items, including at least one reading item and one writing item.",
+            "bn": "৩টি জিনিস বাছো; অন্তত ১টি পড়ার ও ১টি লেখার।"
+          },
+          "items": [
+            {
+              "icon": "book",
+              "name": {
+                "en": "Story card set",
+                "bn": "গল্পের কার্ড"
+              },
+              "type": "reading",
+              "group": {
+                "en": "Reading",
+                "bn": "পড়া"
+              },
+              "price": 9
+            },
+            {
+              "icon": "book",
+              "name": {
+                "en": "Mini picture booklet",
+                "bn": "ছোট ছবির বই"
+              },
+              "type": "reading",
+              "group": {
+                "en": "Reading",
+                "bn": "পড়া"
+              },
+              "price": 7
+            },
+            {
+              "icon": "pencil",
+              "name": {
+                "en": "Pencil",
+                "bn": "পেন্সিল"
+              },
+              "type": "writing",
+              "group": {
+                "en": "Writing",
+                "bn": "লেখা"
+              },
+              "price": 4
+            },
+            {
+              "icon": "paper",
+              "name": {
+                "en": "Writing paper",
+                "bn": "লেখার কাগজ"
+              },
+              "type": "writing",
+              "group": {
+                "en": "Writing",
+                "bn": "লেখা"
+              },
+              "price": 5
+            },
+            {
+              "icon": "star",
+              "name": {
+                "en": "Decorative card",
+                "bn": "সাজানোর কার্ড"
+              },
+              "type": "extra",
+              "group": {
+                "en": "Extra",
+                "bn": "অতিরিক্ত"
+              },
+              "price": 8
+            }
+          ]
+        },
+        {
+          "budget": 30,
+          "count": 3,
+          "required": [
+            "drawing",
+            "measuring"
+          ],
+          "goal": {
+            "en": "Choose 3 items including at least one drawing item and one measuring item.",
+            "bn": "৩টি জিনিস বাছো; অন্তত ১টি আঁকার ও ১টি মাপার।"
+          },
+          "items": [
+            {
+              "icon": "pencil",
+              "name": {
+                "en": "Coloured pencils",
+                "bn": "রঙিন পেন্সিল"
+              },
+              "price": 14,
+              "type": "drawing",
+              "group": {
+                "en": "Drawing",
+                "bn": "আঁকা"
+              }
+            },
+            {
+              "icon": "paper",
+              "name": {
+                "en": "Drawing paper",
+                "bn": "আঁকার কাগজ"
+              },
+              "price": 8,
+              "type": "drawing",
+              "group": {
+                "en": "Drawing",
+                "bn": "আঁকা"
+              }
+            },
+            {
+              "icon": "ruler",
+              "name": {
+                "en": "Ruler",
+                "bn": "স্কেল"
+              },
+              "price": 10,
+              "type": "measuring",
+              "group": {
+                "en": "Measuring",
+                "bn": "মাপা"
+              }
+            },
+            {
+              "icon": "ruler",
+              "name": {
+                "en": "Paper measuring strip",
+                "bn": "কাগজের মাপফালি"
+              },
+              "price": 4,
+              "type": "measuring",
+              "group": {
+                "en": "Measuring",
+                "bn": "মাপা"
+              }
+            },
+            {
+              "icon": "book",
+              "name": {
+                "en": "Mini notebook",
+                "bn": "ছোট খাতা"
+              },
+              "price": 11,
+              "type": "extra",
+              "group": {
+                "en": "Extra",
+                "bn": "অতিরিক্ত"
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

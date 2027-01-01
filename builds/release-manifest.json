@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "date": "2027-01-01",
-  "version": "1.7",
-  "versionCode": 8,
+  "version": "1.8",
+  "versionCode": 9,
   "apps": [
     {
       "name": "Prajna",
@@ -12,13 +12,13 @@
           "platform": "Android",
           "filename": "Prajna.apk",
           "bytes": 23918669,
-          "sha256": "308b276c38a75e201739d0c85c72e878fa8d80cdb133ced7ec8a173a86272f6e"
+          "sha256": "2d2c9e9424dbe646ffe40d72d382493c509c3ac8a586b19bcf9066e9ff282c53"
         },
         {
           "platform": "macOS",
           "filename": "Prajna.dmg",
-          "bytes": 29481942,
-          "sha256": "ae26706e8ff75c36a5043249da96d8c12b2133d3955dc394caa999e2c3db26e5"
+          "bytes": 29481954,
+          "sha256": "95e47a8e79b4cbd97ff2405233007886930720b25912eb3f2994cefa04d22cdb"
         }
       ]
     },
@@ -29,14 +29,14 @@
         {
           "platform": "Android",
           "filename": "Swara.apk",
-          "bytes": 178363,
-          "sha256": "3a30316399a44783a2e836193692e07a9e0be3ecc4915339128ed58e1d53515b"
+          "bytes": 186625,
+          "sha256": "0965c4c8c150bf86dc95e37f2d96c942a0f7069a516ad8fa36874e992274bbdf"
         },
         {
           "platform": "macOS",
           "filename": "Swara.dmg",
-          "bytes": 6041011,
-          "sha256": "769470583a3bb56804b28633f47a805b1aa6137d4e6ccd6fe573f5873f7d4d6c"
+          "bytes": 6050382,
+          "sha256": "de9d382d7304bb28aba4c6a92eb0556f34f8bc9cdf3866d95078ca056ee1f7ab"
         }
       ]
     },
@@ -47,14 +47,14 @@
         {
           "platform": "Android",
           "filename": "Akshara.apk",
-          "bytes": 87859904,
-          "sha256": "298494a4d00519d08493524b0d0e8bf8155d645036d1702d4fab85c87585fab8"
+          "bytes": 88729442,
+          "sha256": "348bff2b92d352f54942ff50746903b66e283be7f582c9b1897aa632c569ae6e"
         },
         {
           "platform": "macOS",
           "filename": "Akshara.dmg",
-          "bytes": 87031739,
-          "sha256": "48900e431953aae23addbe3683b044b254d38d3d68a769a3cccefa15047534b6"
+          "bytes": 87832893,
+          "sha256": "87717fb49f06f8245ee11147024160618f8846979fd15ba2a9d4bf586e19b7eb"
         }
       ]
     }

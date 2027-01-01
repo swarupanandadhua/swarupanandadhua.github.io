@@ -12,15 +12,19 @@
 <div data-site-header></div>
 <main id="music">
 <header class="swara-hero"><p class="swara-kicker">स्वर · সুর</p><h1>Swara</h1><p>Discover Bengali and Hindi songs and original Sanskrit compositions. Stream original recordings online here, or listen to catalogue tracks on your preferred music service.</p><div class="swara-stats"><strong id="song-stat">— songs</strong><span id="artist-stat">— artists</span><span>বাংলা · हिन्दी · संस्कृतम्</span></div></header>
-<section class="swara-playlists" id="originals" aria-labelledby="originals-title" hidden><div class="swara-feature-heading"><div><p class="swara-kicker">स्वरचितगीतम्</p><h2 id="originals-title">Original compositions</h2></div></div><div id="original-list"></div></section>
+<section class="swara-playlists" id="originals" aria-labelledby="originals-title" hidden><div class="swara-feature-heading"><div><h2 id="originals-title">Original compositions</h2></div></div><div id="original-list"></div></section>
+<section class="swara-lyrics" id="lyrics" aria-labelledby="lyrics-title">
+<div class="swara-feature-heading"><h2 id="lyrics-title">Song lyrics</h2><button id="lyrics-meaning-toggle" class="swara-outline" type="button" aria-pressed="false" disabled>বাংলা অর্থ</button></div>
+<div id="lyrics-list"></div>
+</section>
 <section class="swara-featured" id="featured" aria-labelledby="featured-title">
-<div class="swara-feature-heading"><div><p class="swara-kicker">বাংলা গানের আসর</p><h2 id="featured-title">প্রিয় শিল্পী</h2></div><a class="swara-outline" href="#catalogue">সব গান দেখুন ↓</a></div>
+<div class="swara-feature-heading"><div><h2 id="featured-title">প্রিয় শিল্পী</h2></div><a class="swara-outline" href="#catalogue">সব গান দেখুন ↓</a></div>
 <div id="featured-artists" class="swara-feature-tabs" role="group" aria-label="Featured Bengali artists"></div>
 <div id="featured-panel" class="swara-feature-panel"><p>Loading featured artists…</p></div>
 </section>
-<section class="swara-playlists" id="playlists" aria-labelledby="playlists-title"><div class="swara-feature-heading"><div><p class="swara-kicker">श्रवणम् · শ্রবণ</p><h2 id="playlists-title">Saved playlists</h2></div><span class="swara-meta" id="playlist-count"></span></div><p class="swara-meta">Every recording has its own YouTube video link, independent of the original playlist.</p><div id="playlist-list"></div></section>
+<section class="swara-playlists" id="playlists" aria-labelledby="playlists-title"><div class="swara-feature-heading"><div><h2 id="playlists-title">Saved playlists</h2></div><span class="swara-meta" id="playlist-count"></span></div><div id="playlist-list"></div></section>
 <section class="swara-controls" id="catalogue" aria-label="Search and filter catalogue">
-<label for="song-search">Find a song, movie, album or artist</label><input id="song-search" type="search" placeholder="Search songs, e.g. Piku or অনুপম" autocomplete="off">
+<input id="song-search" type="search" aria-label="Search songs, movies, albums and artists" placeholder="Search songs, e.g. Piku or অনুপম" autocomplete="off">
 <div class="swara-filters"><label>Artist<select id="artist-filter"><option value="">All artists</option></select></label><label>Language<select id="language-filter"><option value="">All languages</option><option value="bn">Bengali</option><option value="hi">Hindi</option><option value="sa">Sanskrit</option></select></label><label>Sort<select id="sort-filter"><option value="curated">Curated order</option><option value="title">Song title</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label></div>
 <div class="swara-artist-chips" id="artist-chips" aria-label="Quick artist filters"></div>
 </section>

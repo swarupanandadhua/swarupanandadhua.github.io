@@ -21,7 +21,12 @@
             "fractions-decimals-tenths",
             "elapsed-time-clock",
             "volume-unit-cubes-capacity",
-            "whole-number-word-problems"
+            "whole-number-word-problems",
+            "class5-fraction-comparison-addition",
+            "class5-mass-unit-problems",
+            "class5-fraction-of-quantity",
+            "class5-line-symmetry",
+            "class5-scaled-pictograph-totals"
           ],
           "bnLabel": "গণিত",
           "bnOutline": "পূর্ণসংখ্যা, ভগ্নাংশ, দশমিক, ক্ষেত্রফল ও আয়তন"
@@ -37,7 +42,11 @@
             "food-nutrients-variety",
             "light-shadows",
             "levers-simple-machines",
-            "waste-resource-cycle"
+            "waste-resource-cycle",
+            "class5-seed-dispersal",
+            "class5-animal-body-groups",
+            "class5-soil-water-air",
+            "class5-moon-phases-light"
           ],
           "bnLabel": "বিজ্ঞান",
           "bnOutline": "জীবজগৎ, স্বাস্থ্য, পরিবেশ ও পর্যবেক্ষণ"
@@ -52,7 +61,12 @@
             "sharing-community-spaces",
             "community-occupations",
             "water-use-community",
-            "local-history-then-now"
+            "local-history-then-now",
+            "class5-goods-journey",
+            "class5-group-decisions",
+            "class5-transport-community-connections",
+            "class5-community-timeline-evidence",
+            "class5-needs-wants-shared-budget"
           ],
           "bnLabel": "সমাজবিজ্ঞান",
           "bnOutline": "সমাজ, মানচিত্র, সম্পদ ও দৈনন্দিন জীবন"
@@ -67,7 +81,12 @@
             "clear-pronoun-reference",
             "punctuation-and-dialogue",
             "specific-description",
-            "story-sequence-events"
+            "story-sequence-events",
+            "class5-reading-inference",
+            "class5-character-choices",
+            "class5-reading-notices",
+            "class5-personal-letter-diary",
+            "class5-procedure-sequence"
           ],
           "bnLabel": "ভাষা",
           "bnOutline": "পঠন, শব্দভাণ্ডার, ব্যাকরণ ও লিখন"
@@ -82,7 +101,11 @@
             "sorting-organising-observations",
             "bar-chart-reading",
             "estimate-and-check",
-            "diagram-labels-and-key"
+            "diagram-labels-and-key",
+            "class5-money-planning-project",
+            "class5-kind-safe-messages",
+            "class5-picture-caption-privacy",
+            "class5-calendar-task-sequence"
           ],
           "bnLabel": "দক্ষতা ও প্রকল্প",
           "bnOutline": "ডিজিটাল সাক্ষরতা, শিল্পকলা ও ব্যবহারিক প্রকল্প"
@@ -105,7 +128,11 @@
             "measuring-angles-triangles",
             "ratio-comparison",
             "integer-order-number-line",
-            "algebra-patterns-rules"
+            "algebra-patterns-rules",
+            "class6-decimal-operations",
+            "class6-composite-perimeter-area",
+            "class6-hcf-lcm-applications",
+            "class6-integer-add-sub-numberline"
           ],
           "bnLabel": "গণিত",
           "bnOutline": "সংখ্যা, ভগ্নাংশ, বীজগাণিতিক ধারণা ও জ্যামিতি"
@@ -121,7 +148,12 @@
             "motion-reference-units",
             "materials-properties-selection",
             "magnet-poles-compass",
-            "animal-adaptations-habitats"
+            "animal-adaptations-habitats",
+            "class6-light-materials-reflection",
+            "class6-conductors-insulators",
+            "class6-temperature-and-heat",
+            "class6-skeleton-joints-movement",
+            "class6-volume-water-displacement"
           ],
           "bnLabel": "বিজ্ঞান",
           "bnOutline": "পদার্থ, উদ্ভিদ, প্রাণী, গতি ও অনুসন্ধান"
@@ -136,7 +168,12 @@
             "earth-grid-latitude-longitude",
             "landforms-settlement",
             "earth-rotation-day-length",
-            "early-farming-settlements"
+            "early-farming-settlements",
+            "class6-history-chronology",
+            "class6-money-exchange",
+            "class6-longitude-solar-time",
+            "class6-earth-tilt-seasons",
+            "class6-map-scale-distance"
           ],
           "bnLabel": "সমাজবিজ্ঞান",
           "bnOutline": "প্রাচীন সমাজ, ভূগোল ও নাগরিক জীবন"
@@ -151,7 +188,12 @@
             "compare-contrast-reading",
             "reading-notes-keywords",
             "procedural-writing-instructions",
-            "subject-verb-agreement"
+            "subject-verb-agreement",
+            "class6-literal-figurative",
+            "class6-topic-supporting-details",
+            "class6-comparing-word-choices",
+            "class6-consistent-narrative-tense",
+            "class6-word-affixes-meaning"
           ],
           "bnLabel": "ভাষা",
           "bnOutline": "পাঠবোধ, ব্যাকরণ ও রচনা"
@@ -166,7 +208,11 @@
             "project-planning-checklist",
             "observation-no-disturbance",
             "digital-accounts-safe-choices",
-            "collaboration-project-roles"
+            "collaboration-project-roles",
+            "class6-organise-data-tables",
+            "class6-file-versions",
+            "class6-receipt-check",
+            "class6-file-formats-and-extensions"
           ],
           "bnLabel": "দক্ষতা ও প্রকল্প",
           "bnOutline": "ডিজিটাল সাক্ষরতা, শিল্পকলা ও ব্যবহারিক প্রকল্প"
@@ -189,7 +235,12 @@
             "percent-change-and-discount",
             "algebra-terms-distributive",
             "mean-median-mode-range",
-            "parallel-lines-triangle-angles"
+            "parallel-lines-triangle-angles",
+            "class7-simple-interest",
+            "class7-fraction-multiply-divide",
+            "class7-triangle-inequality",
+            "class7-polygon-angle-sum",
+            "class7-experimental-probability-frequency"
           ],
           "bnLabel": "গণিত",
           "bnOutline": "পূর্ণসংখ্যা, মূলদ সংখ্যা, সমীকরণ ও জ্যামিতি"
@@ -205,7 +256,11 @@
             "digestion-absorption-human",
             "cellular-respiration-breathing",
             "photosynthesis-leaf-gas-exchange",
-            "distance-time-graphs-speed"
+            "distance-time-graphs-speed",
+            "class7-flower-pollination-seeds",
+            "class7-physical-chemical-change",
+            "class7-blood-circulation-model",
+            "class7-plant-water-transpiration"
           ],
           "bnLabel": "বিজ্ঞান",
           "bnOutline": "পুষ্টি, তাপ, অ্যাসিড ও ক্ষার, গতি এবং বাস্তুতন্ত্র"
@@ -220,7 +275,12 @@
             "community-decisions-evidence",
             "map-scale-distance",
             "historical-towns-trade-evidence",
-            "seasonal-monsoon-rainfall"
+            "seasonal-monsoon-rainfall",
+            "class7-farming-environment",
+            "class7-sanitation-public-services",
+            "class7-historical-sources-perspectives",
+            "class7-contour-map-height",
+            "class7-land-use-map-change"
           ],
           "bnLabel": "সমাজবিজ্ঞান",
           "bnOutline": "ঐতিহাসিক সমাজ, পৃথিবীর প্রাকৃতিক ব্যবস্থা ও শাসন"
@@ -235,7 +295,11 @@
             "sequence-cause-effect-writing",
             "sentence-combining-revision",
             "summarise-vs-paraphrase",
-            "describing-chart-in-prose"
+            "describing-chart-in-prose",
+            "class7-text-connectives",
+            "class7-active-passive-focus",
+            "class7-reading-compare-contrast",
+            "class7-setting-sensory-description"
           ],
           "bnLabel": "ভাষা",
           "bnOutline": "পঠন, শব্দভাণ্ডার ও সুসংগঠিত লিখন"
@@ -250,7 +314,12 @@
             "source-check-safe-search",
             "fair-test-paper-bridge",
             "line-graph-trends",
-            "branching-instructions"
+            "branching-instructions",
+            "class7-accessible-visual-display",
+            "class7-unit-price-comparison",
+            "class7-image-context-checks",
+            "class7-choosing-data-display",
+            "class7-survey-sampling-bias"
           ],
           "bnLabel": "দক্ষতা ও প্রকল্প",
           "bnOutline": "ডিজিটাল সাক্ষরতা, শিল্পকলা ও অনুসন্ধান"
@@ -273,7 +342,12 @@
             "exponents-powers-ten",
             "signed-rational-arithmetic",
             "square-roots-perfect-squares",
-            "cuboid-surface-area-volume"
+            "cuboid-surface-area-volume",
+            "class8-circle-measures",
+            "class8-direct-inverse-variation",
+            "class8-pythagorean-theorem",
+            "class8-successive-percent-change",
+            "class8-scatter-plots-association"
           ],
           "bnLabel": "গণিত",
           "bnOutline": "মূলদ সংখ্যা, সরল সমীকরণ, পরিমিতি ও তথ্য"
@@ -289,7 +363,11 @@
             "sound-vibration-frequency",
             "friction-grip-energy",
             "microbes-decomposition-uses",
-            "circuit-symbols-series-switch"
+            "circuit-symbols-series-switch",
+            "class8-reflection-angle-law",
+            "class8-metal-nonmetal-properties",
+            "class8-liquid-pressure-depth",
+            "class8-animal-development-life-cycles"
           ],
           "bnLabel": "বিজ্ঞান",
           "bnOutline": "কোশ, অণুজীব, বল, শব্দ ও সম্পদ"
@@ -304,7 +382,11 @@
             "timeline-change-continuity",
             "public-services-infrastructure",
             "migration-and-community",
-            "printing-and-public-discussion"
+            "printing-and-public-discussion",
+            "class8-civic-rules-safeguards",
+            "class8-population-change-components",
+            "class8-thematic-maps-legends",
+            "class8-public-accountability-feedback"
           ],
           "bnLabel": "সমাজবিজ্ঞান",
           "bnOutline": "আধুনিক ইতিহাস, সম্পদ, ভূগোল ও প্রতিষ্ঠান"
@@ -319,7 +401,12 @@
             "paraphrase-purpose",
             "observational-report-writing",
             "dialogue-character-conflict",
-            "claim-evidence-reasoning"
+            "claim-evidence-reasoning",
+            "class8-clarity-ambiguous-instructions",
+            "class8-reported-speech",
+            "class8-counterexample-revising-argument",
+            "class8-balanced-book-review",
+            "class8-summary-key-ideas"
           ],
           "bnLabel": "ভাষা",
           "bnOutline": "পঠন, ব্যাকরণ ও বিস্তৃত লিখন"
@@ -334,7 +421,12 @@
             "prototype-design-revision",
             "spreadsheet-formula-budget",
             "decision-matrix-design",
-            "debugging-with-test-cases"
+            "debugging-with-test-cases",
+            "class8-repeat-loops",
+            "class8-data-validation-rules",
+            "class8-sort-filter-records",
+            "class8-accessible-document-structure",
+            "class8-spreadsheet-relative-absolute"
           ],
           "bnLabel": "দক্ষতা ও প্রকল্প",
           "bnOutline": "ডিজিটাল সাক্ষরতা, শিল্পকলা ও ব্যবহারিক প্রকল্প"
@@ -357,7 +449,12 @@
             "linear-equations-two-variable-graph",
             "triangle-congruence-reasoning",
             "heron-formula-triangle-area",
-            "real-number-classification"
+            "real-number-classification",
+            "class9-factorisation-identities",
+            "class9-polynomial-remainders",
+            "class9-slope-linear-models",
+            "class9-grouped-frequency-mean",
+            "class9-cumulative-frequency-median-class"
           ],
           "bnLabel": "গণিত",
           "bnOutline": "সংখ্যাতন্ত্র, বহুপদী, স্থানাঙ্ক জ্যামিতি ও পরিসংখ্যান"
@@ -373,7 +470,11 @@
             "balanced-forces-newton-motion",
             "gravitation-mass-weight",
             "plant-tissue-structure-function",
-            "work-energy-power-basics"
+            "work-energy-power-basics",
+            "class9-wave-speed",
+            "class9-density-buoyancy",
+            "class9-momentum-conservation",
+            "class9-atoms-isotopes-ions"
           ],
           "bnLabel": "বিজ্ঞান",
           "bnOutline": "পদার্থ, পরমাণু, কোশ, কলা, গতি, বল ও শক্তি"
@@ -388,7 +489,12 @@
             "economic-sectors-product-journey",
             "population-density-map",
             "representation-and-election",
-            "river-erosion-deposition-landforms"
+            "river-erosion-deposition-landforms",
+            "class9-opportunity-cost",
+            "class9-prices-purchasing-power",
+            "class9-value-added-chain",
+            "class9-flood-hazard-exposure-vulnerability",
+            "class9-shared-resources-public-goods"
           ],
           "bnLabel": "সমাজবিজ্ঞান",
           "bnOutline": "ইতিহাস, প্রাকৃতিক ভূগোল, নাগরিকবিদ্যা ও অর্থনীতি"
@@ -403,7 +509,12 @@
             "argument-counterargument",
             "figurative-language-effect",
             "narrative-point-of-view",
-            "literary-analytical-paragraph"
+            "literary-analytical-paragraph",
+            "class9-evidence-quotation-paraphrase",
+            "class9-causal-claims-reading",
+            "class9-poetic-speaker-pattern",
+            "class9-objective-summary",
+            "class9-rhetorical-framing-neutral-wording"
           ],
           "bnLabel": "ভাষা",
           "bnOutline": "পঠন, সাহিত্য বিশ্লেষণ ও সুসংগঠিত লিখন"
@@ -418,7 +529,11 @@
             "scatter-plot-association",
             "data-privacy-anonymisation",
             "sampling-representativeness",
-            "graph-scales-critical-reading"
+            "graph-scales-critical-reading",
+            "class9-spreadsheet-checks",
+            "class9-outliers-data-integrity",
+            "class9-percentage-denominator-media",
+            "class9-retrieval-practice-error-log"
           ],
           "bnLabel": "দক্ষতা ও প্রকল্প",
           "bnOutline": "ডিজিটাল সাক্ষরতা, প্রকল্প ও তথ্য বিশ্লেষণ"
@@ -441,7 +556,11 @@
             "arithmetic-progression-terms-sum",
             "classical-probability-outcomes",
             "circle-tangent-theorems",
-            "simultaneous-linear-equations"
+            "simultaneous-linear-equations",
+            "class10-similar-triangle-scale",
+            "class10-coordinate-distance-midpoint",
+            "class10-trigonometric-height-distance",
+            "class10-curved-solid-volume"
           ],
           "bnLabel": "গণিত",
           "bnOutline": "বাস্তব সংখ্যা, বীজগণিত, জ্যামিতি, ত্রিকোণমিতি ও পরিসংখ্যান"
@@ -457,7 +576,12 @@
             "balance-chemical-equations",
             "refraction-and-lenses",
             "mendelian-monohybrid-model",
-            "acids-bases-salts-ph"
+            "acids-bases-salts-ph",
+            "class10-electrical-power-energy",
+            "class10-ecosystem-energy-efficiency",
+            "class10-moles-mass-equations",
+            "class10-resistance-series-parallel",
+            "class10-specific-heat-energy"
           ],
           "bnLabel": "বিজ্ঞান",
           "bnOutline": "রাসায়নিক বিক্রিয়া, জীবনপ্রক্রিয়া, বংশগতি, আলো ও তড়িৎ"
@@ -472,7 +596,12 @@
             "soil-erosion-conservation",
             "trade-transport-livelihood",
             "industrial-change-evidence",
-            "levels-of-government-cooperation"
+            "levels-of-government-cooperation",
+            "class10-spillover-public-choices",
+            "class10-public-budget-priorities",
+            "class10-land-cover-watershed-tradeoffs",
+            "class10-age-structure-dependency-ratios",
+            "class10-population-change-components"
           ],
           "bnLabel": "সমাজবিজ্ঞান",
           "bnOutline": "আধুনিক ইতিহাস, সম্পদ, সরকার ও উন্নয়ন"
@@ -487,7 +616,11 @@
             "sources-synthesis-evaluation",
             "concise-editing-precision",
             "tone-register-audience",
-            "compare-literary-interpretations"
+            "compare-literary-interpretations",
+            "class10-qualified-claims",
+            "class10-rhetoric-evidence-audience",
+            "class10-logical-fallacies-revision",
+            "class10-narrative-chronology-structure"
           ],
           "bnLabel": "ভাষা",
           "bnOutline": "সাহিত্য পাঠবোধ, ভাষা ও রচনা"
@@ -502,7 +635,12 @@
             "investigation-report-limitations",
             "project-presentation-peer-review",
             "measurement-spread-interpretation",
-            "revision-plan-feedback"
+            "revision-plan-feedback",
+            "class10-project-dependencies",
+            "class10-scenario-sensitivity",
+            "class10-reproducible-project-audit",
+            "class10-subgroup-pooled-rate-comparisons",
+            "class10-privacy-small-group-data"
           ],
           "bnLabel": "দক্ষতা ও প্রকল্প",
           "bnOutline": "প্রকল্প, ডিজিটাল সাক্ষরতা ও পরীক্ষার প্রস্তুতি"

@@ -85,3 +85,25 @@
 .swara-play-online{cursor:pointer}
 .swara-audio[hidden],.swara-play-online[hidden]{display:none!important}
 @media(max-width:600px){.swara-stream-feedback{grid-column:1/-1}}
+
+/* Reserve the status row only for actual connection or retry feedback. */
+.swara-stream-feedback:empty{display:none}
+#song-search{margin-top:0}
+
+/* Offline lyrics and optional Bengali verse meanings. */
+.swara-lyrics{scroll-margin-top:90px;background:var(--md-surface-container-lowest);border:1px solid var(--md-outline-variant);border-radius:22px;padding:clamp(13px,2.5vw,20px);margin-bottom:16px}
+.swara-lyric-card{scroll-margin-top:90px;background:var(--md-surface);border:1px solid var(--md-outline-variant);border-radius:14px;margin:10px 0;padding:12px}
+.swara-lyric-name{min-width:0;flex:1;overflow-wrap:anywhere}
+.swara-lyric-name strong,.swara-lyric-name small{display:block}
+.swara-lyric-name strong{font-size:1.15rem}
+.swara-lyric-name small{font-size:.83rem;color:var(--md-on-surface-variant);margin-top:3px}
+.swara-lyric-body{padding-top:10px}
+.swara-lyric-verse{margin:12px 0;padding:9px 0;border-top:1px solid var(--md-outline-variant)}
+.swara-lyric-verse h3{font-size:.75rem;font-weight:500}
+.swara-lyric-text{font-size:clamp(1.05rem,2.4vw,1.28rem);line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}
+.swara-lyric-meaning{font-size:.95rem;line-height:1.68;color:var(--md-on-surface-variant);white-space:pre-line;overflow-wrap:anywhere;padding:10px;border-left:3px solid var(--md-primary);background:var(--md-surface-container-low);border-radius:0 8px 8px 0}
+.swara-lyric-meaning[hidden]{display:none!important}
+#lyrics-meaning-toggle[aria-pressed=true]{background:var(--md-secondary-container)}
+
+.swara-lyric-pair .swara-lyric-text{margin:2px 0}
+.swara-lyric-pair .swara-lyric-meaning{margin:3px 0 10px;padding:5px 9px}

@@ -48,12 +48,12 @@ const art={
  explorer:[['circle',{cx:24,cy:15,r:9,fill:'#f4cfa4',stroke:'#6d5037'}],['path',{d:'M9 44 V35 Q11 23 24 23 Q37 23 39 35 V44 Z',fill:'#abaddb',stroke:'#5d609d'}]]
 };
 function icon(id){const s=svg('svg',{viewBox:'0 0 48 48',class:'play-icon','aria-hidden':'true',focusable:'false'});(art[id]||art.star).forEach(([tag,a])=>s.append(svg(tag,{'stroke-width':2,'stroke-linecap':'round','stroke-linejoin':'round',...a})));return s;}
-let data,filter='all',active=null;
+let data,filter='all',active=null,managedGame=null,managedState=null,managedKey=null;
 const states=new Map(), sym=id=>tx(data.symbols[id]);
 const head=n('header',null,'play-heading'),title=n('h2'),intro=n('p'),methods=n('p',null,'play-methods'),fallbackNote=n('p',null,'education-language-note');title.id='education-play-heading';head.append(title,intro,methods,fallbackNote);
 const filters=n('div',null,'play-filters');filters.setAttribute('role','group');
 const listing=n('div',null,'play-game-list'),panel=n('article',null,'play-game-panel');panel.hidden=true;
-const h=n('header',null,'play-board-header'),gameTitle=n('h3'),skill=n('p'),instructions=n('p',null,'play-instruction'),board=n('div',null,'play-board'),ctrl=n('div',null,'play-global-controls'),feedback=n('p',null,'play-feedback'),home=n('aside',null,'play-at-home');
+const h=n('header',null,'play-board-header'),gameTitle=n('h3'),skill=n('p'),instructions=n('p',null,'play-instruction'),board=n('div',null,'play-board'),ctrl=n('div',null,'play-global-controls'),feedback=n('p',null,'play-feedback'),home=n('details',null,'play-at-home');
 gameTitle.id='play-current-heading';panel.setAttribute('aria-labelledby',gameTitle.id);h.append(gameTitle,skill);feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');feedback.setAttribute('aria-atomic','true');
 panel.append(h,instructions,board,ctrl,feedback,home);zone.replaceChildren(head,filters,listing,panel);
 function fresh(g,i){
@@ -77,18 +77,35 @@ function fresh(g,i){
  case 'shadow':return {...base,light:r.start};
  case 'chart':return {...base,bars:r.series.map(()=>0)};
  case 'tiling':return {...base,tiles:[],direction:'H'};
+ case 'numberbond':return {...base,part:0};
+ case 'wordbuild':return {...base,start:null,end:null};
+ case 'share':return {...base,sequence:[]};
+ case 'pictureplan':return {...base,selected:null,placed:r.items.map(()=>null)};
+ case 'absorb':return {...base,drops:1,tests:r.items.map(()=>null),selected:null};
+ case 'scalegraph':return {...base,counts:r.rows.map(()=>0)};
+ case 'decimalgrid':return {...base,tens:0,ones:0};
+ case 'budget':return {...base,selected:[]};
+
+
  default:return base;
  }
 }
-function state(g){if(!states.has(g.id))states.set(g.id,fresh(g,0));return states.get(g.id);}
-function btn(label,key,fn,cls='play-button'){const b=n('button',label,cls);b.type='button';b.dataset.control=key;b.addEventListener('click',fn);return b;}
+function state(g){if(g===managedGame)return managedState;if(!states.has(g.id))states.set(g.id,fresh(g,0));return states.get(g.id);}
+function btn(label,key,fn,cls='play-button'){
+ const b=n('button',label,cls);b.type='button';b.dataset.control=key;b.addEventListener('click',fn);
+ const actions={undo:['Undo','ফেরাও','M9 5L3 11l6 6M3 11h10a7 7 0 0 1 7 7'],reset:['Restart','আবার শুরু','M4 6v6h6M4 12a8 8 0 1 1 3 6'], 'turn-back':['Turn back','উল্টে দাও','M9 5L3 11l6 6M3 11h10a7 7 0 0 1 7 7']};
+ if(actions[key]){const [en,bn,d]=actions[key],i=svg('svg',{viewBox:'0 0 24 24',class:'play-control-icon','aria-hidden':'true',focusable:'false'});i.append(svg('path',{d,fill:'none',stroke:'currentColor','stroke-width':2.5,'stroke-linecap':'round','stroke-linejoin':'round'}));b.replaceChildren(i);b.classList.add('play-icon-button');b.setAttribute('aria-label',tr(en,bn));b.title=tr(en,bn);}
+ if(key==='check'||key==='pair-check')b.textContent=tr('Submit','জমা দাও');
+ if(key==='next')b.textContent=tr('Next','পরেরটি');
+ return b;
+}
 function press(b,on){b.setAttribute('aria-pressed',String(on));return b;}
 function focusKey(key,fallback){if(!key)return;const b=[...zone.querySelectorAll('[data-control]')].find(e=>e.dataset.control===key&&!e.disabled&&!e.hidden);(b||fallback)?.focus({preventScroll:true});}
 function say(g,s,kind){s.message=kind;showFeedback(g,s);}
 function showFeedback(g,s){
  if(!s.message){feedback.textContent='';delete feedback.dataset.result;return;}
  feedback.dataset.result=s.message==='success'?'success':'guide';
- feedback.textContent=({success:tx(g.success),hint:tr('Keep exploring. ','আর একটু চেষ্টা করো। ')+tx(g.hint),
+ feedback.textContent=({success:tx(g.success),hint:tx(g.hint),
  select:tr('Choose a shape card first.','প্রথমে আকারের কার্ড বেছে নাও।'),pair:tr('A pair matches! Keep finding the rest.','একটি জোড়া মিলেছে! এবার বাকিগুলি খোঁজো।'),
  boundary:tr('That is the edge of the map. Try another direction.','এটি মানচিত্রের সীমানা। অন্য দিক চেষ্টা করো।'),
  letterSelect:tr('Choose a picture first.','প্রথমে একটি ছবি বেছে নাও।'),
@@ -104,11 +121,15 @@ function counter(label,value,min,max,action,key){
  const row=n('div',null,'play-counter'),minus=btn('−',key+'-minus',()=>action(-1)),plus=btn('+',key+'-plus',()=>action(1));
  minus.disabled=value<=min;plus.disabled=value>=max;minus.setAttribute('aria-label',tr('Remove ','সরাও ')+label);plus.setAttribute('aria-label',tr('Add ','যোগ করো ')+label);row.append(n('strong',label+': '+num(value)),minus,plus);return row;
 }
-function check(g,s,test){board.append(btn(tr('Check my work','আমার কাজ মেলাও'),'check',()=>say(g,s,test()?'success':'hint'),'play-button play-primary'));}
+function evaluated(g,s,ok){say(g,s,ok?'success':'hint');if(g===managedGame)window.dispatchEvent(new CustomEvent('smriti-game-result',{detail:{id:g.id,key:managedKey,correct:ok}}));}
+function check(g,s,test){board.append(btn(tr('Submit','জমা দাও'),'check',()=>evaluated(g,s,test()),'play-button play-primary'));}
 function undo(g,s,arr){const b=btn(tr('Undo last','শেষটি ফিরিয়ে নাও'),'undo',()=>change(g,s,()=>arr.pop()));b.disabled=!arr.length;board.append(b);}
+const brief={
+ count:['Fill the basket.','ঝুড়ি ভরো।'],sort:['Match shapes.','আকার মেলাও।'],pattern:['Finish the pattern.','নকশা পুরো করো।'],story:['Put events in order.','ঘটনা সাজাও।'],place:['Build the number.','সংখ্যা বানাও।'],memory:['Find picture + word.','ছবি ও শব্দ মেলাও।'],market:['Pay the total.','মোট দাম দাও।'],clock:['Match the time.','সময় মেলাও।'],array:['Build equal rows.','সমান সারি বানাও।'],fraction:['Shade the parts.','ভাগে রং করো।'],symmetry:['Make a mirror image.','প্রতিবিম্ব বানাও।'],map:['Follow the arrows.','তীর অনুসরণ করো।'],letters:['Match first letters.','প্রথম বর্ণ মেলাও।'],length:['Match the length.','দৈর্ঘ্য মেলাও।'],sentence:['Put words in order.','শব্দ সাজাও।'],waste:['Sort the pictures.','ছবি ভাগ করো।'],balance:['Balance the scale.','দাঁড়িপাল্লা সমান করো।'],shadow:['Move the light.','আলোর অবস্থান বদলাও।'],chart:['Match the bars.','স্তম্ভ মেলাও।'],tiling:['Cover every square.','প্রতিটি ঘর ঢাকো।'],numberbond:['Fill the empty spots.','খালি ঘর ভরো।'],wordbuild:['Build the word.','শব্দ বানাও।'],share:['Share equally.','সমান ভাগ করো।'],pictureplan:['Place the pictures.','ছবি বসাও।'],absorb:['Model: test, then choose.','মডেল: পরীক্ষা, তারপর বাছো।'],scalegraph:['Use the picture key.','ছবির চাবি কাজে লাগাও।'],decimalgrid:['Shade the grid.','ঘরে রং করো।'],budget:['Choose within budget.','বাজেট মেনে বাছো।']
+};
 function draw(g,s){
- const r=g.rounds[s.round];board.replaceChildren();board.dataset.kind=g.kind;gameTitle.textContent=tx(g.title);skill.textContent=tx(g.skill);instructions.textContent=tx(g.instruction);
- home.replaceChildren(n('strong',tr('Try away from the screen','পর্দার বাইরে করে দেখো')),n('p',tx(g.home)));
+ const r=g.rounds[s.round];board.replaceChildren();board.dataset.kind=g.kind;gameTitle.textContent=tx(g.title);skill.textContent=tx(g.skill);instructions.textContent=brief[g.kind]?tr(...brief[g.kind]):tx(g.instruction);
+ home.replaceChildren(n('summary',tr('Help & away from screen','সহায়তা ও পর্দার বাইরে')),n('p',tx(g.instruction)),n('strong',tr('Away from screen','পর্দার বাইরে')),n('p',tx(g.home)));
  ctrl.replaceChildren(n('span',tr('Challenge ','চ্যালেঞ্জ ')+num(s.round+1)+' / '+num(g.rounds.length),'play-round'),btn(tr('Reset this activity','আবার শুরু করো'),'reset',()=>{Object.assign(s,fresh(g,s.round));draw(g,s);focusKey('reset');}),btn(tr('Another challenge','আরেকটি চ্যালেঞ্জ'),'next',()=>{Object.assign(s,fresh(g,(s.round+1)%g.rounds.length));draw(g,s);focusKey('next');},'play-button play-next'));
  switch(g.kind){
  case 'count':{
@@ -136,9 +157,9 @@ function draw(g,s){
   board.append(target(tr('Build ','বানাও ')+num(r.target)),blocks,readout(tr('Your number','তোমার সংখ্যা'),10*s.tens+s.ones),counter(tr('Tens','দশক'),s.tens,0,9,v=>change(g,s,()=>s.tens+=v),'tens'),counter(tr('Ones','একক'),s.ones,0,9,v=>change(g,s,()=>s.ones+=v),'ones'));check(g,s,()=>10*s.tens+s.ones===r.target);break;
  }
  case 'memory':{
-  const order=[{id:r.pairs[1],word:true},{id:r.pairs[0],word:false},{id:r.pairs[2],word:true},{id:r.pairs[1],word:false},{id:r.pairs[0],word:true},{id:r.pairs[2],word:false}];
+  const order=r.memoryOrder||[{id:r.pairs[1],word:true},{id:r.pairs[0],word:false},{id:r.pairs[2],word:true},{id:r.pairs[1],word:false},{id:r.pairs[0],word:true},{id:r.pairs[2],word:false}];
   const cards=n('div',null,'play-memory');order.forEach((c,i)=>{const visible=s.flipped.includes(i)||s.matched.includes(i),b=btn(null,'memory-'+i,()=>change(g,s,()=>s.flipped.push(i)),'play-button play-memory-card');b.disabled=visible||s.flipped.length===2;if(s.matched.includes(i))b.classList.add('is-matched');if(visible){if(c.word)b.textContent=sym(c.id);else b.append(icon(c.id));}else b.textContent='?';b.setAttribute('aria-label',visible?sym(c.id)+(c.word?tr(' word',' শব্দ'):tr(' picture',' ছবি')):tr('Turn card ','কার্ড উল্টাও ')+num(i+1));cards.append(b);});
-  const pair=btn(tr('Check pair','জোড়া মেলাও'),'pair-check',()=>{const [a,b]=s.flipped;if(order[a].id===order[b].id&&order[a].word!==order[b].word){s.matched.push(a,b);s.flipped=[];s.message=s.matched.length===6?'success':'pair';draw(g,s);focusKey('memory-'+order.findIndex((_,i)=>!s.matched.includes(i)),ctrl.querySelector('button'));}else {say(g,s,'hint');focusKey('turn-back');}},'play-button play-primary');pair.disabled=s.flipped.length!==2;
+  const pair=btn(tr('Check pair','জোড়া মেলাও'),'pair-check',()=>{const [a,b]=s.flipped;if(order[a].id===order[b].id&&order[a].word!==order[b].word){s.matched.push(a,b);s.flipped=[];s.message=s.matched.length===6?'success':'pair';draw(g,s);if(s.matched.length===6&&g===managedGame)window.dispatchEvent(new CustomEvent('smriti-game-result',{detail:{id:g.id,key:managedKey,correct:true}}));focusKey('memory-'+order.findIndex((_,i)=>!s.matched.includes(i)),ctrl.querySelector('button'));}else {evaluated(g,s,false);focusKey('turn-back');}},'play-button play-primary');pair.disabled=s.flipped.length!==2;
   const back=btn(tr('Turn cards back','কার্ড আবার উল্টাও'),'turn-back',()=>change(g,s,()=>s.flipped=[]));back.disabled=!s.flipped.length;board.append(cards,readout(tr('Matching pairs','মিলে যাওয়া জোড়া'),s.matched.length/2),pair,back);break;
  }
  case 'market':{
@@ -154,8 +175,8 @@ function draw(g,s){
   for(let i=1;i<=12;i++){const a=i*Math.PI/6,e=svg('text',{x:110+85*Math.sin(a),y:115-85*Math.cos(a),'text-anchor':'middle','font-size':16,fill:'#24402f','font-weight':600});e.textContent=num(i);clock.append(e);}
   const hand=(angle,length,width,color)=>clock.append(svg('line',{x1:110,y1:110,x2:110+length*Math.sin(angle*Math.PI/180),y2:110-length*Math.cos(angle*Math.PI/180),stroke:color,'stroke-width':width,'stroke-linecap':'round'}));
   hand((s.hour%12)*30+s.minute*.5,50,8,'#51654a');hand(s.minute*6,72,4,'#537ca1');clock.append(svg('circle',{cx:110,cy:110,r:6,fill:'#24402f'}));
-  const c=n('div',null,'play-card-row');c.append(btn(tr('Hour −','ঘণ্টা −'),'hour-minus',()=>change(g,s,()=>s.hour=(s.hour+10)%12+1)),btn(tr('Hour +','ঘণ্টা +'),'hour-plus',()=>change(g,s,()=>s.hour=s.hour%12+1)),btn(tr('5 min −','৫ মিনিট −'),'minute-minus',()=>change(g,s,()=>s.minute=(s.minute+55)%60)),btn(tr('5 min +','৫ মিনিট +'),'minute-plus',()=>change(g,s,()=>s.minute=(s.minute+5)%60)));
-  board.append(target(tr('Show ','সময় দেখাও ')+time(r.hour,r.minute)),clock,readout(tr('Hours','ঘণ্টা'),s.hour),readout(tr('Minutes','মিনিট'),s.minute),c);check(g,s,()=>s.hour===r.hour&&s.minute===r.minute);break;
+  const step=r.minuteStep||5;const c=n('div',null,'play-card-row');c.append(btn(tr('Hour −','ঘণ্টা −'),'hour-minus',()=>change(g,s,()=>s.hour=(s.hour+10)%12+1)),btn(tr('Hour +','ঘণ্টা +'),'hour-plus',()=>change(g,s,()=>s.hour=s.hour%12+1)),btn(num(step)+tr(' min −',' মিনিট −'),'minute-minus',()=>change(g,s,()=>s.minute=(s.minute+60-step)%60)),btn(num(step)+tr(' min +',' মিনিট +'),'minute-plus',()=>change(g,s,()=>s.minute=(s.minute+step)%60)));
+  board.append(target(r.elapsed?time(r.elapsed.hour,r.elapsed.minute)+' + '+num(r.elapsed.minutes)+tr(' min = ?',' মিনিট = ?'):tr('Show ','সময় দেখাও ')+time(r.hour,r.minute)),clock,readout(tr('Hours','ঘণ্টা'),s.hour),readout(tr('Minutes','মিনিট'),s.minute),c);check(g,s,()=>s.hour===r.hour&&s.minute===r.minute);break;
  }
  case 'array':{
   const arr=n('div',null,'play-array');arr.setAttribute('role','img');arr.setAttribute('aria-label',num(s.rows)+tr(' rows, ',' সারি, ')+num(s.cols)+tr(' columns',' স্তম্ভ'));
@@ -243,6 +264,97 @@ function draw(g,s){
     b.setAttribute('aria-label',tr('Row ','সারি ')+num(Math.floor(i/r.cols)+1)+tr(', column ',', স্তম্ভ ')+num(i%r.cols+1)+(tile===undefined?tr(', empty',', খালি'):tr(', tile ',', টালি ')+num(tile+1)));grid.append(b);}
   board.append(orientations,grid,readout(tr('Covered squares','ঢাকা ঘর'),occupied.size));undo(g,s,s.tiles,tr('Undo tile','শেষ টালি ফিরিয়ে নাও'));check(g,s,()=>occupied.size===r.rows*r.cols);break;
  }
+
+ case 'numberbond':{
+  const grid=n('div',null,'play-bond-grid');
+  grid.setAttribute('role','img');grid.setAttribute('aria-label',num(r.whole)+tr(' squares: fixed ','টি ঘর: নির্দিষ্ট ')+num(r.fixed)+tr(', added ',', যোগ ')+num(s.part));
+  for(let i=0;i<r.whole;i++)grid.append(n('span',i<r.fixed?'●':i<r.fixed+s.part?'◆':'□','play-bond-cell'+(i<r.fixed?' fixed':i<r.fixed+s.part?' added':'')));
+  board.append(target(tr('Complete ','পুরো করো ')+num(r.whole)),grid,n('p',num(r.fixed)+' + '+num(s.part)+' = '+num(r.fixed+s.part),'play-readout'),counter(tr('Your counters','তোমার গুটি'),s.part,0,r.whole-r.fixed,v=>change(g,s,()=>s.part+=v),'bond'));
+  check(g,s,()=>r.fixed+s.part===r.whole);break;
+ }
+ case 'wordbuild':{
+  const box=n('div',null,'play-word-image');box.append(icon(r.icon));box.setAttribute('role','img');box.setAttribute('aria-label',sym(r.icon));
+  // A learner can select a complete written word without requiring audio.
+  const start=n('div',null,'play-card-row'),end=n('div',null,'play-card-row');
+  const partLabel=(p)=>tx(p);
+  r.starts.forEach((p,i)=>{const b=btn(partLabel(p),'word-start-'+i,()=>change(g,s,()=>s.start=i),'play-button play-word-tile');press(b,s.start===i);start.append(b);});
+  r.ends.forEach((p,i)=>{const b=btn(partLabel(p),'word-end-'+i,()=>change(g,s,()=>s.end=i),'play-button play-word-tile');press(b,s.end===i);end.append(b);});
+  const assembled=(s.start===null?'…':partLabel(r.starts[s.start]))+(s.end===null?'…':partLabel(r.ends[s.end]));
+  board.append(box,n('strong',tr('Beginning','শুরুর অংশ')),start,n('strong',tr('Ending','শেষের অংশ')),end,n('p',tr('Your word: ','তোমার শব্দ: ')+assembled,'play-word-result'));
+  check(g,s,()=>s.start===r.answer[0]&&s.end===r.answer[1]);break;
+ }
+ case 'share':{
+  const pool=n('div',null,'play-share-pool');pool.append(tokens(Array(r.total-s.sequence.length).fill('fruit')));
+  pool.setAttribute('role','img');pool.setAttribute('aria-label',num(r.total-s.sequence.length)+tr(' fruit still to share','টি ফল এখনো ভাগ বাকি'));
+  const groups=n('div',null,'play-share-groups');
+  for(let i=0;i<r.groups;i++){const count=s.sequence.filter(x=>x===i).length;
+    const b=btn(null,'share-'+i,()=>change(g,s,()=>s.sequence.push(i)),'play-button play-share-group');b.disabled=s.sequence.length===r.total;
+    b.append(n('strong',tr('Basket ','ঝুড়ি ')+num(i+1)+': '+num(count)),tokens(Array(count).fill('fruit'),'play-share-fruit'));b.setAttribute('aria-label',tr('Add to basket ','ঝুড়িতে যোগ করো ')+num(i+1)+tr(', contains ',', আছে ')+num(count));groups.append(b);
+  }
+  board.append(readout(tr('Fruit remaining','বাকি ফল'),r.total-s.sequence.length),pool,groups);undo(g,s,s.sequence);check(g,s,()=>s.sequence.length===r.total&&Array.from({length:r.groups},(_,i)=>s.sequence.filter(x=>x===i).length).every(x=>x===r.total/r.groups));break;
+ }
+ case 'pictureplan':{
+  const cards=n('div',null,'play-card-row');r.items.forEach((it,i)=>{
+   const b=choice(it.icon,'picture-choice-'+i,()=>change(g,s,()=>s.selected=i));press(b,s.selected===i);
+   if(s.placed[i]!==null)b.classList.add('is-sorted');cards.append(b);
+  });
+  const grid=n('div',null,'play-picture-grid');
+  for(let i=0;i<9;i++){
+   const occupied=s.placed.indexOf(i),b=btn(null,'picture-cell-'+i,()=>{
+    if(s.selected===null){say(g,s,'hint');return;}
+    change(g,s,()=>{if(occupied>=0)s.placed[occupied]=null;s.placed[s.selected]=i;s.selected=null;});
+   },'play-button play-picture-cell');
+   if(occupied>=0)b.append(icon(r.items[occupied].icon));else b.textContent='·';
+   b.setAttribute('aria-label',tr('Row ','সারি ')+num(Math.floor(i/3)+1)+tr(', column ',', স্তম্ভ ')+num(i%3+1)+(occupied>=0?', '+sym(r.items[occupied].icon):tr(', empty',', খালি')));grid.append(b);
+  }
+  board.append(target(tx(r.clue)),cards,grid,readout(tr('Placed pictures','রাখা ছবি'),s.placed.filter(x=>x!==null).length));check(g,s,()=>r.items.every((it,i)=>s.placed[i]===it.cell));break;
+ }
+ case 'absorb':{
+  const goal=r.goal==='most'?tr('Most absorbed drops','সবচেয়ে বেশি শোষিত ফোঁটা'):tr('Fewest absorbed drops','সবচেয়ে কম শোষিত ফোঁটা');
+  board.append(target(goal+' — '+num(r.drops)+tr(' drops per test',' ফোঁটা প্রতি পরীক্ষা')),counter(tr('Drops to test','পরীক্ষার ফোঁটা'),s.drops,1,8,v=>change(g,s,()=>s.drops+=v),'absorb-drops'));
+  const records=n('div',null,'play-test-records');
+  r.items.forEach((item,i)=>{
+   const row=n('div',null,'play-test-row'),test=s.tests[i];row.append(n('strong',tx(item.name)));
+   const action=btn(tr('Test','পরীক্ষা'),'absorb-test-'+i,()=>change(g,s,()=>{s.tests[i]={drops:s.drops,absorbed:Math.floor(s.drops*item.rate)};s.selected=null;}));
+   row.append(action,n('span',test?num(test.absorbed)+' / '+num(test.drops)+tr(' absorbed (model)',' শোষিত (মডেল)'):tr('Not tested','পরীক্ষা হয়নি'),'play-test-result'));
+   const choose=btn(tr('Choose','বেছে নাও'),'absorb-choose-'+i,()=>change(g,s,()=>s.selected=i));choose.disabled=!test;press(choose,s.selected===i);choose.setAttribute('aria-label',tr('Choose ','বেছে নাও ')+tx(item.name));row.append(choose);records.append(row);
+  });
+  board.append(records);check(g,s,()=>{
+   if(s.selected===null||!s.tests.every(t=>t&&t.drops===r.drops))return false;
+   const values=s.tests.map(t=>t.absorbed),extreme=r.goal==='most'?Math.max(...values):Math.min(...values);
+   return values[s.selected]===extreme;
+  });break;
+ }
+ case 'scalegraph':{
+  board.append(target(tr('Key: one picture = ','সূচক: একটি ছবি = ')+num(r.key)+tr(' objects','টি বস্তু')));
+  const rows=n('div',null,'play-test-records');
+  r.rows.forEach((item,i)=>{
+   const row=n('div',null,'play-key-row');
+   const pics=tokens(Array(item.count).fill(item.icon),'play-chart-pics');pics.setAttribute('role','img');pics.setAttribute('aria-label',sym(item.icon)+': '+num(item.count)+tr(' pictures','টি ছবি'));
+   row.append(n('strong',sym(item.icon)),pics,counter(tr('Total','মোট')+' '+sym(item.icon),s.counts[i],0,18,v=>change(g,s,()=>s.counts[i]+=v),'scaled-'+i));rows.append(row);
+  });
+  board.append(rows);check(g,s,()=>r.rows.every((x,i)=>s.counts[i]===x.count*r.key));break;
+ }
+ case 'decimalgrid':{
+  const count=10*s.tens+s.ones,grid=n('div',null,'play-decimal-grid');
+  grid.setAttribute('role','img');grid.setAttribute('aria-label',num(count)+tr(' shaded cells out of 100','টি রঙিন ঘর ১০০টির মধ্যে'));
+  for(let i=0;i<100;i++)grid.append(n('span',null,'play-decimal-cell'+(i<count?' is-filled':'')));
+  board.append(target(tr('Show ','দেখাও ')+num(r.hundredths)+'/'+num(100)),grid,n('p',num(count)+'/'+num(100)+' = '+num(0)+'.'+num(s.tens)+num(s.ones),'play-readout'));
+  board.append(counter(tr('Full rows (tenths)','পুরো সারি (দশমাংশ)'),s.tens,0,9,v=>change(g,s,()=>s.tens+=v),'decimal-tens'),counter(tr('Separate cells (hundredths)','আলাদা ঘর (শতকাংশ)'),s.ones,0,9,v=>change(g,s,()=>s.ones+=v),'decimal-ones'));
+  check(g,s,()=>count===r.hundredths);break;
+ }
+ case 'budget':{
+  const list=n('div',null,'play-budget-list');
+  r.items.forEach((item,i)=>{
+   const b=btn(null,'budget-'+i,()=>change(g,s,()=>s.selected.includes(i)?s.selected.splice(s.selected.indexOf(i),1):s.selected.push(i)),'play-button play-budget-item');
+   press(b,s.selected.includes(i));const text=n('span',null,'play-budget-text');text.append(n('strong',tx(item.name)),n('small',tx(item.group)));b.append(icon(item.icon),text,n('strong','₹'+num(item.price)));
+   list.append(b);
+  });
+  const total=s.selected.reduce((acc,i)=>acc+r.items[i].price,0);
+  board.append(target(tr('Budget: ₹','বাজেট: ₹')+num(r.budget)),n('p',tx(r.goal)),list,readout(tr('Selected items','বাছা জিনিস'),s.selected.length),readout(tr('Total price (₹)','মোট দাম (₹)'),total),n('p',total<=r.budget?tr('Money remaining: ₹','বাকি টাকা: ₹')+num(r.budget-total):tr('Over budget by ₹','বাজেটের বেশি ₹')+num(total-r.budget),'play-readout'));
+  check(g,s,()=>s.selected.length===r.count&&total<=r.budget&&r.required.every(c=>s.selected.some(i=>r.items[i].type===c)));break;
+ }
+
  case 'map':{
   const dirs={N:['North','উত্তর','↑',0,-1],S:['South','দক্ষিণ','↓',0,1],W:['West','পশ্চিম','←',-1,0],E:['East','পূর্ব','→',1,0]};
   const end=[...r.start];r.steps.forEach(d=>{end[0]+=dirs[d][3];end[1]+=dirs[d][4];});
@@ -257,8 +369,8 @@ function draw(g,s){
 }
 function render(){
  const key=zone.contains(document.activeElement)?document.activeElement.dataset.control:null;
- title.textContent=tr('Play & Explore','খেলতে খেলতে শেখো');
- intro.textContent=tr('Choose an activity, move the pieces, test your idea and try again. Play at your own pace.','খেলা বেছে নাও, জিনিসগুলি সরাও, নিজের ভাবনা মেলাও আর আবার চেষ্টা করো। নিজের মতো সময় নিয়ে খেলো।');
+ title.textContent=tr('Play','খেলো');
+ intro.textContent=tr('Choose a game.','খেলা বেছে নাও।');
  methods.textContent=tr('See • Move • Think • Talk','দেখো • সরাও • ভাবো • বলো');
  // A locale with partial game content must not imply all games are translated.
  // EN/BN ship complete; future locale descriptors may mark play UI ready.
@@ -268,12 +380,17 @@ function render(){
  fallbackNote.lang=locales.locales[id].messages?.['play.fallback.note']?id:'en';
  filters.replaceChildren();filters.setAttribute('aria-label',tr('Filter games by class','শ্রেণি অনুযায়ী খেলা বেছে নাও'));
  ['all',1,2,3,4].forEach(g=>{const b=btn(g==='all'?tr('All classes','সব শ্রেণি'):tr('Class ','শ্রেণি ')+num(g),'grade-'+g,()=>{filter=g;if(active&&!data.games.some(x=>x.id===active&&(g==='all'||x.grade===g)))active=null;render();},'play-button play-grade');press(b,g===filter);filters.append(b);});
- listing.replaceChildren();const shown=data.games.filter(g=>filter==='all'||g.grade===filter);
+ listing.replaceChildren();const shown=managedGame?[managedGame]:data.games.filter(g=>filter==='all'||g.grade===filter);
  shown.forEach(g=>{const b=btn(null,'game-'+g.id,()=>{active=g.id;render();panel.scrollIntoView({block:'nearest'});},'play-game-card');b.append(icon(g.icon),n('span',tx(g.title),'play-game-title'),n('span',tr('Class ','শ্রেণি ')+num(g.grade),'play-game-grade'),n('span',tx(g.skill),'play-game-skill'));press(b,g.id===active);listing.append(b);});
  const g=shown.find(x=>x.id===active);panel.hidden=!g;if(g)draw(g,state(g));focusKey(key,panel.hidden?filters.querySelector('[aria-pressed=true]'):board.querySelector('button:not(:disabled)'));
 }
+window.SmritiGameSession={
+ ready:()=>Boolean(data),
+ open:(id,round,key)=>{if(!data)return false;const source=data.games.find(g=>g.id===id);if(!source)return false;if(managedKey===key&&managedGame)return true;managedGame={...source,rounds:[round]};managedKey=key;managedState=fresh(managedGame,0);active=id;zone.classList.add('smriti-managed-play');render();return true;},
+ close:()=>{if(!managedGame)return;managedGame=null;managedState=null;managedKey=null;active=null;zone.classList.remove('smriti-managed-play');if(data)render();}
+};
 fetch(new URL('play-data.json',new URL('.',location.href))).then(r=>{if(!r.ok)throw Error('Play data unavailable');return r.json();}).then(d=>{
- if(d.schema!==1||!Array.isArray(d.games)||!d.symbols)throw Error('Invalid play data');data=d;render();
+ if(d.schema!==1||!Array.isArray(d.games)||!d.symbols)throw Error('Invalid play data');data=d;render();window.dispatchEvent(new Event('smriti-games-ready'));
  new MutationObserver(render).observe(root,{attributes:true,attributeFilter:['data-education-language']});
 }).catch(()=>{const fail=()=>{title.textContent=tr('Play & Explore','খেলতে খেলতে শেখো');intro.textContent=tr('Local play activities could not be opened. Try refreshing.','স্থানীয় খেলাগুলি খোলা যায়নি। পাতাটি আবার খোলার চেষ্টা করো।');};fail();new MutationObserver(fail).observe(root,{attributes:true,attributeFilter:['data-education-language']});});
 })();

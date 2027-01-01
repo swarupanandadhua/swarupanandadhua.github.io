@@ -79,13 +79,15 @@
       });
     }
   }
+  const storyBooks=new Set(['bhagavata','shiva','vishnu']);
+  const storyLevels=[['stories','सरलकथाः'],['prose-stories','गद्यकथाः']];
   function buildNav(){
     nav.replaceChildren();
     for(const p of catalog.values()){
       const group=dom('details',undefined,'purana-node');group.dataset.purana=p.id;group.append(dom('summary',p.title));
-      if(p.id==='bhagavata'){
-        const storyLink=dom('a','सरलकथाः','chapter-link bhagavata-story-gateway');
-        storyLink.href='bhagavata-stories.html';group.append(storyLink);
+      if(storyBooks.has(p.id))for(const [suffix,label] of storyLevels){
+        const storyLink=dom('a',label,'chapter-link bhagavata-story-gateway');
+        storyLink.href=p.id+'-'+suffix+'.html';group.append(storyLink);
       }
 
       if(p.show_parts){
@@ -212,16 +214,19 @@
       const g=data.groups.find(x=>String(x.id)===ch.id);
       if(!g||!Array.isArray(g.entries))throw Error('Invalid chapter');
       const frag=document.createDocumentFragment();
-      if(p.id==='bhagavata'&&part.id!=='00'){
-        // Stories are separate original retellings. Original verse dataset remains untouched.
-        const storyData=await loadJSON('bhagavata/stories.json').catch(()=>null);
+      if(storyBooks.has(p.id)){
+        // Independent retellings; original verse data is unchanged.
+        const datasets=await Promise.all(storyLevels.map(([suffix])=>loadJSON(p.id+'/'+suffix+'.json').catch(()=>null)));
         if(token!==ticket)return;
-        const related=storyData?.groups?.filter(s=>s.source_refs?.some(ref=>String(ref.part).padStart(2,'0')===part.id&&String(ref.chapter)===ch.id))||[];
-        if(related.length){
-          const box=dom('aside',undefined,'bhagavata-related-stories');
-          box.append(dom('h2','सम्बद्धाः सरलकथाः'));
-          for(const story of related){const a=dom('a',story.title);a.href='bhagavata-stories.html#'+encodeURIComponent(story.id);box.append(a)}
-          frag.append(box);
+        for(let i=0;i<storyLevels.length;i++){
+          const [suffix,label]=storyLevels[i],storyData=datasets[i];
+          const related=storyData?.groups?.filter(s=>s.source_refs?.some(ref=>(p.id==='bhagavata'?String(ref.part).padStart(2,'0'):String(ref.part))===part.id&&String(ref.chapter)===ch.id))||[];
+          if(related.length){
+            const box=dom('aside',undefined,'bhagavata-related-stories');
+            box.append(dom('h2','सम्बद्धाः '+label));
+            for(const story of related){const a=dom('a',story.title);a.href=p.id+'-'+suffix+'.html#'+encodeURIComponent(story.id);box.append(a)}
+            frag.append(box);
+          }
         }
       }
       for(const e of g.entries){const el=entry(e,g);if(el)frag.append(el)}

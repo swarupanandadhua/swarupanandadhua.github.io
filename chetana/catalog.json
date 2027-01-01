@@ -53,7 +53,13 @@
             "taylor-polynomial-remainder",
             "series-convergence-tests",
             "numerical-bisection-newton",
-            "linear-first-order-ode-factor"
+            "linear-first-order-ode-factor",
+            "math-double-integral-area",
+            "math-hessian-stationary-points",
+            "math-jacobian-polar",
+            "math-lagrange-constrained",
+            "math-diagonal-recurrence",
+            "math-jordan-defective-recurrences"
           ]
         },
         {
@@ -77,7 +83,13 @@
             "statistics-poisson-model",
             "statistics-continuous-density-cdf",
             "statistics-bernoulli-likelihood",
-            "statistics-two-sample-means"
+            "statistics-two-sample-means",
+            "statistics-proportion-inference",
+            "statistics-chi-square-independence",
+            "stats-regression-prediction",
+            "stats-stratified-estimate",
+            "stats-oneway-anova",
+            "stats-holm-multiplicity"
           ]
         }
       ],
@@ -121,7 +133,14 @@
             "physics-first-law-ideal-gas",
             "physics-wave-superposition-beats",
             "physics-rc-time-constant",
-            "physics-photoelectric-quantum"
+            "physics-photoelectric-quantum",
+            "physics-rotational-inertia-energy",
+            "physics-faraday-flux-induction",
+            "physics-damped-oscillator",
+            "physics-phase-group-velocity",
+            "physics-poynting-intensity",
+            "physics-polarizer-malus",
+            "physics-single-slit-width"
           ]
         },
         {
@@ -138,7 +157,14 @@
             "chem-nernst-electrochemistry",
             "chem-gibbs-equilibrium",
             "chem-stereoisomers-chirality",
-            "chem-beer-lambert-calibration"
+            "chem-beer-lambert-calibration",
+            "chem-molecular-orbital-bond-order",
+            "chem-substitution-mechanism-kinetics",
+            "chem-second-order-kinetics",
+            "chem-titration-equivalence",
+            "chem-colligative-osmotic",
+            "chem-activity-equilibrium",
+            "chem-arrhenius-two-temperatures"
           ]
         },
         {
@@ -154,7 +180,15 @@
             "botany-light-response",
             "botany-sporic-meiosis-generations",
             "botany-nutrient-limitation-design",
-            "botany-stomatal-transpiration"
+            "botany-stomatal-transpiration",
+            "botany-secondary-growth-cambium",
+            "botany-c3-c4-photorespiration",
+            "botany-cohesion-tension",
+            "botany-photoperiod-phytochrome",
+            "botany-pressure-flow",
+            "botany-action-spectrum-design",
+            "botany-hydraulic-series-path",
+            "botany-xylem-vulnerability-plc"
           ]
         },
         {
@@ -170,7 +204,15 @@
             "zoology-logistic-growth",
             "zoology-allometric-scaling",
             "zoology-rooted-phylogenetic-tree",
-            "zoology-circulation-flow-distribution"
+            "zoology-circulation-flow-distribution",
+            "zoology-membrane-potential-action",
+            "zoology-development-lineage-fate",
+            "zoology-fick-diffusion",
+            "zoology-selection-allele-fitness",
+            "zoology-mark-recapture",
+            "zoology-life-table-net-reproduction",
+            "zoology-stage-projection-matrix",
+            "zoology-drift-wright-fisher"
           ]
         },
         {
@@ -186,7 +228,15 @@
             "biochem-pcr-conceptual",
             "biochem-competitive-inhibition",
             "biochem-equilibrium-binding",
-            "biochemistry-protein-structure-denaturation"
+            "biochemistry-protein-structure-denaturation",
+            "biochemistry-glycolysis-redox-balance",
+            "biochemistry-electrochemical-gradient-atp",
+            "biochem-noncompetitive-inhibition",
+            "biochem-gene-expression-reporter",
+            "biochem-qpcr-relative-quantification",
+            "biochem-qpcr-efficiency",
+            "biochem-hill-binding-interpretation",
+            "biochem-uncompetitive-inhibitor"
           ]
         },
         {
@@ -202,7 +252,15 @@
             "environment-risk-exposure-effects",
             "environment-mixed-reservoir-decay",
             "environment-diversity-evenness",
-            "environment-carbon-budget-boundary"
+            "environment-carbon-budget-boundary",
+            "environment-radiative-forcing-feedback",
+            "environment-life-cycle-functional-unit",
+            "env-first-order-bod",
+            "env-sampling-detection-uncertainty",
+            "env-emission-activity-factors",
+            "env-correlated-inventory-uncertainty",
+            "env-coproduct-allocation-sensitivity",
+            "env-jaccard-community-turnover"
           ]
         },
         {
@@ -218,7 +276,15 @@
             "geology-radioactive-age",
             "geology-mineral-identification",
             "geology-seismic-wave-travel",
-            "geology-darcy-groundwater"
+            "geology-darcy-groundwater",
+            "geology-rock-texture-cooling",
+            "geology-stratigraphy-unconformity",
+            "geology-seismic-travel-time",
+            "geology-metamorphic-assemblages",
+            "geology-airy-isostasy",
+            "geology-geothermal-gradient-flux",
+            "geology-seismic-refraction-intercept",
+            "geology-aquifer-transmissivity-storage"
           ]
         }
       ],
@@ -270,7 +336,13 @@
             "cs-dijkstra-relaxation",
             "cs-dynamic-programming-coins",
             "cs-sql-inner-left-join",
-            "cs-transaction-acid"
+            "cs-transaction-acid",
+            "cs-operating-system-virtual-pages",
+            "cs-network-delay-bandwidth",
+            "cs-union-find",
+            "cs-normalization-bcnf",
+            "cs-master-recurrence",
+            "cs-dag-shortest-path"
           ]
         },
         {
@@ -286,7 +358,15 @@
             "electronics-combinational-adders",
             "electronics-sampling-aliasing",
             "electronics-ideal-diode-circuit",
-            "electronics-clocked-state"
+            "electronics-clocked-state",
+            "electronics-transistor-switch-model",
+            "electronics-first-order-filter-response",
+            "electronics-opamp-integrator",
+            "electronics-mosfet-longchannel",
+            "electronics-flipflop-timing",
+            "electronics-fsm-moore-mealy",
+            "electronics-moore-state-minimization",
+            "electronics-adc-quantization-model"
           ]
         },
         {
@@ -302,7 +382,15 @@
             "electrical-ac-power-factor",
             "electrical-balanced-three-phase",
             "electrical-ideal-transformer-ratios",
-            "electrical-voltmeter-loading"
+            "electrical-voltmeter-loading",
+            "electrical-transient-rl-current",
+            "electrical-feedback-transfer-model",
+            "ee-series-rlc-bandwidth",
+            "ee-rms-harmonic-components",
+            "ee-induction-slip",
+            "ee-induction-power-flow",
+            "ee-thevenin-norton-equivalence",
+            "ee-dc-max-power-transfer"
           ]
         },
         {
@@ -318,7 +406,15 @@
             "mechanical-torsion-circular-shaft",
             "mechanical-carnot-limit",
             "mechanical-bernoulli-fluid-flow",
-            "mechanical-rigid-body-equilibrium"
+            "mechanical-rigid-body-equilibrium",
+            "mechanical-steady-conduction",
+            "mechanical-fatigue-cyclic-loading",
+            "mech-lumped-thermal",
+            "mech-reynolds-similarity",
+            "mech-ideal-gas-isentropic",
+            "mech-rankine-cycle-balance",
+            "mech-entropy-reservoir-heat-transfer",
+            "mech-parallel-thermal-paths"
           ]
         },
         {
@@ -334,7 +430,15 @@
             "civil-streamflow-section",
             "civil-watershed-water-budget",
             "civil-soil-phase-relations",
-            "civil-soil-effective-stress"
+            "civil-soil-effective-stress",
+            "civil-shear-bending-diagram",
+            "civil-consolidation-effective-stress",
+            "civil-bending-stress-section",
+            "civil-open-channel-froude",
+            "civil-seepage-series-layers",
+            "civil-consolidation-drainage-time",
+            "civil-beam-reaction-influence",
+            "civil-elastic-beam-midspan-deflection"
           ]
         }
       ],
@@ -377,7 +481,15 @@
             "history-source-question-context",
             "history-quantitative-source-series",
             "history-periodization-chronology",
-            "history-multiple-causes"
+            "history-multiple-causes",
+            "history-corroboration-independent-witnesses",
+            "history-microhistory-scale-inference",
+            "history-record-classification",
+            "history-material-text-evidence",
+            "history-counterfactual-claims",
+            "history-archival-silence",
+            "history-real-price-series-deflation",
+            "history-dating-termini-evidence"
           ]
         },
         {
@@ -393,7 +505,14 @@
             "philosophy-necessary-sufficient",
             "philosophy-normative-descriptive",
             "philosophy-propositional-truth-tables",
-            "philosophy-thought-experiments-counterexamples"
+            "philosophy-thought-experiments-counterexamples",
+            "philosophy-quantifiers-negation",
+            "philosophy-utilitarian-deontological-reasons",
+            "philosophy-modal-logic",
+            "philosophy-epistemology-gettier",
+            "philosophy-reflective-equilibrium",
+            "philosophy-bayesian-confirmation",
+            "philosophy-contrastive-explanation"
           ]
         },
         {
@@ -409,7 +528,14 @@
             "linguistics-semantics-pragmatics",
             "linguistics-morphological-types",
             "linguistics-phonetic-articulation",
-            "linguistics-register-style"
+            "linguistics-register-style",
+            "linguistics-minimal-pairs-allophones",
+            "linguistics-narrative-focalization",
+            "linguistics-compositional-scope",
+            "literature-meter-scan-bengali",
+            "linguistics-comparative-correspondences",
+            "linguistics-presupposition-projection",
+            "linguistics-argument-roles-voice"
           ]
         }
       ],
@@ -452,7 +578,15 @@
             "geography-spatial-rates",
             "geography-gis-raster-vector",
             "geography-climatic-water-balance",
-            "geography-urban-heat-island"
+            "geography-urban-heat-island",
+            "geography-location-quotient",
+            "geography-demographic-transition-rates",
+            "geo-spatial-autocorrelation",
+            "geo-gravity-model",
+            "geo-classification-confusion",
+            "geo-area-weighted-classification",
+            "geo-areal-interpolation-counts",
+            "geo-weighted-mean-center"
           ]
         },
         {
@@ -468,7 +602,15 @@
             "politics-collective-choice-agenda",
             "politics-collective-action-public-good",
             "politics-comparative-case-selection",
-            "political-public-accountability"
+            "political-public-accountability",
+            "politics-veto-players-change",
+            "politics-principal-agent-oversight",
+            "polis-proportionality-index",
+            "polis-policy-process-tracing",
+            "polis-federal-grant-formula",
+            "polis-difference-in-differences",
+            "polis-minimal-winning-coalitions",
+            "polis-normalized-banzhaf-swings"
           ]
         },
         {
@@ -484,7 +626,15 @@
             "economics-surplus-welfare",
             "economics-labor-force-indicators",
             "economics-nominal-real-output",
-            "economics-expenditure-gdp-identity"
+            "economics-expenditure-gdp-identity",
+            "economics-marginal-cost-market",
+            "economics-keynesian-multiplier-model",
+            "econ-expenditure-substitution-income",
+            "econ-comparative-advantage",
+            "econ-externality-pigouvian",
+            "econ-public-good-samuelson",
+            "econ-adverse-selection-pooling",
+            "econ-monopoly-linear-demand"
           ]
         },
         {
@@ -500,7 +650,15 @@
             "sociology-stratification-mobility",
             "sociology-social-network-bridges",
             "sociology-qualitative-coding",
-            "sociology-socialization-institutions"
+            "sociology-socialization-institutions",
+            "soc-longitudinal-panels",
+            "soc-operationalization",
+            "soc-simpson-stratification",
+            "soc-network-density-centralization",
+            "soc-intersectionality-interactions",
+            "soc-intercoder-cohen-kappa",
+            "soc-network-homophily-opportunity",
+            "soc-mobility-odds-ratio"
           ]
         },
         {
@@ -516,7 +674,14 @@
             "psychology-random-assignment-experiment",
             "psychology-signal-detection",
             "psychology-measurement-reliability-validity",
-            "psychology-developmental-designs"
+            "psychology-developmental-designs",
+            "psych-standardized-effect",
+            "psych-memory-retrieval",
+            "psych-signal-detection-dprime",
+            "psych-factorial-interaction",
+            "psych-attention-interference",
+            "psych-rt-speed-accuracy",
+            "psych-split-half-spearman-brown"
           ]
         }
       ],
@@ -559,7 +724,15 @@
             "accounting-straight-line-depreciation",
             "finance-liquidity-ratios",
             "accounting-cash-flow-classification",
-            "accounting-double-entry-trial-balance"
+            "accounting-double-entry-trial-balance",
+            "acct-inventory-cost-flow",
+            "finance-npv",
+            "acct-cost-volume-profit-mix",
+            "finance-bond-duration",
+            "acct-flexible-budget-variance",
+            "acct-material-price-usage-variance",
+            "acct-cash-conversion-cycle",
+            "acct-dupont-roe-decomposition"
           ]
         },
         {
@@ -575,7 +748,14 @@
             "management-economic-order-quantity",
             "management-littles-law",
             "management-critical-path-scheduling",
-            "management-expected-value-decisions"
+            "management-expected-value-decisions",
+            "mgmt-forecast-mae",
+            "mgmt-pareto-quality",
+            "mgmt-capability-process",
+            "mgmt-forecast-exponential",
+            "mgmt-bullwhip-variance",
+            "mgmt-leadtime-demand-service",
+            "mgmt-newsvendor-critical-fractile"
           ]
         }
       ],
