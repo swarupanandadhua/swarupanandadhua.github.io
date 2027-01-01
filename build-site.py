@@ -7,7 +7,7 @@ Usage: python build-site.py /path/to/new-folder --app prajna
        python build-site.py /path/to/new-folder --web
 
 The output retains the same folder depth and URLs as the master. Swara's song
-metadata is local; deliberate external listening links require internet.
+metadata is local; audio streams and external listening links require internet.
 """
 import argparse
 import json
@@ -23,7 +23,7 @@ WEB_MODULES={a['id']:a for a in CONFIG.get('webModules',[])}
 APP_ALIASES={'prajna':'medha','akshara':'sanskriti'}
 MODULES=CONFIG['modulePaths']
 ALIASES={'jigyasa-college':'chetana-college','music':'swara','bengali':'akshar','epics':'kavya'}
-COMMON=('index.html','apps.json','favicon.svg','home.css','site-theme.css','site-header.css','site-header.js',
+COMMON=('index.html','apps.json','language-config.js','favicon.svg','home.css','site-theme.css','site-header.css','site-header.js',
         'reader-ui.css','reader-ui.js','verse-reader.css','verse-reader.js','story-reader.css','story-reader.js')
 MATH=('math-render.css','math-render.js')
 EDUCATION=('education.css','education.js')
@@ -56,6 +56,10 @@ def stage(target, modules, web, app=None):
         # Legacy --modules supports a narrower selection without duplicating files.
         def ignore(path,names):
             omit=set(exclude(path,names))
+            if a['id']=='swara' and not web:
+                # Website-hosted recordings must never enter any native package.
+                omit |= {n for n in names if Path(n).suffix.lower() in ('.mp3','.wav','.ogg','.oga','.m4a','.aac','.flac','.opus','.mp4','.webm')}
+                if Path(path)==source:omit.add('audio')
             if Path(path)==source:
                 if a['id']=='medha':
                     omit |= {n for n in ('notes','tests') if n not in selected}
@@ -75,9 +79,20 @@ def stage(target, modules, web, app=None):
             p.write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
     if 'akshar' not in flags:
         (target/'akshara/bengali_stories.html').unlink(missing_ok=True)
-    if 'swara' in flags:shutil.copy2(ROOT/'music.html',target/'music.html')
+    if 'swara' in flags:
+        shutil.copy2(ROOT/'music.html',target/'music.html')
+        if not web:
+            p=target/'swara/music-page.js';text=p.read_text()
+            marker='const streamOnly = false; // @swara-stream-only'
+            if text.count(marker)!=1:raise ValueError('Missing Swara stream-only marker.')
+            p.write_text(text.replace(marker,'const streamOnly = true; // @swara-stream-only'),encoding='utf-8')
+            if (target/'swara/audio').exists():raise ValueError('Audio must not be bundled in Swara.')
     if web:
         shutil.copy2(ROOT/'404.html',target/'404.html')
+        # Preserve the historic direct route; keep repository-only native source out.
+        if (ROOT/'jigyasa/index.html').is_file():
+            (target/'jigyasa').mkdir(exist_ok=True)
+            shutil.copy2(ROOT/'jigyasa/index.html',target/'jigyasa/index.html')
         if (ROOT/'.nojekyll').is_file():shutil.copy2(ROOT/'.nojekyll',target/'.nojekyll')
         if (ROOT/'builds/index.html').is_file():
             shutil.copytree(ROOT/'builds',target/'builds',ignore=exclude)
@@ -100,6 +115,8 @@ def stage(target, modules, web, app=None):
         if text.count(marker)!=1:raise ValueError('Missing app selector.')
         text=text.replace(marker,'const packagedApp = '+json.dumps(app)+'; // @app-selection')
     js.write_text(text)
+    # The standalone Android player is source-only in this repository.
+    if (target/'player').exists():raise ValueError('Repository-only player source must never be staged.')
     print('Staged:',', '.join(modules))
     print('Files:',sum(p.is_file() for p in target.rglob('*')))
 

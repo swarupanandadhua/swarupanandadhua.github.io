@@ -18,6 +18,7 @@
 <link rel="stylesheet" href="../../math-render.css"><script src="../../math-render.js"></script><!-- See ../math-render.js for distributed library notices. -->
 <link rel="stylesheet" href="practice-polish.css">
 <link rel="stylesheet" href="mcq-language.css">
+<script src="../../language-config.js" defer></script>
 <script src="mcq-language.js" defer></script>
 <link rel="stylesheet" href="../notes/notes-language.css"><script src="../notes/notes-language.js" defer></script>
 <link rel="stylesheet" href="biology-concepts.css">
@@ -460,7 +461,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function question(original,index,state){
     const {q,translated}=questionLanguage.localize(original);
-    const card=make('article','bio-question');card.lang=translated?'bn':'en';card.id='q-'+(q.questionCode||q.id).replace(/[^a-zA-Z0-9_.-]/g,'-');card.tabIndex=-1;
+    const card=make('article','bio-question');card.lang=translated?questionLanguage.language:'en';card.id='q-'+(q.questionCode||q.id).replace(/[^a-zA-Z0-9_.-]/g,'-');card.tabIndex=-1;
     const title=make('div','bio-qnum');
     if(q.questionCode){const tag=make('span','question-tag-wrap');tag.append(make('span','question-code',q.questionCode),copyCodeButton(q.questionCode));title.append(tag);}
     const tools=make('span','question-actions');
@@ -546,21 +547,24 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
   }
   async function conceptSource(source,language){
-    if(language!=='bn'||!window.PrajnaNotesLanguage)return {...source,translated:false};
-    source.translationRequest??=window.PrajnaNotesLanguage.load(source.url);
-    const data=await source.translationRequest,copy=source.doc.cloneNode(true);
-    const translated=window.PrajnaNotesLanguage.apply(copy,data,'chapter');
-    return {...source,body:translated?copy.querySelector('#notes-text'):source.body,translated};
+    if(language==='en'||!window.PrajnaNotesLanguage)return {...source,translated:false,locale:'en'};
+    source.translationRequests??=new Map();
+    if(!source.translationRequests.has(language))source.translationRequests.set(language,window.PrajnaNotesLanguage.load(source.url,language));
+    const data=await source.translationRequests.get(language),copy=source.doc.cloneNode(true);
+    if(!data)source.translationRequests.delete(language);
+    const translated=window.PrajnaNotesLanguage.apply(copy,data,'chapter',language);
+    return {...source,body:translated?copy.querySelector('#notes-text'):source.body,translated,locale:translated?language:'en'};
   }
   function conceptNotice(){
-    const n=make('p','notes-translation-notice',window.PrajnaNotesLanguage?.missingMessage||'বাংলা অধ্যায়ের পাঠ এখনও প্রস্তুত নয়।');
-    n.lang='bn';return n;
+    const language=questionLanguage.language;
+    const n=make('p','notes-translation-notice',window.PrajnaNotesLanguage?.missingMessageFor(language)||'Translated chapter is not yet available.');
+    n.lang=language==='bn'?'bn':'en';return n;
   }
   function conceptBody(section,source,chapter,full){
     const original=source.body.querySelector('#'+CSS.escape(section.id));
     if(!original)return null;
     const wrapper=document.importNode(original,true);
-    wrapper.classList.add('concept-body');wrapper.lang=source.translated?'bn':'en';wrapper.dataset.conceptSection=section.id;wrapper.dataset.conceptFull=String(full);
+    wrapper.classList.add('concept-body');wrapper.lang=source.locale||'en';wrapper.dataset.conceptSection=section.id;wrapper.dataset.conceptFull=String(full);
     for(const el of wrapper.querySelectorAll('[src],[href]')){
       for(const attr of ['src','href'])if(el.hasAttribute(attr)){
         const raw=el.getAttribute(attr);if(raw.startsWith('#'))continue;
@@ -577,7 +581,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   function finalConceptLink(source,chapter){
     const final=source.body.querySelector(':scope > .chapter-practice-link');
     if(!final)return null;
-    const link=document.importNode(final,true);link.dataset.conceptFinalLink='true';link.lang=source.translated?'bn':'en';
+    const link=document.importNode(final,true);link.dataset.conceptFinalLink='true';link.lang=source.locale||'en';
     for(const a of link.querySelectorAll('a[href]'))a.href=new URL(a.getAttribute('href'),source.url).href;
     bindExerciseLinks(link,chapter);return link;
   }
@@ -591,7 +595,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       for(const old of wrappers){const replacement=conceptBody({id:old.dataset.conceptSection},source,chapter,old.dataset.conceptFull==='true');if(replacement)old.replaceWith(replacement);}
       const previous=host.querySelector('[data-concept-final-link]'),next=finalConceptLink(source,chapter);
       if(previous&&next)previous.replaceWith(next);
-      if(language==='bn'&&!source.translated)host.prepend(conceptNotice());
+      if(language!=='en'&&!source.translated)host.prepend(conceptNotice());
     }catch(e){console.warn(e);}
   }
   async function render(chapter,setIndex=0,scroll=true){
@@ -617,10 +621,13 @@ document.addEventListener('DOMContentLoaded', async () => {
       host.textContent='Loading chapter…';
       try{
         const original=await getChapterDocument(chapter);
-        let requestedLanguage=questionLanguage.language,source=await conceptSource(original,requestedLanguage);
-        if(requestedLanguage!==questionLanguage.language)source=await conceptSource(original,questionLanguage.language);
-        if(version!==renderVersion)return;
-        if(questionLanguage.language==='bn'&&!source.translated)frag.append(conceptNotice());
+        let requestedLanguage,source;
+        do {
+          requestedLanguage=questionLanguage.language;
+          source=await conceptSource(original,requestedLanguage);
+          if(version!==renderVersion)return;
+        } while(requestedLanguage!==questionLanguage.language);
+        if(questionLanguage.language!=='en'&&!source.translated)frag.append(conceptNotice());
         for(const sec of sections){const section=conceptBody(sec,source,chapter,full);if(section)frag.append(section);}
         if(full){const final=finalConceptLink(source,chapter);if(final)frag.append(final);}
 

@@ -1,0 +1,58 @@
+name: Publish staged educational website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Stage only public website modules and existing installers
+        shell: bash
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/pages-site"
+          python3 build-site.py "$stage" --web
+          test -f "$stage/index.html"
+          test -f "$stage/builds/index.html"
+          for app in Prajna Akshara Swara; do
+            for extension in apk dmg exe; do
+              test -f "$stage/builds/$app.$extension"
+            done
+          done
+          for module in smriti medha prajna chetana swara akshara; do
+            test -f "$stage/$module/index.html"
+          done
+          test ! -e "$stage/player"
+          test ! -e "$stage/.git"
+      - name: Upload staged website only
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/pages-site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy staged website
+        id: deployment
+        uses: actions/deploy-pages@v4

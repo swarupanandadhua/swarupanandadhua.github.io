@@ -105,6 +105,7 @@ chroma-js/chroma.js:
 </style><!-- See ../math-render.js for distributed library notices. -->
 <link rel="stylesheet" href="practice-polish.css">
 <link rel="stylesheet" href="mcq-language.css">
+<script src="../../language-config.js" defer></script>
 <script src="mcq-language.js" defer></script>
 
 <style>
@@ -541,7 +542,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function question(original,index,state){
     const {q,translated}=questionLanguage.localize(original);
-    const card=make('article','bio-question');card.lang=translated?'bn':'en';card.id='q'+q.num;card.tabIndex=-1;
+    const card=make('article','bio-question');card.lang=translated?questionLanguage.language:'en';card.id='q'+q.num;card.tabIndex=-1;
     const title=make('div','bio-qnum');
     if(q.questionCode){const tag=make('span','question-tag-wrap');tag.append(make('span','question-code',q.questionCode),copyCodeButton(q.questionCode));title.append(tag);}
     const tools=make('span','question-actions');

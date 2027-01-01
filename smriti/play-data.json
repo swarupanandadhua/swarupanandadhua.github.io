@@ -1,0 +1,1416 @@
+{
+  "schema": 1,
+  "symbols": {
+    "circle": {
+      "en": "Circle",
+      "bn": "বৃত্ত"
+    },
+    "square": {
+      "en": "Square",
+      "bn": "বর্গ"
+    },
+    "triangle": {
+      "en": "Triangle",
+      "bn": "ত্রিভুজ"
+    },
+    "star": {
+      "en": "Star",
+      "bn": "তারা"
+    },
+    "leaf": {
+      "en": "Leaf",
+      "bn": "পাতা"
+    },
+    "sun": {
+      "en": "Sun",
+      "bn": "সূর্য"
+    },
+    "cup": {
+      "en": "Cup",
+      "bn": "কাপ"
+    },
+    "book": {
+      "en": "Book",
+      "bn": "বই"
+    },
+    "flower": {
+      "en": "Flower",
+      "bn": "ফুল"
+    },
+    "fruit": {
+      "en": "Fruit",
+      "bn": "ফল"
+    },
+    "blocks": {
+      "en": "Blocks",
+      "bn": "ঘনক"
+    },
+    "coin": {
+      "en": "Money",
+      "bn": "টাকা"
+    },
+    "clock": {
+      "en": "Clock",
+      "bn": "ঘড়ি"
+    },
+    "pencil": {
+      "en": "Pencil",
+      "bn": "পেনসিল"
+    },
+    "ruler": {
+      "en": "Ruler",
+      "bn": "স্কেল"
+    },
+    "fraction": {
+      "en": "Fraction",
+      "bn": "ভগ্নাংশ"
+    },
+    "diamond": {
+      "en": "Diamond",
+      "bn": "হীরকাকার"
+    },
+    "map": {
+      "en": "Map",
+      "bn": "মানচিত্র"
+    },
+    "pond": {
+      "en": "Pond",
+      "bn": "পুকুর"
+    },
+    "explorer": {
+      "en": "Explorer",
+      "bn": "অভিযাত্রী"
+    },
+    "paper": {
+      "en": "Paper",
+      "bn": "কাগজ"
+    },
+    "bottle": {
+      "en": "Bottle",
+      "bn": "বোতল"
+    },
+    "peel": {
+      "en": "Peel",
+      "bn": "খোসা"
+    },
+    "scale": {
+      "en": "Balance",
+      "bn": "পাল্লা"
+    },
+    "chart": {
+      "en": "Bars",
+      "bn": "স্তম্ভ"
+    },
+    "domino": {
+      "en": "Tile",
+      "bn": "টালি"
+    }
+  },
+  "games": [
+    {
+      "id": "basket-count",
+      "grade": 1,
+      "kind": "count",
+      "icon": "fruit",
+      "title": {
+        "en": "Fill the basket",
+        "bn": "ঝুড়ি ভরো"
+      },
+      "skill": {
+        "en": "Count objects one by one",
+        "bn": "একটি করে বস্তু গোনা"
+      },
+      "instruction": {
+        "en": "Tap Add to put fruit in the basket. Make the number shown.",
+        "bn": "যোগ বোতাম টিপে ঝুড়িতে ফল রাখো। দেখানো সংখ্যাটি তৈরি করো।"
+      },
+      "hint": {
+        "en": "Count each fruit once. If you have too many, remove one.",
+        "bn": "প্রতিটি ফল একবার গোনো। বেশি হলে একটি সরাও।"
+      },
+      "success": {
+        "en": "You counted the right number! The last number tells the total.",
+        "bn": "ঠিক সংখ্যা গুনেছ! শেষ সংখ্যাটিই মোট।"
+      },
+      "home": {
+        "en": "With a grown-up, count spoons on the table. Make a group of five.",
+        "bn": "বড়দের সঙ্গে টেবিলের চামচ গোনো। পাঁচটি চামচের দল বানাও।"
+      },
+      "rounds": [
+        {
+          "target": 5
+        },
+        {
+          "target": 3
+        },
+        {
+          "target": 8
+        }
+      ]
+    },
+    {
+      "id": "shape-sort",
+      "grade": 1,
+      "kind": "sort",
+      "icon": "triangle",
+      "title": {
+        "en": "Shape garden",
+        "bn": "আকারের বাগান"
+      },
+      "skill": {
+        "en": "Recognize and group shapes",
+        "bn": "আকার চিনে দলবদ্ধ করা"
+      },
+      "instruction": {
+        "en": "Choose a shape card, then choose its matching box.",
+        "bn": "একটি আকারের কার্ড বেছে নাও, তারপর একই আকারের বাক্স বেছে নাও।"
+      },
+      "hint": {
+        "en": "Look at the shape, not its colour. Choose the card again to move it.",
+        "bn": "রং নয়, আকার দেখো। আবার কার্ড বেছে নিয়ে সরিয়ে রাখতে পারো।"
+      },
+      "success": {
+        "en": "Every shape found its own group!",
+        "bn": "সব আকার ঠিক দলে আছে!"
+      },
+      "home": {
+        "en": "Look for round, square and triangular shapes in a room with a grown-up. Draw one of each.",
+        "bn": "বড়দের সঙ্গে ঘরে গোল, বর্গ ও ত্রিভুজ আকার খোঁজো। প্রতিটির ছবি আঁকো।"
+      },
+      "rounds": [
+        {
+          "items": [
+            "circle",
+            "square",
+            "triangle",
+            "circle",
+            "triangle",
+            "square"
+          ]
+        },
+        {
+          "items": [
+            "triangle",
+            "circle",
+            "square",
+            "square",
+            "triangle",
+            "circle",
+            "square"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pattern-trail",
+      "grade": 1,
+      "kind": "pattern",
+      "icon": "star",
+      "title": {
+        "en": "Continue the pattern",
+        "bn": "নকশা এগিয়ে নাও"
+      },
+      "skill": {
+        "en": "Find repeating patterns",
+        "bn": "বারবার হওয়া নকশা চেনা"
+      },
+      "instruction": {
+        "en": "Look at the trail. Add the next shapes one by one.",
+        "bn": "নকশা দেখো। পরের আকারগুলি একটি করে বেছে নাও।"
+      },
+      "hint": {
+        "en": "Say the repeating group aloud, then start the group again.",
+        "bn": "যে দলটি বারবার আসছে তা মুখে বলো। এরপর সেই দলটি আবার শুরু করো।"
+      },
+      "success": {
+        "en": "The trail continues the same repeating group!",
+        "bn": "দলটি ঠিক একইভাবে বারবার এসেছে!"
+      },
+      "home": {
+        "en": "Draw a circle, square, circle, square on paper and continue the pattern.",
+        "bn": "কাগজে বৃত্ত, বর্গ, বৃত্ত, বর্গ এঁকে নকশাটি এগিয়ে নাও।"
+      },
+      "rounds": [
+        {
+          "cycle": [
+            "circle",
+            "triangle"
+          ],
+          "prefix": 4,
+          "blanks": 3
+        },
+        {
+          "cycle": [
+            "square",
+            "square",
+            "star"
+          ],
+          "prefix": 6,
+          "blanks": 3
+        },
+        {
+          "cycle": [
+            "star",
+            "circle",
+            "triangle"
+          ],
+          "prefix": 6,
+          "blanks": 3
+        }
+      ]
+    },
+    {
+      "id": "story-order",
+      "grade": 2,
+      "kind": "story",
+      "icon": "book",
+      "title": {
+        "en": "Story cards",
+        "bn": "গল্প সাজাও"
+      },
+      "skill": {
+        "en": "Arrange events in a sensible order",
+        "bn": "ঘটনাগুলি ঠিক ক্রমে সাজানো"
+      },
+      "instruction": {
+        "en": "Tap the story cards in the order the events happen.",
+        "bn": "ঘটনার ক্রম অনুসারে গল্পের কার্ডগুলি টিপে সাজাও।"
+      },
+      "hint": {
+        "en": "Ask what happens first, next, and last.",
+        "bn": "ভাবো প্রথমে কী হবে, তারপর কী, আর শেষে কী।"
+      },
+      "success": {
+        "en": "Your story makes sense from beginning to end!",
+        "bn": "গল্পটি শুরু থেকে শেষ পর্যন্ত ঠিক ক্রমে সাজিয়েছ!"
+      },
+      "home": {
+        "en": "Tell a grown-up three things you did this morning in order.",
+        "bn": "সকালের তিনটি কাজ ক্রম অনুসারে বড়দের বলো।"
+      },
+      "rounds": [
+        {
+          "cards": [
+            {
+              "en": "Put a seed in soil.",
+              "bn": "মাটিতে বীজ পুঁতলাম।"
+            },
+            {
+              "en": "Water the soil.",
+              "bn": "মাটিতে জল দিলাম।"
+            },
+            {
+              "en": "A little shoot grows.",
+              "bn": "ছোট্ট চারা বের হল।"
+            }
+          ],
+          "order": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "cards": [
+            {
+              "en": "Open the notebook.",
+              "bn": "খাতা খুললাম।"
+            },
+            {
+              "en": "Draw a picture.",
+              "bn": "একটি ছবি আঁকলাম।"
+            },
+            {
+              "en": "Colour the picture.",
+              "bn": "ছবিতে রং করলাম।"
+            }
+          ],
+          "order": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "cards": [
+            {
+              "en": "Wet your hands.",
+              "bn": "হাত ভিজিয়ে নাও।"
+            },
+            {
+              "en": "Rub with soap.",
+              "bn": "সাবান মেখে হাত ঘষো।"
+            },
+            {
+              "en": "Rinse well.",
+              "bn": "ভালো করে জল দিয়ে ধুয়ে নাও।"
+            },
+            {
+              "en": "Dry your hands.",
+              "bn": "হাত মুছে নাও।"
+            }
+          ],
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tens-ones",
+      "grade": 2,
+      "kind": "place",
+      "icon": "blocks",
+      "title": {
+        "en": "Build the number",
+        "bn": "সংখ্যা বানাও"
+      },
+      "skill": {
+        "en": "Understand tens and ones",
+        "bn": "দশক ও একক বোঝা"
+      },
+      "instruction": {
+        "en": "Add or remove sticks of ten and single blocks to make the target.",
+        "bn": "দশটির দণ্ড ও একক ঘনক যোগ বা সরিয়ে সংখ্যাটি বানাও।"
+      },
+      "hint": {
+        "en": "Each long stick is ten blocks. Count tens first, then ones.",
+        "bn": "প্রতিটি দণ্ডে দশটি ঘনক। প্রথমে দশক, পরে একক গোনো।"
+      },
+      "success": {
+        "en": "Your tens and ones make the target number!",
+        "bn": "দশক আর একক মিলে ঠিক সংখ্যাটি হয়েছে!"
+      },
+      "home": {
+        "en": "Draw two groups of ten dots and four separate dots. Count the total.",
+        "bn": "দশটি বিন্দুর দুটি দল আর আলাদা চারটি বিন্দু আঁকো। সব মিলিয়ে গোনো।"
+      },
+      "rounds": [
+        {
+          "target": 24
+        },
+        {
+          "target": 37
+        },
+        {
+          "target": 52
+        }
+      ]
+    },
+    {
+      "id": "word-pairs",
+      "grade": 2,
+      "kind": "memory",
+      "icon": "book",
+      "title": {
+        "en": "Picture and word pairs",
+        "bn": "ছবি ও শব্দের জোড়া"
+      },
+      "skill": {
+        "en": "Match a picture to its word",
+        "bn": "ছবির সঙ্গে শব্দ মেলানো"
+      },
+      "instruction": {
+        "en": "Turn over two cards and find a picture with its matching word. Check the pair.",
+        "bn": "দুটি কার্ড উল্টে একটি ছবি ও তার শব্দটি খুঁজে নাও। জোড়া মেলাও।"
+      },
+      "hint": {
+        "en": "Look at the picture and read the word. Turn the pair back if they do not match.",
+        "bn": "ছবি দেখো ও শব্দটি পড়ো। না মিললে কার্ড দুটি আবার উল্টে দাও।"
+      },
+      "success": {
+        "en": "You found every picture and its word!",
+        "bn": "সব ছবি ও তাদের শব্দের জোড়া খুঁজে পেয়েছ!"
+      },
+      "home": {
+        "en": "Draw three everyday objects. Ask a grown-up to help write their names and match them to the drawings.",
+        "bn": "তিনটি জিনিস আঁকো। বড়দের সাহায্যে নাম লিখে ছবির সঙ্গে মেলাও।"
+      },
+      "rounds": [
+        {
+          "pairs": [
+            "leaf",
+            "sun",
+            "cup"
+          ]
+        },
+        {
+          "pairs": [
+            "star",
+            "book",
+            "flower"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "little-market",
+      "grade": 3,
+      "kind": "market",
+      "icon": "coin",
+      "title": {
+        "en": "Little market",
+        "bn": "ছোট্ট বাজার"
+      },
+      "skill": {
+        "en": "Add rupee values and make exact payment",
+        "bn": "টাকা যোগ করে ঠিক দাম মেটানো"
+      },
+      "instruction": {
+        "en": "Add the prices. Tap the pretend money tokens to pay exactly.",
+        "bn": "দামগুলি যোগ করো। খেলার টাকা দিয়ে ঠিক দামটি মেটাও।"
+      },
+      "hint": {
+        "en": "Add the prices first. Compare the amount in your tray with that total.",
+        "bn": "প্রথমে দাম যোগ করো। তারপর ট্রের টাকার সঙ্গে মোট দাম মেলাও।"
+      },
+      "success": {
+        "en": "Your pretend money pays the exact price!",
+        "bn": "খেলার টাকা দিয়ে ঠিক দামটি মিটেছে!"
+      },
+      "home": {
+        "en": "Use large paper rectangles marked ₹5 and ₹10 to play shop with a grown-up. No real purchase needed.",
+        "bn": "₹৫ ও ₹১০ লেখা বড় কাগজ নিয়ে বড়দের সঙ্গে দোকান খেলো। সত্যি কিছু কিনতে হবে না।"
+      },
+      "rounds": [
+        {
+          "items": [
+            {
+              "name": {
+                "en": "Pencil",
+                "bn": "পেনসিল"
+              },
+              "price": 8,
+              "icon": "pencil"
+            },
+            {
+              "name": {
+                "en": "Notebook",
+                "bn": "খাতা"
+              },
+              "price": 12,
+              "icon": "book"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "name": {
+                "en": "Banana",
+                "bn": "কলা"
+              },
+              "price": 7,
+              "icon": "fruit"
+            },
+            {
+              "name": {
+                "en": "Orange",
+                "bn": "কমলালেবু"
+              },
+              "price": 9,
+              "icon": "fruit"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "name": {
+                "en": "Eraser",
+                "bn": "রবার"
+              },
+              "price": 6,
+              "icon": "square"
+            },
+            {
+              "name": {
+                "en": "Ruler",
+                "bn": "স্কেল"
+              },
+              "price": 15,
+              "icon": "ruler"
+            },
+            {
+              "name": {
+                "en": "Pencil",
+                "bn": "পেনসিল"
+              },
+              "price": 8,
+              "icon": "pencil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clock-builder",
+      "grade": 3,
+      "kind": "clock",
+      "icon": "clock",
+      "title": {
+        "en": "Move the clock hands",
+        "bn": "ঘড়ির কাঁটা ঘোরাও"
+      },
+      "skill": {
+        "en": "Read hours and minutes",
+        "bn": "ঘণ্টা ও মিনিট পড়া"
+      },
+      "instruction": {
+        "en": "Move the hour and minute hands using the buttons. Match the target time.",
+        "bn": "বোতাম দিয়ে ঘণ্টা ও মিনিটের কাঁটা ঘোরাও। নির্দিষ্ট সময়টি মেলাও।"
+      },
+      "hint": {
+        "en": "The long hand moves five minutes between each number. The short hand shows the hour.",
+        "bn": "বড় কাঁটা এক সংখ্যা থেকে পরেরটিতে গেলে পাঁচ মিনিট হয়। ছোট কাঁটা ঘণ্টা দেখায়।"
+      },
+      "success": {
+        "en": "Your clock shows the target time!",
+        "bn": "ঘড়িতে ঠিক সময়টি দেখা যাচ্ছে!"
+      },
+      "home": {
+        "en": "Look at a clock with a grown-up before a meal and say the time.",
+        "bn": "খাওয়ার আগে বড়দের সঙ্গে ঘড়ি দেখে সময় বলো।"
+      },
+      "rounds": [
+        {
+          "hour": 3,
+          "minute": 30
+        },
+        {
+          "hour": 7,
+          "minute": 15
+        },
+        {
+          "hour": 8,
+          "minute": 45
+        }
+      ]
+    },
+    {
+      "id": "array-builder",
+      "grade": 3,
+      "kind": "array",
+      "icon": "blocks",
+      "title": {
+        "en": "Rows and columns",
+        "bn": "সারি ও স্তম্ভ"
+      },
+      "skill": {
+        "en": "See multiplication as equal rows",
+        "bn": "সমান সারি দিয়ে গুণ বোঝা"
+      },
+      "instruction": {
+        "en": "Use the row and column buttons to build the array. Count all the tiles.",
+        "bn": "সারি ও স্তম্ভের বোতাম দিয়ে ছক বানাও। সব ঘর গোনো।"
+      },
+      "hint": {
+        "en": "Multiply the number of rows by the tiles in each row.",
+        "bn": "সারির সংখ্যাকে প্রতি সারির ঘরের সংখ্যা দিয়ে গুণ করো।"
+      },
+      "success": {
+        "en": "Your equal rows form the requested array.",
+        "bn": "সমান সারিগুলি মিলে ঠিক ছকটি হয়েছে!"
+      },
+      "home": {
+        "en": "Draw three rows of four dots. Count the dots and write 3 × 4 = 12.",
+        "bn": "চারটি বিন্দুর তিনটি সারি আঁকো। বিন্দু গুনে ৩ × ৪ = ১২ লেখো।"
+      },
+      "rounds": [
+        {
+          "rows": 3,
+          "cols": 4
+        },
+        {
+          "rows": 2,
+          "cols": 6
+        },
+        {
+          "rows": 4,
+          "cols": 5
+        }
+      ]
+    },
+    {
+      "id": "fraction-strip",
+      "grade": 4,
+      "kind": "fraction",
+      "icon": "fraction",
+      "title": {
+        "en": "Colour a fraction",
+        "bn": "ভগ্নাংশ রং করো"
+      },
+      "skill": {
+        "en": "Fractions are equal parts of one whole",
+        "bn": "একটি সম্পূর্ণের সমান অংশ হিসেবে ভগ্নাংশ"
+      },
+      "instruction": {
+        "en": "Tap to shade equal parts. Tap again to unshade.",
+        "bn": "সমান অংশগুলি টিপে রং করো। আবার টিপলে রং উঠে যাবে।"
+      },
+      "hint": {
+        "en": "The bottom number tells total equal parts; the top tells how many to shade.",
+        "bn": "নিচের সংখ্যা মোট সমান ভাগ। ওপরের সংখ্যা কতটি ভাগ রং করতে হবে বলে।"
+      },
+      "success": {
+        "en": "You shaded the right fraction of one whole!",
+        "bn": "একটি সম্পূর্ণের ঠিক ভগ্নাংশটি রং করেছ!"
+      },
+      "home": {
+        "en": "Fold paper into four equal parts. Colour three with a pencil or crayon.",
+        "bn": "কাগজ চারটি সমান ভাগে ভাঁজ করো। পেনসিল বা ক্রেয়ন দিয়ে তিনটি ভাগ রং করো।"
+      },
+      "rounds": [
+        {
+          "denominator": 8,
+          "numerator": 3
+        },
+        {
+          "denominator": 4,
+          "numerator": 1
+        },
+        {
+          "denominator": 6,
+          "numerator": 5
+        }
+      ]
+    },
+    {
+      "id": "mirror-grid",
+      "grade": 4,
+      "kind": "symmetry",
+      "icon": "diamond",
+      "title": {
+        "en": "Mirror mosaic",
+        "bn": "আয়নার নকশা"
+      },
+      "skill": {
+        "en": "Reflect a pattern across a line",
+        "bn": "রেখার বিপরীতে প্রতিবিম্বের নকশা"
+      },
+      "instruction": {
+        "en": "The left half is ready. Tap squares on the right to make a mirror image.",
+        "bn": "বাঁ দিক তৈরি আছে। মাঝের রেখার বিপরীতে ডান দিকের ঘর টিপে আয়নার ছবি বানাও।"
+      },
+      "hint": {
+        "en": "Squares next to the line mirror the squares just across it. Outer squares mirror outer squares.",
+        "bn": "রেখার পাশের ঘরের প্রতিবিম্ব ঠিক বিপরীত পাশে। বাইরের ঘরের প্রতিবিম্ব বাইরের ঘর।"
+      },
+      "success": {
+        "en": "Both halves match like a mirror reflection!",
+        "bn": "দুটি অর্ধেক আয়নার প্রতিবিম্বের মতো মিলে গেছে!"
+      },
+      "home": {
+        "en": "Fold paper in half, draw a shape on one side, then draw the mirrored half.",
+        "bn": "কাগজ ভাঁজ করে এক পাশে আকার আঁকো। খুলে অন্য পাশে উল্টো অর্ধেকটি আঁকো।"
+      },
+      "rounds": [
+        {
+          "left": [
+            0,
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "left": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "left": [
+            1,
+            2,
+            3,
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "map-trail",
+      "grade": 4,
+      "kind": "map",
+      "icon": "map",
+      "title": {
+        "en": "Map explorer",
+        "bn": "মানচিত্রের অভিযাত্রী"
+      },
+      "skill": {
+        "en": "Follow directions on a grid",
+        "bn": "ছকে চার দিক অনুসরণ করা"
+      },
+      "instruction": {
+        "en": "Follow the given steps with the arrow buttons. Find the pond in the correct order.",
+        "bn": "দেওয়া ধাপ ধরে তির টিপো। ঠিক ক্রমে পুকুরে পৌঁছাও।"
+      },
+      "hint": {
+        "en": "North is up, south down, east right and west left. Undo a step if needed.",
+        "bn": "উত্তর উপরে, দক্ষিণ নিচে, পূর্ব ডানে ও পশ্চিম বাঁয়ে। প্রয়োজনে শেষ ধাপ ফিরিয়ে নাও।"
+      },
+      "success": {
+        "en": "You followed the directions exactly and reached the pond!",
+        "bn": "দিকগুলি ঠিকভাবে অনুসরণ করে পুকুরে পৌঁছেছ!"
+      },
+      "home": {
+        "en": "Draw a room map. Ask a grown-up to give directions on the drawing, not on a road.",
+        "bn": "ঘরের মানচিত্র আঁকো। বড়দের আঁকা মানচিত্রে দিক বলতে বলো, রাস্তায় নয়।"
+      },
+      "rounds": [
+        {
+          "start": [
+            0,
+            0
+          ],
+          "steps": [
+            "E",
+            "E",
+            "S"
+          ]
+        },
+        {
+          "start": [
+            3,
+            2
+          ],
+          "steps": [
+            "W",
+            "N",
+            "W"
+          ]
+        },
+        {
+          "start": [
+            1,
+            3
+          ],
+          "steps": [
+            "N",
+            "N",
+            "E",
+            "E"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "letter-garden",
+      "grade": 1,
+      "kind": "letters",
+      "icon": "leaf",
+      "title": {
+        "en": "Picture-letter garden",
+        "bn": "ছবি ও প্রথম বর্ণের বাগান"
+      },
+      "skill": {
+        "en": "Notice the first written letter of a word",
+        "bn": "শব্দের প্রথম লিখিত বর্ণ চেনা"
+      },
+      "instruction": {
+        "en": "Look at each picture and read its word. Select a picture, then choose its first letter.",
+        "bn": "প্রতিটি ছবি দেখে শব্দটি পড়ো। ছবি বেছে তার প্রথম বর্ণটি মেলাও।"
+      },
+      "hint": {
+        "en": "Look at the first written letter, not the last letter. Try the picture again.",
+        "bn": "শেষের বর্ণ নয়, শব্দের প্রথম লিখিত বর্ণটি দেখো। ছবিটি আবার বেছে নাও।"
+      },
+      "success": {
+        "en": "Every picture matches the first letter of its written word!",
+        "bn": "সব ছবির সঙ্গে শব্দের প্রথম বর্ণটি মিলেছে!"
+      },
+      "home": {
+        "en": "With a grown-up, write the names of three familiar objects. Circle the first letter of each.",
+        "bn": "বড়দের সঙ্গে তিনটি চেনা জিনিসের নাম লেখো। প্রথম বর্ণটির চারপাশে গোল চিহ্ন দাও।"
+      },
+      "rounds": [
+        {
+          "items": [
+            {
+              "icon": "sun",
+              "word": {
+                "en": "Sun",
+                "bn": "সূর্য"
+              },
+              "letter": {
+                "en": "S",
+                "bn": "স"
+              }
+            },
+            {
+              "icon": "leaf",
+              "word": {
+                "en": "Leaf",
+                "bn": "পাতা"
+              },
+              "letter": {
+                "en": "L",
+                "bn": "প"
+              }
+            },
+            {
+              "icon": "cup",
+              "word": {
+                "en": "Cup",
+                "bn": "কাপ"
+              },
+              "letter": {
+                "en": "C",
+                "bn": "ক"
+              }
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "icon": "star",
+              "word": {
+                "en": "Star",
+                "bn": "তারা"
+              },
+              "letter": {
+                "en": "S",
+                "bn": "ত"
+              }
+            },
+            {
+              "icon": "book",
+              "word": {
+                "en": "Book",
+                "bn": "বই"
+              },
+              "letter": {
+                "en": "B",
+                "bn": "ব"
+              }
+            },
+            {
+              "icon": "flower",
+              "word": {
+                "en": "Flower",
+                "bn": "ফুল"
+              },
+              "letter": {
+                "en": "F",
+                "bn": "ফ"
+              }
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "icon": "fruit",
+              "word": {
+                "en": "Fruit",
+                "bn": "ফল"
+              },
+              "letter": {
+                "en": "F",
+                "bn": "ফ"
+              }
+            },
+            {
+              "icon": "pencil",
+              "word": {
+                "en": "Pencil",
+                "bn": "পেনসিল"
+              },
+              "letter": {
+                "en": "P",
+                "bn": "প"
+              }
+            },
+            {
+              "icon": "clock",
+              "word": {
+                "en": "Clock",
+                "bn": "ঘড়ি"
+              },
+              "letter": {
+                "en": "C",
+                "bn": "ঘ"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "length-matcher",
+      "grade": 1,
+      "kind": "length",
+      "icon": "ruler",
+      "title": {
+        "en": "Make equal lengths",
+        "bn": "সমান লম্বা বানাও"
+      },
+      "skill": {
+        "en": "Compare length using identical units",
+        "bn": "সমান এককে দৈর্ঘ্য তুলনা করা"
+      },
+      "instruction": {
+        "en": "The blue strip is ready. Add or remove orange blocks to make a strip of the same length.",
+        "bn": "নীল ফালি তৈরি আছে। কমলা ঘর যোগ বা সরিয়ে তার সমান লম্বা বানাও।"
+      },
+      "hint": {
+        "en": "Start both strips at the same point and count equally sized blocks.",
+        "bn": "দুই ফালি একই জায়গা থেকে শুরু করে সমান মাপের ঘর গোনো।"
+      },
+      "success": {
+        "en": "Both strips have equal length, even though their colours differ.",
+        "bn": "রং আলাদা হলেও দুই ফালির দৈর্ঘ্য সমান!"
+      },
+      "home": {
+        "en": "Compare the lengths of two pencils using an identical paper strip as the unit, with an adult.",
+        "bn": "বড়দের সঙ্গে একই মাপের কাগজের ফালি দিয়ে দুটি পেনসিলের দৈর্ঘ্য তুলনা করো।"
+      },
+      "rounds": [
+        {
+          "target": 4
+        },
+        {
+          "target": 6
+        },
+        {
+          "target": 8
+        }
+      ]
+    },
+    {
+      "id": "sentence-tiles",
+      "grade": 2,
+      "kind": "sentence",
+      "icon": "book",
+      "title": {
+        "en": "Sentence tiles",
+        "bn": "বাক্যের ঘর সাজাও"
+      },
+      "skill": {
+        "en": "Read and rebuild a short sentence",
+        "bn": "ছোট বাক্য পড়ে আবার সাজানো"
+      },
+      "instruction": {
+        "en": "Read the example sentence. Tap the shuffled word tiles to copy its exact order.",
+        "bn": "উদাহরণ বাক্যটি পড়ো। এলোমেলো শব্দের ঘর টিপে ঠিক সেই ক্রমে সাজাও।"
+      },
+      "hint": {
+        "en": "Read the example from left to right. Check which word comes after the one you have placed.",
+        "bn": "বাঁ দিক থেকে উদাহরণ পড়ো। যে শব্দটি রেখেছ তার পরে কোন শব্দ আছে দেখো।"
+      },
+      "success": {
+        "en": "Your words make the same sentence as the example.",
+        "bn": "তোমার সাজানো শব্দগুলি উদাহরণের বাক্যটি তৈরি করেছে!"
+      },
+      "home": {
+        "en": "Write a short sentence with a grown-up and read each word aloud. Circle the spaces between words.",
+        "bn": "বড়দের সঙ্গে ছোট বাক্য লিখে প্রতিটি শব্দ পড়ো। শব্দের মাঝের ফাঁকগুলিতে চিহ্ন দাও।"
+      },
+      "rounds": [
+        {
+          "words": {
+            "en": [
+              "Birds",
+              "can",
+              "fly."
+            ],
+            "bn": [
+              "পাখিরা",
+              "উড়তে",
+              "পারে।"
+            ]
+          },
+          "order": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "words": {
+            "en": [
+              "Mina",
+              "reads",
+              "a",
+              "book."
+            ],
+            "bn": [
+              "মিনা",
+              "একটি",
+              "বই",
+              "পড়ে।"
+            ]
+          },
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        },
+        {
+          "words": {
+            "en": [
+              "We",
+              "play",
+              "outside."
+            ],
+            "bn": [
+              "আমরা",
+              "বাইরে",
+              "খেলি।"
+            ]
+          },
+          "order": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reuse-sort",
+      "grade": 2,
+      "kind": "waste",
+      "icon": "paper",
+      "title": {
+        "en": "Sort pretend materials",
+        "bn": "খেলার উপকরণ আলাদা করো"
+      },
+      "skill": {
+        "en": "Group clean material pictures by type",
+        "bn": "পরিষ্কার উপকরণের ছবি ধরন অনুযায়ী মেলানো"
+      },
+      "instruction": {
+        "en": "Choose a picture, then place it in the paper, plastic or food-scrap practice tray. This is only a model, not local collection advice.",
+        "bn": "ছবি বেছে কাগজ, প্লাস্টিক বা খাবারের উচ্ছিষ্টের খেলার ট্রেতে রাখো। এটি শুধু একটি মডেল, এলাকার বর্জ্য সংগ্রহের নিয়ম নয়।"
+      },
+      "hint": {
+        "en": "Think about what the item is made of. Select a picture again if you want to move it.",
+        "bn": "জিনিসটি কী দিয়ে তৈরি তা ভাবো। সরাতে চাইলে আবার ছবিটি বেছে নাও।"
+      },
+      "success": {
+        "en": "You grouped the pretend materials by type! Actual disposal rules can vary by place.",
+        "bn": "ধরন অনুযায়ী খেলার উপকরণগুলি মিলিয়েছ! সত্যিকারের বর্জ্য ফেলার নিয়ম স্থানভেদে আলাদা হতে পারে।"
+      },
+      "home": {
+        "en": "Ask a grown-up to point out clean paper and plastic objects. Never handle dirty rubbish, sharp objects or unknown containers.",
+        "bn": "বড়দের পরিষ্কার কাগজ ও প্লাস্টিকের জিনিস দেখাতে বলো। নোংরা বর্জ্য, ধারালো জিনিস বা অচেনা পাত্র ধরবে না।"
+      },
+      "rounds": [
+        {
+          "items": [
+            {
+              "name": {
+                "en": "Paper sheet",
+                "bn": "কাগজের পাতা"
+              },
+              "icon": "paper",
+              "type": "paper"
+            },
+            {
+              "name": {
+                "en": "Plastic bottle",
+                "bn": "প্লাস্টিকের বোতল"
+              },
+              "icon": "bottle",
+              "type": "plastic"
+            },
+            {
+              "name": {
+                "en": "Banana peel",
+                "bn": "কলার খোসা"
+              },
+              "icon": "peel",
+              "type": "food"
+            },
+            {
+              "name": {
+                "en": "Cardboard",
+                "bn": "কার্ডবোর্ড"
+              },
+              "icon": "paper",
+              "type": "paper"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "name": {
+                "en": "Paper bag",
+                "bn": "কাগজের থলে"
+              },
+              "icon": "paper",
+              "type": "paper"
+            },
+            {
+              "name": {
+                "en": "Vegetable scraps",
+                "bn": "সবজির উচ্ছিষ্ট"
+              },
+              "icon": "leaf",
+              "type": "food"
+            },
+            {
+              "name": {
+                "en": "Plastic cup",
+                "bn": "প্লাস্টিকের কাপ"
+              },
+              "icon": "cup",
+              "type": "plastic"
+            },
+            {
+              "name": {
+                "en": "Fruit peel",
+                "bn": "ফলের খোসা"
+              },
+              "icon": "peel",
+              "type": "food"
+            },
+            {
+              "name": {
+                "en": "Plastic bottle",
+                "bn": "প্লাস্টিকের বোতল"
+              },
+              "icon": "bottle",
+              "type": "plastic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "balance-scale",
+      "grade": 3,
+      "kind": "balance",
+      "icon": "scale",
+      "title": {
+        "en": "Balance the scale",
+        "bn": "দাঁড়িপাল্লা সমান করো"
+      },
+      "skill": {
+        "en": "Explore equal weights using addition",
+        "bn": "ওজন যোগ করে সমতা বোঝা"
+      },
+      "instruction": {
+        "en": "Put virtual weights on the empty side until it balances the fixed weights.",
+        "bn": "খালি পাশে খেলার ভার রাখো, যতক্ষণ না দুই পাশ সমান হয়।"
+      },
+      "hint": {
+        "en": "Add the values on each side. If your side is heavier, remove one of your weights. If it is lighter, add a weight.",
+        "bn": "দুই পাশের মান যোগ করো। তোমার পাশ ভারী হলে তোমার একটি ভার সরাও। হালকা হলে ভার যোগ করো।"
+      },
+      "success": {
+        "en": "Both sides have equal total weight. The scale is balanced!",
+        "bn": "দুই পাশের মোট ওজন সমান। পাল্লা সমান হয়েছে!"
+      },
+      "home": {
+        "en": "Draw a balance with 4 units on one side. Draw different groups adding to 4 on the other side. No real weights are needed.",
+        "bn": "কাগজে এক পাশে ৪ একক ভার দিয়ে পাল্লা আঁকো। অন্য পাশে ৪ হয় এমন আলাদা দল আঁকো। আসল ভার লাগবে না।"
+      },
+      "rounds": [
+        {
+          "fixed": [
+            5,
+            2
+          ]
+        },
+        {
+          "fixed": [
+            5,
+            5,
+            1
+          ]
+        },
+        {
+          "fixed": [
+            10,
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shadow-lab",
+      "grade": 3,
+      "kind": "shadow",
+      "icon": "sun",
+      "title": {
+        "en": "Shadow observation",
+        "bn": "ছায়া পর্যবেক্ষণ"
+      },
+      "skill": {
+        "en": "Relate light direction to relative shadow length",
+        "bn": "আলোর দিক ও ছায়ার আপেক্ষিক দৈর্ঘ্য বোঝা"
+      },
+      "instruction": {
+        "en": "Use the light-position buttons to move the model light. Watch the shadow of the same upright stick and choose the requested length.",
+        "bn": "মডেলের আলোর অবস্থান বোতামে পাল্টাও। একই খাড়া দণ্ডের ছায়া দেখে চাওয়া দৈর্ঘ্যটি তৈরি করো।"
+      },
+      "hint": {
+        "en": "A low light angle gives a longer shadow, while a higher angle gives a shorter shadow. The stick height stays the same.",
+        "bn": "আলো নিচু কোণ থেকে এলে ছায়া লম্বা, উঁচু কোণ থেকে এলে ছায়া ছোট। দণ্ডের উচ্চতা একই থাকে।"
+      },
+      "success": {
+        "en": "You made the requested shadow length by changing the light direction!",
+        "bn": "আলোর দিক পাল্টে চাওয়া ছায়ার দৈর্ঘ্য তৈরি করেছ!"
+      },
+      "home": {
+        "en": "With an adult, observe the shadow of a tree at two different times. Never look directly at the Sun.",
+        "bn": "বড়দের সঙ্গে গাছের ছায়া দুটি ভিন্ন সময়ে দেখো। কখনও সূর্যের দিকে সরাসরি তাকাবে না।"
+      },
+      "rounds": [
+        {
+          "target": "longest",
+          "start": 2
+        },
+        {
+          "target": "shortest",
+          "start": 0
+        },
+        {
+          "target": "middle",
+          "start": 0
+        }
+      ]
+    },
+    {
+      "id": "chart-builder",
+      "grade": 4,
+      "kind": "chart",
+      "icon": "chart",
+      "title": {
+        "en": "Build a bar chart",
+        "bn": "স্তম্ভচিত্র বানাও"
+      },
+      "skill": {
+        "en": "Read a pictograph and represent data as bars",
+        "bn": "ছবির তথ্য পড়ে স্তম্ভচিত্র তৈরি করা"
+      },
+      "instruction": {
+        "en": "Each picture counts as one. Tap the plus or minus buttons to make the bar heights match the pictures.",
+        "bn": "প্রতিটি ছবি একটিকে বোঝায়। যোগ বা বিয়োগ বোতাম টিপে ছবির সংখ্যা অনুযায়ী স্তম্ভের উচ্চতা তৈরি করো।"
+      },
+      "hint": {
+        "en": "Count each row of pictures and compare it with the number of blocks in its bar.",
+        "bn": "প্রতি সারির ছবি গুনে তার স্তম্ভের ঘরের সংখ্যার সঙ্গে তুলনা করো।"
+      },
+      "success": {
+        "en": "Your bars match the picture data! Its taller bars show greater counts.",
+        "bn": "স্তম্ভগুলি ছবির তথ্যের সঙ্গে মিলে গেছে! উঁচু স্তম্ভে বেশি সংখ্যা দেখা যাচ্ছে।"
+      },
+      "home": {
+        "en": "Count three groups of safe household objects with an adult. Draw three bars using one square per object.",
+        "bn": "বড়দের সঙ্গে ঘরের নিরাপদ তিন ধরনের জিনিস গোনো। প্রতি জিনিসের জন্য একটি ঘর নিয়ে তিনটি স্তম্ভ আঁকো।"
+      },
+      "rounds": [
+        {
+          "series": [
+            {
+              "icon": "leaf",
+              "count": 3
+            },
+            {
+              "icon": "flower",
+              "count": 5
+            },
+            {
+              "icon": "fruit",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "series": [
+            {
+              "icon": "star",
+              "count": 4
+            },
+            {
+              "icon": "circle",
+              "count": 2
+            },
+            {
+              "icon": "triangle",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "series": [
+            {
+              "icon": "book",
+              "count": 5
+            },
+            {
+              "icon": "pencil",
+              "count": 3
+            },
+            {
+              "icon": "cup",
+              "count": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domino-tiler",
+      "grade": 4,
+      "kind": "tiling",
+      "icon": "domino",
+      "title": {
+        "en": "Tile the whole tray",
+        "bn": "পুরো ট্রে ঢেকে দাও"
+      },
+      "skill": {
+        "en": "Use equal area units and plan spatially",
+        "bn": "সমান ক্ষেত্রফল একক দিয়ে জায়গার পরিকল্পনা করা"
+      },
+      "instruction": {
+        "en": "Each tile covers two neighbouring squares. Choose an orientation, then tap the starting square. Cover the full tray without overlap.",
+        "bn": "প্রতিটি টালি পাশের দুটি ঘর ঢাকে। দিক বেছে শুরুর ঘরটি টিপো। একটির ওপর অন্যটি না রেখে পুরো ট্রে ঢেকে দাও।"
+      },
+      "hint": {
+        "en": "A sideways tile covers the chosen square and the next one to its right; a vertical tile covers it and the one below. Undo a tile to avoid a gap.",
+        "bn": "আড়াআড়ি টালি বাছা ঘর ও তার ডানের ঘর ঢাকে; লম্বা টালি বাছা ঘর ও তার নিচের ঘর ঢাকে। ফাঁক থাকলে একটি টালি ফিরিয়ে নাও।"
+      },
+      "success": {
+        "en": "Every square is covered once! You found a tiling plan.",
+        "bn": "প্রতিটি ঘর একবার করে ঢাকা হয়েছে! একটি টালি সাজানোর পরিকল্পনা পেয়েছ।"
+      },
+      "home": {
+        "en": "On paper draw a 2 by 3 grid. Outline pairs of neighbouring squares in three different colours to cover it.",
+        "bn": "কাগজে ২ সারি ও ৩ স্তম্ভের ছক আঁকো। পাশের দুটি করে ঘর তিনটি রঙে ঘিরে ছকটি ঢেকে দাও।"
+      },
+      "rounds": [
+        {
+          "rows": 2,
+          "cols": 3
+        },
+        {
+          "rows": 3,
+          "cols": 4
+        },
+        {
+          "rows": 4,
+          "cols": 4
+        }
+      ]
+    }
+  ]
+}

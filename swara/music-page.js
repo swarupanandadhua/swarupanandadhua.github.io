@@ -9,19 +9,69 @@
   };
   const norm=s=>String(s||'').normalize('NFKC').toLocaleLowerCase().trim();
   let data, limit=40, matches=[], artistMap=new Map(), searchIndex=new Map();
-  const languageName=code=>({bn:"Bengali",hi:"Hindi",sa:"Sanskrit"}[code]||code);
+  // Recording-language availability is catalogue-derived: a disabled interface
+  // locale (e.g. Hindi) does not remove existing Hindi recordings.
+  const recordingLanguageNames=Object.freeze({bn:'Bengali',hi:'Hindi',sa:'Sanskrit',mr:'Marathi',en:'English'});
+  const existingLanguageOrder=Object.keys(recordingLanguageNames);
+  const languageName=code=>{
+    if(typeof code!=='string')return '';
+    if(Object.hasOwn(recordingLanguageNames,code))return recordingLanguageNames[code];
+    const shared=window.SiteLanguages?.locales;
+    if(shared&&Object.hasOwn(shared,code))return shared[code].label||code;
+    try{return new Intl.DisplayNames(['en'],{type:'language',fallback:'code'}).of(code)||code}catch{return code}
+  };
+  function populateRecordingLanguages(songs){
+    const codes=[...new Set(songs.map(s=>s.language).filter(code=>typeof code==='string'&&/^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$/u.test(code)))];
+    codes.sort((a,b)=>{
+      const ia=existingLanguageOrder.indexOf(a),ib=existingLanguageOrder.indexOf(b);
+      return (ia<0?Infinity:ia)-(ib<0?Infinity:ib)||languageName(a).localeCompare(languageName(b),'en');
+    });
+    const selected=language.value,all=node('option','All languages');all.value='';
+    language.replaceChildren(all);
+    for(const code of codes){const option=node('option',languageName(code));option.value=code;language.append(option)}
+    if(codes.includes(selected))language.value=selected;
+  }
+  function translatedSearchMetadata(track){
+    const translations=track.translations;
+    if(!translations||typeof translations!=='object'||Array.isArray(translations))return [];
+    return Object.values(translations).flatMap(t=>t&&typeof t==='object'&&!Array.isArray(t)?
+      [t.title,t.album,...(Array.isArray(t.aliases)?t.aliases:[])].filter(value=>typeof value==='string'):[]);
+  }
+  const streamOnly = false; // @swara-stream-only
+  const streamBase = 'https://swarupanandadhua.github.io/swara/';
+  function mediaURL(path) {
+    if (typeof path !== 'string' || !/^audio\/[^/\\?#%]+\.mp3$/u.test(path)) return null;
+    return new URL(path, streamOnly ? streamBase : new URL('.', location.href)).href;
+  }
   function track(x){
     const item=node('article',null,'swara-song'),icon=node('div','♫','swara-note-icon');icon.setAttribute('aria-hidden','true');
     const info=node('div',null,'swara-song-info');info.append(node('h3',x.nativeTitle||x.title),node('p',x.artistNames.join(' · '),'swara-artists'),node('p',x.album+' · '+x.year+' · '+languageName(x.language),'swara-meta'));if(x.nativeTitle&&x.nativeTitle!==x.title)info.append(node('p',x.title,'swara-meta'));
     const actions=node('div',null,'swara-actions');
     for(const [url,label] of [[x.links.youtube||x.links.youtubeSearch,x.links.youtube?'YouTube':'YouTube search'],[x.links.spotify||x.links.spotifySearch,x.links.spotify?'Spotify':'Spotify search'],[x.links.appleMusic,'Apple Music']]){const a=safeLink(url,label);if(a){a.setAttribute('aria-label',label+' for '+x.title);actions.append(a)}}
     item.append(icon,info,actions);
-    if(x.audio&&/^audio\/[^/]+\.mp3$/u.test(x.audio)){
-      const player=node('audio',null,'swara-audio'); player.controls=true;player.preload='none';player.src=x.audio;
+    const url=mediaURL(x.audio);
+    if(url){
+      const player=node('audio',null,'swara-audio');player.controls=true;player.preload='none';player.hidden=true;
       player.setAttribute('aria-label','Play '+x.title);
+      const play=node('button','Play online','swara-link swara-play-online');play.type='button';
+      const feedback=node('p',null,'swara-stream-feedback');feedback.setAttribute('role','status');
+      const fail=()=>{feedback.textContent='Could not stream this recording. Check your internet connection and try again.';play.disabled=false;play.hidden=false;play.textContent='Retry playback';player.pause();player.removeAttribute('src');player.load();player.hidden=true;};
       player.addEventListener('play',()=>document.querySelectorAll('.swara-audio').forEach(a=>{if(a!==player)a.pause()}));
-      const download=node('a','Download MP3','swara-link');download.href=x.audio;download.download=x.title+'.mp3';actions.append(download);
-      item.append(player);
+      player.addEventListener('error',()=>{if(player.hasAttribute('src'))fail()});
+      player.addEventListener('playing',()=>{feedback.textContent='Streaming online';play.hidden=true});
+      play.addEventListener('click',async()=>{
+        play.disabled=true;play.hidden=false;
+        feedback.textContent='Connecting to online recording…';
+        try{
+          player.hidden=false;
+          if(!player.hasAttribute('src'))player.src=url;
+          await player.play();play.hidden=true;
+        }catch(_){fail()}finally{play.disabled=false}
+      });
+      actions.append(play);
+      if(!streamOnly){const download=node('a','Download MP3','swara-link');download.href=url;download.download=x.title+'.mp3';actions.append(download);}
+      feedback.textContent='Internet required for playback.';
+      item.append(player,feedback);
     }
     return item;
   }
@@ -134,7 +184,8 @@
       const res=await fetch('music.json');if(!res.ok)throw Error(res.status);data=await res.json();
       if(!Array.isArray(data.songs)||!Array.isArray(data.artists))throw Error('Invalid catalogue');
       artistMap=new Map(data.artists.map(a=>[a.id,a]));
-      searchIndex=new Map(data.songs.map(x=>[x.id,norm([x.title,x.album,x.year,x.collectionYear,...(x.aliases||[]),x.artistNames.join(' '),...x.artists.map(a=>artistMap.get(a)?.nativeName)].join(' '))]));
+      populateRecordingLanguages(data.songs);
+      searchIndex=new Map(data.songs.map(x=>[x.id,norm([x.title,x.nativeTitle,x.album,x.year,x.collectionYear,...(x.aliases||[]),...translatedSearchMetadata(x),x.artistNames.join(' '),...x.artists.map(a=>artistMap.get(a)?.nativeName)].join(' '))]));
       $('song-stat').textContent=data.songs.length+' songs';$('artist-stat').textContent=data.artists.length+' artists';
       for(const a of data.artists){const o=node('option',a.name);o.value=a.id;artist.append(o)}
       for(const a of [{id:'',name:'All artists'},...data.artists]){const b=node('button',a.name,'swara-chip');b.type='button';b.dataset.artist=a.id;b.addEventListener('click',()=>{artist.value=a.id;reset()});$('artist-chips').append(b)}

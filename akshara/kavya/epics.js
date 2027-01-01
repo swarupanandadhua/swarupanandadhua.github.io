@@ -14,7 +14,7 @@
  const digits=s=>String(s).replace(/[०-९০-৯]/g,c=>String('०१२३४५६७८९০১২৩৪৫৬৭৮৯'.indexOf(c)%10));
  const verseStart=s=>digits(s).match(/\d+/)?.[0]||'';
  const currentVerse=()=>{try{return new URLSearchParams(decodeURIComponent(location.hash.slice(1)).split('?')[1]||'').get('v')||''}catch{return ''}};
- const label={bn:'বাংলা অর্থ',hi:'हिन्दी अर्थ'};
+ const annotations=window.AksharaReadingLanguages;
  const numeral=/[0-9०-९০-৯]+(?:[.\-–—][0-9०-९০-৯]+)*(?:\s*·\s*[0-9०-९০-৯]+(?:[.\-–—][0-9०-९০-৯]+)*)?/;
  const numEnding=new RegExp('(?:[।॥]+\\s*'+numeral.source+'\\s*[।॥]+|\\(\\s*'+numeral.source+'\\s*\\))\\s*$');
  function getJson(file){
@@ -85,9 +85,9 @@
   if(!g)throw Error('Missing passage');return g;
  }
  function addMeanings(el,meanings){
-  const l=meanings?.bn?'bn':meanings?.hi?'hi':null;
-  if(!l)return;
-  const box=make('div','meaning');box.lang=l;const title=make('span','meaning-label',label[l]);box.append(title,document.createTextNode(meanings[l]));el.append(box);
+  const m=annotations.pick(meanings);
+  if(!m)return;
+  const box=make('div','meaning');box.lang=m.locale;const title=make('span','meaning-label',m.label);box.append(title,document.createTextNode(m.text));el.append(box);
  }
  function addWords(el,items,cls='words',partial=false){
   if(!items?.length)return;
@@ -96,8 +96,8 @@
   for(const [i,item] of items.entries()){
    if(i)w.append(document.createTextNode(' '));
    const word=make('span','word',item.word);word.lang='sa';w.append(word);
-   const l=item.meanings?.bn?'bn':item.meanings?.hi?'hi':null;
-   if(l){const gloss=make('span','word-gloss',item.meanings[l]);gloss.lang=l;w.append(document.createTextNode(' ('),gloss,document.createTextNode(')'))}
+   const m=annotations.pick(item.meanings);
+   if(m){const gloss=make('span','word-gloss',m.text);gloss.lang=m.locale;w.append(document.createTextNode(' ('),gloss,document.createTextNode(')'))}
   }
   el.append(w);
  }

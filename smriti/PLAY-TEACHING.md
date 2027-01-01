@@ -1,0 +1,17 @@
+# Play & Explore — original Smriti teaching design
+
+The zone offers 20 original manipulative activities (57 challenge variants), five per Class 1–4. All displayed instructions, labels, hints, explanations and household follow-ups are written independently in English and Bengali. Games work locally and have no account, tracking, purchases, timed competition, third-party assets or outbound runtime requests. The only stored preference is the site's existing shared reading language. These are playful starter activities, not an exhaustive syllabus or evidence of measured learning outcomes. Class placement is provisional and designed to scale from concrete objects to representational reasoning.
+
+## Inspiration and adaptation (sources consulted 31 Dec 2026)
+
+- [PW K5](https://www.pw.live/k5): early-school concept practice, communication, creativity and purposeful activities. Our adaptation is short, focused play challenges and an optional real-world follow-up for each.
+- [PW CuriousJr overview](https://www.pw.live/curious-jr/exams/physicswallah-curiousjr-online-classes): examples of game- and story-led learning, interaction, and hands-on activities. Adapted as child-controlled manipulatives, sequencing cards and gentle retry cues, not live classes or copied material.
+- [Khan Academy Kids official page](https://www.khanacademy.org/kids): self-paced, interactive learning across reading and maths with creative play. The supplied [blog endpoint](https://go.learn.khanacademy.org/khanacademy/blog) did not expose readable article content in the lookup; the official Kids page was used instead. We adapt the broad independent exploration and reassuring visual presentation principles, not characters, lessons or visual identity.
+- [SplashLearn games catalogue](https://www.splashlearn.com/games): grade/subject organization and tools using number lines, fractions, clocks and manipulatives. Our original games provide grade filters and manipulatives suited to our own teaching objectives; we did not copy their games, questions, illustrations or UI.
+- [NCERT National Curriculum Framework for Foundational Stage, 2022, p. 40](https://ncert.nic.in/flipbook/NCF/National_Curriculum_Framework_for_Foundational_Stage_2022/files/basic-html/page40.html) (also [official PDF, p. 40](https://www.ncert.nic.in/pdf/NCF_for_Foundational_Stage_20_October_2022.pdf#page=40)): child-directed exploration with purposeful guidance and gradual scaffolding. Its foundational stage specifically supports Classes 1–2; the Classes 3–4 activities are our age-graded extension, not a claim of direct curricular alignment. The linked page was indexed but unavailable to open directly, so the official PDF excerpt and related pages were consulted.
+
+All challenge data, code, SVG art and words in this implementation are original independent material. No source page content or proprietary assets were imported.
+
+## Second original expansion
+
+The eight added games emphasize visual first-letter recognition (not a claim of audio phonics), comparison with equal units, reading and reconstructing the exact sample sentence, safe model material sorting (not local waste guidance), balancing sums, light-direction observation, pictograph-to-bar representations, and non-overlapping domino tiling. The light model uses a fixed-height stick and relative lengths under three idealized light angles, rather than suggesting an outdoor experiment requiring direct Sun observation. Each activity can be explored with an adult away from the screen using its own safe prompt.

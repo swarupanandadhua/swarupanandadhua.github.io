@@ -16,38 +16,79 @@
           "outline": "Whole numbers, fractions, decimals, area and volume",
           "status": "starter",
           "resourceIds": [
-            "decimal-place-value"
-          ]
+            "decimal-place-value",
+            "rectangle-area-perimeter",
+            "fractions-decimals-tenths",
+            "elapsed-time-clock",
+            "volume-unit-cubes-capacity",
+            "whole-number-word-problems"
+          ],
+          "bnLabel": "গণিত",
+          "bnOutline": "পূর্ণসংখ্যা, ভগ্নাংশ, দশমিক, ক্ষেত্রফল ও আয়তন"
         },
         {
           "id": "science",
           "label": "Science",
           "outline": "Living organisms, health, environment and observation",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "plant-needs",
+            "states-water-changes",
+            "food-nutrients-variety",
+            "light-shadows",
+            "levers-simple-machines",
+            "waste-resource-cycle"
+          ],
+          "bnLabel": "বিজ্ঞান",
+          "bnOutline": "জীবজগৎ, স্বাস্থ্য, পরিবেশ ও পর্যবেক্ষণ"
         },
         {
           "id": "social",
           "label": "Social studies",
           "outline": "Community, maps, resources and daily life",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "simple-map-directions",
+            "sharing-community-spaces",
+            "community-occupations",
+            "water-use-community",
+            "local-history-then-now"
+          ],
+          "bnLabel": "সমাজবিজ্ঞান",
+          "bnOutline": "সমাজ, মানচিত্র, সম্পদ ও দৈনন্দিন জীবন"
         },
         {
           "id": "language",
           "label": "Languages",
           "outline": "Reading, vocabulary, grammar and writing",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "main-idea-details",
+            "clear-pronoun-reference",
+            "punctuation-and-dialogue",
+            "specific-description",
+            "story-sequence-events"
+          ],
+          "bnLabel": "ভাষা",
+          "bnOutline": "পঠন, শব্দভাণ্ডার, ব্যাকরণ ও লিখন"
         },
         {
           "id": "skills",
           "label": "Skills & projects",
           "outline": "Digital literacy, art and practical projects",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "file-folders-privacy",
+            "sorting-organising-observations",
+            "bar-chart-reading",
+            "estimate-and-check",
+            "diagram-labels-and-key"
+          ],
+          "bnLabel": "দক্ষতা ও প্রকল্প",
+          "bnOutline": "ডিজিটাল সাক্ষরতা, শিল্পকলা ও ব্যবহারিক প্রকল্প"
         }
-      ]
+      ],
+      "bnLabel": "পঞ্চম শ্রেণি"
     },
     {
       "id": "class-6",
@@ -57,8 +98,17 @@
           "id": "mathematics",
           "label": "Mathematics",
           "outline": "Numbers, fractions, algebraic thinking and geometry",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "fraction-equivalence",
+            "divisibility-prime-factorization",
+            "measuring-angles-triangles",
+            "ratio-comparison",
+            "integer-order-number-line",
+            "algebra-patterns-rules"
+          ],
+          "bnLabel": "গণিত",
+          "bnOutline": "সংখ্যা, ভগ্নাংশ, বীজগাণিতিক ধারণা ও জ্যামিতি"
         },
         {
           "id": "science",
@@ -66,31 +116,63 @@
           "outline": "Materials, plants, animals, motion and investigations",
           "status": "starter",
           "resourceIds": [
-            "food-chains"
-          ]
+            "food-chains",
+            "separate-mixtures",
+            "motion-reference-units",
+            "materials-properties-selection",
+            "magnet-poles-compass",
+            "animal-adaptations-habitats"
+          ],
+          "bnLabel": "বিজ্ঞান",
+          "bnOutline": "পদার্থ, উদ্ভিদ, প্রাণী, গতি ও অনুসন্ধান"
         },
         {
           "id": "social",
           "label": "Social studies",
           "outline": "Early societies, geography and civic life",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "historical-evidence",
+            "earth-grid-latitude-longitude",
+            "landforms-settlement",
+            "earth-rotation-day-length",
+            "early-farming-settlements"
+          ],
+          "bnLabel": "সমাজবিজ্ঞান",
+          "bnOutline": "প্রাচীন সমাজ, ভূগোল ও নাগরিক জীবন"
         },
         {
           "id": "language",
           "label": "Languages",
           "outline": "Comprehension, grammar and composition",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "context-clues-vocabulary",
+            "compare-contrast-reading",
+            "reading-notes-keywords",
+            "procedural-writing-instructions",
+            "subject-verb-agreement"
+          ],
+          "bnLabel": "ভাষা",
+          "bnOutline": "পাঠবোধ, ব্যাকরণ ও রচনা"
         },
         {
           "id": "skills",
           "label": "Skills & projects",
           "outline": "Digital literacy, art and practical projects",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "measurement-repeat",
+            "project-planning-checklist",
+            "observation-no-disturbance",
+            "digital-accounts-safe-choices",
+            "collaboration-project-roles"
+          ],
+          "bnLabel": "দক্ষতা ও প্রকল্প",
+          "bnOutline": "ডিজিটাল সাক্ষরতা, শিল্পকলা ও ব্যবহারিক প্রকল্প"
         }
-      ]
+      ],
+      "bnLabel": "ষষ্ঠ শ্রেণি"
     },
     {
       "id": "class-7",
@@ -102,38 +184,79 @@
           "outline": "Integers, rational numbers, equations and geometry",
           "status": "starter",
           "resourceIds": [
-            "integer-changes"
-          ]
+            "integer-changes",
+            "unitary-method-ratio",
+            "percent-change-and-discount",
+            "algebra-terms-distributive",
+            "mean-median-mode-range",
+            "parallel-lines-triangle-angles"
+          ],
+          "bnLabel": "গণিত",
+          "bnOutline": "পূর্ণসংখ্যা, মূলদ সংখ্যা, সমীকরণ ও জ্যামিতি"
         },
         {
           "id": "science",
           "label": "Science",
           "outline": "Nutrition, heat, acids and bases, motion and ecosystems",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "heat-transfer",
+            "indicators-acid-base",
+            "digestion-absorption-human",
+            "cellular-respiration-breathing",
+            "photosynthesis-leaf-gas-exchange",
+            "distance-time-graphs-speed"
+          ],
+          "bnLabel": "বিজ্ঞান",
+          "bnOutline": "পুষ্টি, তাপ, অ্যাসিড ও ক্ষার, গতি এবং বাস্তুতন্ত্র"
         },
         {
           "id": "social",
           "label": "Social studies",
           "outline": "Historical societies, earth systems and governance",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "water-cycle-and-watershed",
+            "community-decisions-evidence",
+            "map-scale-distance",
+            "historical-towns-trade-evidence",
+            "seasonal-monsoon-rainfall"
+          ],
+          "bnLabel": "সমাজবিজ্ঞান",
+          "bnOutline": "ঐতিহাসিক সমাজ, পৃথিবীর প্রাকৃতিক ব্যবস্থা ও শাসন"
         },
         {
           "id": "language",
           "label": "Languages",
           "outline": "Reading, vocabulary and structured writing",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "claim-evidence-opinion",
+            "sequence-cause-effect-writing",
+            "sentence-combining-revision",
+            "summarise-vs-paraphrase",
+            "describing-chart-in-prose"
+          ],
+          "bnLabel": "ভাষা",
+          "bnOutline": "পঠন, শব্দভাণ্ডার ও সুসংগঠিত লিখন"
         },
         {
           "id": "skills",
           "label": "Skills & projects",
           "outline": "Digital literacy, art and investigations",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "survey-frequency-table",
+            "source-check-safe-search",
+            "fair-test-paper-bridge",
+            "line-graph-trends",
+            "branching-instructions"
+          ],
+          "bnLabel": "দক্ষতা ও প্রকল্প",
+          "bnOutline": "ডিজিটাল সাক্ষরতা, শিল্পকলা ও অনুসন্ধান"
         }
-      ]
+      ],
+      "bnLabel": "সপ্তম শ্রেণি"
     },
     {
       "id": "class-8",
@@ -145,38 +268,79 @@
           "outline": "Rational numbers, linear equations, mensuration and data",
           "status": "starter",
           "resourceIds": [
-            "simple-linear-equations"
-          ]
+            "simple-linear-equations",
+            "trapezium-area-composite",
+            "exponents-powers-ten",
+            "signed-rational-arithmetic",
+            "square-roots-perfect-squares",
+            "cuboid-surface-area-volume"
+          ],
+          "bnLabel": "গণিত",
+          "bnOutline": "মূলদ সংখ্যা, সরল সমীকরণ, পরিমিতি ও তথ্য"
         },
         {
           "id": "science",
           "label": "Science",
           "outline": "Cells, microorganisms, forces, sound and resources",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "cells-structure-function",
+            "surface-pressure-force",
+            "sound-vibration-frequency",
+            "friction-grip-energy",
+            "microbes-decomposition-uses",
+            "circuit-symbols-series-switch"
+          ],
+          "bnLabel": "বিজ্ঞান",
+          "bnOutline": "কোশ, অণুজীব, বল, শব্দ ও সম্পদ"
         },
         {
           "id": "social",
           "label": "Social studies",
           "outline": "Modern history, resources, geography and institutions",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "renewable-nonrenewable-resources",
+            "timeline-change-continuity",
+            "public-services-infrastructure",
+            "migration-and-community",
+            "printing-and-public-discussion"
+          ],
+          "bnLabel": "সমাজবিজ্ঞান",
+          "bnOutline": "আধুনিক ইতিহাস, সম্পদ, ভূগোল ও প্রতিষ্ঠান"
         },
         {
           "id": "language",
           "label": "Languages",
           "outline": "Reading, grammar and extended writing",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "paragraph-coherence",
+            "paraphrase-purpose",
+            "observational-report-writing",
+            "dialogue-character-conflict",
+            "claim-evidence-reasoning"
+          ],
+          "bnLabel": "ভাষা",
+          "bnOutline": "পঠন, ব্যাকরণ ও বিস্তৃত লিখন"
         },
         {
           "id": "skills",
           "label": "Skills & projects",
           "outline": "Digital literacy, art and practical projects",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "algorithm-flowchart",
+            "prototype-design-revision",
+            "spreadsheet-formula-budget",
+            "decision-matrix-design",
+            "debugging-with-test-cases"
+          ],
+          "bnLabel": "দক্ষতা ও প্রকল্প",
+          "bnOutline": "ডিজিটাল সাক্ষরতা, শিল্পকলা ও ব্যবহারিক প্রকল্প"
         }
-      ]
+      ],
+      "bnLabel": "অষ্টম শ্রেণি"
     },
     {
       "id": "class-9",
@@ -186,8 +350,17 @@
           "id": "mathematics",
           "label": "Mathematics",
           "outline": "Number systems, polynomials, coordinate geometry and statistics",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "polynomial-degree-value",
+            "cartesian-plane-distance-axis",
+            "linear-equations-two-variable-graph",
+            "triangle-congruence-reasoning",
+            "heron-formula-triangle-area",
+            "real-number-classification"
+          ],
+          "bnLabel": "গণিত",
+          "bnOutline": "সংখ্যাতন্ত্র, বহুপদী, স্থানাঙ্ক জ্যামিতি ও পরিসংখ্যান"
         },
         {
           "id": "science",
@@ -195,31 +368,63 @@
           "outline": "Matter, atoms, cells, tissues, motion, forces and energy",
           "status": "starter",
           "resourceIds": [
-            "speed-and-velocity"
-          ]
+            "speed-and-velocity",
+            "particle-model-mass-conservation",
+            "balanced-forces-newton-motion",
+            "gravitation-mass-weight",
+            "plant-tissue-structure-function",
+            "work-energy-power-basics"
+          ],
+          "bnLabel": "বিজ্ঞান",
+          "bnOutline": "পদার্থ, পরমাণু, কোশ, কলা, গতি, বল ও শক্তি"
         },
         {
           "id": "social",
           "label": "Social studies",
           "outline": "History, physical geography, civics and economics",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "weather-climate-reading",
+            "economic-sectors-product-journey",
+            "population-density-map",
+            "representation-and-election",
+            "river-erosion-deposition-landforms"
+          ],
+          "bnLabel": "সমাজবিজ্ঞান",
+          "bnOutline": "ইতিহাস, প্রাকৃতিক ভূগোল, নাগরিকবিদ্যা ও অর্থনীতি"
         },
         {
           "id": "language",
           "label": "Languages",
           "outline": "Reading, literary analysis and structured writing",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "literary-inference-evidence",
+            "argument-counterargument",
+            "figurative-language-effect",
+            "narrative-point-of-view",
+            "literary-analytical-paragraph"
+          ],
+          "bnLabel": "ভাষা",
+          "bnOutline": "পঠন, সাহিত্য বিশ্লেষণ ও সুসংগঠিত লিখন"
         },
         {
           "id": "skills",
           "label": "Skills & projects",
           "outline": "Digital literacy, projects and data interpretation",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "spreadsheet-data-mean",
+            "scatter-plot-association",
+            "data-privacy-anonymisation",
+            "sampling-representativeness",
+            "graph-scales-critical-reading"
+          ],
+          "bnLabel": "দক্ষতা ও প্রকল্প",
+          "bnOutline": "ডিজিটাল সাক্ষরতা, প্রকল্প ও তথ্য বিশ্লেষণ"
         }
-      ]
+      ],
+      "bnLabel": "নবম শ্রেণি"
     },
     {
       "id": "class-10",
@@ -229,8 +434,17 @@
           "id": "mathematics",
           "label": "Mathematics",
           "outline": "Real numbers, algebra, geometry, trigonometry and statistics",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "quadratic-equations-roots",
+            "right-triangle-trig-ratios",
+            "arithmetic-progression-terms-sum",
+            "classical-probability-outcomes",
+            "circle-tangent-theorems",
+            "simultaneous-linear-equations"
+          ],
+          "bnLabel": "গণিত",
+          "bnOutline": "বাস্তব সংখ্যা, বীজগণিত, জ্যামিতি, ত্রিকোণমিতি ও পরিসংখ্যান"
         },
         {
           "id": "science",
@@ -238,31 +452,67 @@
           "outline": "Chemical reactions, life processes, heredity, light and electricity",
           "status": "starter",
           "resourceIds": [
-            "ohms-law"
-          ]
+            "ohms-law",
+            "transport-plants-animal",
+            "balance-chemical-equations",
+            "refraction-and-lenses",
+            "mendelian-monohybrid-model",
+            "acids-bases-salts-ph"
+          ],
+          "bnLabel": "বিজ্ঞান",
+          "bnOutline": "রাসায়নিক বিক্রিয়া, জীবনপ্রক্রিয়া, বংশগতি, আলো ও তড়িৎ"
         },
         {
           "id": "social",
           "label": "Social studies",
           "outline": "Modern history, resources, government and development",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "development-indicators",
+            "soil-erosion-conservation",
+            "trade-transport-livelihood",
+            "industrial-change-evidence",
+            "levels-of-government-cooperation"
+          ],
+          "bnLabel": "সমাজবিজ্ঞান",
+          "bnOutline": "আধুনিক ইতিহাস, সম্পদ, সরকার ও উন্নয়ন"
         },
         {
           "id": "language",
           "label": "Languages",
           "outline": "Literary comprehension, language and composition",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "formal-request-letter",
+            "sources-synthesis-evaluation",
+            "concise-editing-precision",
+            "tone-register-audience",
+            "compare-literary-interpretations"
+          ],
+          "bnLabel": "ভাষা",
+          "bnOutline": "সাহিত্য পাঠবোধ, ভাষা ও রচনা"
         },
         {
           "id": "skills",
           "label": "Skills & projects",
           "outline": "Projects, digital literacy and examination preparation",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "project-investigation-design",
+            "investigation-report-limitations",
+            "project-presentation-peer-review",
+            "measurement-spread-interpretation",
+            "revision-plan-feedback"
+          ],
+          "bnLabel": "দক্ষতা ও প্রকল্প",
+          "bnOutline": "প্রকল্প, ডিজিটাল সাক্ষরতা ও পরীক্ষার প্রস্তুতি"
         }
-      ]
+      ],
+      "bnLabel": "দশম শ্রেণি"
     }
-  ]
+  ],
+  "bnName": "মেধা",
+  "bnAudience": "পঞ্চম–দশম শ্রেণি",
+  "bnDescription": "গণিত, বিজ্ঞান, ভাষা, সমাজবিজ্ঞান ও প্রকল্পভিত্তিক শ্রেণি অনুযায়ী শিক্ষার পাঠাগার।",
+  "bnScope": "ভারতীয় বিদ্যালয়শিক্ষার একটি প্রাথমিক বিষয়ভিত্তিক কাঠামো; এটি কোনো বোর্ডের অনুমোদিত বা সম্পূর্ণ পাঠ্যক্রম নয়।"
 }

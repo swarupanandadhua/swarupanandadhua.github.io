@@ -5,7 +5,7 @@
   const content=document.getElementById("reading-text");
   const sidebar=document.getElementById("chapter-sidebar");
   const menu=document.getElementById("menu-button");
-  const ui=window.SiteReaderUI;
+  const ui=window.SiteReaderUI, annotations=window.AksharaReadingLanguages;
   let sidebarUI=null;
   if(ui?.initSidebar)sidebarUI=ui.initSidebar(sidebar,menu);
   else {
@@ -171,8 +171,8 @@
       for(const [i,item] of e.words.entries()){
         if(i)p.append(document.createTextNode(' '));
         const w=dom('span',item.word,'word');w.lang='sa';p.append(w);
-        const l=item.meanings?.bn?'bn':item.meanings?.hi?'hi':null;
-        if(l){const gloss=dom('span',item.meanings[l],'word-gloss');gloss.lang=l;p.append(document.createTextNode(' ('),gloss,document.createTextNode(')'))}
+        const m=annotations.pick(item.meanings);
+        if(m){const gloss=dom('span',m.text,'word-gloss');gloss.lang=m.locale;p.append(document.createTextNode(' ('),gloss,document.createTextNode(')'))}
       }
       card.append(p);
     }else if(typeof e.sandhi_vicched==='string'&&e.sandhi_vicched.trim()){
@@ -180,9 +180,9 @@
     }
   }
   function addMeaning(card,e){
-    const l=e.meanings?.bn?'bn':e.meanings?.hi?'hi':null;if(!l)return;
-    const m=dom('div',undefined,'meaning'), label=dom('span',l==='bn'?'বাংলা অর্থ':'हिन्दी अर्थ','meaning-label');
-    m.lang=l;m.append(label,document.createTextNode(e.meanings[l]));card.append(m);
+    const annotation=annotations.pick(e.meanings);if(!annotation)return;
+    const m=dom('div',undefined,'meaning'), label=dom('span',annotation.label,'meaning-label');
+    m.lang=annotation.locale;m.append(label,document.createTextNode(annotation.text));card.append(m);
   }
   function entry(e,g){
     if(!e||typeof e.text!=='string'||!e.text.trim()||isSourceCard(e)||isRedundantHeading(e,g))return null;

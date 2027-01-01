@@ -3,8 +3,8 @@
   "id": "chetana",
   "name": "Chetana",
   "audience": "Bachelor’s degree",
-  "description": "A foundation-first undergraduate library, organized by discipline, with study skills and independently authored practice.",
-  "scope": "General bachelor’s-level subject blueprint; university, degree, programme, semester and credit structure are not yet specified.",
+  "description": "A foundation-first undergraduate library organized by discipline, with independent lessons, worked examples and practice. English and Bengali learning material is organized under the same stable lesson identifiers.",
+  "scope": "General bachelor’s-level subject roadmap, not a university-specific or accredited curriculum. Published lessons are initial learning units; further modules, credit mapping and syllabuses require independent development and verification.",
   "stages": [
     {
       "id": "mathematics",
@@ -17,16 +17,71 @@
           "status": "starter",
           "resourceIds": [
             "weighted-mean"
-          ]
+          ],
+          "bnLabel": "মৌলিক ধারণা",
+          "bnOutline": "সেট, ফাংশন, ভেক্টর, ক্যালকুলাস, সম্ভাবনা ও পরিসংখ্যানিক অনুমান"
         },
         {
           "id": "advanced",
           "label": "Further study",
           "outline": "Linear algebra, differential equations, numerical methods and statistical modelling",
           "status": "planned",
-          "resourceIds": []
+          "resourceIds": [],
+          "bnLabel": "উচ্চতর অধ্যয়ন",
+          "bnOutline": "রৈখিক বীজগণিত, ডিফারেনশিয়াল সমীকরণ, সাংখ্যিক পদ্ধতি ও পরিসংখ্যানিক মডেল"
+        },
+        {
+          "id": "pure-applied-math",
+          "label": "Mathematics",
+          "bnLabel": "গণিত",
+          "outline": "Logic, sets and proofs; algebra; real and complex analysis; multivariable calculus; differential equations; numerical methods; optimization.",
+          "bnOutline": "যুক্তি, সেট ও প্রমাণ; বীজগণিত; বাস্তব ও জটিল বিশ্লেষণ; বহুচল ক্যালকুলাস; ডিফারেনশিয়াল সমীকরণ; সাংখ্যিক পদ্ধতি; অপ্টিমাইজেশন।",
+          "status": "starter",
+          "resourceIds": [
+            "sets-functions-inverse",
+            "logical-implication-proof",
+            "sequence-and-limit",
+            "derivative-linear-approximation",
+            "definite-integral-accumulation",
+            "linear-systems-rank",
+            "vector-inner-product",
+            "eigenvalues-linear-maps",
+            "first-order-ode",
+            "matrix-determinant-invertibility",
+            "vector-spaces-basis-dimension",
+            "multivariable-gradient-directional",
+            "taylor-polynomial-remainder",
+            "series-convergence-tests",
+            "numerical-bisection-newton",
+            "linear-first-order-ode-factor"
+          ]
+        },
+        {
+          "id": "statistics",
+          "label": "Statistics",
+          "bnLabel": "পরিসংখ্যান",
+          "outline": "Descriptive statistics; probability; distributions; estimation; hypothesis testing; regression; sampling and experimental design.",
+          "bnOutline": "বর্ণনামূলক পরিসংখ্যান; সম্ভাবনা; বণ্টন; পরামিতি অনুমান; অনুমান যাচাই; রিগ্রেশন; নমুনা সংগ্রহ ও পরীক্ষণ পরিকল্পনা।",
+          "status": "starter",
+          "resourceIds": [
+            "variance-standard-deviation",
+            "conditional-probability-bayes",
+            "random-variables-expectation",
+            "binomial-distribution",
+            "sampling-standard-error",
+            "confidence-intervals",
+            "hypothesis-tests-errors",
+            "least-squares-regression",
+            "statistics-covariance-correlation",
+            "statistics-normal-z-scores",
+            "statistics-poisson-model",
+            "statistics-continuous-density-cdf",
+            "statistics-bernoulli-likelihood",
+            "statistics-two-sample-means"
+          ]
         }
-      ]
+      ],
+      "bnLabel": "গণিত ও পরিসংখ্যান"
     },
     {
       "id": "science",
@@ -39,20 +94,139 @@
           "status": "starter",
           "resourceIds": [
             "controlled-experiment"
-          ]
+          ],
+          "bnLabel": "মৌলিক ধারণা",
+          "bnOutline": "পদার্থবিদ্যা, রসায়ন, জীববিজ্ঞান, পরীক্ষাগারে পর্যবেক্ষণ ও পরিমাপ"
         },
         {
           "id": "advanced",
           "label": "Further study",
           "outline": "Discipline-specific theory, laboratory methods and applications",
           "status": "planned",
-          "resourceIds": []
+          "resourceIds": [],
+          "bnLabel": "উচ্চতর অধ্যয়ন",
+          "bnOutline": "বিষয়ভিত্তিক তত্ত্ব, পরীক্ষাগার পদ্ধতি এবং প্রয়োগ"
+        },
+        {
+          "id": "physics",
+          "label": "Physics",
+          "bnLabel": "পদার্থবিদ্যা",
+          "outline": "Mechanics; thermal physics; electromagnetism; waves and optics; quantum physics; statistical physics; experimental measurement.",
+          "bnOutline": "বলবিদ্যা; তাপীয় পদার্থবিদ্যা; তড়িৎচুম্বকত্ব; তরঙ্গ ও আলোকবিদ্যা; কোয়ান্টাম পদার্থবিদ্যা; পরিসংখ্যানিক পদার্থবিদ্যা; পরীক্ষণ ও পরিমাপ।",
+          "status": "starter",
+          "resourceIds": [
+            "physics-shm-energy",
+            "physics-center-of-mass-momentum",
+            "physics-gauss-law-field",
+            "physics-first-law-ideal-gas",
+            "physics-wave-superposition-beats",
+            "physics-rc-time-constant",
+            "physics-photoelectric-quantum"
+          ]
+        },
+        {
+          "id": "chemistry",
+          "label": "Chemistry",
+          "bnLabel": "রসায়ন",
+          "outline": "Atomic structure; thermodynamics and kinetics; bonding; organic mechanisms; inorganic coordination; spectroscopy and analytical chemistry.",
+          "bnOutline": "পরমাণুর গঠন; তাপগতিবিদ্যা ও বিক্রিয়ার গতিবিদ্যা; রাসায়নিক বন্ধন; জৈব বিক্রিয়ার কৌশল; সমন্বয় যৌগ; বর্ণালিবিদ্যা ও বিশ্লেষণাত্মক রসায়ন।",
+          "status": "starter",
+          "resourceIds": [
+            "chemistry-first-order-kinetics",
+            "chem-equilibrium-reaction-quotient",
+            "chem-buffer-henderson",
+            "chem-nernst-electrochemistry",
+            "chem-gibbs-equilibrium",
+            "chem-stereoisomers-chirality",
+            "chem-beer-lambert-calibration"
+          ]
+        },
+        {
+          "id": "botany",
+          "label": "Botany",
+          "bnLabel": "উদ্ভিদবিদ্যা",
+          "outline": "Plant diversity and taxonomy; anatomy; physiology; reproduction; genetics; ecology; laboratory identification.",
+          "bnOutline": "উদ্ভিদের বৈচিত্র্য ও শ্রেণিবিন্যাস; অঙ্গসংস্থান; শারীরবিদ্যা; প্রজনন; জিনতত্ত্ব; বাস্তুবিদ্যা; পরীক্ষাগারে শনাক্তকরণ।",
+          "status": "starter",
+          "resourceIds": [
+            "botany-vascular-transport",
+            "botany-water-potential",
+            "botany-light-response",
+            "botany-sporic-meiosis-generations",
+            "botany-nutrient-limitation-design",
+            "botany-stomatal-transpiration"
+          ]
+        },
+        {
+          "id": "zoology",
+          "label": "Zoology",
+          "bnLabel": "প্রাণীবিদ্যা",
+          "outline": "Animal diversity; cell biology; comparative anatomy; physiology; development; evolution; ecology and behaviour.",
+          "bnOutline": "প্রাণিবৈচিত্র্য; কোষবিদ্যা; তুলনামূলক অঙ্গসংস্থান; শারীরবিদ্যা; বিকাশ; বিবর্তন; বাস্তুবিদ্যা ও আচরণ।",
+          "status": "starter",
+          "resourceIds": [
+            "zoology-surface-volume",
+            "zoology-population-hardy-weinberg",
+            "zoology-logistic-growth",
+            "zoology-allometric-scaling",
+            "zoology-rooted-phylogenetic-tree",
+            "zoology-circulation-flow-distribution"
+          ]
+        },
+        {
+          "id": "biochemistry-biotechnology",
+          "label": "Biochemistry & biotechnology",
+          "bnLabel": "জৈবরসায়ন ও জৈবপ্রযুক্তি",
+          "outline": "Biomolecules; enzymes; metabolism; molecular genetics; recombinant DNA; analytical methods; biosafety and ethics.",
+          "bnOutline": "জৈব অণু; উৎসেচক; বিপাক; আণবিক জিনতত্ত্ব; পুনঃসংযোজিত DNA; বিশ্লেষণ পদ্ধতি; জৈবনিরাপত্তা ও নৈতিকতা।",
+          "status": "starter",
+          "resourceIds": [
+            "biochemistry-michaelis-menten",
+            "biochem-transcription-coding",
+            "biochem-pcr-conceptual",
+            "biochem-competitive-inhibition",
+            "biochem-equilibrium-binding",
+            "biochemistry-protein-structure-denaturation"
+          ]
+        },
+        {
+          "id": "environmental-science",
+          "label": "Environmental science",
+          "bnLabel": "পরিবেশবিজ্ঞান",
+          "outline": "Earth systems; ecosystem processes; biodiversity; pollution; climate; resources; environmental assessment and conservation.",
+          "bnOutline": "পৃথিবীর প্রাকৃতিক ব্যবস্থা; বাস্তুতন্ত্রের প্রক্রিয়া; জীববৈচিত্র্য; দূষণ; জলবায়ু; সম্পদ; পরিবেশ মূল্যায়ন ও সংরক্ষণ।",
+          "status": "starter",
+          "resourceIds": [
+            "environmental-stock-flow",
+            "environment-eutrophication-oxygen",
+            "environment-risk-exposure-effects",
+            "environment-mixed-reservoir-decay",
+            "environment-diversity-evenness",
+            "environment-carbon-budget-boundary"
+          ]
+        },
+        {
+          "id": "geology-earth",
+          "label": "Geology & earth science",
+          "bnLabel": "ভূতত্ত্ব ও পৃথিবীবিজ্ঞান",
+          "outline": "Minerals and rocks; tectonics; stratigraphy; geological time; geomorphology; hydrogeology; field methods.",
+          "bnOutline": "খনিজ ও শিলা; ভূত্বকীয় গঠন ও গতিবিদ্যা; স্তরবিদ্যা; ভূতাত্ত্বিক সময়; ভূমিরূপবিদ্যা; ভূগর্ভস্থ জলবিদ্যা; ক্ষেত্রসমীক্ষা।",
+          "status": "starter",
+          "resourceIds": [
+            "geology-relative-age",
+            "geology-plate-boundaries",
+            "geology-radioactive-age",
+            "geology-mineral-identification",
+            "geology-seismic-wave-travel",
+            "geology-darcy-groundwater"
+          ]
         }
-      ]
+      ],
+      "bnLabel": "প্রাকৃতিক বিজ্ঞান"
     },
     {
       "id": "computing",
-      "label": "Computing & data",
+      "label": "Computing & engineering",
       "subjects": [
         {
           "id": "foundations",
@@ -61,16 +235,110 @@
           "status": "starter",
           "resourceIds": [
             "algorithm-invariant"
-          ]
+          ],
+          "bnLabel": "মৌলিক ধারণা",
+          "bnOutline": "প্রোগ্রামিং, অ্যালগরিদম, ডেটা স্ট্রাকচার ও কম্পিউটার ব্যবস্থা"
         },
         {
           "id": "advanced",
           "label": "Further study",
           "outline": "Databases, networks, software engineering, data science and AI",
           "status": "planned",
-          "resourceIds": []
+          "resourceIds": [],
+          "bnLabel": "উচ্চতর অধ্যয়ন",
+          "bnOutline": "ডেটাবেস, নেটওয়ার্ক, সফটওয়্যার প্রকৌশল, ডেটা বিজ্ঞান ও কৃত্রিম বুদ্ধিমত্তা"
+        },
+        {
+          "id": "computer-science",
+          "label": "Computer science",
+          "bnLabel": "কম্পিউটার বিজ্ঞান",
+          "outline": "Programming; data structures; algorithms; discrete mathematics; computer architecture; OS; databases; networks; software design; AI foundations.",
+          "bnOutline": "প্রোগ্রামিং; ডেটা স্ট্রাকচার; অ্যালগরিদম; বিচ্ছিন্ন গণিত; কম্পিউটারের স্থাপত্য; অপারেটিং সিস্টেম; ডেটাবেস; নেটওয়ার্ক; সফটওয়্যার নকশা; কৃত্রিম বুদ্ধিমত্তার ভিত্তি।",
+          "status": "starter",
+          "resourceIds": [
+            "algorithm-asymptotic-growth",
+            "arrays-linked-lists",
+            "stack-queue-applications",
+            "binary-search-correctness",
+            "recursion-base-case",
+            "graph-bfs-shortest-path",
+            "relational-keys-normalization",
+            "cs-merge-sort-recurrence",
+            "cs-hash-table-collisions",
+            "cs-binary-heaps-priority",
+            "cs-dfs-topological-order",
+            "cs-dijkstra-relaxation",
+            "cs-dynamic-programming-coins",
+            "cs-sql-inner-left-join",
+            "cs-transaction-acid"
+          ]
+        },
+        {
+          "id": "electronics",
+          "label": "Electronics",
+          "bnLabel": "ইলেকট্রনিক্স",
+          "outline": "Semiconductor physics; diode and transistor circuits; analog amplifiers; digital logic; signals; instrumentation and embedded systems.",
+          "bnOutline": "অর্ধপরিবাহী পদার্থবিদ্যা; ডায়োড ও ট্রানজিস্টর বর্তনী; অ্যানালগ অ্যাম্প্লিফায়ার; ডিজিটাল যুক্তি; সংকেত; যন্ত্রায়ন ও এমবেডেড সিস্টেম।",
+          "status": "starter",
+          "resourceIds": [
+            "boolean-logic-circuits",
+            "electronics-ideal-op-amp",
+            "electronics-combinational-adders",
+            "electronics-sampling-aliasing",
+            "electronics-ideal-diode-circuit",
+            "electronics-clocked-state"
+          ]
+        },
+        {
+          "id": "electrical-engineering",
+          "label": "Electrical engineering",
+          "bnLabel": "তড়িৎ প্রকৌশল",
+          "outline": "Circuit theory; AC analysis; electrical machines; power systems; control theory; measurements and safety fundamentals.",
+          "bnOutline": "বর্তনী তত্ত্ব; AC বিশ্লেষণ; বৈদ্যুতিক যন্ত্র; বিদ্যুৎ ব্যবস্থা; নিয়ন্ত্রণ তত্ত্ব; পরিমাপ ও নিরাপত্তার ভিত্তি।",
+          "status": "starter",
+          "resourceIds": [
+            "electrical-kirchhoff-circuits",
+            "electrical-ac-impedance",
+            "electrical-ac-power-factor",
+            "electrical-balanced-three-phase",
+            "electrical-ideal-transformer-ratios",
+            "electrical-voltmeter-loading"
+          ]
+        },
+        {
+          "id": "mechanical-engineering",
+          "label": "Mechanical engineering",
+          "bnLabel": "যন্ত্র প্রকৌশল",
+          "outline": "Statics and dynamics; engineering materials; thermodynamics; fluid mechanics; mechanics of solids; design and manufacturing.",
+          "bnOutline": "স্থিতিবিদ্যা ও গতিবিদ্যা; প্রকৌশল উপাদান; তাপগতিবিদ্যা; প্রবাহী বলবিদ্যা; কঠিন বস্তুর বলবিদ্যা; নকশা ও উৎপাদন।",
+          "status": "starter",
+          "resourceIds": [
+            "mechanical-angular-momentum",
+            "mechanical-uniaxial-stress",
+            "mechanical-torsion-circular-shaft",
+            "mechanical-carnot-limit",
+            "mechanical-bernoulli-fluid-flow",
+            "mechanical-rigid-body-equilibrium"
+          ]
+        },
+        {
+          "id": "civil-engineering",
+          "label": "Civil engineering",
+          "bnLabel": "পুরকৌশল",
+          "outline": "Engineering mechanics; construction materials; structural analysis; geotechnics; water resources; surveying; transportation and planning.",
+          "bnOutline": "প্রকৌশল বলবিদ্যা; নির্মাণ উপাদান; কাঠামো বিশ্লেষণ; ভূপ্রযুক্তিবিদ্যা; জলসম্পদ; জরিপ; পরিবহন ও পরিকল্পনা।",
+          "status": "starter",
+          "resourceIds": [
+            "civil-survey-levels",
+            "civil-beam-static-reactions",
+            "civil-streamflow-section",
+            "civil-watershed-water-budget",
+            "civil-soil-phase-relations",
+            "civil-soil-effective-stress"
+          ]
         }
-      ]
+      ],
+      "bnLabel": "কম্পিউটিং ও প্রকৌশল"
     },
     {
       "id": "humanities",
@@ -83,16 +351,69 @@
           "status": "starter",
           "resourceIds": [
             "close-reading"
-          ]
+          ],
+          "bnLabel": "মৌলিক ধারণা",
+          "bnOutline": "পঠন, লেখন, সাহিত্য বিশ্লেষণ, ইতিহাস ও সংস্কৃতি অধ্যয়ন"
         },
         {
           "id": "advanced",
           "label": "Further study",
           "outline": "Critical theory, languages and disciplinary research",
           "status": "planned",
-          "resourceIds": []
+          "resourceIds": [],
+          "bnLabel": "উচ্চতর অধ্যয়ন",
+          "bnOutline": "সমালোচনামূলক তত্ত্ব, ভাষা ও বিষয়ভিত্তিক গবেষণা"
+        },
+        {
+          "id": "history",
+          "label": "History",
+          "bnLabel": "ইতিহাস",
+          "outline": "Historical evidence and methods; social and economic history; ancient, medieval and modern periods; regional and world history.",
+          "bnOutline": "ঐতিহাসিক প্রমাণ ও পদ্ধতি; সামাজিক ও অর্থনৈতিক ইতিহাস; প্রাচীন, মধ্য ও আধুনিক যুগ; আঞ্চলিক ও বিশ্ব ইতিহাস।",
+          "status": "starter",
+          "resourceIds": [
+            "history-primary-source-criticism",
+            "history-archives-selection",
+            "history-source-question-context",
+            "history-quantitative-source-series",
+            "history-periodization-chronology",
+            "history-multiple-causes"
+          ]
+        },
+        {
+          "id": "philosophy",
+          "label": "Philosophy",
+          "bnLabel": "দর্শন",
+          "outline": "Logic; argument and inference; epistemology; metaphysics; ethics; political philosophy; Indian and world traditions.",
+          "bnOutline": "যুক্তিবিদ্যা; যুক্তি ও অনুমান; জ্ঞানতত্ত্ব; অধিবিদ্যা; নীতিশাস্ত্র; রাজনৈতিক দর্শন; ভারতীয় ও বিশ্ব দর্শনের ধারা।",
+          "status": "starter",
+          "resourceIds": [
+            "philosophy-valid-sound",
+            "philosophy-induction-underdetermination",
+            "philosophy-necessary-sufficient",
+            "philosophy-normative-descriptive",
+            "philosophy-propositional-truth-tables",
+            "philosophy-thought-experiments-counterexamples"
+          ]
+        },
+        {
+          "id": "linguistics-literature",
+          "label": "Linguistics & literature",
+          "bnLabel": "ভাষাবিজ্ঞান ও সাহিত্য",
+          "outline": "Phonetics; morphology; syntax; semantics; sociolinguistics; literary forms; textual analysis; translation and world literatures.",
+          "bnOutline": "ধ্বনিবিজ্ঞান; রূপতত্ত্ব; বাক্যতত্ত্ব; অর্থতত্ত্ব; সমাজভাষাবিজ্ঞান; সাহিত্যরূপ; পাঠবিশ্লেষণ; অনুবাদ ও বিশ্বসাহিত্য।",
+          "status": "starter",
+          "resourceIds": [
+            "linguistics-phoneme-morpheme",
+            "linguistics-syntax-constituents",
+            "linguistics-semantics-pragmatics",
+            "linguistics-morphological-types",
+            "linguistics-phonetic-articulation",
+            "linguistics-register-style"
+          ]
         }
-      ]
+      ],
+      "bnLabel": "মানববিদ্যা ও ভাষা"
     },
     {
       "id": "social",
@@ -105,16 +426,101 @@
           "status": "starter",
           "resourceIds": [
             "opportunity-cost"
-          ]
+          ],
+          "bnLabel": "মৌলিক ধারণা",
+          "bnOutline": "সমাজ, অর্থনীতি, রাজনৈতিক প্রতিষ্ঠান, ভূগোল ও মনোবিজ্ঞান"
         },
         {
           "id": "advanced",
           "label": "Further study",
           "outline": "Research methods, evidence, theory and applied analysis",
           "status": "planned",
-          "resourceIds": []
+          "resourceIds": [],
+          "bnLabel": "উচ্চতর অধ্যয়ন",
+          "bnOutline": "গবেষণাপদ্ধতি, প্রমাণ, তত্ত্ব ও প্রয়োগমূলক বিশ্লেষণ"
+        },
+        {
+          "id": "geography",
+          "label": "Geography",
+          "bnLabel": "ভূগোল",
+          "outline": "Physical geography; human geography; maps and spatial analysis; climate and population; regional planning; fieldwork.",
+          "bnOutline": "প্রাকৃতিক ভূগোল; মানব ভূগোল; মানচিত্র ও স্থানিক বিশ্লেষণ; জলবায়ু ও জনসংখ্যা; আঞ্চলিক পরিকল্পনা; ক্ষেত্রসমীক্ষা।",
+          "status": "starter",
+          "resourceIds": [
+            "geography-map-scale",
+            "geography-projection-distortion",
+            "geography-spatial-rates",
+            "geography-gis-raster-vector",
+            "geography-climatic-water-balance",
+            "geography-urban-heat-island"
+          ]
+        },
+        {
+          "id": "political-science",
+          "label": "Political science",
+          "bnLabel": "রাষ্ট্রবিজ্ঞান",
+          "outline": "Political ideas; comparative institutions; public administration; international relations; political economy; research methods.",
+          "bnOutline": "রাজনৈতিক ধারণা; তুলনামূলক প্রতিষ্ঠান; জনপ্রশাসন; আন্তর্জাতিক সম্পর্ক; রাজনৈতিক অর্থনীতি; গবেষণাপদ্ধতি।",
+          "status": "starter",
+          "resourceIds": [
+            "politics-powers-institutions",
+            "politics-election-rule-model",
+            "politics-collective-choice-agenda",
+            "politics-collective-action-public-good",
+            "politics-comparative-case-selection",
+            "political-public-accountability"
+          ]
+        },
+        {
+          "id": "economics",
+          "label": "Economics",
+          "bnLabel": "অর্থনীতি",
+          "outline": "Microeconomic choice and markets; macroeconomic aggregates; growth; public finance; international trade; econometrics.",
+          "bnOutline": "ব্যষ্টিক অর্থনীতিতে সিদ্ধান্ত ও বাজার; সামষ্টিক অর্থনৈতিক রাশি; প্রবৃদ্ধি; সরকারি অর্থব্যবস্থা; আন্তর্জাতিক বাণিজ্য; অর্থমিতি।",
+          "status": "starter",
+          "resourceIds": [
+            "economics-price-elasticity",
+            "economics-market-equilibrium-tax",
+            "economics-surplus-welfare",
+            "economics-labor-force-indicators",
+            "economics-nominal-real-output",
+            "economics-expenditure-gdp-identity"
+          ]
+        },
+        {
+          "id": "sociology",
+          "label": "Sociology",
+          "bnLabel": "সমাজবিজ্ঞান",
+          "outline": "Social structure; culture; inequality; institutions; social change; classical and modern theory; qualitative and quantitative methods.",
+          "bnOutline": "সামাজিক কাঠামো; সংস্কৃতি; বৈষম্য; প্রতিষ্ঠান; সামাজিক পরিবর্তন; ধ্রুপদি ও আধুনিক তত্ত্ব; গুণগত ও পরিমাণগত গবেষণাপদ্ধতি।",
+          "status": "starter",
+          "resourceIds": [
+            "sociology-norms-roles",
+            "sociology-sampling-selection",
+            "sociology-stratification-mobility",
+            "sociology-social-network-bridges",
+            "sociology-qualitative-coding",
+            "sociology-socialization-institutions"
+          ]
+        },
+        {
+          "id": "psychology",
+          "label": "Psychology",
+          "bnLabel": "মনোবিজ্ঞান",
+          "outline": "Cognition; learning; development; social behaviour; biological bases; personality; research methods and ethics.",
+          "bnOutline": "জ্ঞানীয় প্রক্রিয়া; শিখন; বিকাশ; সামাজিক আচরণ; জৈবিক ভিত্তি; ব্যক্তিত্ব; গবেষণাপদ্ধতি ও নৈতিকতা।",
+          "status": "starter",
+          "resourceIds": [
+            "psychology-learning-conditioning",
+            "psychology-working-memory-control",
+            "psychology-random-assignment-experiment",
+            "psychology-signal-detection",
+            "psychology-measurement-reliability-validity",
+            "psychology-developmental-designs"
+          ]
         }
-      ]
+      ],
+      "bnLabel": "সমাজবিজ্ঞান ও সামাজিক বিজ্ঞান"
     },
     {
       "id": "commerce",
@@ -127,16 +533,53 @@
           "status": "starter",
           "resourceIds": [
             "accounting-equation"
-          ]
+          ],
+          "bnLabel": "মৌলিক ধারণা",
+          "bnOutline": "হিসাববিদ্যা, অর্থনীতি, ব্যবসা পরিচালনা ও আর্থিক গণিত"
         },
         {
           "id": "advanced",
           "label": "Further study",
           "outline": "Finance, marketing, operations and business analysis",
           "status": "planned",
-          "resourceIds": []
+          "resourceIds": [],
+          "bnLabel": "উচ্চতর অধ্যয়ন",
+          "bnOutline": "অর্থায়ন, বিপণন, কার্যপরিচালনা ও ব্যবসায়িক বিশ্লেষণ"
+        },
+        {
+          "id": "accounting-finance",
+          "label": "Accounting & finance",
+          "bnLabel": "হিসাববিদ্যা ও অর্থায়ন",
+          "outline": "Bookkeeping; financial statements; cost accounting; time value of money; budgeting; risk and financial analysis.",
+          "bnOutline": "হিসাবরক্ষণ; আর্থিক বিবরণী; ব্যয় হিসাব; অর্থের সময়মূল্য; বাজেট; ঝুঁকি ও আর্থিক বিশ্লেষণ।",
+          "status": "starter",
+          "resourceIds": [
+            "accounting-accrual-cash",
+            "finance-present-value",
+            "accounting-straight-line-depreciation",
+            "finance-liquidity-ratios",
+            "accounting-cash-flow-classification",
+            "accounting-double-entry-trial-balance"
+          ]
+        },
+        {
+          "id": "business-management",
+          "label": "Business & management",
+          "bnLabel": "ব্যবসা ও ব্যবস্থাপনা",
+          "outline": "Organization and strategy; operations; marketing; human resources; entrepreneurship; business ethics and decision-making.",
+          "bnOutline": "সংগঠন ও কৌশল; কার্যপরিচালনা; বিপণন; মানবসম্পদ; উদ্যোগ; ব্যবসায়িক নৈতিকতা ও সিদ্ধান্ত গ্রহণ।",
+          "status": "starter",
+          "resourceIds": [
+            "management-process-bottlenecks",
+            "management-break-even",
+            "management-economic-order-quantity",
+            "management-littles-law",
+            "management-critical-path-scheduling",
+            "management-expected-value-decisions"
+          ]
         }
-      ]
+      ],
+      "bnLabel": "বাণিজ্য ও ব্যবস্থাপনা"
     },
     {
       "id": "research",
@@ -149,16 +592,24 @@
           "status": "starter",
           "resourceIds": [
             "evaluate-a-source"
-          ]
+          ],
+          "bnLabel": "মৌলিক ধারণা",
+          "bnOutline": "নোট গ্রহণ, বিদ্যায়তনিক লেখন, উৎস মূল্যায়ন ও তথ্যের ব্যবহার"
         },
         {
           "id": "advanced",
           "label": "Further study",
           "outline": "Research design, reproducibility, projects and presentation",
           "status": "planned",
-          "resourceIds": []
+          "resourceIds": [],
+          "bnLabel": "উচ্চতর অধ্যয়ন",
+          "bnOutline": "গবেষণা পরিকল্পনা, পুনরুৎপাদনযোগ্যতা, প্রকল্প ও উপস্থাপনা"
         }
-      ]
+      ],
+      "bnLabel": "গবেষণা ও অধ্যয়নের দক্ষতা"
     }
-  ]
+  ],
+  "bnDescription": "স্নাতক স্তরের বিষয়ভিত্তিক শিক্ষাভাণ্ডার। মৌলিক ধারণা, সমাধানসহ উদাহরণ ও অনুশীলনমূলক পাঠ বাংলা ও ইংরেজিতে একই পাঠ-পরিচিতির অধীনে সাজানো।",
+  "bnScope": "এটি স্নাতক স্তরের একটি সাধারণ বিষয়ভিত্তিক পাঠপরিকল্পনা, কোনো নির্দিষ্ট বিশ্ববিদ্যালয়ের অনুমোদিত পাঠক্রম নয়। প্রকাশিত পাঠগুলি প্রাথমিক শিক্ষণ-একক; সম্পূর্ণ পাঠক্রম, ক্রেডিট বিন্যাস ও বিশ্ববিদ্যালয়ভিত্তিক পাঠ্যসূচির জন্য আরও কাজ ও যাচাই প্রয়োজন।",
+  "bnAudience": "স্নাতক স্তর"
 }

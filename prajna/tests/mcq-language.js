@@ -3,9 +3,29 @@
 (() => {
   'use strict';
   const KEY = 'prajna-question-language';
+  const registry=window.SiteLanguages, moduleId='prajna';
+  const enabled=()=>registry.list(moduleId).map(x=>x.id);
+  const valid=code=>enabled().includes(registry.normalize(code));
+  const label=code=>registry.label(code);
+  const next=code=>enabled()[(enabled().indexOf(code)+1)%enabled().length]||'en';
+  const filenameFor=(subject,locale)=>subject.toLowerCase()+'-'+(locale==='bn'?'bengali':locale)+'.json';
   const allowed = ['q','opts','stem','table','optionTable','boxed','explanation',
     'richText','diagramSvg','optionSvg','molecules','optionMolecules','reaction'];
   const own=(obj,key)=>Object.prototype.hasOwnProperty.call(obj,key);
+  // Stable source signature detects stale overlays if a question, its graphics,
+  // option sequence or answer key changes. Independent language review is still required.
+  function sourceFingerprint(original){
+    const serialized=JSON.stringify([original.id,original.a,...allowed.map(k=>original[k]??null)]);
+    let hash=2166136261;
+    for(let i=0;i<serialized.length;i++)hash=Math.imul(hash^serialized.charCodeAt(i),16777619);
+    return 'q1-'+(hash>>>0).toString(16).padStart(8,'0');
+  }
+  function sameDisplayShape(source,translated){
+    if(typeof source==='string')return typeof translated==='string'&&(!source.trim()||!!translated.trim());
+    if(Array.isArray(source))return Array.isArray(translated)&&source.length===translated.length&&source.every((v,i)=>sameDisplayShape(v,translated[i]));
+    if(source&&typeof source==='object')return !!translated&&typeof translated==='object'&&!Array.isArray(translated)&&Object.keys(source).length===Object.keys(translated).length&&Object.keys(source).every(k=>own(translated,k)&&sameDisplayShape(source[k],translated[k]));
+    return source===translated;
+  }
   function read(key){
     try {const value=window.AppProgress?.getItem?.(key);if(value!=null)return value;}catch{}
     try{return localStorage.getItem(key);}catch{return null;}
@@ -18,35 +38,49 @@
     const params=new URLSearchParams(location.search);
     const fromURL=params.get('lang');
     const saved=read(KEY)??read('biology-question-language');
-    let language=fromURL==='bn'||fromURL==='en'?fromURL:
-      preferDefault?defaultLanguage:saved==='bn'||saved==='en'?saved:defaultLanguage;
-    let translations=Object.create(null);
-    const filename=subject.toLowerCase()+'-bengali.json';
+    let language=valid(fromURL)?registry.choose(fromURL,moduleId):
+      preferDefault?registry.choose(defaultLanguage,moduleId):valid(saved)?registry.choose(saved,moduleId):registry.choose(defaultLanguage,moduleId);
+    // Separate locales are lazy loaded. Existing Bengali filenames are retained.
+    const translationMaps=new Map(), pending=new Map();
+    let serial=0;
     const cards=new WeakMap();
     const button=document.getElementById('language-toggle');
     function paint(){
-      button.textContent=language==='bn'?'English':'বাংলা';
-      button.lang=language==='bn'?'en':'bn';
-      button.setAttribute('aria-pressed',String(language==='bn'));
-      button.setAttribute('aria-label',language==='bn'?'Show English questions':'বাংলায় প্রশ্ন দেখাও');
+      const target=next(language);
+      button.textContent=label(target);button.lang=target;
+      button.setAttribute('aria-pressed',String(language!=='en'));
+      button.setAttribute('aria-label',registry.ui(target,'prajna.questions.switch',target==='bn'?'বাংলায় প্রশ্ন দেখাও':target==='en'?'Show English questions':'Show '+label(target)+' questions'));
       document.body.classList.toggle('bengali-questions',language==='bn');
     }
-    function setTranslations(doc){
+    function setTranslations(doc,locale=language==='en'?'bn':language){
+      locale=registry.normalize(locale);
+      if(!locale||locale==='en'||!valid(locale)|| (doc?.language!=null&&registry.normalize(doc.language)!==locale) || (locale!=='bn'&&(doc?.language!==locale||doc?.reviewed!==true)))throw Error('Invalid translation locale.');
       const raw=doc?.questions;
-      if(!raw||typeof raw!=='object'||Array.isArray(raw))throw Error('Invalid translation JSON.');
-      translations=raw;
+      if(doc?.version!==1||!raw||typeof raw!=='object'||Array.isArray(raw))throw Error('Invalid translation JSON.');
+      translationMaps.set(locale,raw);
     }
-    async function load(){
-      try{
-        const response=await fetch(filename);
-        if(response.ok)setTranslations(await response.json());
-      }catch(e){console.info('Bengali translations unavailable for '+subject);}
+    async function load(locale=language){
+      if(locale==='en'||translationMaps.has(locale)||!valid(locale))return;
+      if(!pending.has(locale)){
+        const request=(async()=>{
+          try{const response=await fetch(filenameFor(subject,locale));if(response.ok)setTranslations(await response.json(),locale);}
+          catch(e){console.info(label(locale)+' translations unavailable for '+subject);}
+        })();
+        pending.set(locale,request);
+        request.finally(()=>pending.delete(locale));
+      }
+      await pending.get(locale);
     }
     function localize(original){
-      if(language!=='bn')return {q:original,translated:false};
-      const t=own(translations,original.id)?translations[original.id]:null;
+      if(language==='en')return {q:original,translated:false};
+      const translations=translationMaps.get(language);
+      const t=translations&&own(translations,original.id)?translations[original.id]:null;
       if(!t||typeof t.q!=='string'||!t.q.trim()||!Array.isArray(t.opts)||
          t.opts.length!==original.opts.length||!t.opts.every(v=>typeof v==='string')){
+        return {q:original,translated:false};
+      }
+      if(language!=='bn'&&(t.sourceFingerprint!==sourceFingerprint(original)||
+        !sameDisplayShape(original.opts,t.opts)||allowed.some(k=>own(t,k)&&k!=='q'&&k!=='opts'&&(!own(original,k)||!sameDisplayShape(original[k],t[k]))))){
         return {q:original,translated:false};
       }
       const q={...original};
@@ -57,9 +91,10 @@
       return {q,translated:true};
     }
     function missing(card,make,translated){
-      if(language==='bn'&&!translated){
-        const note=make('p','bio-translation-pending','বাংলা অনুবাদ এখনও যোগ করা হয়নি। নিচে ইংরেজি প্রশ্নটি দেখানো হয়েছে।');
-        note.lang='bn';card.append(note);
+      if(language!=='en'&&!translated){
+        const fallback=language==='bn'?'বাংলা অনুবাদ এখনও যোগ করা হয়নি। নিচে ইংরেজি প্রশ্নটি দেখানো হয়েছে।':label(language)+' translation is not yet available. Showing the English question.';
+        const note=make('p','bio-translation-pending',registry.ui(language,'prajna.questions.missing',fallback));
+        note.lang=language==='bn'||registry.ui(language,'prajna.questions.missing',null)!=null?language:'en';card.append(note);
       }
     }
     function sourceAttribution(card,make,q){
@@ -71,7 +106,7 @@
       const isOfficial=/^NEET[- ]|^RE-?NEET[- ]/i.test(q.tag);
       const coaching=/PW|ALLEN|AAKASH|MTG/i.test(q.tag);
       if(!isOfficial&&!coaching&&!q.sourceAdapted)return;
-      const source=make('p','question-source-attribution',(language==='bn'?'উৎস: ':'Source: ')+q.tag+' · Q'+(q.sourceNum??q.chapterNum)+(q.sourceAdapted?' · Adapted':''));
+      const source=make('p','question-source-attribution',registry.ui(language,'prajna.source',language==='bn'?'উৎস: ':'Source: ')+q.tag+' · Q'+(q.sourceNum??q.chapterNum)+(q.sourceAdapted?' · Adapted':''));
       card.append(source);
     }
     function rememberCard(card,rebuild){cards.set(card,rebuild);}
@@ -88,14 +123,17 @@
         history.replaceState(null,'',url.pathname+url.search+url.hash);
       }catch{}
     }
-    function switchLanguage(host,afterChange){
-      language=language==='en'?'bn':'en';write(KEY,language);
-      paint();changeAddress();refreshCards(host);
-      afterChange?.();
+    async function selectLanguage(locale,host,afterChange){
+      if(!valid(locale))return;
+      const turn=++serial;language=registry.choose(locale,moduleId);write(KEY,language);
+      paint();changeAddress();
+      await load(language);if(turn!==serial)return;
+      refreshCards(host);afterChange?.();
     }
+    function switchLanguage(host,afterChange){return selectLanguage(next(language),host,afterChange);}
     paint();
-    return {filename, get language(){return language;},load,setTranslations,localize,missing,sourceAttribution,rememberCard,
-      refreshCards,changeAddress,switchLanguage,button};
+    return {get filename(){return filenameFor(subject,language==='en'?'bn':language);},get language(){return language;},load,setTranslations,localize,missing,sourceAttribution,rememberCard,
+      refreshCards,changeAddress,selectLanguage,switchLanguage,button};
   }
-  window.PrajnaQuestionLanguage={create};
+  window.PrajnaQuestionLanguage={create,sourceFingerprint};
 })();

@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "date": "2026-12-31",
-  "version": "1.6",
-  "versionCode": 7,
+  "date": "2027-01-01",
+  "version": "1.7",
+  "versionCode": 8,
   "apps": [
     {
       "name": "Prajna",
@@ -11,20 +11,14 @@
         {
           "platform": "Android",
           "filename": "Prajna.apk",
-          "bytes": 23914502,
-          "sha256": "b82e8726b0b0c2a4d7bd9e742dc8e6c3f3800b84b015d6f006ed8b813413ff68"
+          "bytes": 23918669,
+          "sha256": "308b276c38a75e201739d0c85c72e878fa8d80cdb133ced7ec8a173a86272f6e"
         },
         {
           "platform": "macOS",
           "filename": "Prajna.dmg",
-          "bytes": 29476083,
-          "sha256": "bcb1434c3ec2bd4d649f2b16966835744a5bb4f801ee8fc507dbb493080f192b"
-        },
-        {
-          "platform": "Windows",
-          "filename": "Prajna.exe",
-          "bytes": 30504328,
-          "sha256": "362aedc5210fa8116c48856c8b4fcc19e5a672c96d00608d6d85af1b5c62044f"
+          "bytes": 29481942,
+          "sha256": "ae26706e8ff75c36a5043249da96d8c12b2133d3955dc394caa999e2c3db26e5"
         }
       ]
     },
@@ -35,20 +29,14 @@
         {
           "platform": "Android",
           "filename": "Swara.apk",
-          "bytes": 170026,
-          "sha256": "c0b1470ab9b2cb652cacc1da2bb7fefb4b6d4d422f8e97db8418e3be557c3713"
+          "bytes": 178363,
+          "sha256": "3a30316399a44783a2e836193692e07a9e0be3ecc4915339128ed58e1d53515b"
         },
         {
           "platform": "macOS",
           "filename": "Swara.dmg",
-          "bytes": 6036634,
-          "sha256": "3c06a5908c11f0fd97aed211edc5e3eafd44e98d015a8168efd9e651a4b561fc"
-        },
-        {
-          "platform": "Windows",
-          "filename": "Swara.exe",
-          "bytes": 7085573,
-          "sha256": "479dbeec2e9a87b8ee4f5b33f27c170469dbc4ee5942fe8c89c73e4e304b6c23"
+          "bytes": 6041011,
+          "sha256": "769470583a3bb56804b28633f47a805b1aa6137d4e6ccd6fe573f5873f7d4d6c"
         }
       ]
     },
@@ -59,20 +47,14 @@
         {
           "platform": "Android",
           "filename": "Akshara.apk",
-          "bytes": 87654776,
-          "sha256": "d007271b98846abc08b92ed5157d17672c9d24e1d364ab862a9ff50a781928be"
+          "bytes": 87859904,
+          "sha256": "298494a4d00519d08493524b0d0e8bf8155d645036d1702d4fab85c87585fab8"
         },
         {
           "platform": "macOS",
           "filename": "Akshara.dmg",
-          "bytes": 86828246,
-          "sha256": "10d903ad6930c5337d17c2115655f079b9a788716f4d44d21557dc4dd0c3d91b"
-        },
-        {
-          "platform": "Windows",
-          "filename": "Akshara.exe",
-          "bytes": 86293839,
-          "sha256": "85c494d3df73becbbc185415b08ef95e423fb49f93c8425ba177792d54d1f183"
+          "bytes": 87031739,
+          "sha256": "48900e431953aae23addbe3683b044b254d38d3d68a769a3cccefa15047534b6"
         }
       ]
     }

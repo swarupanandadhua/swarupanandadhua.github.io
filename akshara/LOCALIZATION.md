@@ -1,0 +1,23 @@
+# Akshara language extension contract
+
+There are three separate layers.
+
+1. **Original literary text** is immutable except for a separately verified OCR or edition correction. It remains in the source language (`sa`, `bn`, etc.) and must not follow a UI locale switch. Stable book/group/entry IDs, chapter/verse markers, source references, reader hashes, source edition metadata and rights information remain unchanged.
+2. **Meaning and annotation languages** belong to the work. For normalized verse and prose records use the existing `meanings: {bn: "...", hi: "..."}` map. Word glosses use the same map on each `words[]`/word-note entry. A future reviewed Marathi meaning is `meanings.mr`, a separate value, never a replacement for `text`. Missing/blank meanings are absent, not placeholders or machine-translated text. Only include rights-cleared, reviewed translations.
+3. **Interface locale** is the independent shared offline registry in `language-config.js` (`SiteLanguages.list(module)`, `choose`, `ui`, `format`). A UI locale does not choose an original/annotation language. Hindi and Marathi UI descriptors are initially disabled; this does not remove existing authorized Hindi annotations.
+
+## Implemented now
+
+`reading-languages.js` centralizes the selection policy for normalized Veda, epics, Purana and Bhāgavata-story reader routes. `pick(meanings, order)` returns the actual locale, original annotation string and its locale-correct label, or null. Existing Veda, epics and Purana still prefer Bengali then fall back to Hindi; Bhāgavata stories retain Bengali-only default. Missing/whitespace-only values are not displayed as a blank meaning. Words follow the same policy; original text, split, study notes, verse numbering/search IDs and source links are untouched. No new selectable language or translations are introduced. The labels already include future Marathi and English translations, but these are not selected by the current policies; Veda/Upanishad meanings should continue to exclude English as requested.
+
+To introduce a reviewed annotation locale for an explicitly approved collection, first add the data under the existing map key, validate strings and copyright/provenance, then provide an explicit order (e.g. `['mr','bn','hi']`) scoped to that collection and an annotation-language selector independent of the UI preference. Show `lang` and the actual selected label when another locale is used; do not relabel fallback Bengali/Hindi as requested Marathi. Where the requested language is absent and no allowed fallback exists, leave the original visible and, if a selector is present, display a clear unavailable indicator. Test word glosses, reference entries, modern language-specific collections, chapter aliases and deep links. Do not infer Hindi vs Marathi vs Sanskrit from their shared Devanagari script. Original language must be declared separately when adding new records.
+
+## Remaining migration (not changed in this pass)
+
+- Root `verse-reader.js` used by `akshara/sanskrit.html`: normalize legacy `meaning_bn`, `meaning_hi`, `word_meanings` and array/string shapes at load time; adapt to `pick` without altering raw records. Keep original text and optional verse markers. For ambiguous legacy glosses without language metadata, preserve their current display; do not assign a language from Devanagari alone. Reconcile section labels for word glosses.
+- Root `story-reader.js` used by Agastya: preserve `versions.sanskrit` (or original story text) and `versions.bengali`; support a future separate locale-keyed meaning/translation map on paragraphs with a normalization adapter. Label actual fallback language. Stable chapter/paragraph positions and navigation remain unchanged.
+- `vyakarana`, Bengali authors/stories/Rabindranath/modern and highlights routes: distinguish reader chrome from the Bengali or Sanskrit literary original; UI text can use the shared registry after review. Translation search may index locale-keyed metadata but must not replace original titles or change IDs. Author names, titles and bibliographic references are not generic UI strings.
+- Existing Veda/epics navigation infers Bengali versus Sanskrit script for historical labels only. When new languages have translated labels, use explicit metadata and locale-aware display rather than extending script guesses.
+- Retain the current reader hash, chapter restore, side drawer and source-linked story navigation after any locale change. Build the offline package with local JS; do not add runtime remote translations or fonts.
+
+No new language translations or changes to the literary JSON were made for this architecture pass.

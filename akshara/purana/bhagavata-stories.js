@@ -2,6 +2,8 @@
 (()=>{
  const nav=document.getElementById('purana-navigation'),heading=document.getElementById('chapter-title'),reading=document.getElementById('reading-text'),search=document.getElementById('story-search'),sidebar=document.getElementById('chapter-sidebar'),menu=document.getElementById('menu-button'),sourceNav=document.getElementById('source-links'),pagination=document.getElementById('story-pagination'),previous=document.getElementById('story-previous'),next=document.getElementById('story-next');
  const drawer=window.SiteReaderUI?.initSidebar(sidebar,menu);
+ const annotations=window.AksharaReadingLanguages;
+ const storyAnnotation=e=>annotations.pick(e.meanings,annotations.policies.bengaliOnly);
  const byId=new Map(),byPart=new Map(),parts=new Map();let stories=[],active='';
  const mk=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
  const norm=s=>String(s).normalize('NFC').toLowerCase().trim();
@@ -13,7 +15,7 @@
  function navTree(){
   const q=norm(search.value);const frag=document.createDocumentFragment();
   for(const [part,list] of byPart){
-   const info=parts.get(part);const chosen=list.filter(s=>!q||norm(s.title+' '+s.id+' '+info?.label).includes(q)||s.entries.some(e=>norm(e.meanings?.bn||'').includes(q)));
+   const info=parts.get(part);const chosen=list.filter(s=>!q||norm(s.title+' '+s.id+' '+info?.label).includes(q)||s.entries.some(e=>norm(storyAnnotation(e)?.text||'').includes(q)));
    if(!chosen.length)continue;
    const d=mk('details',null,'purana-node');d.open=!!q||chosen.some(s=>s.id===active);d.append(mk('summary',info?.label||part));
    const ul=mk('ul',null,'chapter-list');
@@ -45,7 +47,8 @@
   reading.setAttribute('aria-busy','true');const frag=document.createDocumentFragment();
   for(const e of s.entries){
    const card=mk('article',null,'purana-text');const original=mk('p',e.text,'original-text');original.lang='sa';card.append(original);
-   if(e.meanings?.bn){const meaning=mk('div',null,'meaning');meaning.lang='bn';meaning.append(mk('span','বাংলা অর্থ','meaning-label'),document.createTextNode(e.meanings.bn));card.append(meaning)}
+   const m=storyAnnotation(e);
+   if(m){const meaning=mk('div',null,'meaning');meaning.lang=m.locale;meaning.append(mk('span',m.label,'meaning-label'),document.createTextNode(m.text));card.append(meaning)}
    frag.append(card)
   }
   reading.replaceChildren(frag);reading.dataset.current=id;reading.setAttribute('aria-busy','false');navTree();sourceLinks(s);controls(s);window.scrollTo(0,0);if(focus)heading.focus({preventScroll:true})

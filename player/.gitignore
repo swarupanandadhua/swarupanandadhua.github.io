@@ -1,0 +1,11 @@
+build/
+lib/
+libs/
+*.apk
+*.aab
+*.aar
+*.jar
+*.keystore
+*.jks
+*.p12
+*password*

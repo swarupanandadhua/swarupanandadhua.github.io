@@ -16,8 +16,26 @@
           "outline": "Letter sounds, everyday words, picture stories, listening and speaking",
           "status": "starter",
           "resourceIds": [
-            "read-a-story"
-          ]
+            "cl1-listen-and-tell",
+            "cl1-first-sound",
+            "read-a-story",
+            "cl1-words-and-pictures",
+            "cl1-sound-at-the-end",
+            "cl1-picture-feelings",
+            "cl1-listen-directions",
+            "cl1-singular-many",
+            "cl1-ask-for-help",
+            "cl1-opposite-words",
+            "cl1-syllable-beats",
+            "cl1-question-or-telling",
+            "cl1-read-place-signs",
+            "cl1-letters-m-n-p",
+            "cl1-blend-read-small-words",
+            "cl1-print-direction-words",
+            "cl1-write-picture-labels"
+          ],
+          "bnLabel": "ভাষা ও পাঠ",
+          "bnOutline": "বর্ণ ও ধ্বনি, দৈনন্দিন শব্দ, ছবি-গল্প, শ্রবণ ও কথন"
         },
         {
           "id": "mathematics",
@@ -25,24 +43,73 @@
           "outline": "Counting, number order, shapes, simple addition and subtraction",
           "status": "starter",
           "resourceIds": [
-            "count-and-group"
-          ]
+            "count-and-group",
+            "cl1-compare-and-order",
+            "cl1-add-take-away",
+            "cl1-numbers-to-twenty",
+            "cl1-make-ten",
+            "cl1-position-words",
+            "cl1-number-line",
+            "cl1-count-compare-tenframes",
+            "cl1-calendar-days",
+            "cl1-compare-mass",
+            "cl1-shape-corners",
+            "cl1-ordinal-place",
+            "cl1-count-pairs",
+            "cl1-tens-ones-to-99"
+          ],
+          "bnLabel": "গণিত",
+          "bnOutline": "গোনা, সংখ্যাক্রম, আকার, সহজ যোগ-বিয়োগ"
         },
         {
           "id": "world",
           "label": "Our world",
           "outline": "Home, family, plants, animals and healthy habits",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "cl1-parts-of-a-plant",
+            "cl1-clean-hands",
+            "cl1-animals-nearby",
+            "cl1-home-places-and-care",
+            "cl1-senses",
+            "cl1-day-night",
+            "cl1-care-for-animals",
+            "cl1-body-boundaries",
+            "cl1-rest-and-play",
+            "cl1-care-for-teeth",
+            "cl1-objects-materials",
+            "cl1-sort-clean-waste",
+            "cl1-feelings-calming-choices",
+            "cl1-cross-with-adult"
+          ],
+          "bnLabel": "আমাদের জগৎ",
+          "bnOutline": "বাড়ি, পরিবার, গাছপালা, প্রাণী ও স্বাস্থ্যকর অভ্যাস"
         },
         {
           "id": "creative",
           "label": "Creative activities",
           "outline": "Drawing, patterns and observation",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "cl1-draw-with-shapes",
+            "cl1-repeat-a-pattern",
+            "cl1-sound-and-rhythm",
+            "cl1-feel-and-draw-textures",
+            "cl1-fold-paper-shapes",
+            "cl1-take-turns-game",
+            "cl1-paper-pattern-colour",
+            "cl1-paper-character-story",
+            "cl1-trace-outlines",
+            "cl1-nature-pattern-sketch",
+            "cl1-lines-movement",
+            "cl1-bookmark-reminder",
+            "cl1-gesture-story-sequence"
+          ],
+          "bnLabel": "সৃজনশীল কাজ",
+          "bnOutline": "অঙ্কন, নকশা ও পর্যবেক্ষণ"
         }
-      ]
+      ],
+      "bnLabel": "শ্রেণি ১"
     },
     {
       "id": "class-2",
@@ -52,8 +119,27 @@
           "id": "language",
           "label": "Language & reading",
           "outline": "Short sentences, simple stories, familiar vocabulary and speaking",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "cl2-sentence-meaning",
+            "cl2-story-sequence",
+            "cl2-word-families-meaning",
+            "cl2-conversation-questions",
+            "cl2-describe-object",
+            "cl2-retell-with-connectors",
+            "cl2-action-words",
+            "cl2-punctuation-messages",
+            "cl2-time-words-actions",
+            "cl2-compare-description",
+            "cl2-choose-a-title",
+            "cl2-read-package-label",
+            "cl2-read-an-original-poem",
+            "cl2-write-small-message",
+            "cl2-build-spelling-with-vowels",
+            "cl2-write-picture-text-story"
+          ],
+          "bnLabel": "ভাষা ও পাঠ",
+          "bnOutline": "ছোট বাক্য, সহজ গল্প, পরিচিত শব্দ ও কথন"
         },
         {
           "id": "mathematics",
@@ -61,8 +147,24 @@
           "outline": "Place value, addition, subtraction, length and time",
           "status": "starter",
           "resourceIds": [
-            "tens-and-ones"
-          ]
+            "tens-and-ones",
+            "cl2-add-subtract-tens",
+            "cl2-tell-time",
+            "cl2-compare-two-digit",
+            "cl2-skip-counting",
+            "cl2-three-digit-place-value",
+            "cl2-money-combinations",
+            "cl2-arrays-multiplication",
+            "cl2-measure-length-ruler",
+            "cl2-compare-capacity",
+            "cl2-share-equally",
+            "cl2-read-calendar",
+            "cl2-near-doubles",
+            "cl2-halves-quarters-fold",
+            "cl2-choose-add-or-subtract"
+          ],
+          "bnLabel": "গণিত",
+          "bnOutline": "স্থানীয় মান, যোগ, বিয়োগ, দৈর্ঘ্য ও সময়"
         },
         {
           "id": "world",
@@ -70,17 +172,49 @@
           "outline": "Neighbourhood, living things, water and food",
           "status": "starter",
           "resourceIds": [
-            "living-things"
-          ]
+            "living-things",
+            "cl2-neighbourhood-helpers",
+            "cl2-water-use",
+            "cl2-weather-observation",
+            "cl2-food-from-plants-animals",
+            "cl2-shared-spaces",
+            "cl2-safe-drinking-water",
+            "cl2-weather-clothes",
+            "cl2-food-variety",
+            "cl2-transport-purposes",
+            "cl2-community-quiet-care",
+            "cl2-homes-weather",
+            "cl2-butterfly-life-stages",
+            "cl2-neighbourhood-care-observe"
+          ],
+          "bnLabel": "আমাদের জগৎ",
+          "bnOutline": "প্রতিবেশ, সজীব-জড়, জল ও খাদ্য"
         },
         {
           "id": "creative",
           "label": "Creative activities",
           "outline": "Observation, drawing and practical activities",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "cl2-shadow-observation",
+            "cl2-measure-with-same-unit",
+            "cl2-paper-collage",
+            "cl2-sort-by-rule",
+            "cl2-picture-sequence",
+            "cl2-shape-composition",
+            "cl2-create-rhythm-pattern",
+            "cl2-mirror-drawings",
+            "cl2-symbol-sign-library",
+            "cl2-foreground-background",
+            "cl2-texture-through-rubbing",
+            "cl2-picture-timetable",
+            "cl2-cooperative-rhythm-echo"
+          ],
+          "bnLabel": "সৃজনশীল কাজ",
+          "bnOutline": "পর্যবেক্ষণ, অঙ্কন ও হাতে-কলমে কাজ"
         }
-      ]
+      ],
+      "bnLabel": "শ্রেণি ২"
     },
     {
       "id": "class-3",
@@ -90,8 +224,25 @@
           "id": "language",
           "label": "Language & reading",
           "outline": "Story comprehension, spelling, sentence building and oral expression",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "cl3-naming-describing-words",
+            "cl3-infer-from-clues",
+            "cl3-follow-written-instructions",
+            "cl3-story-dialogue",
+            "cl3-compound-words",
+            "cl3-polite-request",
+            "cl3-pronouns-reference",
+            "cl3-friendly-note",
+            "cl3-read-a-notice",
+            "cl3-alphabetical-find",
+            "cl3-action-detail-adverbs",
+            "cl3-commas-in-a-list",
+            "cl3-read-story-find-clues",
+            "cl3-poem-pictures-meaning"
+          ],
+          "bnLabel": "ভাষা ও পাঠ",
+          "bnOutline": "গল্প বুঝে পড়া, বানান, বাক্য গঠন ও মৌখিক প্রকাশ"
         },
         {
           "id": "mathematics",
@@ -99,8 +250,25 @@
           "outline": "Multiplication, division, shapes, measures and money",
           "status": "starter",
           "resourceIds": [
-            "equal-groups"
-          ]
+            "equal-groups",
+            "cl3-division-sharing",
+            "cl3-money-and-change",
+            "cl3-measure-cm-m",
+            "cl3-time-and-duration",
+            "cl3-fractions-equal-shares",
+            "cl3-mass-capacity-estimate",
+            "cl3-division-remainders",
+            "cl3-fraction-number-line",
+            "cl3-multiply-place-value",
+            "cl3-compare-data-tables",
+            "cl3-multiply-divide-families",
+            "cl3-read-temperature-scale",
+            "cl3-thousands-place-value",
+            "cl3-regroup-three-digit",
+            "cl3-estimate-and-check-sum"
+          ],
+          "bnLabel": "গণিত",
+          "bnOutline": "গুণ, ভাগ, আকার, পরিমাপ ও টাকা-পয়সা"
         },
         {
           "id": "world",
@@ -108,17 +276,50 @@
           "outline": "Plants, animals, surroundings, safety and community",
           "status": "starter",
           "resourceIds": [
-            "water-around-us"
-          ]
+            "water-around-us",
+            "cl3-animal-homes",
+            "cl3-seed-to-plant",
+            "cl3-travel-safely",
+            "cl3-materials-and-properties",
+            "cl3-soil-observation",
+            "cl3-plant-needs-observe",
+            "cl3-local-maps-directions",
+            "cl3-sound-vibrations",
+            "cl3-separate-mixtures",
+            "cl3-air-occupies-space",
+            "cl3-float-sink-observe",
+            "cl3-magnetic-materials",
+            "cl3-community-work-roles"
+          ],
+          "bnLabel": "পরিবেশ পরিচিতি",
+          "bnOutline": "গাছপালা, প্রাণী, পরিবেশ, নিরাপত্তা ও সমাজ"
         },
         {
           "id": "creative",
           "label": "Creative activities",
           "outline": "Patterns, crafts and simple investigations",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "cl3-symmetry-fold",
+            "cl3-tally-and-picture-chart",
+            "cl3-paper-model-structure",
+            "cl3-weave-paper-pattern",
+            "cl3-observation-table",
+            "cl3-movement-code",
+            "cl3-storyboard-dialogue",
+            "cl3-paper-3d-model",
+            "cl3-create-rule-game",
+            "cl3-enlarge-grid-picture",
+            "cl3-grid-map-location",
+            "cl3-paper-corner-checker",
+            "cl3-coordinate-safe-movement",
+            "cl3-local-art-alpana-pattern"
+          ],
+          "bnLabel": "সৃজনশীল কাজ",
+          "bnOutline": "নকশা, হাতের কাজ ও সহজ অনুসন্ধান"
         }
-      ]
+      ],
+      "bnLabel": "শ্রেণি ৩"
     },
     {
       "id": "class-4",
@@ -130,8 +331,24 @@
           "outline": "Reading longer passages, summaries, vocabulary and writing",
           "status": "starter",
           "resourceIds": [
-            "main-idea"
-          ]
+            "main-idea",
+            "cl4-summarise-a-passage",
+            "cl4-organise-a-paragraph",
+            "cl4-context-word-meaning",
+            "cl4-fact-and-opinion",
+            "cl4-narrator-viewpoint",
+            "cl4-explain-process",
+            "cl4-reason-and-evidence",
+            "cl4-compare-texts",
+            "cl4-revise-writing",
+            "cl4-instructions-warnings",
+            "cl4-check-information-source",
+            "cl4-cause-and-sequence",
+            "cl4-read-information-passage",
+            "cl4-two-connected-paragraphs"
+          ],
+          "bnLabel": "ভাষা ও পাঠ",
+          "bnOutline": "বড় অনুচ্ছেদ পাঠ, সারাংশ, শব্দভাণ্ডার ও লেখার দক্ষতা"
         },
         {
           "id": "mathematics",
@@ -139,24 +356,79 @@
           "outline": "Multi-digit arithmetic, fractions, time and measurement",
           "status": "starter",
           "resourceIds": [
-            "fractions-of-a-whole"
-          ]
+            "cl4-multiply-multi-digit",
+            "fractions-of-a-whole",
+            "cl4-compare-add-fractions",
+            "cl4-division-place-value",
+            "cl4-measure-mass-capacity",
+            "cl4-perimeter-area",
+            "cl4-decimal-money",
+            "cl4-round-estimate",
+            "cl4-factors-multiples",
+            "cl4-multistep-word-problems",
+            "cl4-equivalent-fraction-compare",
+            "cl4-decimal-place-compare",
+            "cl4-plan-elapsed-time",
+            "cl4-indian-place-value-lakh",
+            "cl4-large-number-add-sub",
+            "cl4-add-unlike-fraction-strips"
+          ],
+          "bnLabel": "গণিত",
+          "bnOutline": "বহু অঙ্কের হিসাব, ভগ্নাংশ, সময় ও পরিমাপ"
         },
         {
           "id": "world",
           "label": "Environmental learning",
           "outline": "Food, water, transport, habitats and local environment",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "cl4-food-and-growing",
+            "cl4-waste-and-reuse",
+            "cl4-water-cycle",
+            "cl4-food-journey",
+            "cl4-habitat-adaptations",
+            "cl4-food-chain",
+            "cl4-community-water-cycle",
+            "cl4-weather-and-climate",
+            "cl4-local-environment-change",
+            "cl4-friction-surfaces",
+            "cl4-push-pull-motion",
+            "cl4-earth-rotation-daynight",
+            "cl4-community-civic-care"
+          ],
+          "bnLabel": "পরিবেশ পরিচিতি",
+          "bnOutline": "খাদ্য, জল, যাতায়াত, আবাস ও স্থানীয় পরিবেশ"
         },
         {
           "id": "creative",
           "label": "Creative activities",
           "outline": "Projects, maps, diagrams and creative expression",
-          "status": "planned",
-          "resourceIds": []
+          "status": "starter",
+          "resourceIds": [
+            "cl4-map-symbols",
+            "cl4-fair-test-paper",
+            "cl4-bar-chart",
+            "cl4-design-a-poster",
+            "cl4-design-test-improve",
+            "cl4-plan-group-project",
+            "cl4-design-budget-display",
+            "cl4-inclusive-classroom-map",
+            "cl4-interview-and-report",
+            "cl4-storybook-layout",
+            "cl4-accessible-matching-game",
+            "cl4-line-chart-time",
+            "cl4-accessible-coop-movement-challenge",
+            "cl4-integrated-learning-exhibition"
+          ],
+          "bnLabel": "সৃজনশীল কাজ",
+          "bnOutline": "প্রকল্প, মানচিত্র, চিত্র ও সৃজনশীল প্রকাশ"
         }
-      ]
+      ],
+      "bnLabel": "শ্রেণি ৪"
     }
-  ]
+  ],
+  "bnName": "স্মৃতি",
+  "bnAudience": "প্রথম থেকে চতুর্থ শ্রেণি",
+  "bnDescription": "প্রাথমিক শিক্ষার উপযোগী পাঠ, দৈনন্দিন গণিত, পরিবেশ পর্যবেক্ষণ ও সৃজনশীল কাজ।",
+  "bnScope": "ভারতীয় বিদ্যালয়ের প্রাথমিক শিক্ষার একটি প্রাথমিক কাঠামো। কোনও নির্দিষ্ট বোর্ড, ভাষামাধ্যম বা সরকারি পাঠ্যক্রমের ক্রম এখনও নির্ধারণ করা হয়নি। এটি পূর্ণ পাঠ্যক্রম নয়।"
 }

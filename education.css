@@ -22,6 +22,8 @@
 .education-example,.education-activity{margin:10px 0 0;padding:12px 14px;border-radius:var(--md-radius-medium);background:var(--md-surface-container-low)}
 .education-activity{background:var(--md-primary-container);color:var(--md-on-primary-container)}
 .education-activity h4,.education-example h4{margin:0 0 3px}
+/* Preserve intentional verse/dialogue line breaks while letting long text wrap. */
+.education-example>p,.education-activity>p{white-space:pre-line}
 .education-quiz{margin:14px 0 0;padding:11px 0;border:0;border-top:1px solid var(--md-outline-variant);min-width:0}
 .education-quiz legend{padding:0 8px 0 0;font-size:.83rem;color:var(--md-primary);font-weight:650}
 .education-question{font-size:.94rem;font-weight:600;margin:3px 0 8px}
@@ -48,3 +50,16 @@
 .education-resource[id],.education-stage[id]{scroll-margin-top:88px}
 .education-blank{padding:14px;color:var(--site-muted);font-size:.95rem;background:var(--md-surface-container-low);border-radius:var(--md-radius-large);grid-column:1/-1}
 @media(max-width:760px){.education-scope{padding:13px 15px}.education-resource,.education-stage{padding:14px;border-radius:24px}.education-page main>section{margin:18px 0}}
+
+/* One shared, persistent language control for the three learning libraries. */
+.education-language{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin:0 0 16px;padding:11px 16px;border:1px solid var(--md-outline-variant);border-radius:var(--md-radius-large);background:var(--md-surface-container-lowest)}
+.education-language-label{font-weight:650;font-size:.88rem;color:var(--site-text)}
+.education-language-buttons{display:inline-flex;flex-wrap:wrap;gap:4px;padding:3px;border:1px solid var(--md-outline-variant);border-radius:var(--md-shape-full)}
+.education-language-button{min-height:44px;min-width:88px;padding:8px 14px;border:0;border-radius:var(--md-shape-full);font:inherit;font-weight:650;font-size:.9rem;cursor:pointer;color:var(--site-text);background:transparent}
+.education-language-button[aria-pressed="true"]{background:var(--md-primary);color:var(--md-on-primary)}
+.education-language-button:focus-visible{outline:2px solid var(--md-primary);outline-offset:3px}
+.education-language-note{font-size:.78rem;color:var(--site-muted);line-height:1.5;margin:0}
+.education-fallback{font-size:.72em;padding:2px 5px;display:inline-block;vertical-align:baseline;font-weight:500;white-space:nowrap;line-height:1.35;background:var(--md-surface-container);color:var(--site-text);border:1px solid var(--md-outline-variant);border-radius:var(--md-shape-full)}
+.education-chip,.education-subject a{flex-wrap:wrap;gap:4px}
+.education-page [data-education-language="bn"] .education-model p,.education-page [data-education-language="bn"] .education-answer,.education-page [data-education-language="bn"] .education-subject p{line-height:1.65}
+@media(max-width:460px){.education-language{padding:10px 12px;gap:7px 10px}.education-language-note{flex-basis:100%}.education-language-button{min-width:80px;padding:7px 10px}}
