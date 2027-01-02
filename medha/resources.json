@@ -2688,6 +2688,116 @@
       }
     },
     {
+      "id": "medha-5-seed-to-seedling-parts-stages",
+      "stage": "class-5",
+      "subject": "science",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 18,
+      "title": "From a seed to a young plant",
+      "concept": "A seed carries the beginning of a new plant (an embryo), a protective seed coat and a food reserve. The reserve may be in the seed leaves or another storage part of the seed. Dispersal moves a seed to a new place; germination begins when the embryo starts growing, not simply when the seed arrives. In a common bean model, a living seed that is ready to germinate absorbs water; the food reserve supports its early growth. With enough oxygen and a suitable temperature, a young root usually emerges first, then the shoot grows. After green leaves develop in suitable light, they make sugars by photosynthesis. Some food reserve may remain for a while. Some kinds of seeds need light to germinate and others can germinate without it; some living seeds remain dormant until further conditions are met. The stages and timing vary among plants.",
+      "example": "Look at four imaginary paper stage cards from a bean seed: A shows a seed with its coat, young embryo and food store; B shows a swollen seed with a small root tip emerging; C shows a longer root and a growing shoot; D shows a young plant with expanded green leaves. Put them in order A, B, C, D. B and C show early growth using the seed’s reserve; D can begin making sugars in suitable light. A seed carried away intact by wind or water has been dispersed, but that fact alone does not show germination.",
+      "activity": "Make four small paper stage cards from the example and shuffle them. Place them in developmental order, add arrows and label the seed coat, food store, young root, shoot and green leaves. Explain what would happen if the seed is not ready to germinate even when it reaches soil. Use drawings only; do not cut or eat seeds, perform a live germination trial or collect plants.",
+      "questions": [
+        {
+          "prompt": "Which part of a bean seed grows into the young plant?",
+          "options": [
+            "Embryo",
+            "Seed coat only",
+            "A wind current",
+            "A soil grain"
+          ],
+          "answerIndex": 0,
+          "explanation": "The embryo is the tiny young plant within the seed."
+        },
+        {
+          "prompt": "In the common bean germination model, what usually emerges first?",
+          "options": [
+            "A mature flower",
+            "The young root",
+            "A ripe fruit",
+            "A new seed coat"
+          ],
+          "answerIndex": 1,
+          "explanation": "The seed’s young root generally appears before its shoot in this model."
+        },
+        {
+          "prompt": "What supports early seed growth before green leaves can make sugars?",
+          "options": [
+            "Only sunlight falling on the coat",
+            "All food ready-made from soil",
+            "Food stored in the seed",
+            "A mature fruit outside the seed"
+          ],
+          "answerIndex": 2,
+          "explanation": "The reserve inside the seed supplies material and energy for early growth."
+        },
+        {
+          "prompt": "Which statement about germination and light is correct?",
+          "options": [
+            "Every seed needs bright light to germinate",
+            "Dispersal itself always causes germination",
+            "All seeds grow as soon as they reach soil",
+            "Light requirements for germination differ among kinds of seeds"
+          ],
+          "answerIndex": 3,
+          "explanation": "Some seeds can germinate without light, some need it, and some remain dormant until other conditions are met."
+        }
+      ],
+      "bn": {
+        "title": "বীজ থেকে চারা গাছ",
+        "concept": "বীজে নতুন গাছের সূচনা অর্থাৎ ভ্রূণ, তাকে রক্ষা করার বীজত্বক ও জমা খাদ্য থাকে। জমা খাদ্য বীজপত্রে অথবা বীজের অন্য সঞ্চয়ী অংশে থাকতে পারে। বীজের বিস্তারে বীজ নতুন স্থানে পৌঁছায়; ভ্রূণের বৃদ্ধি শুরু হলে অঙ্কুরোদ্গম হয়, শুধু বীজ পৌঁছালেই নয়। সাধারণ শিমবীজের মডেলে অঙ্কুরিত হওয়ার উপযোগী জীবিত বীজ জল শোষণ করে; জমা খাদ্য প্রথম দিকের বৃদ্ধিতে সাহায্য করে। যথেষ্ট অক্সিজেন ও উপযুক্ত তাপমাত্রায় সাধারণত প্রথমে কচি মূল বেরোয়, তারপর কাণ্ডের অঙ্কুর বাড়ে। উপযুক্ত আলোয় সবুজ পাতা তৈরি হলে পাতাগুলি সালোকসংশ্লেষে শর্করা তৈরি করে। কিছু সঞ্চিত খাদ্য আরও কিছু সময় থাকতে পারে। কিছু ধরনের বীজের অঙ্কুরোদ্গমে আলো দরকার, অন্যগুলি আলো ছাড়াও অঙ্কুরিত হতে পারে; কিছু জীবিত বীজ অন্য শর্ত পূরণ না হওয়া পর্যন্ত সুপ্ত থাকে। বিভিন্ন গাছের বৃদ্ধি-পর্যায় ও সময় আলাদা হতে পারে।",
+        "example": "শিমবীজের চারটি কাল্পনিক কাগজের পর্যায়-কার্ড দেখো: A-তে বীজত্বক, কচি ভ্রূণ ও খাদ্যভাণ্ডারসহ বীজ; B-তে ফুলে ওঠা বীজ থেকে ছোট মূলের আগা বেরোচ্ছে; C-তে লম্বা মূল ও বাড়তে থাকা কাণ্ডের অঙ্কুর; D-তে প্রসারিত সবুজ পাতাসহ চারা। ক্রম A, B, C, D। B ও C-তে বীজের জমা খাদ্যে প্রথম বৃদ্ধি দেখা যায়; D উপযুক্ত আলোয় শর্করা তৈরি শুরু করতে পারে। বাতাস বা জলে অক্ষত বীজ দূরে গেলে বীজের বিস্তার হয়, কিন্তু সেটি একাই অঙ্কুরোদ্গম প্রমাণ করে না।",
+        "activity": "উদাহরণের চারটি ছোট কাগজের পর্যায়-কার্ড বানিয়ে মিশিয়ে দাও। বিকাশের ক্রমে সাজাও, তীর আঁকো ও বীজত্বক, খাদ্যভাণ্ডার, কচি মূল, কাণ্ডের অঙ্কুর এবং সবুজ পাতা চিহ্নিত করো। বীজ অঙ্কুরিত হওয়ার জন্য প্রস্তুত না থাকলে মাটিতে পৌঁছালেও কী হতে পারে বলো। কেবল ছবি আঁকবে; বীজ কাটবে বা খাবে না, বাস্তব অঙ্কুরোদ্গম পরীক্ষা করবে না বা গাছ সংগ্রহ করবে না।",
+        "questions": [
+          {
+            "prompt": "শিমবীজের কোন অংশ থেকে চারা গাছ গড়ে ওঠে?",
+            "options": [
+              "ভ্রূণ",
+              "শুধু বীজত্বক",
+              "বায়ুর প্রবাহ",
+              "মাটির কণা"
+            ],
+            "answerIndex": 0,
+            "explanation": "ভ্রূণ হল বীজের ভিতরে থাকা ক্ষুদ্র কচি গাছ।"
+          },
+          {
+            "prompt": "সাধারণ শিমবীজের অঙ্কুরোদ্গম মডেলে প্রথমে সাধারণত কী বের হয়?",
+            "options": [
+              "পূর্ণবিকশিত ফুল",
+              "কচি মূল",
+              "পাকা ফল",
+              "নতুন বীজত্বক"
+            ],
+            "answerIndex": 1,
+            "explanation": "এই মডেলে কাণ্ডের অঙ্কুরের আগে সাধারণত কচি মূল দেখা যায়।"
+          },
+          {
+            "prompt": "সবুজ পাতা শর্করা তৈরি করতে পারার আগের বৃদ্ধিতে কী সাহায্য করে?",
+            "options": [
+              "শুধু বীজত্বকে পড়া সূর্যালোক",
+              "মাটি থেকে পাওয়া সমস্ত তৈরি খাবার",
+              "বীজের ভিতরের জমা খাদ্য",
+              "বীজের বাইরে পূর্ণবিকশিত ফল"
+            ],
+            "answerIndex": 2,
+            "explanation": "বীজের খাদ্যভাণ্ডার প্রথম দিকের বৃদ্ধির জন্য পদার্থ ও শক্তি দেয়।"
+          },
+          {
+            "prompt": "অঙ্কুরোদ্গম ও আলো সম্পর্কে কোন উক্তিটি সঠিক?",
+            "options": [
+              "প্রতিটি বীজের অঙ্কুরোদ্গমে উজ্জ্বল আলো লাগে",
+              "বীজের বিস্তার হলেই অঙ্কুরোদ্গম হয়",
+              "মাটিতে পৌঁছালেই সব বীজ বাড়ে",
+              "বীজের ধরন অনুযায়ী অঙ্কুরোদ্গমের আলোর প্রয়োজন আলাদা"
+            ],
+            "answerIndex": 3,
+            "explanation": "কিছু বীজ আলো ছাড়াই অঙ্কুরিত হয়, কিছু বীজের আলো লাগে, আর কিছু অন্য শর্ত পূরণ না হওয়া পর্যন্ত সুপ্ত থাকে।"
+          }
+        ]
+      }
+    },
+    {
       "id": "food-nutrients-variety",
       "stage": "class-5",
       "subject": "science",
@@ -11241,6 +11351,116 @@
             ],
             "answerIndex": 3,
             "explanation": "জলের নীচে থাকা অংশটিই জল অপসারণ করে।"
+          }
+        ]
+      }
+    },
+    {
+      "id": "medha-6-mass-volume-ratio",
+      "stage": "class-6",
+      "subject": "science",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 20,
+      "title": "Comparing equal-volume samples by mass",
+      "concept": "Mass describes how much matter an object contains; volume describes the space it occupies. Equal-volume samples can have different masses. To compare differently sized uniform samples, divide mass by volume, using the same units. For grams and millilitres the result is mass per millilitre (g/mL); 1 mL = 1 cm³. This ratio is called density. Two samples of the same uniform material at the same conditions should have approximately the same ratio, even if their masses and volumes differ. Shape or size alone does not establish density.",
+      "example": "In a fictional table, sample A has mass 30 g and volume 10 mL; sample B has mass 40 g and volume 20 mL. A: 30 ÷ 10 = 3 g/mL. B: 40 ÷ 20 = 2 g/mL. Although B is heavier, A has more mass for each millilitre.",
+      "activity": "On paper, make a three-column table for three invented samples with masses and volumes (12 g/6 mL; 25 g/5 mL; 16 g/8 mL). Calculate each mass per millilitre and circle the largest. Compare the first and third samples; use no liquids or chemicals.",
+      "questions": [
+        {
+          "prompt": "A sample has mass 18 g and volume 6 mL. What is its mass per millilitre?",
+          "options": [
+            "3 g/mL",
+            "6 g/mL",
+            "12 g/mL",
+            "108 g/mL"
+          ],
+          "answerIndex": 0,
+          "explanation": "18 ÷ 6 = 3 g/mL."
+        },
+        {
+          "prompt": "Two samples each occupy 8 mL. Their masses are 12 g and 20 g. Which has the greater density?",
+          "options": [
+            "12 g sample",
+            "20 g sample",
+            "Both the same",
+            "Impossible to compare"
+          ],
+          "answerIndex": 1,
+          "explanation": "With equal volumes, greater mass gives greater mass per unit volume."
+        },
+        {
+          "prompt": "Which volume equals 7 mL?",
+          "options": [
+            "0.7 cm³",
+            "70 cm³",
+            "7 cm³",
+            "700 cm³"
+          ],
+          "answerIndex": 2,
+          "explanation": "One millilitre equals one cubic centimetre."
+        },
+        {
+          "prompt": "Two uniform samples have 10 g/5 mL and 22 g/11 mL. What does the comparison show?",
+          "options": [
+            "Second is twice as dense",
+            "First is denser",
+            "Their ratios cannot be compared",
+            "Both have density 2 g/mL"
+          ],
+          "answerIndex": 3,
+          "explanation": "10 ÷ 5 = 22 ÷ 11 = 2; that does not by itself prove identical material."
+        }
+      ],
+      "bn": {
+        "title": "সমান আয়তনের নমুনার ভর তুলনা",
+        "concept": "ভর বোঝায় কোনও বস্তুতে কতটা পদার্থ আছে; আয়তন বোঝায় বস্তুটি কতটা স্থান দখল করে। সমান আয়তনের নমুনার ভর আলাদা হতে পারে। সমসত্ত্ব পদার্থের অসমান আকারের নমুনা তুলনা করতে একই এককে ভরকে আয়তন দিয়ে ভাগ করো। ভর গ্রামে ও আয়তন মিলিলিটারে হলে ফল প্রতি মিলিলিটারে ভর (g/mL); 1 mL = 1 cm³। এই অনুপাতকে ঘনত্ব বলে। একই অবস্থায় একই সমসত্ত্ব পদার্থের দুই নমুনার ভর ও আয়তন আলাদা হলেও তাদের অনুপাত প্রায় সমান হওয়ার কথা। শুধু আকার বা আকৃতি দেখে ঘনত্ব স্থির করা যায় না।",
+        "example": "কাল্পনিক একটি সারণিতে A নমুনার ভর 30 g ও আয়তন 10 mL; B নমুনার ভর 40 g ও আয়তন 20 mL। A: 30 ÷ 10 = 3 g/mL। B: 40 ÷ 20 = 2 g/mL। B-এর ভর বেশি হলেও প্রতি মিলিলিটারে A-এর ভর বেশি।",
+        "activity": "কাগজে তিনটি কাল্পনিক নমুনার ভর ও আয়তনের সারণি বানাও (12 g/6 mL; 25 g/5 mL; 16 g/8 mL)। প্রতিটির প্রতি মিলিলিটারে ভর হিসাব করে বৃহত্তমটিতে গোল দাগ দাও। প্রথম ও তৃতীয় নমুনা তুলনা করো; কোনও তরল বা রাসায়নিক ব্যবহার নয়।",
+        "questions": [
+          {
+            "prompt": "একটি নমুনার ভর 18 g ও আয়তন 6 mL। প্রতি মিলিলিটারে ভর কত?",
+            "options": [
+              "3 g/mL",
+              "6 g/mL",
+              "12 g/mL",
+              "108 g/mL"
+            ],
+            "answerIndex": 0,
+            "explanation": "18 ÷ 6 = 3 g/mL।"
+          },
+          {
+            "prompt": "দুটি নমুনারই আয়তন 8 mL। ভর যথাক্রমে 12 g ও 20 g। কোনটির ঘনত্ব বেশি?",
+            "options": [
+              "12 g নমুনা",
+              "20 g নমুনা",
+              "দুটির সমান",
+              "তুলনা অসম্ভব"
+            ],
+            "answerIndex": 1,
+            "explanation": "আয়তন সমান হলে বেশি ভর মানে একক আয়তনে বেশি ভর।"
+          },
+          {
+            "prompt": "কোন আয়তনটি 7 mL-এর সমান?",
+            "options": [
+              "0.7 cm³",
+              "70 cm³",
+              "7 cm³",
+              "700 cm³"
+            ],
+            "answerIndex": 2,
+            "explanation": "এক মিলিলিটার এক ঘন সেন্টিমিটারের সমান।"
+          },
+          {
+            "prompt": "দুটি সমসত্ত্ব নমুনায় 10 g/5 mL ও 22 g/11 mL। তুলনা করে কী জানা যায়?",
+            "options": [
+              "দ্বিতীয়টির ঘনত্ব দ্বিগুণ",
+              "প্রথমটির ঘনত্ব বেশি",
+              "অনুপাত তুলনা সম্ভব নয়",
+              "উভয়ের ঘনত্ব 2 g/mL"
+            ],
+            "answerIndex": 3,
+            "explanation": "10 ÷ 5 = 22 ÷ 11 = 2; শুধু এই ফল থেকে পদার্থ দুটি অভিন্ন প্রমাণিত হয় না।"
           }
         ]
       }
@@ -26074,6 +26294,116 @@
       }
     },
     {
+      "id": "medha-8-perpendicular-bisector-equidistance",
+      "stage": "class-8",
+      "subject": "mathematics",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 20,
+      "title": "Perpendicular bisectors and equal distances",
+      "concept": "The perpendicular bisector of a nonzero segment AB is the line through its midpoint at a right angle to AB. Every point on that line has equal distances from A and B; conversely, every point equidistant from A and B lies on this line. To construct it with a compass, use equal radii strictly greater than half AB from A and B; the arcs intersect at two points on opposite sides of AB. Join these intersections. Both are equidistant from A and B, so the joining line is the perpendicular bisector. Equal radii exactly half the segment yield only one intersection, and smaller radii yield none.",
+      "example": "For AB = 8 cm, draw arcs of radius 5 cm from A and B. They intersect at P and Q, so PA = PB = 5 cm and QA = QB = 5 cm. The line PQ crosses AB at M, with AM = MB = 4 cm and angle PMA = 90°. In right triangle AMP, MP = √(5² − 4²) = 3 cm.",
+      "activity": "On paper, sketch AB = 6 cm on a grid and mark its midpoint. Draw (or trace equal-radius paper circles around) A and B with radius 4 cm. Join the two intersections; check the midpoint and right angle with a ruler and paper square. If using a school compass, handle its point carefully with adult supervision.",
+      "questions": [
+        {
+          "prompt": "AB = 10 cm. Which equal compass radius gives two distinct intersections?",
+          "options": [
+            "4 cm",
+            "5 cm",
+            "6 cm",
+            "0 cm"
+          ],
+          "answerIndex": 2,
+          "explanation": "6 cm is strictly greater than half of 10 cm."
+        },
+        {
+          "prompt": "A point P lies on the perpendicular bisector of AB. Which must hold?",
+          "options": [
+            "PA = PB",
+            "PA = AB",
+            "PA + PB = AB",
+            "P is midpoint"
+          ],
+          "answerIndex": 0,
+          "explanation": "Every point on the perpendicular bisector is equidistant from A and B."
+        },
+        {
+          "prompt": "AB = 12 cm. What are the two half-lengths at its perpendicular bisector?",
+          "options": [
+            "4 cm and 8 cm",
+            "5 cm and 7 cm",
+            "12 cm and 12 cm",
+            "6 cm and 6 cm"
+          ],
+          "answerIndex": 3,
+          "explanation": "The bisector passes through the midpoint, dividing AB into equal halves."
+        },
+        {
+          "prompt": "For AB = 6 cm and equal compass radii 3 cm, how many distinct circle intersections exist?",
+          "options": [
+            "Zero",
+            "One",
+            "Two",
+            "Four"
+          ],
+          "answerIndex": 1,
+          "explanation": "Two circles of radius 3 cm with centres 6 cm apart touch once at the midpoint."
+        }
+      ],
+      "bn": {
+        "title": "লম্বদ্বিখণ্ডক ও সমদূরত্ব",
+        "concept": "শূন্য নয় এমন AB রেখাংশের লম্বদ্বিখণ্ডক হল তার মধ্যবিন্দুগামী AB-এর উপর লম্ব একটি সরলরেখা। এই রেখার প্রতিটি বিন্দু A ও B থেকে সমদূরবর্তী; বিপরীতভাবেও A ও B থেকে সমদূরবর্তী প্রতিটি বিন্দু এই রেখায় থাকে। কম্পাসে নির্মাণ করতে A ও B-কে কেন্দ্র করে AB-এর অর্ধেকের চেয়ে বড় একই ব্যাসার্ধের চাপ আঁকো; চাপ দুটি AB-এর দুই পাশে পরস্পরকে দুই বিন্দুতে ছেদ করবে। ছেদবিন্দু দুটি যোগ করো। উভয়ই A ও B থেকে সমদূরবর্তী, তাই সংযোগকারী রেখাটি লম্বদ্বিখণ্ডক। ব্যাসার্ধ ঠিক রেখাংশের অর্ধেক হলে একটি ছেদবিন্দু হয়, তার চেয়ে ছোট হলে কোনও ছেদবিন্দু হয় না।",
+        "example": "AB = 8 cm হলে A ও B-কে কেন্দ্র করে 5 cm ব্যাসার্ধের চাপ আঁকো। P ও Q-তে ছেদ হয়, তাই PA = PB = 5 cm ও QA = QB = 5 cm। PQ রেখা AB-কে M-তে ছেদ করে; AM = MB = 4 cm ও ∠PMA = 90°। সমকোণী ত্রিভুজ AMP-তে MP = √(5² − 4²) = 3 cm।",
+        "activity": "ছক কাগজে AB = 6 cm আঁকো ও মধ্যবিন্দু চিহ্নিত করো। A ও B-কে কেন্দ্র করে 4 cm ব্যাসার্ধের বৃত্ত আঁকো (অথবা সমান ব্যাসার্ধের কাগজের বৃত্তের পরিধি এঁকে নাও)। ছেদবিন্দু দুটি যোগ করো; স্কেল ও কাগজের সমকোণ দিয়ে মধ্যবিন্দু ও সমকোণ পরীক্ষা করো। স্কুলের কম্পাস ব্যবহার করলে প্রাপ্তবয়স্কের তত্ত্বাবধানে সূচটি সাবধানে ধরো।",
+        "questions": [
+          {
+            "prompt": "AB = 10 cm। কোন সমান কম্পাস ব্যাসার্ধে দুটি পৃথক ছেদবিন্দু পাওয়া যায়?",
+            "options": [
+              "4 cm",
+              "5 cm",
+              "6 cm",
+              "0 cm"
+            ],
+            "answerIndex": 2,
+            "explanation": "6 cm হল 10 cm-এর অর্ধেকের চেয়ে বড়।"
+          },
+          {
+            "prompt": "P বিন্দু AB-এর লম্বদ্বিখণ্ডকের উপর আছে। কোনটি অবশ্যই সত্য?",
+            "options": [
+              "PA = PB",
+              "PA = AB",
+              "PA + PB = AB",
+              "P মধ্যবিন্দু"
+            ],
+            "answerIndex": 0,
+            "explanation": "লম্বদ্বিখণ্ডকের প্রতিটি বিন্দু A ও B থেকে সমদূরবর্তী।"
+          },
+          {
+            "prompt": "AB = 12 cm। লম্বদ্বিখণ্ডক রেখাংশটিকে কত দৈর্ঘ্যের দুটি ভাগে ভাগ করে?",
+            "options": [
+              "4 cm ও 8 cm",
+              "5 cm ও 7 cm",
+              "12 cm ও 12 cm",
+              "6 cm ও 6 cm"
+            ],
+            "answerIndex": 3,
+            "explanation": "দ্বিখণ্ডক মধ্যবিন্দু দিয়ে যায়, তাই সমান দুই ভাগ।"
+          },
+          {
+            "prompt": "AB = 6 cm এবং সমান কম্পাস ব্যাসার্ধ 3 cm হলে বৃত্তের কতটি পৃথক ছেদবিন্দু আছে?",
+            "options": [
+              "শূন্য",
+              "একটি",
+              "দুটি",
+              "চারটি"
+            ],
+            "answerIndex": 1,
+            "explanation": "কেন্দ্রদ্বয়ের দূরত্ব 6 cm ও প্রতিটি ব্যাসার্ধ 3 cm হলে বৃত্ত দুটি মধ্যবিন্দুতে একবার স্পর্শ করে।"
+          }
+        ]
+      }
+    },
+    {
       "id": "trapezium-area-composite",
       "stage": "class-8",
       "subject": "mathematics",
@@ -28137,6 +28467,116 @@
             ],
             "answerIndex": 2,
             "explanation": "কাজটি কাগজভিত্তিক; বাস্তব বিদ্যুৎ সংযোগ দরকার নেই।"
+          }
+        ]
+      }
+    },
+    {
+      "id": "medha-8-current-voltage-measurement-foundation",
+      "stage": "class-8",
+      "subject": "science",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 20,
+      "title": "Electric current, potential difference and model readings",
+      "concept": "Current measures the rate at which net electric charge crosses a chosen section of a path. If charge Q crosses in elapsed time t, the average current magnitude is I=Q/t; for steady current this is its constant value. Charge is measured in coulombs (C), current in amperes (A), and 1 A=1 C/s. Potential difference is a comparison between two points, describing the change of electrical potential energy per unit charge. In a simple steady load model the magnitude of the voltage drop is V=W/Q when energy W is transferred from the moving charge to the load, and 1 V=1 J/C. Current and potential difference are different quantities. Conventional current follows the direction of positive charge flow; electron drift in a metal is the opposite. In a steady series path charge does not accumulate or disappear, so equal net charge crosses each section per unit time; energy is transferred to loads, not charge consumed. In a paper circuit diagram an ammeter reading refers to current through a path, while a voltmeter reading refers to potential difference between two selected points. Treat both only as ideal symbolic readings, never as instructions to connect equipment.",
+      "example": "In an invented steady paper model, 4 C of net charge passes a marked section in 2 s. The current is I=4/2=2 A. During the same interval the model load receives 12 J of electrical energy, so the voltage drop magnitude is V=12/4=3 V. A symbolic reading of 2 A and a symbolic reading of 3 V describe different properties; the 4 C of charge is not consumed by transferring 12 J to the load.",
+      "activity": "Draw an imaginary single-loop cell and load with two marked path sections X and Y, and two points on either side of the load. In a fictional record, 6 C passes section X in 3 s and the load receives 18 J. Calculate average current and voltage drop and predict the net charge through Y during the same interval in steady conditions. Label which fictional reading reports current through a section and which reports potential difference across two points. Paper only; never use real wires, meters, sockets or appliances.",
+      "questions": [
+        {
+          "prompt": "A steady model current moves 15 C past a section in 5 s. What is its magnitude?",
+          "options": [
+            "3 A",
+            "75 A",
+            "10 A",
+            "5 A"
+          ],
+          "answerIndex": 0,
+          "explanation": "I=Q/t=15/5=3 A."
+        },
+        {
+          "prompt": "A model load receives 20 J when 5 C passes through it. What is the voltage drop magnitude?",
+          "options": [
+            "100 V",
+            "4 V",
+            "25 V",
+            "15 V"
+          ],
+          "answerIndex": 1,
+          "explanation": "Energy transfer per unit charge is 20/5=4 J/C=4 V."
+        },
+        {
+          "prompt": "Which statement describes a steady single-series-loop model with no charge accumulation?",
+          "options": [
+            "The load consumes all passing charge",
+            "Current is measured in volts",
+            "Equal net charge crosses each section per unit time",
+            "The current always doubles after the load"
+          ],
+          "answerIndex": 2,
+          "explanation": "Charge is conserved; energy can be transferred to components without charge disappearing."
+        },
+        {
+          "prompt": "A paper diagram reports 6 V between points P and Q. Which quantity is being reported?",
+          "options": [
+            "Mass passing every second",
+            "Charge flow in amperes",
+            "Energy in joules alone",
+            "Potential difference between two points"
+          ],
+          "answerIndex": 3,
+          "explanation": "Voltage is energy change per unit charge between points, not current."
+        }
+      ],
+      "bn": {
+        "title": "তড়িৎপ্রবাহ, বিভবপ্রভেদ ও মডেলের পাঠ",
+        "concept": "কোনও পরিবাহী পথের নির্বাচিত প্রস্থচ্ছেদ দিয়ে নিট তড়িৎ আধান অতিক্রমের হারই তড়িৎপ্রবাহ। t সময়ে Q আধান অতিক্রম করলে গড় প্রবাহের মান I=Q/t; প্রবাহ স্থির হলে এটিই তার ধ্রুব মান। আধানের একক কুলম্ব (C), প্রবাহের একক অ্যাম্পিয়ার (A), এবং 1 A=1 C/s। বিভবপ্রভেদ দুটি বিন্দুর তুলনা, যা একক আধানের তড়িৎ স্থিতিশক্তির পরিবর্তন বোঝায়। স্থির প্রবাহযুক্ত সরল ভারের মডেলে চলমান আধান থেকে ভারে W শক্তি স্থানান্তরিত হলে বিভবপতনের মান V=W/Q, এবং 1 V=1 J/C। তড়িৎপ্রবাহ ও বিভবপ্রভেদ ভিন্ন রাশি। প্রথাগত প্রবাহের দিক ধনাত্মক আধানের চলনের দিক; ধাতুতে ইলেকট্রনের ড্রিফট বেগের দিক তার বিপরীত। স্থির শ্রেণি-সংযোগের পথে আধান জমা হয় না বা বিলুপ্ত হয় না, তাই প্রতি একক সময়ে প্রতিটি প্রস্থচ্ছেদ দিয়ে সমান নিট আধান যায়; ভারে শক্তি স্থানান্তরিত হয়, আধান খরচ হয় না। কাগজের বর্তনীচিত্রে অ্যামিটার-পাঠ কোনও পথের তড়িৎপ্রবাহ জানায়, ভোল্টমিটার-পাঠ নির্বাচিত দুটি বিন্দুর বিভবপ্রভেদ জানায়। এগুলি কেবল আদর্শ প্রতীকী পাঠ, যন্ত্র সংযোগের নির্দেশ নয়।",
+        "example": "একটি কাল্পনিক স্থির প্রবাহের কাগজ-মডেলে 2 s-এ চিহ্নিত প্রস্থচ্ছেদ দিয়ে 4 C নিট আধান যায়। প্রবাহ I=4/2=2 A। একই সময়ে মডেলের ভার 12 J তড়িৎশক্তি গ্রহণ করে, তাই বিভবপতনের মান V=12/4=3 V। 2 A ও 3 V প্রতীকী পাঠ দুটি ভিন্ন ধর্ম প্রকাশ করে; ভারে 12 J শক্তি স্থানান্তর করায় 4 C আধান বিলুপ্ত হয় না।",
+        "activity": "কাগজে একটি কাল্পনিক এক-লুপ সেল ও ভার এঁকে পথে X ও Y দুটি প্রস্থচ্ছেদ এবং ভারের দুই পাশের দুটি বিন্দু চিহ্নিত করো। কাল্পনিক নথিতে 3 s-এ X দিয়ে 6 C আধান যায় ও ভার 18 J গ্রহণ করে। গড় প্রবাহ ও বিভবপতন হিসাব করো এবং স্থির অবস্থায় ওই সময়ে Y দিয়ে নিট আধানের পরিমাণ বলো। কোন কাল্পনিক পাঠটি প্রস্থচ্ছেদে তড়িৎপ্রবাহ এবং কোনটি দুই বিন্দুর বিভবপ্রভেদ জানায় চিহ্নিত করো। শুধু কাগজে; বাস্তব তার, মিটার, সকেট বা বৈদ্যুতিক যন্ত্র ব্যবহার নয়।",
+        "questions": [
+          {
+            "prompt": "একটি স্থির প্রবাহের মডেলে 5 s-এ কোনও প্রস্থচ্ছেদ দিয়ে 15 C আধান যায়। প্রবাহের মান কত?",
+            "options": [
+              "3 A",
+              "75 A",
+              "10 A",
+              "5 A"
+            ],
+            "answerIndex": 0,
+            "explanation": "I=Q/t=15/5=3 A।"
+          },
+          {
+            "prompt": "5 C আধান পার হলে একটি মডেল ভার 20 J শক্তি গ্রহণ করে। বিভবপতনের মান কত?",
+            "options": [
+              "100 V",
+              "4 V",
+              "25 V",
+              "15 V"
+            ],
+            "answerIndex": 1,
+            "explanation": "একক আধানের শক্তি স্থানান্তর 20/5=4 J/C=4 V।"
+          },
+          {
+            "prompt": "আধান জমা হয় না এমন স্থির একটি শ্রেণি-বর্তনীর মডেলে কোন উক্তি সঠিক?",
+            "options": [
+              "ভার সব অতিক্রান্ত আধান খরচ করে",
+              "তড়িৎপ্রবাহ ভোল্টে মাপা হয়",
+              "প্রতি একক সময়ে প্রতিটি প্রস্থচ্ছেদ দিয়ে সমান নিট আধান যায়",
+              "ভার পার হলে তড়িৎপ্রবাহ সর্বদা দ্বিগুণ হয়"
+            ],
+            "answerIndex": 2,
+            "explanation": "আধান সংরক্ষিত; আধান বিলুপ্ত না হয়েও উপাদানে শক্তি স্থানান্তর হতে পারে।"
+          },
+          {
+            "prompt": "একটি কাগজের চিত্রে P ও Q বিন্দুর মধ্যে 6 V লেখা আছে। কোন রাশি জানানো হচ্ছে?",
+            "options": [
+              "প্রতি সেকেন্ডে অতিক্রান্ত ভর",
+              "অ্যাম্পিয়ারে আধানপ্রবাহ",
+              "শুধু জুলে শক্তি",
+              "দুটি বিন্দুর বিভবপ্রভেদ"
+            ],
+            "answerIndex": 3,
+            "explanation": "ভোল্টেজ দুটি বিন্দুর মধ্যে একক আধানের শক্তির পরিবর্তন প্রকাশ করে, তড়িৎপ্রবাহ নয়।"
           }
         ]
       }
@@ -35089,6 +35529,116 @@
             ],
             "answerIndex": 3,
             "explanation": "গঠনসংক্রান্ত তথ্যও দরকার।"
+          }
+        ]
+      }
+    },
+    {
+      "id": "medha-9-relative-formula-mass",
+      "stage": "class-9",
+      "subject": "science",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 20,
+      "title": "Relative atomic, molecular and formula masses",
+      "concept": "Relative atomic mass (Aᵣ) compares the average mass of atoms of an element in a specified isotope mixture with one twelfth of the mass of a carbon-12 atom; it is dimensionless. The average is weighted by isotope abundances. A mass number counts protons plus neutrons in a particular isotope and is an integer, not this average. To calculate relative molecular mass (Mᵣ), multiply each relative atomic mass by that element’s atom count in a molecular formula and add. For an ionic solid, calculate relative formula mass from the formula unit instead of calling it a molecule. Use the rounded Aᵣ values supplied in the problem.",
+      "example": "Using Aᵣ(H)=1, Aᵣ(O)=16, Aᵣ(C)=12, water H₂O has Mᵣ = 2×1 + 16 = 18; CO₂ has Mᵣ = 12 + 2×16 = 44. For an idealised isotope mixture with relative isotope masses 10 and 11 at 20% and 80%, its weighted Aᵣ is 0.20×10 + 0.80×11 = 10.8. The latter is not an individual atom’s mass number.",
+      "activity": "Use paper element cards with rounded Aᵣ values H=1, C=12, O=16, N=14, Na=23, Cl=35.5. Count atoms and sum contributions for NH₃, CH₄, NaCl and CO₂; label NaCl as a formula unit, not a discrete molecule. No chemical handling.",
+      "questions": [
+        {
+          "prompt": "Using Aᵣ(N)=14 and Aᵣ(H)=1, find Mᵣ of NH₃.",
+          "options": [
+            "14",
+            "17",
+            "42",
+            "45"
+          ],
+          "answerIndex": 1,
+          "explanation": "14 + 3×1 = 17."
+        },
+        {
+          "prompt": "Given Na=23 and Cl=35.5, what is the relative formula mass of NaCl?",
+          "options": [
+            "12.5",
+            "23",
+            "35.5",
+            "58.5"
+          ],
+          "answerIndex": 3,
+          "explanation": "One Na and one Cl per formula unit give 23 + 35.5 = 58.5."
+        },
+        {
+          "prompt": "An ideal isotope mixture has equal amounts with relative masses 20 and 22. What is its weighted mean?",
+          "options": [
+            "21",
+            "20",
+            "22",
+            "42"
+          ],
+          "answerIndex": 0,
+          "explanation": "0.5×20 + 0.5×22 = 21."
+        },
+        {
+          "prompt": "Which statement about relative atomic mass and mass number is correct?",
+          "options": [
+            "Both always integers",
+            "Relative atomic mass counts protons",
+            "Mass number counts nucleons of a specified isotope",
+            "Both have units of grams"
+          ],
+          "answerIndex": 2,
+          "explanation": "Mass number counts protons plus neutrons; relative atomic mass is a dimensionless abundance-weighted average."
+        }
+      ],
+      "bn": {
+        "title": "আপেক্ষিক পারমাণবিক, আণবিক ও সংকেত ভর",
+        "concept": "আপেক্ষিক পারমাণবিক ভর (Aᵣ) কোনও মৌলের নির্দিষ্ট সমস্থানিক মিশ্রণের পরমাণুগুলির গড় ভরকে কার্বন-12 পরমাণুর ভরের এক-দ্বাদশাংশের সঙ্গে তুলনা করে; এটি এককহীন। গড়টি সমস্থানিকগুলির প্রাচুর্য অনুযায়ী ভারিত গড়। ভরসংখ্যা কোনও নির্দিষ্ট সমস্থানিকে প্রোটন ও নিউট্রনের মোট সংখ্যা, তাই পূর্ণসংখ্যা; এটি ওই গড় নয়। আপেক্ষিক আণবিক ভর (Mᵣ) পেতে আণবিক সংকেতে প্রতিটি মৌলের পরমাণুর সংখ্যা দিয়ে তার আপেক্ষিক পারমাণবিক ভর গুণ করে যোগ করো। আয়নীয় কঠিন পদার্থে অণু না বলে সংকেত একক থেকে আপেক্ষিক সংকেত ভর হিসাব করো। প্রশ্নে দেওয়া আসন্ন Aᵣ মান ব্যবহার করো।",
+        "example": "Aᵣ(H)=1, Aᵣ(O)=16, Aᵣ(C)=12 ধরলে H₂O-এর Mᵣ = 2×1 + 16 = 18; CO₂-এর Mᵣ = 12 + 2×16 = 44। একটি আদর্শ সমস্থানিক মিশ্রণে আপেক্ষিক সমস্থানিক ভর 10 ও 11 এবং প্রাচুর্য 20% ও 80% হলে ভারিত Aᵣ = 0.20×10 + 0.80×11 = 10.8। শেষের মানটি কোনও একটি পরমাণুর ভরসংখ্যা নয়।",
+        "activity": "কাগজের মৌল-কার্ডে আসন্ন Aᵣ মান H=1, C=12, O=16, N=14, Na=23, Cl=35.5 লেখো। NH₃, CH₄, NaCl ও CO₂-তে পরমাণু গুনে প্রতিটির অবদান যোগ করো; NaCl-কে স্বতন্ত্র অণু না বলে সংকেত একক বলো। রাসায়নিক ব্যবহার নয়।",
+        "questions": [
+          {
+            "prompt": "Aᵣ(N)=14 ও Aᵣ(H)=1 হলে NH₃-এর Mᵣ কত?",
+            "options": [
+              "14",
+              "17",
+              "42",
+              "45"
+            ],
+            "answerIndex": 1,
+            "explanation": "14 + 3×1 = 17।"
+          },
+          {
+            "prompt": "Na=23 ও Cl=35.5 হলে NaCl-এর আপেক্ষিক সংকেত ভর কত?",
+            "options": [
+              "12.5",
+              "23",
+              "35.5",
+              "58.5"
+            ],
+            "answerIndex": 3,
+            "explanation": "প্রতি সংকেত এককে একটি Na ও একটি Cl, তাই 23 + 35.5 = 58.5।"
+          },
+          {
+            "prompt": "একটি আদর্শ সমস্থানিক মিশ্রণে আপেক্ষিক ভর 20 ও 22, উভয়ের প্রাচুর্য সমান। ভারিত গড় কত?",
+            "options": [
+              "21",
+              "20",
+              "22",
+              "42"
+            ],
+            "answerIndex": 0,
+            "explanation": "0.5×20 + 0.5×22 = 21।"
+          },
+          {
+            "prompt": "আপেক্ষিক পারমাণবিক ভর ও ভরসংখ্যা সম্বন্ধে কোন উক্তি সঠিক?",
+            "options": [
+              "দুটিই সর্বদা পূর্ণসংখ্যা",
+              "আপেক্ষিক পারমাণবিক ভর প্রোটন গোনে",
+              "ভরসংখ্যা নির্দিষ্ট সমস্থানিকের নিউক্লিয়ন গোনে",
+              "উভয়ের একক গ্রাম"
+            ],
+            "answerIndex": 2,
+            "explanation": "ভরসংখ্যা প্রোটন ও নিউট্রনের মোট সংখ্যা; আপেক্ষিক পারমাণবিক ভর প্রাচুর্য অনুযায়ী এককহীন ভারিত গড়।"
           }
         ]
       }
@@ -43322,6 +43872,116 @@
       }
     },
     {
+      "id": "medha-10-functional-groups-homologous",
+      "stage": "class-10",
+      "subject": "science",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 20,
+      "title": "Functional groups and homologous series",
+      "concept": "A functional group is a structural atom or group associated with characteristic chemical behaviour. In simple saturated alcohols such as methanol CH₃OH and ethanol CH₃CH₂OH, the hydroxyl group −OH is bonded to a saturated carbon. In carboxylic acids such as ethanoic acid CH₃COOH, the carboxyl group −COOH contains a carbonyl C=O and an −OH attached to the same carbon. These are different functional groups: an acid is not classified as an alcohol merely because it contains an OH part. A homologous series has the same functional group and general formula; successive members differ by CH₂, with similar characteristic chemical reactions and often gradual changes in physical properties. Here restrict examples to simple straight-chain, saturated monofunctional compounds.",
+      "example": "Ethanol CH₃CH₂OH and propan-1-ol CH₃CH₂CH₂OH are alcohols; their molecular formulas C₂H₆O and C₃H₈O differ by CH₂. Ethanoic acid CH₃COOH and propanoic acid CH₃CH₂COOH form a different homologous series. Dimethyl ether CH₃OCH₃ has the same molecular formula as ethanol (C₂H₆O), but no alcohol −OH group, showing why connectivity matters.",
+      "activity": "Draw condensed structural formulas on paper: CH₃OH, CH₃CH₂OH, CH₃COOH, CH₃CH₂COOH and CH₃OCH₃. Circle each functional group where appropriate, pair consecutive members of the same series, and compare the atom counts. Use no substances, flames or reaction tests.",
+      "questions": [
+        {
+          "prompt": "Which structure contains an alcohol functional group?",
+          "options": [
+            "CH₃COOH",
+            "CH₃OCH₃",
+            "CH₃CH₂OH",
+            "CH₄"
+          ],
+          "answerIndex": 2,
+          "explanation": "CH₃CH₂OH has hydroxyl bonded to a saturated carbon."
+        },
+        {
+          "prompt": "Which group classifies CH₃COOH as a carboxylic acid?",
+          "options": [
+            "−COOH",
+            "−CH₃",
+            "−H",
+            "C−C"
+          ],
+          "answerIndex": 0,
+          "explanation": "The carboxyl group combines C=O and −OH at the same carbon."
+        },
+        {
+          "prompt": "What is the formula difference between consecutive members of the described homologous series?",
+          "options": [
+            "H₂",
+            "O",
+            "C₂H₂",
+            "CH₂"
+          ],
+          "answerIndex": 3,
+          "explanation": "Each next member adds one carbon and two hydrogen atoms."
+        },
+        {
+          "prompt": "Ethanol and dimethyl ether both have formula C₂H₆O. What explains their different groups?",
+          "options": [
+            "Different atom counts",
+            "Different connectivity",
+            "Different numbers of oxygen atoms",
+            "One contains no carbon"
+          ],
+          "answerIndex": 1,
+          "explanation": "The same molecular formula can describe different arrangements; only ethanol has an −OH alcohol group."
+        }
+      ],
+      "bn": {
+        "title": "কার্যকরী মূলক ও সমগোত্রীয় শ্রেণি",
+        "concept": "কার্যকরী মূলক একটি গঠনগত পরমাণু বা পরমাণুগুচ্ছ, যার সঙ্গে নির্দিষ্ট রাসায়নিক আচরণ সম্পর্কিত। মিথানল CH₃OH ও ইথানল CH₃CH₂OH-এর মতো সরল সম্পৃক্ত অ্যালকোহলে হাইড্রক্সিল মূলক −OH একটি সম্পৃক্ত কার্বনের সঙ্গে যুক্ত। ইথানোয়িক অ্যাসিড CH₃COOH-এর মতো কার্বক্সিলিক অ্যাসিডে কার্বক্সিল মূলক −COOH-এর একই কার্বনে কার্বনিল C=O ও −OH রয়েছে। এগুলি পৃথক কার্যকরী মূলক: অ্যাসিডে OH অংশ আছে বলেই তাকে অ্যালকোহল বলা যায় না। সমগোত্রীয় শ্রেণির সদস্যদের একই কার্যকরী মূলক ও সাধারণ সংকেত থাকে; ক্রমিক সদস্যদের মধ্যে CH₂-এর পার্থক্য, বৈশিষ্ট্যসূচক রাসায়নিক বিক্রিয়ায় মিল ও প্রায়ই ভৌত ধর্মে ক্রমাগত পরিবর্তন দেখা যায়। এখানে শুধু সরলশৃঙ্খল সম্পৃক্ত এককার্যকরী মূলকবিশিষ্ট যৌগের উদাহরণ নেওয়া হয়েছে।",
+        "example": "ইথানল CH₃CH₂OH ও প্রোপান-1-অল CH₃CH₂CH₂OH অ্যালকোহল; তাদের আণবিক সংকেত C₂H₆O ও C₃H₈O-এর পার্থক্য CH₂। ইথানোয়িক অ্যাসিড CH₃COOH ও প্রোপানোয়িক অ্যাসিড CH₃CH₂COOH অন্য একটি সমগোত্রীয় শ্রেণি। ডাইমিথাইল ইথার CH₃OCH₃-এর আণবিক সংকেত ইথানলের সমান (C₂H₆O), কিন্তু অ্যালকোহলের −OH মূলক নেই; তাই পরমাণুগুলির সংযোগ গুরুত্বপূর্ণ।",
+        "activity": "কাগজে সংক্ষিপ্ত গঠনসংকেত আঁকো: CH₃OH, CH₃CH₂OH, CH₃COOH, CH₃CH₂COOH ও CH₃OCH₃। উপযুক্ত ক্ষেত্রে কার্যকরী মূলক ঘিরে দাও, একই শ্রেণির ক্রমিক সদস্য জোড়া করো ও পরমাণুর সংখ্যা তুলনা করো। কোনও পদার্থ, আগুন বা বিক্রিয়া পরীক্ষা ব্যবহার নয়।",
+        "questions": [
+          {
+            "prompt": "কোন গঠনে অ্যালকোহলের কার্যকরী মূলক আছে?",
+            "options": [
+              "CH₃COOH",
+              "CH₃OCH₃",
+              "CH₃CH₂OH",
+              "CH₄"
+            ],
+            "answerIndex": 2,
+            "explanation": "CH₃CH₂OH-তে হাইড্রক্সিল একটি সম্পৃক্ত কার্বনে যুক্ত।"
+          },
+          {
+            "prompt": "কোন মূলক CH₃COOH-কে কার্বক্সিলিক অ্যাসিড হিসেবে শ্রেণিভুক্ত করে?",
+            "options": [
+              "−COOH",
+              "−CH₃",
+              "−H",
+              "C−C"
+            ],
+            "answerIndex": 0,
+            "explanation": "কার্বক্সিল মূলকে একই কার্বনে C=O ও −OH থাকে।"
+          },
+          {
+            "prompt": "বর্ণিত সমগোত্রীয় শ্রেণির ক্রমিক সদস্যদের সংকেতের পার্থক্য কত?",
+            "options": [
+              "H₂",
+              "O",
+              "C₂H₂",
+              "CH₂"
+            ],
+            "answerIndex": 3,
+            "explanation": "প্রতিটি পরবর্তী সদস্যে একটি কার্বন ও দুটি হাইড্রোজেন বেশি।"
+          },
+          {
+            "prompt": "ইথানল ও ডাইমিথাইল ইথার দুটিরই সংকেত C₂H₆O। তাদের ভিন্ন মূলকের কারণ কী?",
+            "options": [
+              "পরমাণুর সংখ্যা ভিন্ন",
+              "পরমাণুগুলির সংযোগ ভিন্ন",
+              "অক্সিজেন পরমাণুর সংখ্যা ভিন্ন",
+              "একটিতে কার্বন নেই"
+            ],
+            "answerIndex": 1,
+            "explanation": "একই আণবিক সংকেত ভিন্ন সংযোগ বোঝাতে পারে; কেবল ইথানলে অ্যালকোহলের −OH মূলক আছে।"
+          }
+        ]
+      }
+    },
+    {
       "id": "balance-chemical-equations",
       "stage": "class-10",
       "subject": "science",
@@ -44532,6 +45192,116 @@
       }
     },
     {
+      "id": "medha-10-thin-lens-finite-images",
+      "stage": "class-10",
+      "subject": "science",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 22,
+      "title": "Thin-lens images at finite object distances",
+      "concept": "For an ideal thin lens in air with rays close to the principal axis (paraxial rays), use the Cartesian sign convention: optical centre is the origin and the incident light travels from left to right, so distances to the right are positive. A real object on the left has u<0. Image distance v>0 means a real image on the right; v<0 means a virtual image on the left, where backward extensions of outgoing rays meet. Focal length f>0 for a converging lens, f<0 for a diverging lens. The signed lens relation is 1/v−1/u=1/f and transverse magnification is m=h′/h=v/u. For an upright real object, m<0 means inverted image, m>0 upright; |m| compares height magnitudes. Draw a ray from the object tip parallel to the main axis, refracted through the far focus by a converging lens (or away from the near focus by a diverging lens); a second paraxial ray through the optical centre continues straight in this thin-lens model. Their intersection, or intersection of backward extensions, locates the image. Similar triangles give m=v/u and the focal-ray relation gives 1/v−1/u=1/f. A real object at the converging lens focus (u=−f) sends parallel outgoing rays from each object point, so there is no finite image position. Do not mix alternative sign conventions.",
+      "example": "A fictional converging lens has f=+12 cm. With u=−20 cm, 1/v=1/12−1/20=1/30 cm⁻¹, so v=+30 cm and m=30/(−20)=−1.5: real, inverted, enlarged. With the same lens and u=−8 cm, 1/v=1/12−1/8=−1/24 cm⁻¹; v=−24 cm and m=(−24)/(−8)=+3: virtual, upright, enlarged. The second image is found from backward extensions of outgoing rays, not on a screen placed at that apparent position.",
+      "activity": "On graph paper draw a fictional thin converging lens at x=0, f=+10 cm. Put the tip of a 2 cm upright object at x=−25 cm and draw the two construction rays. Solve for v and m and check the scale sketch. Repeat at u=−5 cm using backward dotted ray extensions, then reason what happens at u=−10 cm. This is entirely paper work; do not use real lenses, intense light, eyesight tests or choose spectacles.",
+      "questions": [
+        {
+          "prompt": "For real object distance u=−24 cm and converging focal length f=+8 cm, what is the signed image distance?",
+          "options": [
+            "+12 cm",
+            "−12 cm",
+            "+24 cm",
+            "−8 cm"
+          ],
+          "answerIndex": 0,
+          "explanation": "1/v=1/8−1/24=2/24=1/12, so v=+12 cm, a real image on the right."
+        },
+        {
+          "prompt": "In this Cartesian convention, u=−10 cm and v=+20 cm give which magnification?",
+          "options": [
+            "+2",
+            "−2",
+            "−0.5",
+            "+0.5"
+          ],
+          "answerIndex": 1,
+          "explanation": "m=v/u=20/(−10)=−2, meaning inverted and twice the object height."
+        },
+        {
+          "prompt": "A real object is positioned at the focus of an ideal converging thin lens. What happens to rays leaving the lens from one object point?",
+          "options": [
+            "All return backwards",
+            "They meet at the optical centre",
+            "They are parallel; no finite image is formed",
+            "They must meet on the object"
+          ],
+          "answerIndex": 2,
+          "explanation": "u=−f gives 1/v=0; the ideal outgoing bundle from a point is parallel."
+        },
+        {
+          "prompt": "A converging lens has f=+15 cm, and a real object is at u=−10 cm. Which image is predicted?",
+          "options": [
+            "Real and inverted, v=+30 cm",
+            "Real and upright, v=+10 cm",
+            "Virtual and inverted, v=−15 cm",
+            "Virtual and upright, v=−30 cm"
+          ],
+          "answerIndex": 3,
+          "explanation": "1/v=1/15−1/10=−1/30, so v=−30 cm and m=+3."
+        }
+      ],
+      "bn": {
+        "title": "সসীম বস্তুদূরত্বে পাতলা লেন্সের প্রতিবিম্ব",
+        "concept": "বায়ুতে একটি আদর্শ পাতলা লেন্সে প্রধান অক্ষের কাছাকাছি রশ্মির (পরাক্ষীয় রশ্মি) জন্য কার্তেসীয় চিহ্নপ্রথা ব্যবহার করো: আলোককেন্দ্র মূলবিন্দু ও আপতিত আলো বাঁ দিক থেকে ডান দিকে যায়, তাই ডান দিকের দূরত্ব ধনাত্মক। বাঁ দিকে বাস্তব বস্তু থাকলে u<0। প্রতিবিম্ব দূরত্ব v>0 হলে ডানে সদ্‌বিম্ব; v<0 হলে বাঁ দিকে অসদ্‌বিম্ব, যেখানে নির্গত রশ্মিগুলির পশ্চাৎ-প্রসারিত রেখা মেলে। অভিসারী লেন্সের f>0 ও অপসারী লেন্সের f<0। চিহ্নসহ লেন্সের সূত্র 1/v−1/u=1/f এবং রৈখিক বিবর্ধন m=h′/h=v/u। খাড়া বাস্তব বস্তুর m<0 হলে উল্টো প্রতিবিম্ব, m>0 হলে খাড়া; |m| উচ্চতার মানের অনুপাত বোঝায়। বস্তুর শীর্ষ থেকে প্রধান অক্ষের সমান্তরাল একটি রশ্মি আঁকো, যা অভিসারী লেন্সের পর দূরের ফোকাস দিয়ে যায় (অথবা অপসারী লেন্সের পর কাছের ফোকাস থেকে আসছে বলে মনে হয়); দ্বিতীয় পরাক্ষীয় রশ্মি পাতলা লেন্স মডেলে আলোককেন্দ্র দিয়ে দিক না বদলে যায়। দুটি রশ্মি বা তাদের পশ্চাৎ-প্রসারিত রেখার ছেদবিন্দু প্রতিবিম্বের অবস্থান জানায়। সদৃশ ত্রিভুজ থেকে m=v/u ও ফোকাসগামী রশ্মির সম্পর্ক থেকে 1/v−1/u=1/f আসে। অভিসারী লেন্সের ফোকাসে বাস্তব বস্তু থাকলে (u=−f) প্রতিটি বস্তুবিন্দু থেকে নির্গত রশ্মিগুচ্ছ সমান্তরাল হয়, তাই কোনও সসীম প্রতিবিম্ব অবস্থান পাওয়া যায় না। ভিন্ন চিহ্নপ্রথা মেশাবে না।",
+        "example": "একটি কাল্পনিক অভিসারী লেন্সে f=+12 cm। u=−20 cm হলে 1/v=1/12−1/20=1/30 cm⁻¹; তাই v=+30 cm ও m=30/(−20)=−1.5: সদ্‌বিম্ব, উল্টো, বিবর্ধিত। একই লেন্সে u=−8 cm হলে 1/v=1/12−1/8=−1/24 cm⁻¹; v=−24 cm ও m=(−24)/(−8)=+3: অসদ্‌বিম্ব, খাড়া, বিবর্ধিত। দ্বিতীয় প্রতিবিম্বটি নির্গত রশ্মির পশ্চাৎ-প্রসারিত রেখার ছেদে পাওয়া যায়; ওই আপাত অবস্থানে পর্দা রাখলে ধরা যায় না।",
+        "activity": "ছক কাগজে x=0-তে f=+10 cm-এর একটি কাল্পনিক পাতলা অভিসারী লেন্স আঁকো। x=−25 cm-এ 2 cm উঁচু একটি খাড়া বস্তু রেখে শীর্ষ থেকে নির্মাণের দুটি রশ্মি আঁকো। v ও m হিসাব করে স্কেলের চিত্র মিলিয়ে দেখো। u=−5 cm-এ পশ্চাৎ-প্রসারিত বিন্দুরেখা ব্যবহার করে আবার করো, তারপর u=−10 cm-এ কী হয় যুক্তি দাও। সম্পূর্ণ কাগজের কাজ; বাস্তব লেন্স, তীব্র আলো, চোখ পরীক্ষা বা চশমা বেছে নেওয়া নয়।",
+        "questions": [
+          {
+            "prompt": "বাস্তব বস্তুদূরত্ব u=−24 cm ও অভিসারী ফোকাস দৈর্ঘ্য f=+8 cm হলে চিহ্নসহ প্রতিবিম্ব দূরত্ব কত?",
+            "options": [
+              "+12 cm",
+              "−12 cm",
+              "+24 cm",
+              "−8 cm"
+            ],
+            "answerIndex": 0,
+            "explanation": "1/v=1/8−1/24=2/24=1/12, তাই v=+12 cm; ডান দিকে সদ্‌বিম্ব।"
+          },
+          {
+            "prompt": "এই কার্তেসীয় প্রথায় u=−10 cm ও v=+20 cm হলে বিবর্ধন কত?",
+            "options": [
+              "+2",
+              "−2",
+              "−0.5",
+              "+0.5"
+            ],
+            "answerIndex": 1,
+            "explanation": "m=v/u=20/(−10)=−2, অর্থাৎ উল্টো ও বস্তুর দ্বিগুণ উচ্চতা।"
+          },
+          {
+            "prompt": "আদর্শ পাতলা অভিসারী লেন্সের ফোকাসে বাস্তব বস্তু আছে। একটি বস্তুবিন্দু থেকে লেন্স পেরোনো রশ্মিগুলি কী হয়?",
+            "options": [
+              "সব পিছনে ফেরে",
+              "আলোককেন্দ্রে মেলে",
+              "সমান্তরাল হয়; সসীম প্রতিবিম্ব হয় না",
+              "বস্তুতেই অবশ্যই মেলে"
+            ],
+            "answerIndex": 2,
+            "explanation": "u=−f হলে 1/v=0; একটি বিন্দু থেকে নির্গত আদর্শ রশ্মিগুচ্ছ সমান্তরাল।"
+          },
+          {
+            "prompt": "অভিসারী লেন্সের f=+15 cm ও বাস্তব বস্তুর u=−10 cm। কোন প্রতিবিম্ব পাওয়া যায়?",
+            "options": [
+              "সদ্‌বিম্ব ও উল্টো, v=+30 cm",
+              "সদ্‌বিম্ব ও খাড়া, v=+10 cm",
+              "অসদ্‌বিম্ব ও উল্টো, v=−15 cm",
+              "অসদ্‌বিম্ব ও খাড়া, v=−30 cm"
+            ],
+            "answerIndex": 3,
+            "explanation": "1/v=1/15−1/10=−1/30, তাই v=−30 cm ও m=+3।"
+          }
+        ]
+      }
+    },
+    {
       "id": "class10-human-eye-focusing-model",
       "stage": "class-10",
       "subject": "science",
@@ -44935,7 +45705,7 @@
       "status": "available",
       "minutes": 20,
       "title": "A changing magnetic flux can induce emf",
-      "concept": "Magnetic flux through an area depends on the normal component of magnetic field and the area. A change in magnetic flux linkage through a circuit induces an emf; in a closed conducting circuit it can drive current. A stationary arrangement with constant flux linkage does not induce a continuing emf. The direction opposes the change in flux linkage (Lenz’s law).",
+      "concept": "Magnetic flux through an area depends on the normal component of magnetic field and the area. A change in magnetic flux linkage through a circuit induces an emf; in a closed conducting circuit it can drive current. A stationary arrangement with constant flux linkage does not induce a continuing emf. The induced emf has a polarity that, in a closed conducting loop, drives a current whose magnetic effect tends to oppose the change in the net externally linked flux (Lenz’s law). In a simple loop, if the external flux increases in a fixed direction, the induced magnetic effect acts against that increase; if the flux in the same direction decreases, it tends to maintain it. It does not always oppose the external field itself.",
       "example": "In a diagram, a magnet approaches a loop, then pauses. During approach flux linkage changes so emf is induced. While it is paused with the loop and field otherwise unchanged, induced emf from this motion is zero.",
       "activity": "Draw three snapshots: approaching, paused and retreating magnet relative to a loop. Mark when flux linkage changes. Do not build or connect circuits.",
       "questions": [
@@ -44981,12 +45751,12 @@
             "The change in flux linkage"
           ],
           "answerIndex": 3,
-          "explanation": "Induced response opposes the change."
+          "explanation": "The magnetic effect of induced current in a closed loop tends to oppose the change in externally linked magnetic flux, not necessarily the external field itself."
         }
       ],
       "bn": {
         "title": "পরিবর্তনশীল চৌম্বক ফ্লাক্সে আবেশিত তড়িচ্চালক বল",
-        "concept": "কোনও ক্ষেত্র দিয়ে চৌম্বক ফ্লাক্স ক্ষেত্রের অভিলম্ব চৌম্বক উপাংশ ও ক্ষেত্রফলের উপর নির্ভর করে। বর্তনীতে যুক্ত চৌম্বক ফ্লাক্স বদলালে তড়িচ্চালক বল আবেশিত হয়; বদ্ধ পরিবাহী বর্তনীতে তড়িৎপ্রবাহ ঘটতে পারে। স্থির বিন্যাসে যুক্ত ফ্লাক্স ধ্রুব হলে চলমান আবেশিত তড়িচ্চালক বল হয় না। দিকটি যুক্ত ফ্লাক্সের পরিবর্তনের বিরোধিতা করে (লেন্‌জের সূত্র)।",
+        "concept": "কোনও ক্ষেত্র দিয়ে চৌম্বক ফ্লাক্স ক্ষেত্রের অভিলম্ব চৌম্বক উপাংশ ও ক্ষেত্রফলের উপর নির্ভর করে। বর্তনীতে যুক্ত চৌম্বক ফ্লাক্স বদলালে তড়িচ্চালক বল আবেশিত হয়; বদ্ধ পরিবাহী বর্তনীতে তড়িৎপ্রবাহ ঘটতে পারে। স্থির বিন্যাসে যুক্ত ফ্লাক্স ধ্রুব হলে চলমান আবেশিত তড়িচ্চালক বল হয় না। আবেশিত তড়িচ্চালক বলের মেরুতা এমন যে বদ্ধ পরিবাহী কুণ্ডলীতে উৎপন্ন প্রবাহের চৌম্বক প্রভাব বাহ্যিক উৎসের সঙ্গে যুক্ত নিট ফ্লাক্সের পরিবর্তনের বিরোধিতা করার প্রবণতা দেখায় (লেন্‌জের সূত্র)। একটি সরল কুণ্ডলীতে বাহ্যিক ফ্লাক্স নির্দিষ্ট দিকে বাড়লে আবেশিত চৌম্বক প্রভাব ওই বৃদ্ধির বিরোধিতা করে; একই দিকের ফ্লাক্স কমলে তা বজায় রাখার প্রবণতা দেখায়। এটি সব সময় বাহ্যিক চৌম্বক ক্ষেত্রের বিরোধিতা করে না।",
         "example": "ছবিতে একটি চুম্বক কুণ্ডলীর দিকে আসে, তারপর থামে। আসার সময় যুক্ত ফ্লাক্স বদলায় বলে তড়িচ্চালক বল আবেশিত হয়। থেমে গেলে কুণ্ডলী ও ক্ষেত্র অপরিবর্তিত থাকলে এই গতিজনিত আবেশিত তড়িচ্চালক বল শূন্য।",
         "activity": "কুণ্ডলীর সাপেক্ষে কাছে আসা, থামা ও দূরে যাওয়া চুম্বকের তিনটি ছবি আঁকো। কখন যুক্ত ফ্লাক্স বদলায় চিহ্নিত করো। বর্তনী তৈরি বা সংযোগ কোরো না।",
         "questions": [
@@ -45032,7 +45802,7 @@
               "যুক্ত ফ্লাক্সের পরিবর্তন"
             ],
             "answerIndex": 3,
-            "explanation": "আবেশিত প্রতিক্রিয়া পরিবর্তনের বিরোধিতা করে।"
+            "explanation": "বদ্ধ কুণ্ডলীতে আবেশিত প্রবাহের চৌম্বক প্রভাব বাহ্যিক উৎসের সঙ্গে যুক্ত চৌম্বক ফ্লাক্সের পরিবর্তনের বিরোধিতা করার প্রবণতা দেখায়, বাহ্যিক ক্ষেত্রটিরই বিরোধিতা করা আবশ্যক নয়।"
           }
         ]
       }

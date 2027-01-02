@@ -26,21 +26,24 @@ final class VideoAudioExtract {
     }
     static String suggestedName(String name){return AudioCommand.extractedName(name);}
     static Prepared prepare(Context c,Uri source,String title,int bitrate,Consumer<String> stage)throws Exception{
-        if(!local(source))throw new IOException("Choose a locally stored video from this device.");
+        return prepareMedia(c,source,title,bitrate,true,stage);
+    }
+    static Prepared prepareMedia(Context c,Uri source,String title,int bitrate,boolean video,Consumer<String> stage)throws Exception{
+        if(!local(source))throw new IOException("Choose a locally stored media file from this device.");
         File input=null,output=null;boolean ready=false;
         try{
             input=File.createTempFile("video-extract-src-",".bin",c.getCacheDir());
             output=File.createTempFile("video-extract-mp3-",".mp3",c.getCacheDir());
-            stage.accept("Reading local video…");new TagTransactions(c).saveOriginal(source,input);
-            if(input.length()==0)throw new IOException("Video file is empty or unreadable");
-            stage.accept("Extracting first audio track as MP3…");
-            new AudioProcessor(c).execute(AudioCommand.extractVideo(input,output,bitrate));
+            stage.accept("Reading local media…");new TagTransactions(c).saveOriginal(source,input);
+            if(input.length()==0)throw new IOException("Media file is empty or unreadable");
+            stage.accept(video?"Extracting first audio track as MP3…":"Converting M4A to MP3…");
+            new AudioProcessor(c).execute(video?AudioCommand.extractVideo(input,output,bitrate):AudioCommand.convertM4a(input,output,bitrate));
             stage.accept("Verifying MP3 structure and full audio decode…");
             TagWriter.validateAudio(output);RepairProcessor.audioOnly(output);RepairProcessor.decode(output);
             MediaMetadataRetriever m=new MediaMetadataRetriever();
             try{m.setDataSource(output.getAbsolutePath());String d=m.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION);if(d==null||Long.parseLong(d)<=0)throw new IOException("The extracted audio has no valid duration");}
             finally{m.release();}
-            ready=true;return new Prepared(source,suggestedName(title),output);
+            ready=true;return new Prepared(source,AudioCommand.batchName(title,video),output);
         }finally{if(input!=null)input.delete();if(output!=null&&!ready)output.delete();}
     }
     static Prepared restore(Context c,String source,String name,String path){

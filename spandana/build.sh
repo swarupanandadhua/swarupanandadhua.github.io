@@ -26,9 +26,9 @@ PY
 if [[ -n "${SIGNING_KEY:-}" || -n "${SIGNING_PASSWORD_FILE:-}" ]]; then
  : "${SIGNING_KEY:?Existing private signing key path required}"
  : "${SIGNING_PASSWORD_FILE:?Existing private password file path required}"
- "$BT/apksigner" sign --ks "$SIGNING_KEY" --ks-pass "file:$SIGNING_PASSWORD_FILE" --ks-key-alias svara --out build/Spandana-v5.9-arm64.apk build/aligned.apk
- "$BT/apksigner" verify --verbose build/Spandana-v5.9-arm64.apk
- "$BT/zipalign" -c -p 4 build/Spandana-v5.9-arm64.apk
+ "$BT/apksigner" sign --ks "$SIGNING_KEY" --ks-pass "file:$SIGNING_PASSWORD_FILE" --ks-key-alias svara --out build/Spandana-v6.0-arm64.apk build/aligned.apk
+ "$BT/apksigner" verify --verbose build/Spandana-v6.0-arm64.apk
+ "$BT/zipalign" -c -p 4 build/Spandana-v6.0-arm64.apk
 else
  echo 'Unsigned aligned APK built; provide existing private signing credentials separately for update delivery.'
 fi

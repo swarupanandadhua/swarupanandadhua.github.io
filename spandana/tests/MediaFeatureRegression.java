@@ -58,6 +58,21 @@ public final class MediaFeatureRegression {
         run("ffmpeg","-v","error","-f","lavfi","-i","color=s=64x64:r=10:d=1","-c:v","mpeg4","-an","-y",silent.getAbsolutePath());
         byte[] silentHash=hash(silent);check(runStatus(ff(AudioCommand.extractVideo(silent,none,192)))!=0,"silent video must fail rather than create bogus MP3");
         check(!none.exists()||none.length()==0,"no misleading audio result");check(Arrays.equals(silentHash,hash(silent)),"silent original unchanged");
+        File m4a=new File(dir,"বাংলা song.m4a"),mp3=new File(dir,"বাংলা song.mp3");
+        run("ffmpeg","-v","error","-f","lavfi","-i","sine=frequency=620:duration=1.7","-c:a","aac","-metadata","title=Diagnostic","-metadata","artist=Fixture","-y",m4a.getAbsolutePath());
+        byte[] sourceHash=hash(m4a);
+        run(ff(AudioCommand.convertM4a(m4a,mp3,192)));
+        AudioIntegrity.validateMp3(mp3);
+        check(Arrays.equals(sourceHash,hash(m4a)),"M4A original unchanged");
+        check(output("ffprobe","-v","error","-show_entries","stream=codec_name,codec_type","-of","csv=p=0",mp3.getAbsolutePath()).trim().equals("mp3,audio"),"M4A output exact MP3 stream");
+        String tags=output("ffprobe","-v","error","-show_entries","format_tags=title,artist","-of","default=nw=1",mp3.getAbsolutePath());
+        check(tags.contains("Diagnostic")&&tags.contains("Fixture"),"M4A compatible metadata");
+        run("ffmpeg","-v","error","-xerror","-i",mp3.getAbsolutePath(),"-f","null","-");
+        check(AudioCommand.batchName("বাংলা song.M4A",false).equals("বাংলা song.mp3"),"M4A batch name");
+        check(AudioCommand.batchName("clip.mp4",true).equals("clip-audio.mp3"),"MP4 batch name");
+        File broken=new File(dir,"broken.m4a"),bad=new File(dir,"bad.mp3");Files.write(broken.toPath(),new byte[]{1,2,3,4});
+        check(runStatus(ff(AudioCommand.convertM4a(broken,bad,192)))!=0,"broken M4A fails");
+        check(!bad.exists()||bad.length()==0,"no false output");
         System.out.println("Media features: rating + successor + album state, local first-track MP3 conversion, duration and decode, unchanged source, no-audio failure PASS");
     }
 }

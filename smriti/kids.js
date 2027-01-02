@@ -174,6 +174,11 @@ function draw(s,id){
   s.append(path('M5 57 Q17 48 29 57 T53 57 T77 57 T94 57 M5 70 Q17 61 29 70 T53 70 T77 70 T94 70','none',paint.blue),circle(72,38,11,paint.yellow),path('M16 51 L42 36 L57 47 L70 47 M42 36 L36 17 L49 10 M16 51 L7 43','none'));break;}
  case 'vocab-sleep':{
   s.append(path('M7 26 V76 M89 51 V76 M7 70 H89','none'),rect(8,50,80,20,paint.blue),circle(27,41,11,paint.yellow),path('M36 43 Q56 30 84 43 V58 H36 Z',paint.green),path('M22 41 Q27 44 32 41','none'),label(58,17,'Z',14),label(76,9,'Z',12));break;}
+
+ case 'equivalent-strip':{
+  const [a,b]=vals.map(Number),w=84/b;
+  for(let i=0;i<b;i++){const x=6+i*w;s.append(el('rect',{x,y:4,width:w,height:22,fill:i<a?paint.green:paint.paper,stroke:paint.ink,'stroke-width':.8}));if(i<a)s.append(el('path',{d:'M'+(x+w*.22)+' 23 L'+(x+w*.78)+' 7',stroke:paint.ink,'stroke-width':.9,fill:'none'}));}
+  s.append(label(48,39,num(a)+'/'+num(b),10));break;}
  case 'fraction-bar':{
   const [a,b]=vals.map(Number),w=80/b;s.append(rect(8,21,80,37,paint.paper,0));for(let i=0;i<b;i++)s.append(rect(8+i*w,21,w,37,i<a?paint.green:paint.paper,0));s.append(label(48,76,num(a)+'/'+num(b),14));break;}
  case 'route-grid':{
@@ -225,8 +230,8 @@ function draw(s,id){
  case 'nz-ruler':{
   const start=Number(vals[0]),length=Number(vals[1]),left=8,step=8,end=start+length;
   s.append(rect(left,45,80,26,paint.yellow,1));
-  for(let i=0;i<=10;i++){const x=left+i*step;s.append(line(x,45,x,53),label(x,66,num(i),8));}
-  s.append(rect(left+start*step,23,length*step,10,'#b78458',1),line(left+start*step,34,left+start*step,44),line(left+end*step,34,left+end*step,44),label(48,83,'cm',10));break;}
+  for(let i=0;i<=10;i++){const x=left+i*step,tick=line(x,45,x,53),number=label(x,66,num(i),8);if(i===start||i===end){tick.setAttribute('data-ruler-endpoint','tick');number.setAttribute('data-ruler-endpoint','number');}s.append(tick,number);}
+  const first=line(left+start*step,34,left+start*step,44),last=line(left+end*step,34,left+end*step,44);first.setAttribute('data-ruler-endpoint','tick');last.setAttribute('data-ruler-endpoint','tick');s.append(rect(left+start*step,23,length*step,10,'#b78458',1),first,last,label(48,83,'cm',10));break;}
  case 'vocab-mountain':s.append(path('M4 77 L48 8 L92 77 Z','#b4bbc7'),path('M32 34 L48 8 L64 34 L54 30 L48 39 L42 30 Z',paint.paper),path('M4 77 L23 53 L34 77 Z',paint.leaf));break;
  case 'vocab-river':s.append(rect(4,4,88,80,paint.leaf,3),path('M35 4 Q75 22 39 38 Q6 54 45 68 L67 84 H42 L27 74 Q-5 54 19 39 Q52 24 16 4 Z',paint.blue),path('M69 7 L63 19 M80 44 L74 53 M12 65 L9 76','none'));break;
  case 'vocab-lake':s.append(rect(4,4,88,80,paint.leaf,3),el('ellipse',{cx:48,cy:43,rx:33,ry:26,fill:paint.blue,stroke:paint.ink,'stroke-width':2}),path('M24 35 Q36 29 48 35 M42 52 Q55 46 68 52','none'),path('M12 21 L14 8 M80 76 L83 64','none'));break;
@@ -249,6 +254,44 @@ function draw(s,id){
  case 'vocab-milk':s.append(path('M20 10 H76 L68 77 H28 Z','#d6e9ef'),path('M24 26 Q48 33 72 26 L67 75 H29 Z',paint.paper),line(20,10,76,10));break;
  case 'vocab-egg':s.append(path('M48 7 Q66 7 78 36 Q91 76 48 80 Q5 76 18 36 Q30 7 48 7 Z',paint.paper),path('M29 29 Q22 43 27 53','none','#b4bbc7'));break;
  case 'vocab-dal':s.append(path('M9 43 Q48 35 87 43 Q81 74 48 77 Q15 74 9 43 Z',paint.green),el('ellipse',{cx:48,cy:43,rx:39,ry:14,fill:paint.yellow,stroke:paint.ink,'stroke-width':2}));[[25,42],[40,37],[53,44],[68,39],[37,47],[59,35]].forEach(([x,y])=>s.append(circle(x,y,3,'#c28a54')));break;
+
+ case 'cycle-evaporate':{
+  s.append(circle(72,17,12,paint.yellow),path('M6 66 Q48 52 90 66 V82 H6 Z',paint.blue),path('M25 60 Q34 47 26 36 L26 22 M48 60 Q57 45 49 34 L49 18','none'),path('M21 28 L26 22 L31 28 M44 24 L49 18 L54 24','none'));break;}
+ case 'cycle-cloud':{
+  s.append(path('M11 43 Q4 30 22 22 Q27 5 45 15 Q58 1 72 19 Q93 17 91 38 Q89 45 79 45 H18 Z',paint.paper));
+  [[25,30],[43,33],[61,26],[79,32]].forEach(([x,y])=>s.append(circle(x,y,3,paint.blue)));break;}
+ case 'cycle-rain':{
+  s.append(path('M11 38 Q4 25 22 19 Q27 5 45 12 Q58 1 72 16 Q93 13 91 34 Q89 41 79 41 H18 Z','#b4bbc7'));
+  [[23,46],[44,46],[66,46],[84,46]].forEach(([x,y])=>s.append(path('M'+x+' '+y+' Q'+(x-6)+' '+(y+9)+' '+(x-1)+' '+(y+13)+' Q'+(x+5)+' '+(y+10)+' '+x+' '+y+' Z',paint.blue)));
+  s.append(path('M6 72 Q48 62 90 72 V82 H6 Z',paint.blue));break;}
+
+
+ case 'vocab-sunshine':{
+  s.append(circle(48,43,18,paint.yellow));for(let i=0;i<8;i++){const a=i*Math.PI/4;s.append(line(48+25*Math.cos(a),43+25*Math.sin(a),48+36*Math.cos(a),43+36*Math.sin(a)));}break;}
+ case 'vocab-weather-cloud':{
+  s.append(path('M22 63 Q8 63 9 50 Q10 38 26 36 Q27 16 47 16 Q64 16 70 36 Q86 33 88 49 Q91 63 74 63 Z',paint.paper));break;}
+ case 'vocab-weather-rain':{
+  s.append(path('M22 40 Q8 40 9 29 Q10 19 26 17 Q35 2 50 8 Q67 8 70 19 Q86 18 88 29 Q91 40 74 40 Z',paint.blue));for(const x of [24,48,72])s.append(path('M'+x+' 51 Q'+(x-9)+' 65 '+x+' 70 Q'+(x+9)+' 65 '+x+' 51 Z',paint.blue));break;}
+ case 'vocab-lightning':{
+  s.append(path('M22 33 Q8 33 10 22 Q13 12 28 12 Q37 2 52 8 Q65 5 72 15 Q88 12 87 25 Q87 34 73 34 Z',paint.paper),path('M55 30 L30 56 H46 L36 80 L69 48 H52 Z',paint.yellow));break;}
+ case 'vocab-rainbow':{
+  const colors=['#ed8b73','#efbc4e','#81be73','#6caee3','#a59bd8'];for(let i=0;i<5;i++){const r=40-i*6;s.append(el('path',{d:'M'+(48-r)+' 67 A'+r+' '+r+' 0 0 1 '+(48+r)+' 67',fill:'none',stroke:colors[i],'stroke-width':5}));}s.append(path('M8 67 A40 40 0 0 1 88 67 M32 67 A16 16 0 0 1 64 67','none'));break;}
+ case 'vocab-wind':{
+  s.append(path('M31 81 Q29 50 54 32 L57 40 Q40 58 41 81 Z','#b78458'),path('M37 42 Q27 24 45 16 Q46 4 61 10 Q75 7 80 23 Q92 29 83 43 Q69 50 55 41 Q44 51 37 42 Z',paint.leaf),path('M3 16 H20 M4 30 H27 M47 56 H83 Q94 56 91 47 M48 68 H70','none'),path('M70 9 Q85 0 87 10 Q78 18 70 9 Z',paint.green));break;}
+ case 'vocab-bus':{
+  s.append(rect(8,15,80,52,paint.yellow,8),rect(15,23,14,21,paint.paper,2),rect(34,23,14,21,paint.paper,2),rect(53,23,14,21,paint.paper,2),rect(72,23,10,35,paint.paper,2),line(9,53,66,53),circle(25,69,10,paint.ink),circle(72,69,10,paint.ink),circle(25,69,4,paint.paper),circle(72,69,4,paint.paper));break;}
+ case 'vocab-train':{
+  s.append(rect(12,30,51,36,paint.blue,3),rect(55,16,28,50,paint.green,3),rect(59,24,17,17,paint.paper,1),rect(17,12,13,18,paint.ink,1),rect(13,9,21,6,paint.ink,1),path('M12 53 L4 66 H12 Z',paint.yellow),line(5,77,92,77),circle(25,68,10,paint.ink),circle(49,68,10,paint.ink),circle(72,68,10,paint.ink));break;}
+ case 'vocab-bicycle':{
+  s.append(circle(20,59,17,paint.paper),circle(76,59,17,paint.paper),path('M20 59 L37 29 L53 59 H20 L48 38 L76 59 L65 26','none'),line(65,26,62,18),line(62,18,73,18),line(30,29,43,29),circle(53,59,4,paint.yellow));break;}
+ case 'vocab-sailboat':{
+  s.append(path('M9 58 H87 L72 75 H24 Z','#b78458'),line(48,8,48,58),path('M45 11 L11 53 H45 Z',paint.paper),path('M51 16 L80 53 H51 Z',paint.blue),path('M8 80 Q18 75 28 80 T48 80 T68 80 T88 80','none',paint.blue));break;}
+ case 'vocab-ship':{
+  s.append(path('M5 57 H91 L77 76 H19 Z',paint.blue),rect(25,39,51,18,paint.paper,1),rect(37,23,30,16,paint.paper,1),rect(47,9,12,14,'#b78458',1),circle(35,48,3,paint.ink),circle(49,48,3,paint.ink),circle(63,48,3,paint.ink),path('M8 81 Q18 77 28 81 T48 81 T68 81 T88 81','none',paint.blue));break;}
+ case 'vocab-aeroplane':{
+  s.append(path('M48 6 Q53 6 54 15 V37 L86 59 V66 L54 54 V70 L65 78 V83 L48 78 L31 83 V78 L42 70 V54 L10 66 V59 L42 37 V15 Q43 6 48 6 Z',paint.blue),path('M44 19 Q48 15 52 19','none'));break;}
+ case 'vocab-helicopter':{
+  s.append(path('M13 48 Q13 30 34 27 H54 Q70 27 76 43 L91 38 V49 L74 54 Q69 65 48 65 H33 Q13 65 13 48 Z',paint.yellow),path('M20 42 Q27 34 42 34 V48 H20 Z',paint.paper),line(45,27,45,13),line(14,13,76,13),line(34,65,31,75),line(60,65,63,75),path('M21 75 H75 M87 32 V55 M80 43 H94','none'));break;}
  case 'number':s.append(label(48,57,num(Number(param)),40));break;
  case 'seed':s.append(path('M44 69 Q9 49 8 12 Q37 21 48 53 Q59 15 88 12 Q86 49 53 69 Z',paint.yellow),circle(48,66,9,paint.green),path('M48 68 L22 25 M48 68 L73 25'));break;
  case 'stone':s.append(path('M10 52 L27 23 63 17 84 43 75 71 25 73 Z','#a7abb1'));break;
@@ -270,14 +313,15 @@ function draw(s,id){
  default:s.append(rect(19,17,58,52,paint.blue),label(48,51,'?',30));
  }
 }
-function art(id){const s=el('svg',{viewBox:'0 0 96 88','aria-hidden':'true',focusable:'false',class:'kids-art'});draw(s,id);return s;}
+function art(id){const equivalent=id?.startsWith('equivalent-strip:');const s=el('svg',{viewBox:equivalent?'0 0 96 42':'0 0 96 88','aria-hidden':'true',focusable:'false',class:equivalent?'kids-art kids-equivalent-strip':'kids-art'});draw(s,id);return s;}
 function arrowIcon(kind){const s=el('svg',{viewBox:'0 0 24 24','aria-hidden':'true',focusable:'false',class:'kids-action-icon'});const p=kind==='undo'?'M9 5L3 11l6 6M3 11h10a7 7 0 0 1 7 7':kind==='prev'?'M15 5l-7 7 7 7':'M9 5l7 7-7 7';s.append(el('path',{d:p,fill:'none',stroke:'currentColor','stroke-width':2.5,'stroke-linecap':'round','stroke-linejoin':'round'}));return s;}
 const subNames={language:['Words','ভাষা','book'],mathematics:['Numbers','গণিত','array:2,3'],world:['Our world','আমাদের জগৎ','world'],creative:['Create','সৃষ্টি','creative']};
 const modes=[['learn','Learn','শেখো','book'],['play','Play','খেলো','play'],['explore','Explore','খুঁজে দেখো','explore']];
-const state={adult:false,mode:'learn',grade:0,subject:null,chosen:null,grid:new Set(),hist:[0,0,0],matchMap:{},matchSelected:null,animalBins:{},animalSelected:null,orderMap:{},orderSelected:null,orderLocale:null,slide:null,feedback:null};
+const state={adult:false,mode:'learn',grade:0,subject:null,chosen:null,grid:new Set(),hist:[0,0,0],matchMap:{},matchSelected:null,animalBins:{},animalSelected:null,orderMap:{},orderSelected:null,orderLocale:null,calendarPick:null,roundPick:null,circuitSwitches:null,slide:null,feedback:null};
 const stageNav=$('education-stages'), library=$('education-resources'), search=$('education-search'), status=$('education-status'), play=$('smriti-play-zone');
 const lessonSection=library.closest('section'), blueprint=$('education-blueprint').closest('section'),scope=root.querySelector('.education-scope'),intro=root.querySelector('.home-intro');
 let resources=[],challenges=[],games=[],ready=false,openedKey=null,locked=false,autoTimer=null;
+let keyboardActivation=null,pendingKeyboardFocus=null;
 const modeNav=n('div',null,'kids-modes');modeNav.setAttribute('role','group');
 const subNav=n('div',null,'kids-subjects');subNav.setAttribute('role','group');
 const quick=n('section',null,'kids-quick');quick.id='kids-quick';
@@ -288,7 +332,7 @@ const progress=n('details',null,'kids-progress'),progressTitle=n('summary'),prog
 const guide=[...root.children].find(x=>x.tagName==='P'&&x.querySelector('a[href="learning-pathways.html"]'));
 stageNav.before(modeNav);stageNav.after(gradeStrip,subNav,sessionBar,quick,play);quick.hidden=true;subNav.hidden=true;modeNav.hidden=true;
 function iconButton(kind,aria,fn){const b=n('button',null,'kids-icon-button');b.type='button';b.append(arrowIcon(kind));b.title=aria;b.setAttribute('aria-label',aria);b.addEventListener('click',fn);return b;}
-function resetQuick(){state.chosen=null;state.grid.clear();state.hist=[0,0,0];state.matchMap={};state.matchSelected=null;state.animalBins={};state.animalSelected=null;state.orderMap={};state.orderSelected=null;state.orderLocale=null;state.slide=null;state.feedback=null;}
+function resetQuick(){state.chosen=null;state.grid.clear();state.hist=[0,0,0];state.matchMap={};state.matchSelected=null;state.animalBins={};state.animalSelected=null;state.orderMap={};state.orderSelected=null;state.orderLocale=null;state.calendarPick=null;state.roundPick=null;state.circuitSwitches=null;state.slide=null;state.feedback=null;}
 function changeMode(mode){if(!state.adult)return;if(state.mode!==mode){state.mode=mode;resetQuick();}if(mode==='play'&&state.grade)setPlayGrade();renderNav();}
 function setPlayGrade(){const btn=play.querySelector('[data-control="grade-'+state.grade+'"]');if(btn&&btn.getAttribute('aria-pressed')!=='true')btn.click();}
 function selectSubject(s){state.subject=s;resetQuick();renderNav();}
@@ -323,7 +367,7 @@ function renderNav(){
  if(!quick.hidden)renderChallenge();
  if(modeFocus)modeNav.querySelector('[data-kids-mode-button="'+modeFocus+'"]')?.focus({preventScroll:true});else if(subFocus)subNav.querySelector('[data-subject="'+subFocus+'"]')?.focus({preventScroll:true});
 }
-function challengeFeedback(c){const out=$('kids-result');if(!out)return;out.dataset.correct=state.feedback===true?'true':state.feedback===false?'false':'';out.textContent=state.feedback===true?L('Great! ','দারুণ! ')+txt(c.why):state.feedback===false?L('Try again','আবার চেষ্টা করো'):'';}
+function challengeFeedback(c){const out=$('kids-result');if(!out)return;out.setAttribute('aria-live',!state.adult&&state.feedback!==null?'off':'polite');out.dataset.correct=state.feedback===true?'true':state.feedback===false?'false':'';out.textContent=state.feedback===true?L('Great! ','দারুণ! ')+txt(c.why):state.feedback===false?L('Try again','আবার চেষ্টা করো'):'';}
 function renderHistogram(c){
  quick.replaceChildren();quick.append(n('p',L('Draw the histogram','হিস্টোগ্রাম আঁকো'),'kids-question'));
  const values=n('div',null,'kids-hist-values');values.setAttribute('role','group');values.setAttribute('aria-label',L('Reading minutes','পড়ার মিনিট'));values.append(n('strong',L('Reading minutes','পড়ার মিনিট')));c.values.forEach(v=>values.append(n('span',num(v))));quick.append(values,n('p',L('Count','বারসংখ্যা'),'kids-hist-y-label'));
@@ -336,7 +380,7 @@ function renderHistogram(c){
 
 function interactiveControls(c, submitWork, redraw, afterFeedback){
  const ctr=n('div',null,'kids-quick-controls'),submit=n('button',L('Submit','জমা দাও'),'kids-submit');submit.type='button';
- submit.addEventListener('click',()=>{if(locked)return;const result=submitWork();if(result===null){$('kids-result').textContent=L('Finish first','আগে সম্পূর্ণ করো');return;}state.feedback=result;if(afterFeedback)afterFeedback();challengeFeedback(c);recordResult(result);});
+ submit.addEventListener('click',()=>{if(locked)return;const result=submitWork();if(result===null){$('kids-result').setAttribute('aria-live','polite');$('kids-result').textContent=L('Finish first','আগে সম্পূর্ণ করো');return;}state.feedback=result;if(afterFeedback)afterFeedback();challengeFeedback(c);recordResult(result);});
  ctr.append(submit,iconButton('undo',L('Reset','আবার শুরু করো'),()=>{resetQuick();redraw(c);quick.querySelector('.kids-icon-button')?.focus({preventScroll:true});}));
  const result=n('p',null,'kids-result');result.id='kids-result';result.setAttribute('role','status');quick.append(ctr,result);challengeFeedback(c);
 }
@@ -413,6 +457,10 @@ function renderOrdering(c){
   target=c.item.parts[lang];order=c.orders[lang];const picture=n('div',null,'kids-order-scene');picture.setAttribute('role','img');picture.setAttribute('aria-label',c.item.word[lang]);picture.append(art(c.item.art));quick.append(picture);makeToken=v=>n('span',v);tokenName=v=>v;
  }else if(c.kind==='fraction'){
   target=c.values.map(v=>v.join('/'));order=c.order;makeToken=v=>art('fraction-bar:'+v.replace('/',','));tokenName=v=>v.split('/').map(Number).map(num).join('/');
+ }else if(c.kind==='water-cycle'){
+  target=c.items.map(v=>v.id);order=c.order;const item=id=>c.items.find(v=>v.id===id);
+  makeToken=id=>{const v=item(id),box=n('span',null,'kids-timeline-card');box.append(art(v.art),n('span',txt(v.name)));return box;};
+  tokenName=id=>txt(item(id).name);
  }else if(c.kind==='timeline'){
   target=c.items.map(v=>v.id);order=c.order;
   const item=id=>c.items.find(v=>v.id===id),time=v=>num(Math.floor(v.minutes/60)%12||12)+':'+(v.minutes%60===0?num(0)+num(0):num(v.minutes%60))+' '+(v.minutes<720?'AM':'PM');
@@ -423,7 +471,7 @@ function renderOrdering(c){
  }
  const tray=n('div',null,'kids-order-tray'),slots=n('div',null,'kids-order-slots'),buttons=[],slotButtons=[];
  if(c.kind==='fraction'){tray.classList.add('kids-fraction-order');slots.classList.add('kids-fraction-order');}
- if(c.kind==='timeline'){tray.classList.add('kids-timeline-order');slots.classList.add('kids-timeline-order');}
+ if(c.kind==='timeline'||c.kind==='water-cycle'){tray.classList.add('kids-timeline-order');slots.classList.add('kids-timeline-order');}
  const place=(token,index)=>{if(locked)return;for(const i of Object.keys(state.orderMap))if(state.orderMap[i]===token)delete state.orderMap[i];state.orderMap[index]=token;state.orderSelected=null;state.feedback=null;refresh();challengeFeedback(c);};
  function refresh(){
   buttons.forEach((b,i)=>{b.classList.toggle('kids-linked',Object.values(state.orderMap).includes(i));b.setAttribute('aria-pressed',String(state.orderSelected===i));});
@@ -441,6 +489,89 @@ function renderOrdering(c){
  target.forEach((_,i)=>{const b=n('button',null,'kids-order-slot');b.type='button';b.dataset.orderSlot=i;tapOrKey(b,()=>{if(state.orderSelected!==null)place(state.orderSelected,i);else if(state.orderMap[i]!==undefined){delete state.orderMap[i];state.feedback=null;refresh();challengeFeedback(c);}});slots.append(b);slotButtons.push(b);});
  quick.append(tray,slots);interactiveControls(c,()=>Object.keys(state.orderMap).length!==target.length?null:target.every((v,i)=>target[state.orderMap[i]]===v),renderOrdering);refresh();
 }
+
+
+// Small non-answer-revealing cues after two unsuccessful scored attempts.
+function scaffoldKind(){
+ if(state.adult)return '';
+ const session=currentSession(),c=session?.current?.quick;
+ if(!c||session.attempts<2)return '';
+ if(c.s==='ruler-difference')return 'ruler';
+ if(c.s==='calendar-travel'&&Math.abs(c.delta)>=2)return 'calendar';
+ if(c.s==='round-ten')return 'round';
+ return '';
+}
+function scaffoldText(kind){
+ if(kind==='ruler')return L('Read both marks.','দুটি দাগ পড়ো।');
+ if(kind==='calendar')return L('Count from the first step.','প্রথম ধাপ থেকে গোনো।');
+ if(kind==='round')return L('Find the middle tick.','মাঝের দাগটি দেখো।');
+ return '';
+}
+function decorateCalendarDate(b,c,day){
+ const firstStep=scaffoldKind()==='calendar'&&day===c.start+Math.sign(c.delta);
+ b.classList.toggle('kids-calendar-start',day===c.start);b.classList.toggle('kids-calendar-first-step',firstStep);
+ if(firstStep)b.dataset.hintDirection=c.delta>0?'after':'before';else delete b.dataset.hintDirection;
+ b.setAttribute('aria-pressed',String(state.calendarPick===day));
+ const weekday=txt(calendarFullDays[(c.first+day-1)%7]),month=txt(gregorianMonths[c.month]),date=L(weekday+', '+month+' '+num(day)+', '+num(c.year),weekday+', '+num(day)+' '+month+' '+num(c.year));
+ b.setAttribute('aria-label',date+(day===c.start?L(', marked date',', চিহ্নিত দিন'):'')+(firstStep?L(', first counting step',', প্রথম গণনার ধাপ'):''));
+}
+function applyScaffold(){
+ const kind=scaffoldKind();
+ for(const k of ['ruler','calendar','round'])quick.classList.toggle('kids-scaffold-'+k,k===kind);
+ if(kind==='calendar'){const c=currentSession().current.quick;for(const b of quick.querySelectorAll('[data-calendar-date]'))decorateCalendarDate(b,c,Number(b.dataset.calendarDate));}
+ return kind;
+}
+function retryStatus(kind){
+ const hint=scaffoldText(kind);return L('Try again','আবার চেষ্টা করো')+(hint?' · '+hint:'');
+}
+function renderCalendar(c){
+ quick.replaceChildren();quick.append(n('p',txt(c.q),'kids-question'));
+ const title=n('h3',txt(gregorianMonths[c.month])+' '+num(c.year),'kids-calendar-title'),grid=n('div',null,'kids-calendar-grid');
+ grid.setAttribute('role','group');grid.setAttribute('aria-label',title.textContent);
+ for(const d of calendarDays)grid.append(n('span',txt(d),'kids-calendar-day'));
+ for(let i=0;i<c.first;i++)grid.append(n('span',null,'kids-calendar-empty'));
+ const buttons=[];
+ const refresh=()=>buttons.forEach((b,i)=>decorateCalendarDate(b,c,i+1));
+ for(let day=1;day<=c.days;day++){const b=n('button',num(day),'kids-calendar-date');b.type='button';b.dataset.calendarDate=day;tapOrKey(b,()=>{if(locked)return;state.calendarPick=day;state.feedback=null;refresh();challengeFeedback(c);});grid.append(b);buttons.push(b);}
+ quick.append(title,grid);interactiveControls(c,()=>state.calendarPick===null?null:state.calendarPick===c.answer,renderCalendar,refresh);refresh();
+}
+function renderRoundTen(c){
+ quick.replaceChildren();quick.append(n('p',txt(c.q),'kids-question'),n('p',L('Exactly halfway? Round up.','ঠিক মাঝখানে হলে বড় দশক নাও।'),'kids-match-help'));
+ const board=n('div',null,'kids-round-board'),rail=n('div',null,'kids-round-rail'),scale=n('div',null,'kids-round-scale');
+ scale.setAttribute('aria-hidden','true');for(let i=0;i<=10;i++){const tick=n('span',null,'kids-round-tick');tick.style.left=(i*10)+'%';if(i===0||i===5||i===10)tick.classList.add('kids-round-major');if(i===5)tick.dataset.roundMidpoint='true';scale.append(tick);}
+ const number=n('button',num(c.number),'kids-round-marker');number.type='button';number.dataset.roundMarker='true';number.style.left=(10+c.offset*8)+'%';number.setAttribute('aria-label',L('Drag number ','সংখ্যাটি টেনে আনো ')+num(c.number));number.tabIndex=-1;
+ const ends=n('div',null,'kids-round-ends'),endButtons=[];
+ const refresh=()=>endButtons.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.roundEnd)===state.roundPick)));
+ const choose=val=>{if(locked)return;state.roundPick=val;state.feedback=null;refresh();challengeFeedback(c);};
+ for(const val of [c.low,c.high]){const b=n('button',num(val),'kids-round-end');b.type='button';b.dataset.roundEnd=val;b.setAttribute('aria-label',L('Round to ','দশক নাও ')+num(val));tapOrKey(b,()=>choose(val));ends.append(b);endButtons.push(b);}
+ let press=null,dragged=false;
+ number.addEventListener('pointerdown',e=>{if(locked||!e.isPrimary||e.button!==0)return;press={id:e.pointerId,x:e.clientX,y:e.clientY};dragged=false;number.setPointerCapture(e.pointerId);});
+ number.addEventListener('pointermove',e=>{if(press?.id!==e.pointerId)return;if(Math.hypot(e.clientX-press.x,e.clientY-press.y)>8){dragged=true;number.classList.add('kids-round-dragging');number.style.transform='translate('+ (e.clientX-press.x)+'px,'+(e.clientY-press.y)+'px) translateX(-50%)';}});
+ number.addEventListener('pointerup',e=>{if(press?.id!==e.pointerId)return;number.classList.remove('kids-round-dragging');number.style.transform='';if(dragged){const hit=document.elementFromPoint(e.clientX,e.clientY)?.closest('[data-round-end]');if(hit&&ends.contains(hit))choose(Number(hit.dataset.roundEnd));else{const box=rail.getBoundingClientRect(),x=(e.clientX-box.left)/box.width;if(e.clientY>=box.top&&e.clientY<=box.bottom){if(x>=0&&x<=.16)choose(c.low);else if(x>=.84&&x<=1)choose(c.high);}}}press=null;});
+ number.addEventListener('pointercancel',()=>{press=null;number.classList.remove('kids-round-dragging');number.style.transform='';});
+ rail.setAttribute('role','group');rail.setAttribute('aria-label',L('Number line from ','সংখ্যারেখা ')+num(c.low)+L(' to ',' থেকে ')+num(c.high)+L(', marker at ',', চিহ্ন ')+num(c.number));rail.append(scale,number);board.append(rail,ends);quick.append(board);interactiveControls(c,()=>state.roundPick===null?null:state.roundPick===c.answer,renderRoundTen,refresh);refresh();
+}
+
+function renderSeriesSwitch(c){
+ quick.replaceChildren();quick.append(n('p',txt(c.q),'kids-question'));
+ if(!state.circuitSwitches)state.circuitSwitches=[...c.switches];
+ const diagram=el('svg',{viewBox:'0 0 300 160',class:'kids-circuit-diagram',role:'img'}),controls=n('div',null,'kids-circuit-controls'),status=n('p',null,'kids-circuit-status');
+ status.setAttribute('role','status');
+ const buttons=[];
+ function refresh(){
+  const sw=state.circuitSwitches,glows=sw.every(Boolean);diagram.replaceChildren();diagram.setAttribute('aria-label',L('Virtual series loop. Switch A ','কাল্পনিক শ্রেণি বর্তনী। সুইচ A ')+(sw[0]?L('closed','বন্ধ'):L('open','খোলা'))+L(', switch B ',', সুইচ B ')+(sw[1]?L('closed','বন্ধ'):L('open','খোলা'))+L(', lamp ',', বাতি ')+(glows?L('glowing','জ্বলছে'):L('off','নিভে আছে')));
+  // Diagram of an isolated fictional circuit: no physical wiring instructions.
+  diagram.append(path('M30 130 V35 H65 M105 35 H170 M210 35 H270 V63 M270 97 V130 H151 M139 130 H30','none'),line(139,114,139,146),line(151,121,151,139));
+  [65,170].forEach((x,i)=>{diagram.append(circle(x,35,4,paint.ink),circle(x+40,35,4,paint.ink),line(x,35,x+40,sw[i]?35:12,sw[i]?'#347e69':'#b35c24'),label(x+20,61,i===0?'A':'B',13));});
+  diagram.append(circle(270,80,17,glows?paint.yellow:paint.paper),path('M259 69 L281 91 M281 69 L259 91','none'));
+  if(glows){for(const [x1,y1,x2,y2] of [[270,57,270,50],[289,63,295,58],[289,97,295,102],[250,63,244,58],[250,97,244,102]])diagram.append(line(x1,y1,x2,y2,'#ecb348'));}
+  buttons.forEach((b,i)=>{const name=i===0?'A':'B';b.textContent=name+' · '+(sw[i]?L('Closed','বন্ধ'):L('Open','খোলা'));b.setAttribute('aria-pressed',String(sw[i]));b.setAttribute('aria-label',L('Switch ','সুইচ ')+name+', '+(sw[i]?L('closed','বন্ধ'):L('open','খোলা')));});
+  status.textContent=glows?L('Lamp on','বাতি জ্বলছে'):L('Lamp off','বাতি নিভে আছে');status.dataset.glow=String(glows);
+ }
+ for(let i=0;i<2;i++){const b=n('button',null,'kids-circuit-switch');b.type='button';b.dataset.circuitSwitch=i;tapOrKey(b,()=>{if(locked)return;state.circuitSwitches[i]=!state.circuitSwitches[i];state.feedback=null;refresh();challengeFeedback(c);});controls.append(b);buttons.push(b);}
+ quick.append(diagram,controls,status);
+ interactiveControls(c,()=>c.mode==='glow'?state.circuitSwitches.every(Boolean):state.circuitSwitches.filter(v=>!v).length===1,renderSeriesSwitch,refresh);refresh();
+}
 function renderChallenge(){
  const c=state.adult?challenges.find(x=>x.g===state.grade&&x.s===state.subject):currentSession()?.current?.quick;if(!c)return;
  if(c.format==='histogram'){renderHistogram(c);return;}
@@ -448,11 +579,14 @@ function renderChallenge(){
  if(c.format==='sliding'){renderSliding(c);return;}
  if(c.format==='animal-sort'){renderAnimalSort(c);return;}
  if(c.format==='order'){renderOrdering(c);return;}
+ if(c.format==='calendar'){renderCalendar(c);return;}
+ if(c.format==='round-ten'){renderRoundTen(c);return;}
+ if(c.format==='series-switch'){renderSeriesSwitch(c);return;}
 
  quick.replaceChildren();const title=n('h2',L('Quick play','ছোট খেলা'),'kids-quick-heading');quick.append(title,n('p',txt(c.q),'kids-question'));
  if(c.scene){const s=n('div',null,'kids-scene');const descriptions={'pattern:circle,square,circle,?':['Circle, square, circle, blank','বৃত্ত, বর্গ, বৃত্ত, খালি ঘর'],'mirror:left':['Shape on the left of a vertical mirror line','আয়নার রেখার বাম দিকে আকার'],'rain':['Rain cloud','বৃষ্টির মেঘ'],'plants:2,4':['Plant A has two leaves, plant B has four leaves','ক গাছে দুটি পাতা, খ গাছে চারটি পাতা'],'pictograph:4':['Four squares','চারটি বর্গ'],'bars:3,5':['Bar A: 3, bar B: 5','ক স্তম্ভ: ৩, খ স্তম্ভ: ৫'],'vapour':['Water vapour rising','জলীয় বাষ্প উপরে উঠছে']};s.setAttribute('role','img');s.setAttribute('aria-label',c.sceneLabel?txt(c.sceneLabel):c.scene.startsWith('plant-sequence:')?c.scene.split(':')[1].split(',').map(v=>txt(plantLabels[v]||['blank','খালি'])).join(', '):c.scene.startsWith('pictograph:')?L(c.scene.split(':')[1]+' squares','বর্গ '+num(Number(c.scene.split(':')[1]))+'টি'):txt(descriptions[c.scene]||c.q));s.append(art(c.scene));if(c.scene.startsWith('plant-sequence:')||c.scene.startsWith('food-chain:'))s.classList.add('kids-wide-scene');quick.append(s);}
  const counting=c.g===1&&c.s==='mathematics',fractions=c.g===4&&c.s==='mathematics',coords=c.g===3&&c.s==='creative';
- const grid=n('div',null,'kids-choice-grid');grid.setAttribute('role','group');grid.setAttribute('aria-label',txt(c.q));
+ const grid=n('div',null,'kids-choice-grid');if(c.s==='equivalent-fraction')grid.classList.add('kids-equivalent-grid');grid.setAttribute('role','group');grid.setAttribute('aria-label',txt(c.q));
  if(counting||fractions||coords){
   grid.classList.add('kids-touch-grid');const count=coords?9:fractions?12:10;
   if(coords)grid.classList.add('kids-coordinates');if(fractions)grid.classList.add('kids-fraction-grid');
@@ -463,7 +597,7 @@ function renderChallenge(){
    b.setAttribute('aria-label',aria);b.append(coords?n('span',aria):art(counting?'circle':'square'));b.addEventListener('click',()=>{if(coords){state.chosen=i;}else if(state.grid.has(i)){state.grid.delete(i);}else state.grid.add(i);state.feedback=null;b.setAttribute('aria-pressed',String(coords?state.chosen===i:state.grid.has(i)));if(coords)for(const other of grid.children)other.setAttribute('aria-pressed',String(other===b));challengeFeedback(c);});grid.append(b);
   }
  }else{
-  const visualOnly=(c.g<=2&&!(c.g===2&&c.s==='world'))||(c.g===3&&c.s==='world');
+  const visualOnly=c.s==='equivalent-fraction'||(c.g<=2&&!(c.g===2&&c.s==='world'))||(c.g===3&&c.s==='world');
   c.opts.forEach((option,i)=>{const b=n('button',null,'kids-option');b.type='button';b.dataset.option=i;b.setAttribute('aria-label',txt(option));b.setAttribute('aria-pressed',String(state.chosen===i));b.append(art(option[2]),n('span',txt(option),visualOnly?'kids-visually-hidden':''));b.addEventListener('click',()=>{state.chosen=i;state.feedback=null;for(const other of grid.children)other.setAttribute('aria-pressed',String(other===b));challengeFeedback(c);});grid.append(b);});
  }
  const ctr=n('div',null,'kids-quick-controls'),submit=n('button',L('Submit','জমা দাও'),'kids-submit');submit.type='button';submit.addEventListener('click',()=>{if(!state.adult&&locked)return;
@@ -544,6 +678,10 @@ const plantLabels={seed:['Seed','বীজ'],root:['Root emerging','শিকড
 
 // Independent vocabulary pools; each round selects only three distinct words.
 const vocabularyPools={
+ 'weather-match':{g:2,items:[['sunshine','Sunshine','রোদ'],['weather-cloud','Cloud','মেঘ'],['weather-rain','Rain','বৃষ্টি'],['lightning','Lightning','বিদ্যুৎ চমক'],['rainbow','Rainbow','রামধনু'],['wind','Wind','হাওয়া']]},
+
+ 'transport-match':{g:1,items:[['bus','Bus','বাস'],['train','Train','ট্রেন'],['bicycle','Bicycle','সাইকেল'],['sailboat','Sailboat','পালতোলা নৌকা'],['ship','Ship','জাহাজ'],['aeroplane','Aeroplane','বিমান'],['helicopter','Helicopter','হেলিকপ্টার']]},
+
  'household-match':{g:1,items:[['chair','Chair','চেয়ার'],['table','Table','টেবিল'],['bed','Bed','খাট'],['fan','Fan','পাখা'],['cup','Cup','কাপ'],['clock','Clock','ঘড়ি']]},
  'staple-food-match':{g:2,items:[['rice','Cooked rice','ভাত'],['roti','Roti','রুটি'],['bread','Sliced bread','পাউরুটি'],['milk','Milk','দুধ'],['egg','Egg','ডিম'],['dal','Dal','ডাল']]},
 
@@ -593,6 +731,10 @@ const timelineEvents=[
  {id:'dinner',name:['Dinner','রাতের খাবার'],art:'timeline-meal',hour:19},
  {id:'sleep',name:['Sleep','ঘুম'],art:'vocab-sleep',hour:21}
 ];
+
+const gregorianMonths=[['January','জানুয়ারি'],['February','ফেব্রুয়ারি'],['March','মার্চ'],['April','এপ্রিল'],['May','মে'],['June','জুন'],['July','জুলাই'],['August','আগস্ট'],['September','সেপ্টেম্বর'],['October','অক্টোবর'],['November','নভেম্বর'],['December','ডিসেম্বর']];
+const calendarDays=[['Sun','রবি'],['Mon','সোম'],['Tue','মঙ্গল'],['Wed','বুধ'],['Thu','বৃহঃ'],['Fri','শুক্র'],['Sat','শনি']];
+const calendarFullDays=[['Sunday','রবিবার'],['Monday','সোমবার'],['Tuesday','মঙ্গলবার'],['Wednesday','বুধবার'],['Thursday','বৃহস্পতিবার'],['Friday','শুক্রবার'],['Saturday','শনিবার']];
 function slidingNeighbours(index){return Array.from({length:6},(_,i)=>i).filter(i=>Math.abs(i%3-index%3)+Math.abs(Math.floor(i/3)-Math.floor(index/3))===1);}
 function generatedVisual(id){
  if(id==='more-dots'){const counts=shuffle(Array.from({length:8},(_,i)=>i+1)).slice(0,3);const most=rand(0,1)===1,target=most?Math.max(...counts):Math.min(...counts);return {g:1,s:id,q:most?['Most dots?','সবচেয়ে বেশি?']:['Fewest dots?','সবচেয়ে কম?'],opts:counts.map(v=>[v+' dots',new Intl.NumberFormat('bn-IN').format(v)+'টি বিন্দু','dots:'+v]),a:counts.indexOf(target),why:['Count and compare.','গুনে তুলনা করো।']};}
@@ -677,6 +819,12 @@ function generatedVisual(id){
   const item=spellingWords[rand(0,spellingWords.length-1)],orders=item.parts.map(shuffledOrder);
   return {g:2,s:id,format:'order',kind:'spelling',q:['Build the picture word','ছবির নামটি সাজাও'],item,orders,why:['The picture word is '+item.word[0]+'.','ছবির নাম '+item.word[1]+'।']};
  }
+
+ if(id==='equivalent-fraction'){
+  const seeds=[];for(let b=2;b<=5;b++)for(let a=1;a<b;a++)if(!Array.from({length:a-1},(_,i)=>i+2).some(d=>a%d===0&&b%d===0))for(let k=2;k<=3;k++)if(b*k<=12)seeds.push([a,b,k]);
+  const [a,b,k]=seeds[rand(0,seeds.length-1)],den=b*k,target=a*k,choices=shuffle([target-1,target,target+1]),bn=v=>new Intl.NumberFormat('bn-IN',{useGrouping:false}).format(v),des=(n,d)=>[n+' of '+d+' equal parts shaded',bn(d)+'টি সমান ভাগের '+bn(n)+'টি রঙিন'];
+  return {g:4,s:id,q:['Match the shaded amount','সমান রঙিন অংশ মেলাও'],scene:'equivalent-strip:'+a+','+b,sceneLabel:des(a,b),opts:choices.map(n=>[...des(n,den),'equivalent-strip:'+n+','+den]),a:choices.indexOf(target),why:[a+'/'+b+' = '+target+'/'+den,bn(a)+'/'+bn(b)+' = '+bn(target)+'/'+bn(den)]};
+ }
  if(id==='fraction-order'){
   const candidates=[];for(let d=3;d<=8;d++)for(let a=1;a<d;a++)candidates.push([a,d]);
   const values=[];for(const f of shuffle(candidates)){if(!values.some(v=>v[0]*f[1]===f[0]*v[1]))values.push(f);if(values.length===3)break;}
@@ -730,10 +878,34 @@ function generatedVisual(id){
   const area=rows.reduce((a,b)=>a+b,0),choices=shuffle([area,area-1,area+1]),bn=v=>new Intl.NumberFormat('bn-IN',{useGrouping:false}).format(v);
   return {g:4,s:id,q:['Area in unit squares?','ক্ষেত্রফল (একক বর্গ)?'],scene:'unit-area:'+rows.join(','),sceneLabel:['Three rows of unit squares: '+rows.join(', '),'একক বর্গের তিনটি সারি: '+rows.map(bn).join(', ')],opts:choices.map(v=>[String(v),bn(v),'number:'+v]),a:choices.indexOf(area),why:[rows.join(' + ')+' = '+area+' unit squares.',rows.map(bn).join(' + ')+' = '+bn(area)+' একক বর্গ।']};
  }
+
+ if(id==='calendar-travel'){
+  const year=rand(2025,2029),month=rand(0,11),days=new Date(Date.UTC(year,month+1,0)).getUTCDate(),first=new Date(Date.UTC(year,month,1)).getUTCDay(),delta=rand(2,6)*(rand(0,1)?1:-1);
+  const start=rand(1+Math.max(0,-delta),days-Math.max(0,delta)),answer=start+delta,after=delta>0,steps=Math.abs(delta),bn=v=>new Intl.NumberFormat('bn-IN',{useGrouping:false}).format(v);
+  return {g:3,s:id,format:'calendar',q:[steps+' days '+(after?'after':'before')+' the marked date?', 'চিহ্নিত দিনের '+bn(steps)+' দিন '+(after?'পরে':'আগে')+'?'],year,month,days,first,start,delta,answer,why:[start+(after?' + ':' − ')+steps+' = '+answer+'.',bn(start)+(after?' + ':' − ')+bn(steps)+' = '+bn(answer)+'।']};
+ }
+ if(id==='round-ten'){
+  const low=10*rand(1,29),offset=rand(1,9),number=low+offset,high=low+10,answer=offset<5?low:high,bn=v=>new Intl.NumberFormat('bn-IN',{useGrouping:false}).format(v),why=offset===5?['Halfway between two tens; round up to '+high+'.','দুটি দশকের ঠিক মাঝে; বড় দশক '+bn(high)+' নাও।']:[number+' is closer to '+answer+'.',bn(number)+' সংখ্যাটি '+bn(answer)+'-এর কাছে।'];
+  return {g:4,s:id,format:'round-ten',q:['Round to the nearest ten','নিকটতম দশক নাও'],low,high,offset,number,answer,why};
+ }
+
+ if(id==='water-cycle'){
+  const pond=rand(0,1)===0,body=pond?['Pond','পুকুর']:['Lake','হ্রদ'],items=[
+   {id:'water',name:body,art:pond?'pond':'vocab-lake'},
+   {id:'evaporate',name:['Evaporation','বাষ্পীভবন'],art:'cycle-evaporate'},
+   {id:'cloud',name:['Cloud forms','মেঘ তৈরি হয়'],art:'cycle-cloud'},
+   {id:'rain',name:['Rain returns','বৃষ্টি ফিরে আসে'],art:'cycle-rain'}
+  ],order=shuffledOrder(items.map(v=>v.id));
+  return {g:3,s:id,format:'order',kind:'water-cycle',q:['Order: '+(pond?'pond':'lake')+' → back to '+(pond?'pond':'lake'),'সাজাও: '+body[1]+' → আবার '+body[1]],items,order,why:[body[0]+' water evaporates; vapour cools and forms cloud droplets. Rain can return water to the '+body[0].toLowerCase()+'.',(pond?'পুকুরের':'হ্রদের')+' জল বাষ্প হয়; বাষ্প ঠান্ডা হয়ে মেঘের জলকণা তৈরি করে। বৃষ্টি আবার সেখানে জল ফেরাতে পারে।']};
+ }
+ if(id==='series-switch'){
+  const mode=rand(0,1)===0?'glow':'one-open',choices=mode==='glow'?[[false,false],[true,false],[false,true]]:[[true,true],[false,false]],switches=choices[rand(0,choices.length-1)];
+  return {g:4,s:id,format:'series-switch',mode,switches,q:mode==='glow'?['Make the lamp glow','বাতিটি জ্বালাও']:['Open exactly one switch','ঠিক একটি সুইচ খোলো'],why:['The lamp glows only when both switches in the model are closed.','এই মডেলে দুটি সুইচই বন্ধ থাকলে বাতি জ্বলে।']};
+ }
  throw Error('Unknown visual challenge');
 }
-function extraVisualEntries(grade){return ({1:['more-dots','same-count','outline-match','sense-match','fruit-match','animal-match','action-match','odd-picture','clothes-match','same-length','household-match'],2:['plant-sequence','animal-home','tally-count','quarter-turn','flower-match','object-match','spelling-order','read-shape-sentence','body-match','ruler-difference','staple-food-match'],3:['water-scale','food-chain','temperature','vegetable-match','bird-match','fraction-order','compass-place','magnetic-sort','landform-match'],4:['histogram','fence-length','angle-kind','data-table','slide-puzzle','backbone-sort','route-order','scale-distance','timeline-order','irregular-area']}[grade]||[]).map(id=>({type:'visual',id}));}
-const skillNames={'household-match':['Household words','ঘরের জিনিসের নাম'],'staple-food-match':['Food words','খাবারের নাম'],'same-length':['Compare lengths','দৈর্ঘ্য তুলনা'],'ruler-difference':['Read a ruler','স্কেল দিয়ে মাপা'],'landform-match':['Landform words','ভূমিরূপের নাম'],'irregular-area':['Unit-square area','একক বর্গে ক্ষেত্রফল'],'clothes-match':['Clothes words','পোশাকের নাম'],'body-match':['Body words','শরীরের অঙ্গের নাম'],'magnetic-sort':['Magnetic materials','চুম্বকে আকৃষ্ট বস্তু'],'timeline-order':['Daily timeline','দিনের সময়ক্রম'],'odd-picture':['Picture groups','ছবির দল'],'read-shape-sentence':['Read a phrase','বাক্যাংশ পড়া'],'compass-place':['Compass directions','দিক নির্ণয়'],'scale-distance':['Map distance','মানচিত্রের দূরত্ব'],'action-match':['Action words','ক্রিয়ার নাম'],'spelling-order':['Picture word','ছবির নাম'],'fraction-order':['Order fractions','ভগ্নাংশ সাজানো'],'route-order':['Route directions','পথের দিক'],'animal-match':['Animal words','প্রাণীর নাম'],'object-match':['Object words','জিনিসের নাম'],'bird-match':['Bird words','পাখির নাম'],'backbone-sort':['Group animals','প্রাণীর শ্রেণিবিন্যাস'],'fruit-match':['Fruit words','ফলের নাম'],'flower-match':['Flower words','ফুলের নাম'],'vegetable-match':['Vegetable words','সবজির নাম'],'slide-puzzle':['Sliding puzzle','ঘর সরানোর ধাঁধা'],'sense-match':['Senses','ইন্দ্রিয়'],'quarter-turn':['Quarter turns','এক-চতুর্থাংশ ঘূর্ণন'],'temperature':['Temperature','তাপমাত্রা'],'data-table':['Read a table','সারণি পড়া'],'outline-match':['Matching outlines','আকার মেলানো'],'tally-count':['Tally marks','ট্যালি চিহ্ন'],'food-chain':['Food chain','খাদ্যশৃঙ্খল'],'angle-kind':['Angles','কোণ'],'same-count':['Same quantity','সমান সংখ্যা'],'animal-home':['Animal homes','প্রাণীর আশ্রয়'],'water-scale':['Measure water','জল মাপা'],'fence-length':['Perimeter','পরিসীমা'],'more-dots':['Compare quantities','সংখ্যা তুলনা'],'plant-sequence':['Plant growth','গাছের বৃদ্ধি'],histogram:['Histogram','হিস্টোগ্রাম'],count:['Counting','গোনা'],sort:['Shapes','আকার'],pattern:['Patterns','নকশা'],story:['Stories','গল্প'],place:['Place value','স্থানীয় মান'],memory:['Word pairs','শব্দজোড়া'],market:['Money','টাকা'],clock:['Clock','ঘড়ি'],array:['Rows','সারি'],fraction:['Fractions','ভগ্নাংশ'],symmetry:['Mirror','প্রতিবিম্ব'],map:['Routes','পথ'],letters:['Letters','বর্ণ'],length:['Length','দৈর্ঘ্য'],sentence:['Sentences','বাক্য'],waste:['Materials','উপকরণ'],balance:['Balance','ভারসাম্য'],shadow:['Shadows','ছায়া'],chart:['Bar chart','স্তম্ভচিত্র'],tiling:['Tiling','টালি'],numberbond:['Number bonds','সংখ্যার অংশ'],wordbuild:['Word building','শব্দ গঠন'],share:['Sharing','ভাগ'],pictureplan:['Position','অবস্থান'],absorb:['Absorption','শোষণ'],scalegraph:['Pictograph','চিত্রলিপি'],decimalgrid:['Decimals','দশমিক'],budget:['Budget','বাজেট'],'quick-language':['Reading','পাঠ'],'quick-mathematics':['Number practice','সংখ্যা অনুশীলন'],'quick-world':['Our world','আমাদের জগৎ'],'quick-creative':['Create','সৃষ্টি']};
+function extraVisualEntries(grade){return ({1:['more-dots','same-count','outline-match','sense-match','fruit-match','animal-match','action-match','odd-picture','clothes-match','same-length','household-match','transport-match'],2:['plant-sequence','animal-home','tally-count','quarter-turn','flower-match','object-match','spelling-order','read-shape-sentence','body-match','ruler-difference','staple-food-match','weather-match'],3:['water-scale','food-chain','temperature','vegetable-match','bird-match','fraction-order','compass-place','magnetic-sort','landform-match','calendar-travel','water-cycle'],4:['histogram','fence-length','angle-kind','data-table','slide-puzzle','backbone-sort','route-order','scale-distance','timeline-order','irregular-area','round-ten','series-switch','equivalent-fraction']}[grade]||[]).map(id=>({type:'visual',id}));}
+const skillNames={'equivalent-fraction':['Equivalent fractions','সমতুল ভগ্নাংশ'],'weather-match':['Weather words','আবহাওয়ার শব্দ'],'transport-match':['Transport words','যানবাহনের নাম'],'water-cycle':['Water cycle','জলচক্র'],'series-switch':['Closed electric loop','বদ্ধ বৈদ্যুতিক বর্তনী'],'calendar-travel':['Calendar dates','ক্যালেন্ডারের তারিখ'],'round-ten':['Nearest ten','নিকটতম দশক'],'household-match':['Household words','ঘরের জিনিসের নাম'],'staple-food-match':['Food words','খাবারের নাম'],'same-length':['Compare lengths','দৈর্ঘ্য তুলনা'],'ruler-difference':['Read a ruler','স্কেল দিয়ে মাপা'],'landform-match':['Landform words','ভূমিরূপের নাম'],'irregular-area':['Unit-square area','একক বর্গে ক্ষেত্রফল'],'clothes-match':['Clothes words','পোশাকের নাম'],'body-match':['Body words','শরীরের অঙ্গের নাম'],'magnetic-sort':['Magnetic materials','চুম্বকে আকৃষ্ট বস্তু'],'timeline-order':['Daily timeline','দিনের সময়ক্রম'],'odd-picture':['Picture groups','ছবির দল'],'read-shape-sentence':['Read a phrase','বাক্যাংশ পড়া'],'compass-place':['Compass directions','দিক নির্ণয়'],'scale-distance':['Map distance','মানচিত্রের দূরত্ব'],'action-match':['Action words','ক্রিয়ার নাম'],'spelling-order':['Picture word','ছবির নাম'],'fraction-order':['Order fractions','ভগ্নাংশ সাজানো'],'route-order':['Route directions','পথের দিক'],'animal-match':['Animal words','প্রাণীর নাম'],'object-match':['Object words','জিনিসের নাম'],'bird-match':['Bird words','পাখির নাম'],'backbone-sort':['Group animals','প্রাণীর শ্রেণিবিন্যাস'],'fruit-match':['Fruit words','ফলের নাম'],'flower-match':['Flower words','ফুলের নাম'],'vegetable-match':['Vegetable words','সবজির নাম'],'slide-puzzle':['Sliding puzzle','ঘর সরানোর ধাঁধা'],'sense-match':['Senses','ইন্দ্রিয়'],'quarter-turn':['Quarter turns','এক-চতুর্থাংশ ঘূর্ণন'],'temperature':['Temperature','তাপমাত্রা'],'data-table':['Read a table','সারণি পড়া'],'outline-match':['Matching outlines','আকার মেলানো'],'tally-count':['Tally marks','ট্যালি চিহ্ন'],'food-chain':['Food chain','খাদ্যশৃঙ্খল'],'angle-kind':['Angles','কোণ'],'same-count':['Same quantity','সমান সংখ্যা'],'animal-home':['Animal homes','প্রাণীর আশ্রয়'],'water-scale':['Measure water','জল মাপা'],'fence-length':['Perimeter','পরিসীমা'],'more-dots':['Compare quantities','সংখ্যা তুলনা'],'plant-sequence':['Plant growth','গাছের বৃদ্ধি'],histogram:['Histogram','হিস্টোগ্রাম'],count:['Counting','গোনা'],sort:['Shapes','আকার'],pattern:['Patterns','নকশা'],story:['Stories','গল্প'],place:['Place value','স্থানীয় মান'],memory:['Word pairs','শব্দজোড়া'],market:['Money','টাকা'],clock:['Clock','ঘড়ি'],array:['Rows','সারি'],fraction:['Fractions','ভগ্নাংশ'],symmetry:['Mirror','প্রতিবিম্ব'],map:['Routes','পথ'],letters:['Letters','বর্ণ'],length:['Length','দৈর্ঘ্য'],sentence:['Sentences','বাক্য'],waste:['Materials','উপকরণ'],balance:['Balance','ভারসাম্য'],shadow:['Shadows','ছায়া'],chart:['Bar chart','স্তম্ভচিত্র'],tiling:['Tiling','টালি'],numberbond:['Number bonds','সংখ্যার অংশ'],wordbuild:['Word building','শব্দ গঠন'],share:['Sharing','ভাগ'],pictureplan:['Position','অবস্থান'],absorb:['Absorption','শোষণ'],scalegraph:['Pictograph','চিত্রলিপি'],decimalgrid:['Decimals','দশমিক'],budget:['Budget','বাজেট'],'quick-language':['Reading','পাঠ'],'quick-mathematics':['Number practice','সংখ্যা অনুশীলন'],'quick-world':['Our world','আমাদের জগৎ'],'quick-creative':['Create','সৃষ্টি']};
 function localizedQuick(c){
  c=JSON.parse(JSON.stringify(c));
  if(c.g===1&&c.s==='mathematics'){c.target=rand(3,8);c.q=['Make '+c.target,'বানাও '+new Intl.NumberFormat('bn-IN',{useGrouping:false}).format(c.target)];c.why=['That is '+c.target+'.','এটাই ঠিক সংখ্যা।'];}
@@ -748,7 +920,29 @@ function nextDescriptor(entry,s){
  if(entry.type==='game'){const g=games.find(g=>g.id===entry.id);let round=stretchRound(localRound(g),entry.variant);const last=s.lastRounds[entry.id];for(let i=0;i<5&&JSON.stringify(round)===last;i++)round=stretchRound(localRound(g),entry.variant);s.lastRounds[entry.id]=JSON.stringify(round);return {type:'game',id:g.id,skill:g.kind,round};}
  const q=challenges.find(c=>c.g===state.grade&&c.s===entry.id);return {type:'quick',id:entry.id,skill:'quick-'+entry.id,quick:localizedQuick(q)};
 }
-function beginNext(){
+
+// Only actual keyboard/assistive activation of Submit or Retry later requests
+// a focus handoff. Pointer input and subsequent navigation cancel it.
+root.addEventListener('click',e=>{
+ const button=e.target instanceof Element?e.target.closest('button'):null;
+ const submit=button&&(button===retryLater||quick.contains(button)&&button.classList.contains('kids-submit')||play.contains(button)&&['check','pair-check'].includes(button.dataset.control));
+ if(!submit||state.adult||!state.grade)return;
+ keyboardActivation=e.detail===0?button:null;
+ setTimeout(()=>{if(keyboardActivation===button)keyboardActivation=null;},0);
+},true);
+document.addEventListener('pointerdown',()=>{pendingKeyboardFocus=null;},true);
+document.addEventListener('keydown',()=>{pendingKeyboardFocus=null;},true);
+document.addEventListener('focusin',e=>{
+ if(pendingKeyboardFocus&&e.target!==pendingKeyboardFocus.trigger&&e.target!==document.body&&e.target!==document.documentElement)pendingKeyboardFocus=null;
+},true);
+function handoffAfterAdvance(d){
+ let target=d.type==='quick'?quick.querySelector('.kids-question'):openedKey===d.key?play.querySelector('.play-instruction'):null;
+ if(!target||!target.getClientRects().length)target=sessionSkill;
+ if(target!==sessionSkill){target.setAttribute('role','heading');target.setAttribute('aria-level','3');}
+ target.tabIndex=-1;target.focus({preventScroll:true});
+}
+function beginNext(handoff=false){
+
  const s=currentSession();if(!s)return;
  let d=null;
  const due=s.deferred.findIndex(x=>x.readyAt<=s.sequence&&x.challenge.skill!==s.last);
@@ -757,7 +951,7 @@ function beginNext(){
   let idx=s.deck.findIndex(x=>entrySkill(x)!==s.last);if(idx<0)idx=0;
   d=nextDescriptor(s.deck.splice(idx,1)[0],s);
  }
- s.sequence++;s.current={...d,key:'g'+state.grade+'-'+s.sequence};s.attempts=0;s.last=d.skill;locked=false;quick.inert=false;play.inert=false;resetQuick();sessionStatus.textContent='';openedKey=null;persist();renderPractice();
+ s.sequence++;s.current={...d,key:'g'+state.grade+'-'+s.sequence};s.attempts=0;s.last=d.skill;locked=false;quick.inert=false;play.inert=false;resetQuick();sessionStatus.setAttribute('aria-live','polite');sessionStatus.textContent='';openedKey=null;persist();renderPractice();if(handoff)handoffAfterAdvance(s.current);
 }
 function progressView(){
  const records=saved.stats[state.grade]||{};progressRows.replaceChildren();
@@ -765,23 +959,23 @@ function progressView(){
  for(const [skill,counts] of Object.entries(records)){const r=n('div',null,'kids-progress-row');r.append(n('strong',txt(skillNames[skill]||[skill,skill])));for(const [key,label] of [['correct',L('Correct challenges','সঠিক চ্যালেঞ্জ')],['incorrect',L('Incorrect attempts','ভুল চেষ্টা')],['deferred',L('Deferred','পরে')]]){const c=n('span',num(counts[key]||0));c.dataset.count=key;c.setAttribute('aria-label',label+': '+num(counts[key]||0));c.title=label;r.append(c);}progressRows.append(r);}
  if(!Object.keys(records).length)progressRows.append(n('p',L('Play to begin.','খেলে শুরু করো।')));
 }
-function stopTimer(){if(autoTimer)clearTimeout(autoTimer);autoTimer=null;locked=false;quick.inert=false;play.inert=false;sessionStatus.textContent='';openedKey=null;window.SmritiGameSession?.close();}
+function stopTimer(){for(const k of ['ruler','calendar','round'])quick.classList.remove('kids-scaffold-'+k);pendingKeyboardFocus=null;keyboardActivation=null;if(autoTimer)clearTimeout(autoTimer);autoTimer=null;locked=false;quick.inert=false;play.inert=false;sessionStatus.textContent='';openedKey=null;window.SmritiGameSession?.close();}
 function recordResult(correct){
  const s=currentSession();if(!s?.current||state.adult||locked)return;
  const record=(saved.stats[state.grade]??={})[s.current.skill]??=((saved.stats[state.grade])[s.current.skill]={correct:0,incorrect:0,deferred:0});
- if(correct){record.correct++;locked=true;quick.inert=true;play.inert=true;const grade=state.grade;const key=s.current.key;s.current=null;s.attempts=0;persist();sessionStatus.textContent=L('Great!','দারুণ!');retryLater.hidden=true;progressView();
-  autoTimer=setTimeout(()=>{autoTimer=null;if(!state.adult&&state.grade===grade){locked=false;beginNext();}},850);
- }else{record.incorrect++;s.attempts++;persist();retryLater.hidden=s.attempts<3;sessionStatus.textContent=L('Try again','আবার চেষ্টা করো');progressView();}
+ if(correct){record.correct++;pendingKeyboardFocus=keyboardActivation?{trigger:keyboardActivation,focusAtStart:document.activeElement,grade:state.grade,lang:root.dataset.educationLanguage}:null;locked=true;quick.inert=true;play.inert=true;const grade=state.grade;const key=s.current.key;s.current=null;s.attempts=0;persist();sessionStatus.setAttribute('aria-live','polite');sessionStatus.textContent=L('Great!','দারুণ!');retryLater.hidden=true;progressView();
+  autoTimer=setTimeout(()=>{autoTimer=null;const p=pendingKeyboardFocus;pendingKeyboardFocus=null;const focus=document.activeElement,handoff=Boolean(p&&p.grade===grade&&p.lang===root.dataset.educationLanguage&&(focus===document.body||focus===document.documentElement||focus===p.trigger||focus===p.focusAtStart));if(!state.adult&&state.grade===grade){locked=false;beginNext(handoff);}},850);
+ }else{record.incorrect++;s.attempts++;persist();retryLater.hidden=s.attempts<3;sessionStatus.setAttribute('aria-live',s.current.type==='game'?'off':'polite');sessionStatus.textContent=retryStatus(applyScaffold());progressView();}
 }
-retryLater.addEventListener('click',()=>{const s=currentSession();if(!s?.current||s.attempts<3||state.adult||locked)return;const record=saved.stats[state.grade][s.current.skill];record.deferred++;s.deferred.push({challenge:s.current,readyAt:s.sequence+3});s.current=null;s.attempts=0;persist();beginNext();});
+retryLater.addEventListener('click',()=>{const s=currentSession();if(!s?.current||s.attempts<3||state.adult||locked)return;const record=saved.stats[state.grade][s.current.skill];record.deferred++;s.deferred.push({challenge:s.current,readyAt:s.sequence+3});s.current=null;s.attempts=0;persist();beginNext(keyboardActivation===retryLater);});
 function renderPractice(){
  if(!state.grade){sessionBar.hidden=true;quick.hidden=true;play.hidden=true;window.SmritiGameSession?.close();return;}
  sessionBar.hidden=false;const s=currentSession();progressView();
  if(locked)return;
  if(!s.current){beginNext();return;}
  const d=s.current;retryLater.hidden=s.attempts<3;sessionSkill.textContent=txt(skillNames[d.skill]||[d.skill,d.skill]);sessionBar.dataset.challenge=d.key;sessionBar.dataset.skill=d.skill;
- if(d.type==='quick'){window.SmritiGameSession?.close();play.hidden=true;quick.hidden=false;state.subject=d.id;if(openedKey!==d.key){resetQuick();openedKey=d.key;}renderChallenge();}
- else{quick.hidden=true;play.hidden=false;if(openedKey!==d.key&&window.SmritiGameSession?.open(d.id,d.round,d.key))openedKey=d.key;}
+ if(d.type==='quick'){window.SmritiGameSession?.close();play.hidden=true;quick.hidden=false;state.subject=d.id;if(openedKey!==d.key){resetQuick();openedKey=d.key;}renderChallenge();const kind=applyScaffold();if(kind&&sessionStatus.textContent!==retryStatus(kind))sessionStatus.textContent=retryStatus(kind);}
+ else{quick.hidden=true;applyScaffold();play.hidden=false;if(openedKey!==d.key&&window.SmritiGameSession?.open(d.id,d.round,d.key))openedKey=d.key;}
 }
 window.addEventListener('smriti-game-result',e=>{if(!state.adult&&currentSession()?.current?.key===e.detail.key)recordResult(e.detail.correct);});
 window.addEventListener('smriti-games-ready',()=>{if(ready&&!state.adult&&currentSession()?.current?.type==='game')renderPractice();});

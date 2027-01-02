@@ -59,6 +59,7 @@
             "math-lagrange-constrained",
             "first-order-ode",
             "linear-first-order-ode-factor",
+            "math-second-order-linear-constant-coeff",
             "numerical-bisection-newton"
           ]
         },
@@ -74,6 +75,7 @@
             "conditional-probability-bayes",
             "random-variables-expectation",
             "statistics-covariance-correlation",
+            "stats-total-expectation-variance",
             "binomial-distribution",
             "statistics-poisson-model",
             "statistics-continuous-density-cdf",
@@ -90,6 +92,7 @@
             "stats-holm-multiplicity",
             "stats-stratified-estimate",
             "least-squares-regression",
+            "stats-regression-residual-variance-df",
             "stats-regression-prediction"
           ]
         }
@@ -227,6 +230,7 @@
             "zoology-oxygen-saturation-capacity",
             "zoology-countercurrent-gill-gradients",
             "zoology-metabolic-q10-temperature",
+            "zoology-ion-equilibrium-nernst-driving",
             "zoology-membrane-potential-action",
             "zoology-rooted-phylogenetic-tree",
             "zoology-development-lineage-fate",
@@ -263,6 +267,7 @@
             "biochem-turnover-catalytic-efficiency",
             "biochem-size-exclusion-partition",
             "biochemistry-glycolysis-redox-balance",
+            "biochem-redox-potential-gibbs-transfer",
             "biochemistry-electrochemical-gradient-atp",
             "biochem-coupled-reaction-gibbs-budget",
             "biochem-transcription-coding",
@@ -380,6 +385,7 @@
             "cs-dynamic-programming-coins",
             "cs-dag-shortest-path",
             "cs-union-find",
+            "cs-kruskal-minimum-spanning-tree",
             "relational-keys-normalization",
             "cs-normalization-bcnf",
             "cs-sql-inner-left-join",
@@ -430,6 +436,7 @@
             "ee-thevenin-norton-equivalence",
             "ee-dc-max-power-transfer",
             "electrical-transient-rl-current",
+            "ee-sinusoidal-phasor-rms-foundation",
             "electrical-ac-impedance",
             "ee-parallel-ac-admittance",
             "electrical-ac-power-factor",

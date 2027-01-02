@@ -1786,6 +1786,72 @@
       }
     },
     {
+      "id": "math-second-order-linear-constant-coeff",
+      "stage": "mathematics",
+      "subject": "pure-applied-math",
+      "title": "Second-order homogeneous linear equations with constant coefficients",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 26,
+      "concept": "For y″+ay′+by=0 with real constant coefficients, try y=e^(rx); division by its nonzero exponential gives r²+ar+b=0. If the roots r₁,r₂ are distinct and real, y=C₁e^(r₁x)+C₂e^(r₂x). With one repeated real root r, a second independent solution is xe^(rx), as direct differentiation verifies, giving y=(C₁+C₂x)e^(rx). For complex conjugate roots α±iβ (β>0), Euler’s identity yields real independent solutions e^(αx)cos(βx) and e^(αx)sin(βx). Each pair has nonzero Wronskian, so spans the two-dimensional real solution space. Two independent initial conditions such as y(0) and y′(0) identify the constants. Nonhomogeneous or variable-coefficient equations require additional methods.",
+      "example": "Solve y″+3y′+2y=0 with y(0)=3, y′(0)=−4. The roots of (r+1)(r+2)=0 are −1,−2. Thus y=Ae^(−x)+Be^(−2x). At x=0, A+B=3 and −A−2B=−4, giving A=2, B=1. Hence y=2e^(−x)+e^(−2x). Substitution into the equation gives zero; both initial conditions hold.",
+      "activity": "On paper, find the solution families for y″−4y′+4y=0 and y″+4y=0. For each, impose y(0)=1, y′(0)=0 and differentiate to verify the equation. Compare the repeated-root and conjugate-root cases without treating them as identical exponentials.",
+      "questions": [
+        {
+          "prompt": "For y″−6y′+9y=0, which pair is an independent solution basis?",
+          "options": [
+            "e^(3x), xe^(3x)",
+            "e^(3x), 2e^(3x)",
+            "e^(−3x), xe^(−3x)",
+            "cos(3x), sin(3x)"
+          ],
+          "answerIndex": 0,
+          "explanation": "The repeated root r=3 requires the second independent factor x."
+        },
+        {
+          "prompt": "Solve y″+9y=0, y(0)=2, y′(0)=0.",
+          "options": [
+            "2e^(−3x)",
+            "2sin(3x)",
+            "2cos(3x)",
+            "cos(9x)"
+          ],
+          "answerIndex": 2,
+          "explanation": "The roots are ±3i; at x=0 the cosine coefficient is 2 and the sine coefficient vanishes."
+        }
+      ],
+      "bn": {
+        "title": "ধ্রুব সহগবিশিষ্ট দ্বিতীয় ক্রমের সমঘাত রৈখিক সমীকরণ",
+        "concept": "বাস্তব ধ্রুব সহগযুক্ত y″+ay′+by=0-এর জন্য y=e^(rx) ধরে অশূন্য সূচকীয় রাশি দিয়ে ভাগ করলে r²+ar+b=0 পাওয়া যায়। r₁,r₂ পৃথক বাস্তব মূল হলে y=C₁e^(r₁x)+C₂e^(r₂x)। একটি পুনরাবৃত্ত বাস্তব মূল r হলে দ্বিতীয় স্বাধীন সমাধান xe^(rx), যা সরাসরি অন্তরকলনে যাচাই করা যায়; তাই y=(C₁+C₂x)e^(rx)। জটিল অনুবন্ধী মূল α±iβ (β>0) হলে অয়লারের অভেদ থেকে বাস্তব স্বাধীন সমাধান e^(αx)cos(βx) ও e^(αx)sin(βx)। প্রতিটি জোড়ার রনস্কিয়ান অশূন্য, ফলে দ্বিমাত্রিক বাস্তব সমাধানস্থান গঠিত হয়। y(0) ও y′(0)-এর মতো দুটি স্বাধীন প্রারম্ভিক শর্ত থেকে ধ্রুবকগুলি নির্ণীত হয়। অসমঘাত অথবা পরিবর্তনশীল সহগের সমীকরণে অতিরিক্ত পদ্ধতি দরকার।",
+        "example": "y″+3y′+2y=0, y(0)=3, y′(0)=−4 সমাধান করো। (r+1)(r+2)=0-এর মূল −1,−2। তাই y=Ae^(−x)+Be^(−2x)। x=0-তে A+B=3 ও −A−2B=−4, ফলে A=2, B=1। সুতরাং y=2e^(−x)+e^(−2x)। সমীকরণে বসালে শূন্য হয় এবং উভয় প্রারম্ভিক শর্ত পূরণ হয়।",
+        "activity": "কাগজে y″−4y′+4y=0 ও y″+4y=0-এর সমাধান পরিবার নির্ণয় করো। প্রতিটির y(0)=1, y′(0)=0 বসিয়ে অন্তরকলন করে যাচাই করো। পুনরাবৃত্ত মূল ও অনুবন্ধী জটিল মূলের সমাধানকে অভিন্ন সূচকীয় রাশি না ভেবে তুলনা করো।",
+        "questions": [
+          {
+            "prompt": "y″−6y′+9y=0-এর স্বাধীন সমাধানের ভিত্তি কোন জোড়া?",
+            "options": [
+              "e^(3x), xe^(3x)",
+              "e^(3x), 2e^(3x)",
+              "e^(−3x), xe^(−3x)",
+              "cos(3x), sin(3x)"
+            ],
+            "answerIndex": 0,
+            "explanation": "পুনরাবৃত্ত মূল r=3-এর জন্য দ্বিতীয় স্বাধীন সমাধানে x গুণক দরকার।"
+          },
+          {
+            "prompt": "y″+9y=0, y(0)=2, y′(0)=0-এর সমাধান কী?",
+            "options": [
+              "2e^(−3x)",
+              "2sin(3x)",
+              "2cos(3x)",
+              "cos(9x)"
+            ],
+            "answerIndex": 2,
+            "explanation": "মূল ±3i; x=0-তে cos-এর সহগ 2 এবং sin-এর সহগ শূন্য।"
+          }
+        ]
+      }
+    },
+    {
       "id": "numerical-bisection-newton",
       "stage": "mathematics",
       "subject": "pure-applied-math",
@@ -2221,6 +2287,72 @@
             ],
             "answerIndex": 2,
             "explanation": "সহসম্বন্ধ রৈখিক সম্পর্ক মাপে, অরৈখিক বিন্যাসেও শূন্য হতে পারে।"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stats-total-expectation-variance",
+      "stage": "mathematics",
+      "subject": "statistics",
+      "title": "Conditional expectation and total variance",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 26,
+      "concept": "For a random variable X with finite second moment and a finite partition into groups G with positive probabilities w_g, define μ_g=E(X|G=g), v_g=Var(X|G=g). The law of total expectation gives μ=Σw_gμ_g. Write X−μ=(X−μ_G)+(μ_G−μ). The conditional mean of X−μ_G in every group is zero, so the cross term in the expected square vanishes. Thus Var(X)=Σw_gv_g+Σw_g(μ_g−μ)² = E[Var(X|G)]+Var(E[X|G]). The first term is within-group variability, the second between-group mean variability. Both are nonnegative. This describes the distribution of a randomly drawn individual, not the sampling variance of a stratified mean estimator.",
+      "example": "Let fictional groups A and B have weights 1/4 and 3/4, means 2 and 6, and variances 1 and 4. The overall mean is (1/4)2+(3/4)6=5. Within-group term = 1/4+3=3.25. Between-group term = (1/4)(2−5)²+(3/4)(6−5)²=3. Total variance 6.25, standard deviation 2.5. An unweighted mean of group variances alone would miss both population weights and between-group variation.",
+      "activity": "Compare two ideal two-group mixtures with equal group weights. In both, group variances are 4; means are (5,5) in the first and (2,8) in the second. Calculate overall means and both variance components. Explain why the latter mixture is more variable even though within-group variances are unchanged.",
+      "questions": [
+        {
+          "prompt": "Two equally likely groups have means 3 and 7, and both have variance 2. What is total variance?",
+          "options": [
+            "2",
+            "6",
+            "4",
+            "10"
+          ],
+          "answerIndex": 1,
+          "explanation": "The grand mean is 5. Within term=2; between term=(4+4)/2=4; total=6."
+        },
+        {
+          "prompt": "What makes the cross term E[(X−μ_G)(μ_G−μ)] vanish?",
+          "options": [
+            "All group variances are equal",
+            "The groups have equal probabilities",
+            "X is independent of G in every problem",
+            "E(X−μ_G|G)=0"
+          ],
+          "answerIndex": 3,
+          "explanation": "Within each group the conditional mean residual is zero; μ_G−μ is fixed given the group."
+        }
+      ],
+      "bn": {
+        "title": "শর্তাধীন প্রত্যাশা ও মোট ভেদাঙ্ক",
+        "concept": "সসীম দ্বিতীয় মুহূর্তবিশিষ্ট দৈব চলক X-এর জন্য G একটি সসীম বিভাজন ধরো, প্রতিটি গোষ্ঠীর ধনাত্মক সম্ভাবনা w_g। μ_g=E(X|G=g), v_g=Var(X|G=g)। মোট প্রত্যাশার সূত্রে μ=Σw_gμ_g। লেখো X−μ=(X−μ_G)+(μ_G−μ)। প্রতিটি গোষ্ঠীতে X−μ_G-এর শর্তাধীন গড় শূন্য, ফলে বর্গের প্রত্যাশায় গুণফলের মধ্যপদ শূন্য হয়। তাই Var(X)=Σw_gv_g+Σw_g(μ_g−μ)² = E[Var(X|G)]+Var(E[X|G])। প্রথম পদ গোষ্ঠীর অভ্যন্তরীণ পরিবর্তনশীলতা, দ্বিতীয় পদ গোষ্ঠীগত গড়ের পার্থক্যজনিত পরিবর্তনশীলতা। উভয়ই অঋণাত্মক। এটি দৈবভাবে বাছা একজনের বণ্টনের ভেদাঙ্ক, স্তরিত গড়-প্রাক্কলকের নমুনায়ন ভেদাঙ্ক নয়।",
+        "example": "কাল্পনিক A ও B গোষ্ঠীর ভার যথাক্রমে 1/4 ও 3/4, গড় 2 ও 6, ভেদাঙ্ক 1 ও 4। সামগ্রিক গড় = (1/4)2+(3/4)6=5। গোষ্ঠীর অভ্যন্তরীণ পদ = 1/4+3=3.25। গোষ্ঠী-গড়ের মধ্যবর্তী পদ = (1/4)(2−5)²+(3/4)(6−5)²=3। মোট ভেদাঙ্ক 6.25 ও প্রমিত বিচ্যুতি 2.5। শুধু গোষ্ঠী ভেদাঙ্কের অভারিত গড় নিলে জনসমষ্টির ভার এবং গোষ্ঠী-গড়ের পার্থক্য দুটিই বাদ পড়ে।",
+        "activity": "সমান গোষ্ঠী-ভার নিয়ে দুটি আদর্শ দুই-গোষ্ঠী মিশ্রণ তুলনা করো। উভয় ক্ষেত্রেই গোষ্ঠীর ভেদাঙ্ক 4; প্রথম ক্ষেত্রে গড় (5,5), দ্বিতীয় ক্ষেত্রে (2,8)। সামগ্রিক গড় ও ভেদাঙ্কের দুই পদ নির্ণয় করো। গোষ্ঠীর অভ্যন্তরীণ ভেদাঙ্ক অপরিবর্তিত হলেও দ্বিতীয় মিশ্রণে পরিবর্তনশীলতা কেন বেশি বোঝাও।",
+        "questions": [
+          {
+            "prompt": "সমান সম্ভাবনার দুই গোষ্ঠীর গড় 3 ও 7, উভয়ের ভেদাঙ্ক 2। মোট ভেদাঙ্ক কত?",
+            "options": [
+              "2",
+              "6",
+              "4",
+              "10"
+            ],
+            "answerIndex": 1,
+            "explanation": "সামগ্রিক গড় 5। অভ্যন্তরীণ পদ 2; গোষ্ঠী-গড়ের মধ্যবর্তী পদ (4+4)/2=4; মোট 6।"
+          },
+          {
+            "prompt": "কোন শর্তে E[(X−μ_G)(μ_G−μ)] মধ্যপদটি শূন্য হয়?",
+            "options": [
+              "সব গোষ্ঠীর ভেদাঙ্ক সমান",
+              "গোষ্ঠীর সম্ভাবনা সমান",
+              "প্রতিটি সমস্যায় X ও G স্বাধীন",
+              "E(X−μ_G|G)=0"
+            ],
+            "answerIndex": 3,
+            "explanation": "প্রতিটি গোষ্ঠীতে অবশিষ্টের শর্তাধীন গড় শূন্য; গোষ্ঠী জানা থাকলে μ_G−μ স্থির।"
           }
         ]
       }
@@ -3497,6 +3629,72 @@
             ],
             "answerIndex": 2,
             "explanation": "ঢাল প্রাপ্ত সম্পর্ক বর্ণনা করে; কারণ-ফলের দাবিতে অতিরিক্ত প্রমাণ লাগে।"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stats-regression-residual-variance-df",
+      "stage": "mathematics",
+      "subject": "statistics",
+      "title": "Regression residual orthogonality and error variance",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 30,
+      "concept": "Prerequisites: least-squares line, vector inner product and sampling pivots. For fixed predictor values x₁,…,xₙ with at least two distinct values and n>2, write the simple regression model y=Xβ+ε, where X has a column of ones and a column of x values. The full-rank least-squares estimate minimizes ||y−Xb||². Differentiating with respect to b gives Xᵀ(y−Xb)=0, so XᵀX b=Xᵀy. With residual vector e=y−Xb, both Σeᵢ=0 and Σxᵢeᵢ=0. The fitted vector is the orthogonal projection of y onto the two-dimensional column space of X; residuals lie in its (n−2)-dimensional orthogonal complement. If the errors have zero means, common variance σ² and are uncorrelated (independent errors suffice), the expected sum of squared residuals is E(SSE)=(n−2)σ²: in an orthonormal basis of the residual space, each of the n−2 error coordinates has variance σ². Thus s²=SSE/(n−2), with SSE=Σeᵢ², is an unbiased estimate of σ²; s=√s² estimates the error standard deviation, not the standard error of a fitted mean. Independent normal errors with these zero-mean/common-variance assumptions (or a jointly normal error vector with covariance σ²I) give the exact t reference with n−2 degrees of freedom for coefficient and prediction inference. A perfect fit on one data set need not demonstrate zero population error.",
+      "example": "Take fictional fixed predictor values x=(0,1,2,3) and responses y=(2,2,4,8). The normal equations are 4a+6b=16 and 6a+14b=34, giving intercept a=1 and slope b=2. Fitted values are (1,3,5,7); e=(1,−1,−1,1). The residual sum is 0, and Σxᵢeᵢ=0−1−2+3=0. SSE=1+1+1+1=4, residual degrees of freedom=4−2=2, so s²=4/2=2 and s=√2≈1.414 response units. The raw square-root mean of the four squared residuals is 1, not the error SD estimator in this model.",
+      "activity": "On paper, keep x=(0,1,2,3) and change responses to (3,1,3,9). Solve the two normal equations again, compute each residual, verify the two orthogonality sums, and calculate SSE, residual degrees of freedom, s² and s. Explain why having all x values equal would invalidate the two-parameter full-rank argument and why normality is an additional premise for exact t inference.",
+      "questions": [
+        {
+          "prompt": "A fitted simple regression with intercept and full-rank predictor uses six observations. If SSE=20 response-units², what is s²?",
+          "options": [
+            "20/6",
+            "5",
+            "20",
+            "4"
+          ],
+          "answerIndex": 1,
+          "explanation": "The two fitted parameters leave 6−2=4 residual degrees of freedom; 20/4=5 response-units²."
+        },
+        {
+          "prompt": "For least squares with an intercept and a nonconstant predictor, which condition do the fitted residuals satisfy?",
+          "options": [
+            "Every residual is zero",
+            "Every residual is positive",
+            "Σxᵢeᵢ=1",
+            "Σeᵢ=0 and Σxᵢeᵢ=0"
+          ],
+          "answerIndex": 3,
+          "explanation": "The residual vector is orthogonal to each of the two columns of X; a fit need not interpolate every point."
+        }
+      ],
+      "bn": {
+        "title": "রিগ্রেশনের অবশিষ্টের লম্বতা ও ত্রুটির ভেদাঙ্ক",
+        "concept": "পূর্বপাঠ: ন্যূনতম বর্গের রেখা, ভেক্টরের অন্তর্গুণন ও নমুনায়নের পিভট রাশি। অন্তত দুটি পৃথক মানবিশিষ্ট স্থির পূর্বাভাসক x₁,…,xₙ এবং n>2 হলে সরল রিগ্রেশন মডেল y=Xβ+ε লেখো; X-এর একটি স্তম্ভে সব 1 ও অন্যটিতে x-এর মান। পূর্ণ র‍্যাঙ্কের ন্যূনতম বর্গ অনুমান ||y−Xb||²-কে ন্যূনতম করে। b-এর সাপেক্ষে অন্তরকলনে Xᵀ(y−Xb)=0, তাই XᵀX b=Xᵀy। অবশিষ্ট ভেক্টর e=y−Xb হলে Σeᵢ=0 এবং Σxᵢeᵢ=0। খাপ খাওয়ানো ভেক্টরটি X-এর দ্বিমাত্রিক স্তম্ভস্থানের উপর y-এর লম্ব অভিক্ষেপ; অবশিষ্টগুলি তার (n−2)-মাত্রিক লম্ব পরিপূরক স্থানে থাকে। ত্রুটির গড় শূন্য, অভিন্ন ভেদাঙ্ক σ² এবং সহসম্বন্ধহীনতা (স্বাধীন ত্রুটিও যথেষ্ট) থাকলে বর্গ-অবশিষ্টের যোগের প্রত্যাশা E(SSE)=(n−2)σ²: অবশিষ্ট স্থানের একটি একক-লম্ব ভিত্তিতে n−2টি ত্রুটি স্থানাঙ্কের প্রতিটির ভেদাঙ্ক σ²। তাই SSE=Σeᵢ² হলে s²=SSE/(n−2) হল σ²-এর একটি নিরপেক্ষ প্রাক্কলক; s=√s² ত্রুটির প্রমিত বিচ্যুতির অনুমান, খাপ খাওয়ানো গড়ের প্রমিত ত্রুটি নয়। শূন্য গড় ও অভিন্ন ভেদাঙ্কের এই শর্তে স্বাধীন স্বাভাবিক ত্রুটি (অথবা σ²I সহভেদাঙ্ক ম্যাট্রিক্সযুক্ত যৌথ স্বাভাবিক ত্রুটি ভেক্টর) থাকলে সহগ ও পূর্বাভাসের অনুমিতিতে n−2 স্বাধীনতা মাত্রার সঠিক t তুলনামূলক বণ্টন পাওয়া যায়। একটি তথ্যসমষ্টিতে নিখুঁত খাপ খাওয়া মানেই জনসমষ্টির ত্রুটি শূন্য নয়।",
+        "example": "কাল্পনিক স্থির পূর্বাভাসক x=(0,1,2,3) ও সাড়া y=(2,2,4,8) নাও। নর্মাল সমীকরণ 4a+6b=16 ও 6a+14b=34 থেকে ছেদক a=1 ও ঢাল b=2। খাপ খাওয়ানো মান (1,3,5,7); e=(1,−1,−1,1)। অবশিষ্টের যোগ 0 এবং Σxᵢeᵢ=0−1−2+3=0। SSE=1+1+1+1=4, অবশিষ্টের স্বাধীনতা মাত্রা=4−2=2, তাই s²=4/2=2 ও s=√2≈1.414 সাড়ার একক। চারটি বর্গ-অবশিষ্টের গড়ের বর্গমূল 1, কিন্তু এই মডেলে সেটি ত্রুটির প্রমিত বিচ্যুতির প্রাক্কলক নয়।",
+        "activity": "কাগজে x=(0,1,2,3) অপরিবর্তিত রেখে সাড়াগুলি (3,1,3,9) করো। আবার দুই নর্মাল সমীকরণ সমাধান করে প্রতিটি অবশিষ্ট, লম্বতার দুটি যোগ, SSE, অবশিষ্ট স্বাধীনতা মাত্রা, s² ও s নির্ণয় করো। x-এর সব মান সমান হলে দুই-প্যারামিটারের পূর্ণ র‍্যাঙ্কের যুক্তিটি কেন খাটবে না এবং সঠিক t অনুমিতির জন্য স্বাভাবিকতার অতিরিক্ত শর্ত কেন দরকার বোঝাও।",
+        "questions": [
+          {
+            "prompt": "ছেদক ও পূর্ণ র‍্যাঙ্কের পূর্বাভাসকসহ সরল রিগ্রেশনে ছয়টি পর্যবেক্ষণ আছে। SSE=20 সাড়ার একক² হলে s² কত?",
+            "options": [
+              "20/6",
+              "5",
+              "20",
+              "4"
+            ],
+            "answerIndex": 1,
+            "explanation": "দুটি খাপ খাওয়ানো প্যারামিটারের ফলে অবশিষ্ট স্বাধীনতা মাত্রা 6−2=4; 20/4=5 সাড়ার একক²।"
+          },
+          {
+            "prompt": "ছেদক ও অধ্রুব পূর্বাভাসকযুক্ত ন্যূনতম বর্গ রিগ্রেশনে খাপ খাওয়ানোর অবশিষ্টগুলি কোন শর্ত পূরণ করে?",
+            "options": [
+              "প্রতিটি অবশিষ্ট শূন্য",
+              "প্রতিটি অবশিষ্ট ধনাত্মক",
+              "Σxᵢeᵢ=1",
+              "Σeᵢ=0 ও Σxᵢeᵢ=0"
+            ],
+            "answerIndex": 3,
+            "explanation": "অবশিষ্ট ভেক্টর X-এর দুটি স্তম্ভের প্রত্যেকটির উপর লম্ব; খাপ খাওয়ানো রেখার প্রতিটি বিন্দু দিয়ে যাওয়া আবশ্যক নয়।"
           }
         ]
       }
@@ -7469,7 +7667,7 @@
       "status": "available",
       "minutes": 40,
       "title": "Leaf area index and canopy light attenuation",
-      "concept": "Prerequisites: photosynthetic light response and exponential models. Objective: distinguish leaf area from ground area and interpret a canopy attenuation model. LAI is leaf area per unit ground area, with an appropriate area convention. For cumulative LAI L above a layer, I(L)/I₀=e^(−kL) with empirical extinction coefficient k under assumed conditions. Fraction of incident light intercepted by that layer and overlying canopy is 1−e^(−kL) in the simplified model. Leaf angle, clumping, diffuse light and scattering alter k; interception does not directly equal carbon assimilation.",
+      "concept": "Prerequisites: photosynthetic light response and exponential models. Objective: distinguish leaf area from ground area and interpret a canopy attenuation model. LAI is leaf area per unit ground area, with an appropriate area convention. For cumulative LAI L above a layer, I(L)/I₀=e^(−kL) with empirical extinction coefficient k under assumed conditions. The cumulative intercepted fraction from the canopy top to that depth is 1−e^(−kL) in the simplified model; the interception by one finite layer alone is the difference between cumulative fractions at its lower and upper boundaries. Leaf angle, clumping, diffuse light and scattering alter k; interception does not directly equal carbon assimilation.",
       "example": "In an imagined uniform canopy, k=0.5 and L=4. Transmitted fraction=e^(−2)≈0.135; simplified intercepted fraction≈0.865. If L=2, transmittance≈0.368. Doubling L does not double interception; added leaf area experiences lower incident light. These are hypothetical model parameters, not crop prescriptions.",
       "activity": "Tabulate transmitted and intercepted fractions at L=0,1,2,4,6 with k=0.5. Repeat L=4 using k=0.3 and 0.7. Explain why canopy structure and photosynthetic physiology must be accounted for when estimating productivity.",
       "questions": [
@@ -7498,7 +7696,7 @@
       ],
       "bn": {
         "title": "পাতার ক্ষেত্রফল সূচক ও ছাউনিতে আলোর ক্ষয়",
-        "concept": "পূর্বপাঠ: সালোকসংশ্লেষের আলো প্রতিক্রিয়া ও সূচকীয় মডেল। লক্ষ্য: পাতার ক্ষেত্রফল ও মাটির ক্ষেত্রফল আলাদা করে ছাউনির আলো-ক্ষয় মডেল ব্যাখ্যা। LAI হলো যথাযথ ক্ষেত্রফল রীতি অনুযায়ী একক মাটির ক্ষেত্রফলে পাতার ক্ষেত্রফল। কোনো স্তরের উপরের ক্রমপুঞ্জিত LAI L হলে অনুমিত অবস্থায় প্রায়োগিক ক্ষয় সহগ k-তে I(L)/I₀=e^(−kL)। সরল মডেলে ওই স্তর পর্যন্ত ছাউনিতে আপতিত আলোর ধরা পড়া ভগ্নাংশ 1−e^(−kL)। পাতার কোণ, গুচ্ছ, বিক্ষিপ্ত আলো ও বিক্ষেপণ k বদলায়; আলো ধরা পড়া সরাসরি কার্বন আত্তীকরণের সমান নয়।",
+        "concept": "পূর্বপাঠ: সালোকসংশ্লেষের আলো প্রতিক্রিয়া ও সূচকীয় মডেল। লক্ষ্য: পাতার ক্ষেত্রফল ও মাটির ক্ষেত্রফল আলাদা করে ছাউনির আলো-ক্ষয় মডেল ব্যাখ্যা। LAI হলো যথাযথ ক্ষেত্রফল রীতি অনুযায়ী একক মাটির ক্ষেত্রফলে পাতার ক্ষেত্রফল। কোনো স্তরের উপরের ক্রমপুঞ্জিত LAI L হলে অনুমিত অবস্থায় প্রায়োগিক ক্ষয় সহগ k-তে I(L)/I₀=e^(−kL)। সরল মডেলে ছাউনির উপর থেকে ওই গভীরতা পর্যন্ত আপতিত আলোর ক্রমপুঞ্জিত ধরা-পড়া ভগ্নাংশ 1−e^(−kL); শুধু একটি সসীম স্তরে ধরা পড়া ভগ্নাংশ হল তার নীচের ও উপরের সীমানার ক্রমপুঞ্জিত ভগ্নাংশের পার্থক্য। পাতার কোণ, গুচ্ছ, বিক্ষিপ্ত আলো ও বিক্ষেপণ k বদলায়; আলো ধরা পড়া সরাসরি কার্বন আত্তীকরণের সমান নয়।",
         "example": "কাল্পনিক সমসত্ত্ব ছাউনিতে k=0.5 ও L=4। সঞ্চারিত ভগ্নাংশ=e^(−2)≈0.135; ধরা পড়া ভগ্নাংশ≈0.865। L=2-তে সঞ্চারিত≈0.368। L দ্বিগুণ করলে ধরা পড়া আলো দ্বিগুণ নয়; অতিরিক্ত পাতায় কম আলো পড়ে। এগুলি কাল্পনিক মডেল মান, চাষের নির্দেশ নয়।",
         "activity": "k=0.5-এ L=0,1,2,4,6-এর সঞ্চারিত ও ধরা পড়া ভগ্নাংশ সারণি করো। L=4-এ k=0.3 ও 0.7 দিয়ে আবার করো। উৎপাদনশীলতা অনুমানে ছাউনির গঠন ও সালোকসংশ্লেষের শারীরবৃত্ত কেন ধরতে হবে বোঝাও।",
         "questions": [
@@ -8403,6 +8601,72 @@
             ],
             "answerIndex": 3,
             "explanation": "4^(10/20)=√4=2।"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoology-ion-equilibrium-nernst-driving",
+      "stage": "science",
+      "subject": "zoology",
+      "title": "Ion electrochemical equilibrium and passive driving direction",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 30,
+      "concept": "Prerequisites: diffusion and the membrane as a selective barrier; chemical potentials and the Nernst relation. Ion transfer involves both a concentration-related and an electrical contribution. Define V_m=V_inside−V_outside; for an ion of signed valence z≠0 with positive activities a_in and a_out, the molar electrochemical energy change for moving from inside to outside is Δμ=RT ln(a_out/a_in)−zF V_m. At equilibrium for this ion, Δμ=0, giving E_ion=(RT/zF)ln(a_out/a_in). R is the gas constant, T is absolute temperature and F is the Faraday constant; activities are dimensionless, and their ratio can be approximated by a concentration ratio under a dilute ideal model. At 310 K, E_ion≈(61.5 mV/z)log₁₀(a_out/a_in). If a selective passive channel is open, outward transfer is energetically favorable when Δμ<0, inward when Δμ>0; at V_m=E_ion there is no net passive flux of that ion. For positive ions, V_m>E_ion favors outward movement and V_m<E_ion inward. Negative ions require the signed z. Equilibrium potential is not necessarily the actual resting potential of a membrane permeable to several ions; relative permeabilities and transport processes also matter. The sign gives driving direction, not a transfer rate or an actual physiological prediction.",
+      "example": "In a fictional dilute model at 310 K, K⁺ concentrations are 100 units inside and 10 outside, while Na⁺ concentrations are 10 inside and 100 outside. With z=+1, E_K≈61.5 log₁₀(0.1)=−61.5 mV; E_Na≈61.5 log₁₀(10)=+61.5 mV. Suppose V_m is momentarily −40 mV. For an open K⁺-selective passive channel, V_m−E_K=+21.5 mV, so outward transfer is favored. For an open Na⁺-selective passive channel, V_m−E_Na=−101.5 mV, so inward transfer is favored. These are chosen hypothetical conditions, not measured concentrations, a resting-potential calculation or an estimate of current.",
+      "activity": "On paper, keep the fictional K⁺ and Na⁺ gradients and compare transfer directions at V_m=−80 mV, −61.5 mV (using the rounded E_K) and +80 mV. Mark the moment when K⁺ has no net passive flux; explain why Na⁺ need not be at equilibrium at that same potential. Do not use real cells, chemicals or electrical apparatus.",
+      "questions": [
+        {
+          "prompt": "For a hypothetical positive monovalent ion at 310 K, inside concentration is ten times outside. What is its approximate equilibrium potential (inside relative to outside)?",
+          "options": [
+            "+61.5 mV",
+            "0 mV",
+            "−61.5 mV",
+            "−6.15 mV"
+          ],
+          "answerIndex": 2,
+          "explanation": "With z=+1 and outside/inside=0.1, E≈61.5 log₁₀(0.1)=−61.5 mV."
+        },
+        {
+          "prompt": "For a positive ion with E_ion=+50 mV and V_m=−30 mV, what is the favored direction through an open selective passive channel?",
+          "options": [
+            "Inward",
+            "Outward",
+            "No net transfer because V_m=E_ion",
+            "A transfer rate is fully determined"
+          ],
+          "answerIndex": 0,
+          "explanation": "V_m−E_ion=−80 mV; for a positive ion the favored passive direction is inward, but rate depends on other factors."
+        }
+      ],
+      "bn": {
+        "title": "আয়নের তড়িৎ-রাসায়নিক সাম্য ও নিষ্ক্রিয় প্রবাহের দিক",
+        "concept": "পূর্বপাঠ: ব্যাপন ও নির্বাচনী প্রতিবন্ধক হিসেবে কোষঝিল্লি; রাসায়নিক বিভব ও নার্নস্ট সম্পর্ক। আয়ন স্থানান্তরে ঘনমাত্রা-সম্পর্কিত ও বৈদ্যুতিক দুই অবদান থাকে। V_m=V_ভিতর−V_বাইরে ধরা হল। চিহ্নসহ আধান সংখ্যা z≠0 বিশিষ্ট আয়নের ধনাত্মক সক্রিয়তা a_in ও a_out হলে ভিতর থেকে বাইরে স্থানান্তরের মোলপ্রতি তড়িৎ-রাসায়নিক শক্তি পরিবর্তন Δμ=RT ln(a_out/a_in)−zF V_m। এই আয়ন সাম্যে থাকলে Δμ=0, তাই E_ion=(RT/zF)ln(a_out/a_in)। R গ্যাস ধ্রুবক, T পরম তাপমাত্রা, F ফ্যারাডে ধ্রুবক। সক্রিয়তা এককহীন; আদর্শ লঘু দ্রবণে তাদের অনুপাতকে ঘনমাত্রার অনুপাত দিয়ে প্রায় প্রকাশ করা যায়। 310 K-তে E_ion≈(61.5 mV/z)log₁₀(a_out/a_in)। নির্বাচনী নিষ্ক্রিয় আয়ন-চ্যানেল খোলা থাকলে Δμ<0-তে বাইরে স্থানান্তর তাপগতীয়ভাবে অনুকূল, Δμ>0-তে ভিতরে; V_m=E_ion হলে ওই আয়নের নিট নিষ্ক্রিয় প্রবাহ থাকে না। ধনাত্মক আয়নের V_m>E_ion হলে বাইরে ও V_m<E_ion হলে ভিতরে গতি অনুকূল। ঋণাত্মক আয়নে z-এর চিহ্নও ধরতে হবে। একাধিক আয়নভেদ্য ঝিল্লির প্রকৃত বিশ্রাম বিভব সব সময় একটি আয়নের সাম্য বিভবের সমান নয়; আপেক্ষিক ভেদ্যতা ও পরিবহণ প্রক্রিয়াও গুরুত্বপূর্ণ। চিহ্ন প্রবাহের অনুকূল দিক জানায়, স্থানান্তরের হার বা বাস্তব শারীরবৃত্তীয় পূর্বাভাস নয়।",
+        "example": "310 K-এ একটি কাল্পনিক লঘু মডেলে K⁺-এর ঘনমাত্রা ভিতরে 100 একক, বাইরে 10; Na⁺-এর ভিতরে 10 ও বাইরে 100। z=+1 হলে E_K≈61.5 log₁₀(0.1)=−61.5 mV; E_Na≈61.5 log₁₀(10)=+61.5 mV। ধরো কোনও এক মুহূর্তে V_m=−40 mV। খোলা নির্বাচনী নিষ্ক্রিয় K⁺ চ্যানেলের জন্য V_m−E_K=+21.5 mV; তাই বাইরে স্থানান্তর অনুকূল। খোলা নির্বাচনী নিষ্ক্রিয় Na⁺ চ্যানেলের জন্য V_m−E_Na=−101.5 mV; তাই ভিতরে স্থানান্তর অনুকূল। এগুলি নির্বাচিত কাল্পনিক শর্ত, মাপা ঘনমাত্রা, বিশ্রাম বিভবের হিসাব বা তড়িৎপ্রবাহের অনুমান নয়।",
+        "activity": "কাগজে কাল্পনিক K⁺ ও Na⁺ ঘনমাত্রার নতি অপরিবর্তিত রেখে V_m=−80 mV, −61.5 mV (E_K-এর আসন্ন মান ব্যবহার করে) ও +80 mV-তে স্থানান্তরের দিক তুলনা করো। কখন K⁺-এর নিট নিষ্ক্রিয় প্রবাহ শূন্য তা চিহ্নিত করো; একই বিভবে Na⁺ কেন সাম্যে থাকা আবশ্যক নয় বোঝাও। বাস্তব কোষ, রাসায়নিক বা বৈদ্যুতিক যন্ত্র ব্যবহার নয়।",
+        "questions": [
+          {
+            "prompt": "310 K-তে একটি কাল্পনিক একক ধনাত্মক আয়নের ভিতরের ঘনমাত্রা বাইরের দশ গুণ। বাইরের সাপেক্ষে ভিতরের সাম্য বিভবের আসন্ন মান কত?",
+            "options": [
+              "+61.5 mV",
+              "0 mV",
+              "−61.5 mV",
+              "−6.15 mV"
+            ],
+            "answerIndex": 2,
+            "explanation": "z=+1 ও বাইরে/ভিতরে=0.1 হলে E≈61.5 log₁₀(0.1)=−61.5 mV।"
+          },
+          {
+            "prompt": "ধনাত্মক আয়নের E_ion=+50 mV ও V_m=−30 mV। খোলা নির্বাচনী নিষ্ক্রিয় চ্যানেল দিয়ে কোন দিকে স্থানান্তর অনুকূল?",
+            "options": [
+              "ভিতরে",
+              "বাইরে",
+              "V_m=E_ion হওয়ায় নিট স্থানান্তর নেই",
+              "স্থানান্তরের হার সম্পূর্ণ নির্ধারিত"
+            ],
+            "answerIndex": 0,
+            "explanation": "V_m−E_ion=−80 mV; ধনাত্মক আয়নের নিষ্ক্রিয় স্থানান্তর ভিতরের দিকে অনুকূল, কিন্তু হার অন্যান্য কারণের উপরও নির্ভর করে।"
           }
         ]
       }
@@ -10141,6 +10405,72 @@
             ],
             "answerIndex": 0,
             "explanation": "NADH পাইরুভেটে ইলেকট্রন স্থানান্তর করে জারিত NAD⁺ পুনর্গঠন করে।"
+          }
+        ]
+      }
+    },
+    {
+      "id": "biochem-redox-potential-gibbs-transfer",
+      "stage": "science",
+      "subject": "biochemistry-biotechnology",
+      "title": "Electron-transfer potentials and Gibbs energy",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 26,
+      "concept": "A reduction potential E refers to a specified redox couple written in its reduction direction, under specified conditions and relative to a common reference. In a balanced electron-transfer model, the donor is oxidized and the acceptor reduced. Use reduction potentials for both, not an oxidation potential for the donor. The net potential difference is ΔE=E_acceptor−E_donor; transferring n moles of electrons per mole of the stated balanced reaction moves charge nF, with F≈96.485 kC/mol of electrons. The maximum reversible electrical work delivered is nFΔE, so the reaction Gibbs energy change at constant temperature and pressure is ΔG=−nFΔE. The same relation applies to matched standard potentials and standard Gibbs changes (or consistently transformed biochemical standard values), not a mixture of tabulated potentials for incompatible conditions; actual concentrations may differ between species, but must represent the stated net reaction conditions. A positive ΔE makes the specified transfer thermodynamically favorable; it does not establish rate, a real cellular mechanism or ATP yield.",
+      "example": "For a fictional two-electron transfer at the same stated temperature and solution conditions, donor reduction potential is −0.18 V and acceptor reduction potential +0.12 V. ΔE=0.12−(−0.18)=0.30 V. ΔG=−2×96.485×0.30≈−57.9 kJ/mol of balanced reaction (kC·V=kJ). Reversing the reaction gives +57.9 kJ/mol under the same conditions. This is a thermodynamic energy difference, not a measurement of energy captured by a real biological pathway.",
+      "activity": "Use only paper calculations. For a hypothetical fixed donor E=−0.10 V, compare two acceptors E=+0.15 V and E=−0.20 V for n=2 under identical conditions. Find ΔE and ΔG for each; identify which transfer is favorable in the stated direction and explain why neither result proves chemical rate or ATP production.",
+      "questions": [
+        {
+          "prompt": "At the same conditions, donor E=+0.10 V, acceptor E=+0.30 V, n=1. What is ΔG approximately?",
+          "options": [
+            "+19.3 kJ/mol",
+            "−19.3 kJ/mol",
+            "−38.6 kJ/mol",
+            "0 kJ/mol"
+          ],
+          "answerIndex": 1,
+          "explanation": "ΔE=0.20 V, so ΔG=−96.485×0.20≈−19.3 kJ/mol."
+        },
+        {
+          "prompt": "A transfer has ΔE>0 under matched conditions. What follows?",
+          "options": [
+            "ATP yield is exactly n",
+            "Reaction is necessarily fast",
+            "The specified direction has negative ΔG",
+            "The donor reduction potential must be positive"
+          ],
+          "answerIndex": 2,
+          "explanation": "With n,F>0, ΔG=−nFΔE is negative; rate and coupling yield need other evidence."
+        }
+      ],
+      "bn": {
+        "title": "ইলেকট্রন স্থানান্তরের বিভব ও গিবস শক্তি",
+        "concept": "বিজারণ বিভব E বলতে সাধারণ নির্দেশক বিভবের সাপেক্ষে নির্দিষ্ট অবস্থায় বিজারণের দিকে লেখা নির্দিষ্ট জারণ-বিজারণ যুগলের বিভব বোঝায়। সাম্য করা ইলেকট্রন স্থানান্তর মডেলে দাতা জারিত ও গ্রহীতা বিজারিত হয়। উভয় ক্ষেত্রেই বিজারণ বিভব ব্যবহার করো, দাতার জারণ বিভব নয়। নিট বিভব পার্থক্য ΔE=E_গ্রহীতা−E_দাতা; নির্দিষ্ট সাম্য করা বিক্রিয়ার প্রতি মোলে n মোল ইলেকট্রন স্থানান্তরে আধান nF, যেখানে F≈96.485 kC/mol ইলেকট্রন। প্রত্যাবর্তনযোগ্য সর্বাধিক বৈদ্যুতিক কার্য nFΔE; তাই ধ্রুব তাপমাত্রা ও চাপে বিক্রিয়ার গিবস শক্তির পরিবর্তন ΔG=−nFΔE। একই সম্পর্ক সামঞ্জস্যপূর্ণ প্রমাণ বিভব ও প্রমাণ গিবস শক্তি পরিবর্তনের ক্ষেত্রেও প্রযোজ্য (অথবা একই নিয়মে রূপান্তরিত জৈবরাসায়নিক প্রমাণ মানে); অসামঞ্জস্যপূর্ণ অবস্থার সারণিভুক্ত বিভব মেশানো যাবে না; বিভিন্ন রাসায়নিক প্রজাতির প্রকৃত ঘনমাত্রা আলাদা হতে পারে, কিন্তু তা নির্দিষ্ট নিট বিক্রিয়ার অবস্থাকে প্রকাশ করতে হবে। ধনাত্মক ΔE নির্দেশিত স্থানান্তরকে তাপগতীয়ভাবে অনুকূল করে; এটি বিক্রিয়ার হার, বাস্তব কোষীয় প্রক্রিয়া বা ATP উৎপাদন নির্দিষ্ট করে না।",
+        "example": "একই নির্দিষ্ট তাপমাত্রা ও দ্রবণের অবস্থায় কাল্পনিক দুই-ইলেকট্রন স্থানান্তরে দাতার বিজারণ বিভব −0.18 V এবং গ্রহীতার বিজারণ বিভব +0.12 V। ΔE=0.12−(−0.18)=0.30 V। সাম্য করা বিক্রিয়ার প্রতি মোলে ΔG=−2×96.485×0.30≈−57.9 kJ/mol (kC·V=kJ)। একই অবস্থায় বিক্রিয়া উল্টালে +57.9 kJ/mol। এটি তাপগতীয় শক্তির পার্থক্য, বাস্তব জৈবপথে সঞ্চিত শক্তির পরিমাপ নয়।",
+        "activity": "কেবল কাগজে হিসাব করো। একটি কাল্পনিক স্থির দাতার E=−0.10 V; অভিন্ন অবস্থায় n=2-এর জন্য দুই গ্রহীতা E=+0.15 V ও E=−0.20 V তুলনা করো। প্রতিটির ΔE ও ΔG নির্ণয় করো; নির্দিষ্ট দিকে কোন স্থানান্তর অনুকূল এবং কোনও ফলই কেন বিক্রিয়ার হার বা ATP উৎপাদন প্রমাণ করে না তা বোঝাও।",
+        "questions": [
+          {
+            "prompt": "অভিন্ন অবস্থায় দাতার E=+0.10 V, গ্রহীতার E=+0.30 V, n=1। ΔG-এর আনুমানিক মান কত?",
+            "options": [
+              "+19.3 kJ/mol",
+              "−19.3 kJ/mol",
+              "−38.6 kJ/mol",
+              "0 kJ/mol"
+            ],
+            "answerIndex": 1,
+            "explanation": "ΔE=0.20 V, তাই ΔG=−96.485×0.20≈−19.3 kJ/mol।"
+          },
+          {
+            "prompt": "অভিন্ন অবস্থায় একটি স্থানান্তরে ΔE>0। কোনটি অনুসৃত হয়?",
+            "options": [
+              "ATP উৎপাদন ঠিক n",
+              "বিক্রিয়া অবশ্যই দ্রুত",
+              "নির্দিষ্ট দিকে ΔG ঋণাত্মক",
+              "দাতার বিজারণ বিভব অবশ্যই ধনাত্মক"
+            ],
+            "answerIndex": 2,
+            "explanation": "n,F>0 হওয়ায় ΔG=−nFΔE ঋণাত্মক; হার ও সংযোগের ফল জানতে অন্য প্রমাণ দরকার।"
           }
         ]
       }
@@ -14480,6 +14810,72 @@
       }
     },
     {
+      "id": "cs-kruskal-minimum-spanning-tree",
+      "stage": "computing",
+      "subject": "computer-science",
+      "title": "Minimum spanning trees and Kruskal’s algorithm",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 26,
+      "concept": "In a finite connected undirected weighted graph, a spanning tree joins all vertices with no cycles and has |V|−1 edges. A minimum spanning tree (MST) minimizes the sum of its edge weights, not each source-to-vertex path length. Kruskal’s algorithm considers edges in nondecreasing weight order and accepts an edge exactly when its endpoints belong to different components; union–find maintains these sets. To justify an accepted lightest edge e across a cut separating its current component from the rest, take an MST containing previously chosen edges. If it lacks e, adding e creates a cycle crossing the cut via another edge f not yet chosen. Since f weighs at least as much as e, replacing f by e retains a spanning tree with no greater weight. This exchange proves a minimum tree can include every accepted edge. Equal weights may yield multiple optimal trees; negative weights are allowed here. A disconnected graph yields a minimum spanning forest instead.",
+      "example": "For undirected vertices A,B,C,D, weights are AB=1, AC=2, BC=2, CD=3, BD=4. Accept AB first. Accept either AC or BC next; the other closes a cycle and is skipped. Accept CD to join D. One MST is {AB,AC,CD}, total 1+2+3=6; {AB,BC,CD} is another. Dijkstra from A instead optimizes individual path distances, and the latter tree gives a path from A to C of length 3 despite the direct 2-weight edge.",
+      "activity": "On paper, run Kruskal twice on this graph, breaking the two equal-weight edges in opposite orders. Keep a component table after each accepted edge. Draw and compare the two MSTs and their A-to-C path lengths. Then change BD from 4 to 0 and recompute.",
+      "questions": [
+        {
+          "prompt": "In a connected undirected graph with 7 vertices, how many edges does a spanning tree contain?",
+          "options": [
+            "7",
+            "5",
+            "8",
+            "6"
+          ],
+          "answerIndex": 3,
+          "explanation": "A connected acyclic graph on |V| vertices has |V|−1 edges."
+        },
+        {
+          "prompt": "During Kruskal, an edge has both endpoints already in the same union–find component. What is done?",
+          "options": [
+            "Skip it, because acceptance creates a cycle",
+            "Accept it always",
+            "Restart from the heaviest edge",
+            "Delete the component"
+          ],
+          "answerIndex": 0,
+          "explanation": "Endpoints in one component already have a path through accepted edges, so adding the new edge closes a cycle."
+        }
+      ],
+      "bn": {
+        "title": "ন্যূনতম প্রসারী বৃক্ষ ও ক্রুসকাল অ্যালগরিদম",
+        "concept": "সসীম সংযুক্ত অভিমুখহীন ভারযুক্ত গ্রাফে প্রসারী বৃক্ষ চক্র ছাড়াই সব শীর্ষবিন্দুকে যুক্ত করে এবং তাতে |V|−1টি প্রান্ত থাকে। ন্যূনতম প্রসারী বৃক্ষ (MST) প্রান্তগুলির মোট ভার কমায়, কোনও উৎস থেকে প্রতিটি শীর্ষবিন্দুর পথদৈর্ঘ্য নয়। ক্রুসকাল অ্যালগরিদম ভার ছোট থেকে বড় ক্রমে প্রান্ত পরীক্ষা করে; দুই প্রান্তবিন্দু ভিন্ন সংযুক্ত উপাংশে থাকলেই প্রান্তটি গ্রহণ করে। Union–find সেই সেটগুলি বজায় রাখে। গৃহীত সর্বনিম্ন-ভার প্রান্ত e-এর যুক্তি: বর্তমান উপাংশকে বাকি গ্রাফ থেকে পৃথককারী বিচ্ছেদ বিবেচনা করো। আগের নির্বাচিত প্রান্তগুলি আছে এমন একটি MST-তে e না থাকলে e যোগ করে একটি চক্র হয়, যা অন্য একটি এখনও অনির্বাচিত প্রান্ত f দিয়ে ওই বিচ্ছেদ অতিক্রম করে। f-এর ভার e-এর চেয়ে কম নয়; তাই f বাদ দিয়ে e রাখলে অধিক মোট ভার ছাড়াই প্রসারী বৃক্ষ পাওয়া যায়। এই বিনিময় প্রমাণ করে একটি ন্যূনতম বৃক্ষে প্রতিটি গৃহীত প্রান্ত রাখা যায়। সমান ভারে একাধিক সমান-সর্বোত্তম বৃক্ষ সম্ভব; এখানে ঋণাত্মক ভারও চলবে। অসংযুক্ত গ্রাফে ন্যূনতম প্রসারী বন পাওয়া যায়।",
+        "example": "অভিমুখহীন A,B,C,D শীর্ষবিন্দুতে ভার AB=1, AC=2, BC=2, CD=3, BD=4। প্রথমে AB গ্রহণ করো। তারপর AC অথবা BC; অন্যটি চক্র তৈরি করে বলে বাদ যায়। D-কে যুক্ত করতে CD গ্রহণ করো। একটি MST {AB,AC,CD}, মোট 1+2+3=6; {AB,BC,CD} অন্যটি। A থেকে ডাইকস্ট্রা অ্যালগরিদম পৃথক পথদৈর্ঘ্য কমায়; শেষের বৃক্ষে A থেকে C-এর পথ 3, যদিও সরাসরি 2 ভারের প্রান্ত আছে।",
+        "activity": "কাগজে সমান ভারের দুই প্রান্তের ক্রম উল্টে এই গ্রাফে দুইবার ক্রুসকাল চালাও। প্রতিটি গৃহীত প্রান্তের পরে সংযুক্ত উপাংশের সারণি রাখো। দুটি MST এঁকে তাদের A থেকে C পথদৈর্ঘ্য তুলনা করো। তারপর BD-এর ভার 4 থেকে 0 করে পুনরায় হিসাব করো।",
+        "questions": [
+          {
+            "prompt": "7 শীর্ষবিন্দুর সংযুক্ত অভিমুখহীন গ্রাফের প্রসারী বৃক্ষে কত প্রান্ত থাকে?",
+            "options": [
+              "7",
+              "5",
+              "8",
+              "6"
+            ],
+            "answerIndex": 3,
+            "explanation": "সংযুক্ত চক্রহীন গ্রাফে |V| শীর্ষবিন্দুর জন্য |V|−1 প্রান্ত থাকে।"
+          },
+          {
+            "prompt": "ক্রুসকালে একটি প্রান্তের দুই প্রান্তবিন্দু একই union–find উপাংশে আছে। কী করা হবে?",
+            "options": [
+              "বাদ দিতে হবে, কারণ গ্রহণে চক্র হয়",
+              "সবসময় গ্রহণ করতে হবে",
+              "বৃহত্তম ভারের প্রান্ত থেকে নতুন করে শুরু করতে হবে",
+              "উপাংশ মুছে ফেলতে হবে"
+            ],
+            "answerIndex": 0,
+            "explanation": "একই উপাংশের প্রান্তবিন্দুর মধ্যে গৃহীত প্রান্ত দিয়ে পথ আছে, তাই নতুন প্রান্তে চক্র হয়।"
+          }
+        ]
+      }
+    },
+    {
       "id": "relational-keys-normalization",
       "stage": "computing",
       "subject": "computer-science",
@@ -16570,6 +16966,72 @@
       }
     },
     {
+      "id": "ee-sinusoidal-phasor-rms-foundation",
+      "stage": "computing",
+      "subject": "electrical-engineering",
+      "title": "Sinusoidal phasors, phase and ideal impedance",
+      "kind": "lesson-and-practice",
+      "status": "available",
+      "minutes": 30,
+      "concept": "Prerequisites: Kirchhoff laws, time-domain RL relation, trigonometry and complex numbers. Consider one positive angular frequency ω and a sinusoidal steady state of an ideal linear system, not a switching transient. Let j²=−1 and adopt a cosine RMS phasor X=Ae^(jφ)=A(cosφ+j sinφ), where A≥0 is RMS magnitude and φ is phase relative to a common time reference. The physical signal is x(t)=√2 Re(Xe^(jωt)); peak amplitude is √2A. Add rectangular phasors only for the same ω and phase reference; then recover the real waveform. Differentiating multiplies X by jω, a 90° phase advance and magnitude factor ω. With passive sign convention (current enters the voltage-positive terminal), ideal element relations v=Ri, v=L di/dt and i=C dv/dt become V=RI, V=jωLI and I=jωCV. Therefore the voltage/current phasor ratio, impedance Z (ohms), is R, jωL and 1/(jωC)=−j/(ωC), respectively, for ω>0. For positive L and C, inductor voltage leads current by 90°, capacitor voltage lags current by 90°; the resistor has zero relative phase for R>0. This is an abstract same-frequency ideal model; RMS and peak phasors must not be mixed.",
+      "example": "In a hypothetical signal model at one ω, V₁=2∠0° V RMS and V₂=2∠90° V RMS. Their rectangular forms are 2 and j2; the sum is 2+j2 V. Its magnitude is √(2²+2²)=2√2 V RMS, phase +45°, and peak amplitude √2×2√2=4 V. Thus the corresponding sum waveform is 4cos(ωt+45°) V. Simply adding RMS magnitudes 2+2 would be incorrect because the phases differ.",
+      "activity": "On paper, compare X₁=3∠0° and X₂=4∠90° in one common-frequency voltage model. Find the combined rectangular phasor, RMS magnitude, phase and peak. Then use symbolic jω multiplication on a current phasor to explain the 90° phase change for a positive ideal inductance. Keep dimensions explicit, make no real circuit, and do not use equipment or mains electricity.",
+      "questions": [
+        {
+          "prompt": "A cosine voltage wave has peak amplitude 6√2 V and phase −30° at one ω. What is its RMS phasor in the stated convention?",
+          "options": [
+            "6∠−30° V",
+            "6√2∠−30° V",
+            "6∠+30° V",
+            "0∠−30° V"
+          ],
+          "answerIndex": 0,
+          "explanation": "Divide the peak amplitude by √2 and retain the phase: 6 V RMS at −30°."
+        },
+        {
+          "prompt": "For a positive ideal capacitor, with ω>0 and passive sign convention, which statement is correct?",
+          "options": [
+            "Z=jωC; voltage leads current",
+            "Z=R; phase is zero",
+            "Z=−j/(ωC); voltage lags current by 90°",
+            "Z=ω/C; current always vanishes"
+          ],
+          "answerIndex": 2,
+          "explanation": "I=jωCV gives V/I=1/(jωC)=−j/(ωC), a −90° voltage phase relative to current."
+        }
+      ],
+      "bn": {
+        "title": "সাইনুসয়ডাল ফেজর, দশা ও আদর্শ প্রতিবন্ধকতা",
+        "concept": "পূর্বপাঠ: কির্শহফের সূত্র, সময়-নির্ভর RL সম্পর্ক, ত্রিকোণমিতি ও জটিল সংখ্যা। একটি আদর্শ রৈখিক ব্যবস্থায় একটি ধনাত্মক কৌণিক কম্পাঙ্ক ω-র সাইনুসয়ডাল স্থির অবস্থা ধরো, সুইচিং-এর ক্ষণস্থায়ী অবস্থা নয়। j²=−1; কোসাইন RMS ফেজর X=Ae^(jφ)=A(cosφ+j sinφ) প্রথা ব্যবহার করো, যেখানে A≥0 RMS মান ও φ অভিন্ন সময়ের নির্দেশকের সাপেক্ষে দশা। বাস্তব সংকেত x(t)=√2 Re(Xe^(jωt)); শীর্ষ বিস্তার √2A। শুধু একই ω ও একই দশা-নির্দেশকের ফেজরগুলিকে আয়তাকার রূপে যোগ করে বাস্তব তরঙ্গরাশি পাও। অন্তরকলনে X-এর সঙ্গে jω গুণ হয়, অর্থাৎ দশা 90° এগোয় ও মান ω গুণ হয়। নিষ্ক্রিয় চিহ্নপ্রথায় (প্রবাহ বিভব-ধনাত্মক প্রান্ত দিয়ে প্রবেশ করে) আদর্শ উপাদানের সম্পর্ক v=Ri, v=L di/dt ও i=C dv/dt যথাক্রমে ফেজরে V=RI, V=jωLI ও I=jωCV। তাই ভোল্টেজ/প্রবাহ ফেজরের অনুপাত তথা প্রতিবন্ধকতা Z (ওহম) যথাক্রমে R, jωL ও 1/(jωC)=−j/(ωC), যেখানে ω>0। ধনাত্মক L ও C-তে আবেশকের ভোল্টেজ প্রবাহের চেয়ে 90° এগিয়ে ও ধারকের ভোল্টেজ 90° পিছিয়ে থাকে; R>0 হলে রোধকের আপেক্ষিক দশা শূন্য। এটি একই কম্পাঙ্কের বিমূর্ত আদর্শ মডেল; RMS ও শীর্ষ-মানের ফেজর মেশাবে না।",
+        "example": "একই ω-র একটি কাল্পনিক সংকেত মডেলে V₁=2∠0° V RMS ও V₂=2∠90° V RMS। তাদের আয়তাকার রূপ 2 ও j2; যোগফল 2+j2 V। মান √(2²+2²)=2√2 V RMS, দশা +45° ও শীর্ষ বিস্তার √2×2√2=4 V। তাই যোগের বাস্তব তরঙ্গরাশি 4cos(ωt+45°) V। দশা ভিন্ন বলে RMS মান 2+2 সরাসরি যোগ করা ভুল।",
+        "activity": "কাগজে একই কম্পাঙ্কের ভোল্টেজ মডেলে X₁=3∠0° ও X₂=4∠90° তুলনা করো। যোগফলের আয়তাকার ফেজর, RMS মান, দশা ও শীর্ষ বিস্তার নির্ণয় করো। এরপর প্রবাহের ফেজরে প্রতীকী jω গুণ করে ধনাত্মক আদর্শ আবেশকের 90° দশা পরিবর্তন বোঝাও। মাত্রা স্পষ্ট রাখো; বাস্তব বর্তনী তৈরি, যন্ত্র বা মেইনস বিদ্যুৎ ব্যবহার নয়।",
+        "questions": [
+          {
+            "prompt": "একটি কোসাইন ভোল্টেজ তরঙ্গের শীর্ষ বিস্তার 6√2 V ও একই ω-তে দশা −30°। বর্ণিত প্রথায় RMS ফেজর কত?",
+            "options": [
+              "6∠−30° V",
+              "6√2∠−30° V",
+              "6∠+30° V",
+              "0∠−30° V"
+            ],
+            "answerIndex": 0,
+            "explanation": "শীর্ষ বিস্তার √2 দিয়ে ভাগ করো ও দশা অপরিবর্তিত রাখো: −30° দশায় 6 V RMS।"
+          },
+          {
+            "prompt": "ধনাত্মক আদর্শ ধারক, ω>0 ও নিষ্ক্রিয় চিহ্নপ্রথায় কোন উক্তি সঠিক?",
+            "options": [
+              "Z=jωC; ভোল্টেজ প্রবাহের আগে",
+              "Z=R; দশা শূন্য",
+              "Z=−j/(ωC); ভোল্টেজ প্রবাহের চেয়ে 90° পিছিয়ে",
+              "Z=ω/C; প্রবাহ সর্বদা শূন্য"
+            ],
+            "answerIndex": 2,
+            "explanation": "I=jωCV থেকে V/I=1/(jωC)=−j/(ωC), প্রবাহের তুলনায় ভোল্টেজের দশা −90°।"
+          }
+        ]
+      }
+    },
+    {
       "id": "electrical-ac-impedance",
       "stage": "computing",
       "subject": "electrical-engineering",
@@ -18581,7 +19043,7 @@
       "title": "Heat exchanger effectiveness and capacity rates",
       "concept": "Prerequisites: logarithmic mean temperature difference and energy balance. Objective: compare actual heat transfer with maximum possible for given inlet temperatures. For steady no-loss sensible heating with constant cp, capacity rate C=ṁcp (W/K), Cmin is smaller stream capacity; Qmax=Cmin(Th,in−Tc,in). Effectiveness ε=Qactual/Qmax, normally 0 to 1 in this ideal model. Actual heat rate can be found by both stream temperature changes; NTU=UA/Cmin and capacity ratio affect ε, as does flow arrangement.",
       "example": "In a hypothetical exchanger, Ch=200 W/K, Cc=100 W/K; hot inlet 70°C, cold inlet 20°C. Qmax=100×50=5000 W. If cold exits at 50°C, Qactual=100×30=3000 W, ε=0.60, and hot outlet=70−3000/200=55°C. Both stream energy balances agree. This is a calculation from assumed values, not a design.",
-      "activity": "For the same inlet conditions and capacity rates, assume ε=0.40 and then 0.80. Compute actual heat rate and both outlet temperatures. Check conservation and explain why effectiveness cannot exceed one under the stated assumptions.",
+      "activity": "For an ideal counterflow exchanger with the same inlet conditions and capacity rates, assume ε=0.40 and then 0.80. Compute actual heat rate and both outlet temperatures. Check conservation and explain why effectiveness cannot exceed one under the stated assumptions. At ε=0.80, the cold outlet is warmer than the hot outlet, which counterflow permits but co-current flow cannot achieve.",
       "questions": [
         {
           "prompt": "Cmin=100 W/K, inlet difference 50 K. Qmax is:",
@@ -18610,7 +19072,7 @@
         "title": "তাপবিনিময়কের কার্যকারিতা ও তাপধারণক্ষমতার হার",
         "concept": "পূর্বপাঠ: লগারিদমিক গড় তাপমাত্রা পার্থক্য ও শক্তি সাম্য। লক্ষ্য: প্রদত্ত প্রবেশ তাপমাত্রায় প্রকৃত তাপসঞ্চালনকে সর্বাধিক সম্ভাব্য মানের সঙ্গে তুলনা। স্থির ক্ষতিহীন সংবেদী উত্তাপে cp স্থির হলে ধারণক্ষমতা হার C=ṁcp (W/K), Cmin দুই ধারার ছোট মান; Qmax=Cmin(Th,in−Tc,in)। কার্যকারিতা ε=Qactual/Qmax, আদর্শ মডেলে সাধারণত 0 থেকে 1। উভয় ধারার তাপমাত্রার বদল দিয়ে প্রকৃত তাপহার পাওয়া যায়; NTU=UA/Cmin, ধারণক্ষমতার অনুপাত ও প্রবাহ বিন্যাস ε-কে প্রভাবিত করে।",
         "example": "কাল্পনিক বিনিময়কে Ch=200 W/K, Cc=100 W/K; গরম প্রবেশ 70°C, ঠান্ডা প্রবেশ 20°C। Qmax=100×50=5000 W। ঠান্ডা নির্গমন 50°C হলে Qactual=100×30=3000 W, ε=0.60 এবং গরম নির্গমন=70−3000/200=55°C। উভয় ধারার শক্তি সাম্য মেলে। অনুমিত মানে হিসাব, নকশা নয়।",
-        "activity": "একই প্রবেশ অবস্থা ও ধারণক্ষমতা হারে ε=0.40 ও পরে 0.80 ধরো। প্রকৃত তাপহার ও দুই নির্গমন তাপমাত্রা হিসাব করো। সংরক্ষণ যাচাই করে প্রদত্ত অনুমানে কার্যকারিতা এক ছাড়াতে পারে না কেন বলো।",
+        "activity": "একই প্রবেশ অবস্থা ও ধারণক্ষমতা হারে একটি আদর্শ বিপরীতমুখী-প্রবাহ বিনিময়কে ε=0.40 ও পরে 0.80 ধরো। প্রকৃত তাপহার ও দুই নির্গমন তাপমাত্রা হিসাব করো। সংরক্ষণ যাচাই করে প্রদত্ত অনুমানে কার্যকারিতা এক ছাড়াতে পারে না কেন বলো। ε=0.80 হলে ঠান্ডা ধারার নির্গমন গরম ধারার নির্গমনের চেয়ে উষ্ণ হয়; এটি বিপরীতমুখী প্রবাহে সম্ভব, সমমুখী প্রবাহে নয়।",
         "questions": [
           {
             "prompt": "Cmin=100 W/K ও প্রবেশ পার্থক্য 50 K হলে Qmax কত?",

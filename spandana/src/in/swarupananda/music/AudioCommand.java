@@ -43,6 +43,16 @@ final class AudioCommand {
         if(stem.length()>120){int end=120;if(Character.isHighSurrogate(stem.charAt(end-1)))end--;stem=stem.substring(0,end);}
         return stem+"-audio.mp3";
     }
+    /** Preserve compatible audio metadata, but never copy cover/video streams or chapters. */
+    static String[] convertM4a(File input,File output,int bitrate){
+        if(!Arrays.asList(BITRATES).contains(String.valueOf(bitrate)))throw new IllegalArgumentException("Unsupported MP3 bitrate");
+        List<String>a=prefix();a.addAll(Arrays.asList("-xerror","-i",input.getAbsolutePath(),"-map","0:a:0","-vn","-sn","-dn","-map_metadata","0","-map_chapters","-1","-ac","2","-ar",bitrate<=48?"24000":"44100"));
+        codec(a,"mp3",bitrate);a.add(output.getAbsolutePath());return a.toArray(new String[0]);
+    }
+    static String batchName(String name,boolean video){
+        String safe=extractedName(name);
+        return video?safe:safe.substring(0,safe.length()-"-audio.mp3".length())+".mp3";
+    }
     /** Extract only the first local audio stream; never copy video or container chapters. */
     static String[] extractVideo(File input,File output,int bitrate){
         if(!Arrays.asList(BITRATES).contains(String.valueOf(bitrate)))throw new IllegalArgumentException("Unsupported MP3 bitrate");

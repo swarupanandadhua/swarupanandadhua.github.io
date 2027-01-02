@@ -18,8 +18,8 @@ import java.util.*;
 import java.util.concurrent.*;
 
 public final class MainActivity extends Activity {
-    static final int MEDIA_PERM=21,CREATE_AUDIO=24,WRITE_APPROVAL=25,DELETE_APPROVAL=26,LEGACY_WRITE=27,EDIT_LOCATION=28,VISUAL_PERM=29,EDIT_ACCESS_SETTINGS=30,REPAIR_PICK=31,REPAIR_FOLDER=32,VISUAL_OPEN=33,VISUAL_TRASH=34,VISUAL_DELETE_APPROVAL=35,VISUAL_SAVE=36,LYRIC_PICK=37,VIDEO_SAVE=38,VIDEO_AUDIO_SAVE=39;
-    QuickVideoTrim pendingVideoTrim;private VideoAudioExtract.Prepared pendingVideoAudio;private boolean pipRequested,pipUiHidden,resumed;
+    static final int MEDIA_PERM=21,CREATE_AUDIO=24,WRITE_APPROVAL=25,DELETE_APPROVAL=26,LEGACY_WRITE=27,EDIT_LOCATION=28,VISUAL_PERM=29,EDIT_ACCESS_SETTINGS=30,REPAIR_PICK=31,REPAIR_FOLDER=32,VISUAL_OPEN=33,VISUAL_TRASH=34,VISUAL_DELETE_APPROVAL=35,VISUAL_SAVE=36,LYRIC_PICK=37,VIDEO_SAVE=38,VIDEO_AUDIO_SAVE=39,BATCH_MP3_FOLDER=40;
+    QuickVideoTrim pendingVideoTrim;private VideoAudioExtract.Prepared pendingVideoAudio;private BatchMp3 pendingBatchMp3;private boolean pipRequested,pipUiHidden,resumed;
     private final Map<View,Integer> pipShellVisibility=new LinkedHashMap<>();
     private SongStore.Song pendingLyricSong;private boolean pendingLyricWritable;
     PhotoEditor pendingPhoto;
@@ -48,12 +48,12 @@ public final class MainActivity extends Activity {
         @Override public void onServiceDisconnected(ComponentName n){bound=false;playback=null;}
     };
     @Override public void onCreate(Bundle state){
-        super.onCreate(state);if(state!=null)pendingVideoAudio=VideoAudioExtract.restore(this,state.getString("extract-source"),state.getString("extract-name"),state.getString("extract-file"));store=SongStore.get(this);tags=new TagTransactions(getApplicationContext());sortMode=getPreferences(MODE_PRIVATE).getInt("home-sort",0);
+        super.onCreate(state);pendingBatchMp3=BatchMp3.restore(state);if(state!=null)pendingVideoAudio=VideoAudioExtract.restore(this,state.getString("extract-source"),state.getString("extract-name"),state.getString("extract-file"));store=SongStore.get(this);tags=new TagTransactions(getApplicationContext());sortMode=getPreferences(MODE_PRIVATE).getInt("home-sort",0);
         getWindow().setStatusBarColor(BG);getWindow().setNavigationBarColor(BG);getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR|View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
         updater=new AppUpdater(this);buildUI();refreshPlaylists();refreshSongs();refreshRecovery();
         bindService(new Intent(this,PlaybackService.class),connection,BIND_AUTO_CREATE);
         ui.post(tick);
-        if(pendingVideoAudio==null)scanOrRequest(true);
+        if(pendingVideoAudio==null&&pendingBatchMp3==null)scanOrRequest(true);
     }
     @Override public void onResume(){super.onResume();resumed=true;pipRequested=false;paintAccess();if(visual!=null&&tab!=0)visual.resume();}
     @Override public void onPause(){resumed=false;if(workUi!=null)workUi.hide();if(visual!=null&&!pipRequested&&!isInPictureInPictureMode())visual.pause();super.onPause();}
@@ -78,6 +78,7 @@ public final class MainActivity extends Activity {
     }
     @Override protected void onSaveInstanceState(Bundle state){
         if(pendingVideoAudio!=null){state.putString("extract-source",pendingVideoAudio.source.toString());state.putString("extract-name",pendingVideoAudio.name);state.putString("extract-file",pendingVideoAudio.output.getAbsolutePath());}
+        if(pendingBatchMp3!=null)pendingBatchMp3.saveState(state);
         super.onSaveInstanceState(state);
     }
     @Override public void onDestroy(){if(updater!=null)updater.close();if(workUi!=null)workUi.dispose();if(pendingVideoAudio!=null&&isFinishing()){pendingVideoAudio.cleanup();pendingVideoAudio=null;}if(visual!=null)visual.close();if(pendingRepair!=null&&!busy)pendingRepair.cleanup();ui.removeCallbacksAndMessages(null);if(bound)try{unbindService(connection);}catch(Exception ignored){}worker.shutdown();super.onDestroy();}
@@ -306,6 +307,7 @@ public final class MainActivity extends Activity {
     void hold(Uri uri,int flags){int rw=flags&(Intent.FLAG_GRANT_READ_URI_PERMISSION|Intent.FLAG_GRANT_WRITE_URI_PERMISSION);try{getContentResolver().takePersistableUriPermission(uri,rw);}catch(Exception ignored){}}
     @Override protected void onActivityResult(int request,int result,Intent data){
         super.onActivityResult(request,result,data);
+        if(request==BATCH_MP3_FOLDER){BatchMp3 job=pendingBatchMp3;pendingBatchMp3=null;if(result==RESULT_OK&&data!=null&&data.getData()!=null&&job!=null){Uri folder=data.getData();hold(folder,data.getFlags());runBatchMp3(job,folder);}else if(result==RESULT_OK)showReport("Conversion interrupted",Collections.singletonList("Select the media again. Originals unchanged."));return;}
         if(request==VIDEO_AUDIO_SAVE){VideoAudioExtract.Prepared prepared=pendingVideoAudio;pendingVideoAudio=null;if(prepared!=null){if(result==RESULT_OK&&data!=null&&data.getData()!=null)saveExtractedAudio(prepared,data.getData());else{prepared.cleanup();Toast.makeText(this,"Save cancelled; original video unchanged.",Toast.LENGTH_SHORT).show();}}else if(result==RESULT_OK)showReport("MP3 save interrupted",Collections.singletonList("The staged audio is no longer available. No video was modified. The file picker may have made an empty document; extract again to save a new file."));return;}
         if(request==VIDEO_SAVE){QuickVideoTrim trim=pendingVideoTrim;pendingVideoTrim=null;if(trim!=null)trim.saveResult(result,data);return;}
         if(request==LYRIC_PICK){SongStore.Song song=pendingLyricSong;boolean canWrite=pendingLyricWritable;pendingLyricSong=null;if(result==RESULT_OK&&data!=null&&data.getData()!=null&&song!=null){Uri uri=data.getData();worker.submit(()->{try(java.io.InputStream in=getContentResolver().openInputStream(uri)){String lyric=LyricsReader.localFile(in);runOnUiThread(()->lyricsDialog(song,lyric,canWrite));}catch(Exception e){runOnUiThread(()->showReport("Cannot open lyrics",Collections.singletonList(e.getMessage())));}});}return;}
@@ -488,7 +490,39 @@ public final class MainActivity extends Activity {
     void audioToolsDialog(){
         final ArrayList<SongStore.Song> songs=selectedSongs();if(busy||songs.isEmpty())return;
         if(songs.size()==1)new AlertDialog.Builder(this).setTitle("Audio tools").setItems(new String[]{"Convert bitrate","Trim audio","Repair damaged audio","Read / edit lyrics"},new DialogInterface.OnClickListener(){public void onClick(DialogInterface d,int which){if(which==0)singleAudioDialog(songs,AudioProcessor.Kind.CONVERT);else if(which==1)singleAudioDialog(songs,AudioProcessor.Kind.TRIM);else if(which==2)repairSelected(songs);else openLyrics(songs.get(0));}}).show();
-        else new AlertDialog.Builder(this).setTitle("Audio tools • "+songs.size()+" selected").setItems(new String[]{"Merge into one MP3","Repair selected audio files"},new DialogInterface.OnClickListener(){public void onClick(DialogInterface d,int w){if(w==0)mergeDialog(songs);else repairSelected(songs);}}).show();
+        else new AlertDialog.Builder(this).setTitle("Audio tools • "+songs.size()+" selected").setItems(new String[]{"Convert M4A to MP3 (separate files)","Merge into one MP3","Repair selected audio files"},new DialogInterface.OnClickListener(){public void onClick(DialogInterface d,int w){if(w==0)convertSelectedM4a(songs);else if(w==1)mergeDialog(songs);else repairSelected(songs);}}).show();
+    }
+    void convertSelectedM4a(List<SongStore.Song> songs){
+        ArrayList<BatchMp3.Item> items=new ArrayList<>();
+        for(SongStore.Song song:songs)if("m4a".equals(AudioCommand.extension(song.name)))items.add(new BatchMp3.Item(Uri.parse(song.id),song.name));
+        if(items.isEmpty()){showReport("No M4A files selected",Collections.singletonList("Select M4A files in Music. Other formats are not changed."));return;}
+        batchMp3Dialog(items,false,songs.size()-items.size());
+    }
+    void batchMp3Dialog(List<BatchMp3.Item> items,boolean video,int skipped){
+        if(busy||pendingBatchMp3!=null||items.isEmpty())return;
+        LinearLayout fields=column();pad(fields,17,9,17,8);
+        fields.addView(text(items.size()+" separate MP3 files. Originals stay unchanged."+(skipped>0?" "+skipped+" non-M4A selections will be skipped.":""),14,INK,false));
+        final Spinner bitrate=bitratePicker(fields);bitrate.setSelection(6);
+        new AlertDialog.Builder(this).setTitle(video?"Extract MP3 from selected videos":"Convert selected M4A to MP3").setView(fields).setNegativeButton("Cancel",null).setPositiveButton("Choose output folder",(d,w)->{
+            if(busy)return;
+            BatchMp3 job=new BatchMp3(items,video,Integer.parseInt(bitrate.getSelectedItem().toString()));
+            if(job.items.isEmpty()){showReport("No local files",Collections.singletonList("Select locally stored media."));return;}
+            pendingBatchMp3=job;
+            Intent intent=new Intent(Intent.ACTION_OPEN_DOCUMENT_TREE).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION|Intent.FLAG_GRANT_WRITE_URI_PERMISSION|Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION);
+            try{startActivityForResult(intent,BATCH_MP3_FOLDER);}catch(Exception e){pendingBatchMp3=null;showReport("Folder chooser unavailable",Collections.singletonList("Originals unchanged."));}
+        }).show();
+    }
+    void runBatchMp3(BatchMp3 job,Uri folder){
+        if(busy){showReport("Conversion not started",Collections.singletonList("Another operation is running. Originals unchanged."));return;}
+        if(visual!=null)visual.pauseVideo();
+        setBusy(true,"Converting selected files offline…");
+        worker.submit(()->{
+            List<String> lines;
+            try{lines=job.run(MainActivity.this,folder,msg->workProgress(msg));}
+            catch(Exception e){lines=Collections.singletonList((e.getMessage()==null?"Conversion failed":e.getMessage())+"; originals unchanged.");}
+            final List<String> result=lines;
+            runOnUiThread(()->{if(isDestroyed()||isFinishing())return;setBusy(false,"");refreshSongs();showReport("Bulk MP3 conversion",result);scanNow();});
+        });
     }
     void repairMenu(){
         if(busy)return;if(pendingRepair!=null){repairReadyDialog();return;}

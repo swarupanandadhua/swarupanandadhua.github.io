@@ -184,3 +184,47 @@
 
 /* Incorrect connected pairs are distinguishable by shape as well as colour. */
 [data-site-app="smriti"] .kids-match-board button.kids-needs-retry{border-style:dashed;border-color:#b35c24;background:#fff0df;color:#74421b}
+
+/* Calendar dates and draggable nearest-ten marker. */
+[data-site-app="smriti"] .kids-calendar-title{text-align:center;margin:4px 0 8px;font-size:1rem}
+[data-site-app="smriti"] .kids-calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;max-width:430px;margin:auto;text-align:center}
+[data-site-app="smriti"] .kids-calendar-day{font-size:.72rem;font-weight:750;align-self:center;overflow-wrap:anywhere;min-height:22px}
+[data-site-app="smriti"] .kids-calendar-empty{min-width:0}
+[data-site-app="smriti"] .kids-calendar-date,[data-site-app="smriti"] .kids-round-end{min-width:0;min-height:40px;padding:2px;background:#f2f7f7;color:#24505b;border:2px solid #becfd1;border-radius:8px;font:inherit;font-weight:750;cursor:pointer;touch-action:manipulation}
+[data-site-app="smriti"] .kids-calendar-date.kids-calendar-start{border-style:dashed;border-color:#286773;background:#edf4ff}
+[data-site-app="smriti"] .kids-calendar-date[aria-pressed=true],[data-site-app="smriti"] .kids-round-end[aria-pressed=true]{background:#c3e8db;border-color:#347e69}
+[data-site-app="smriti"] .kids-calendar-date:focus-visible,[data-site-app="smriti"] .kids-round-end:focus-visible{outline:3px solid #286773;outline-offset:-3px}
+[data-site-app="smriti"] .kids-round-board{max-width:430px;margin:12px auto 4px}
+[data-site-app="smriti"] .kids-round-rail{position:relative;height:100px}
+[data-site-app="smriti"] .kids-round-scale{position:absolute;top:65px;left:10%;right:10%;height:3px;background:#24505b}
+[data-site-app="smriti"] .kids-round-tick{position:absolute;top:-6px;height:14px;width:2px;background:#24505b;transform:translateX(-50%)}
+[data-site-app="smriti"] .kids-round-major{height:20px;top:-9px;width:3px}
+[data-site-app="smriti"] .kids-round-marker{position:absolute;top:19px;transform:translateX(-50%);min-width:44px;min-height:36px;padding:3px 5px;font:inherit;font-weight:750;background:#f1c65e;color:#24505b;border:2px solid #24505b;border-radius:10px;touch-action:none;cursor:grab;z-index:1}
+[data-site-app="smriti"] .kids-round-marker::after{content:'';position:absolute;left:50%;top:100%;height:12px;width:2px;background:#24505b}
+[data-site-app="smriti"] .kids-round-marker.kids-round-dragging{z-index:5;pointer-events:none;cursor:grabbing}
+[data-site-app="smriti"] .kids-round-ends{display:flex;justify-content:space-between;padding:0 3%;gap:8px}
+[data-site-app="smriti"] .kids-round-end{min-width:60px;min-height:48px;font-size:1.13rem}
+
+/* Imaginary series circuit model: buttons mirror the drawn switch states. */
+[data-site-app="smriti"] .kids-circuit-diagram{display:block;width:100%;max-width:390px;height:auto;margin:8px auto;aspect-ratio:300/160}
+[data-site-app="smriti"] .kids-circuit-controls{display:flex;justify-content:center;gap:10px;margin:4px auto}
+[data-site-app="smriti"] .kids-circuit-switch{min-height:48px;min-width:100px;padding:6px 10px;background:#f2f7f7;color:#24505b;border:2px solid #becfd1;border-radius:10px;font:inherit;font-weight:750;cursor:pointer;touch-action:manipulation}
+[data-site-app="smriti"] .kids-circuit-switch[aria-pressed=true]{background:#c3e8db;border-color:#347e69}
+[data-site-app="smriti"] .kids-circuit-switch:focus-visible{outline:3px solid #286773;outline-offset:-3px}
+[data-site-app="smriti"] .kids-circuit-status{text-align:center;font-weight:750;margin:6px auto;color:#24505b}
+[data-site-app="smriti"] .kids-circuit-status[data-glow=true]{color:#785a20;background:#fff3ce;padding:4px;border-radius:10px;max-width:160px}
+
+/* After two mistakes, emphasize method clues rather than the answer. */
+[data-site-app="smriti"] .kids-scaffold-ruler [data-ruler-endpoint=tick]{stroke:#286773;stroke-width:4;stroke-dasharray:2 1}
+[data-site-app="smriti"] .kids-scaffold-ruler [data-ruler-endpoint=number]{fill:#1c5360;font-weight:900;text-decoration:underline}
+[data-site-app="smriti"] .kids-calendar-date.kids-calendar-first-step{position:relative;border:2px dashed #286773;box-shadow:inset 0 0 0 2px #d6e9ef}
+[data-site-app="smriti"] .kids-calendar-date.kids-calendar-first-step::after{content:'→';position:absolute;top:-5px;right:1px;font-size:.7rem;line-height:1;color:#24505b;background:#f2f7f7}
+[data-site-app="smriti"] .kids-calendar-date[data-hint-direction=before]::after{content:'←'}
+[data-site-app="smriti"] .kids-scaffold-round [data-round-midpoint]{width:4px;height:27px;top:-12px;background:#286773;border:1px solid #24505b}
+[data-site-app="smriti"] .kids-scaffold-round [data-round-midpoint]::before{content:'';position:absolute;left:50%;top:-5px;transform:translateX(-50%);width:8px;height:8px;border:2px solid #286773;border-radius:50%;background:white}
+
+/* Equivalent wholes use the exact same on-screen scale in prompt and choices. */
+[data-site-app="smriti"] .kids-scene .kids-equivalent-strip,[data-site-app="smriti"] .kids-equivalent-grid .kids-option .kids-equivalent-strip{width:144px;height:63px}
+[data-site-app="smriti"] .kids-equivalent-grid .kids-option{min-height:78px;padding:6px}
+@media(max-width:600px){[data-site-app="smriti"] .kids-equivalent-grid{grid-template-columns:1fr;gap:5px}[data-site-app="smriti"] .kids-equivalent-grid .kids-option{min-height:68px;padding:2px}}
+@media(min-width:601px) and (max-width:780px){[data-site-app="smriti"] .kids-equivalent-grid{grid-template-columns:1fr}}
